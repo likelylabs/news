@@ -1,8 +1,94 @@
 {
-  "generated_at": "2026-11-30T00:12:15+08:00",
+  "generated_at": "2026-11-30T02:07:46+08:00",
   "live_window_hours": 72,
-  "count": 73,
+  "count": 75,
   "articles": [
+    {
+      "id": "2026-11-30-fwd-data-breach",
+      "published_at": "2026-11-30T02:05:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "cybersecurity",
+        "data-breach",
+        "privacy",
+        "insurance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-fwd-data-breach.json",
+      "en": {
+        "headline": "FWD says data breach may have affected about 4300 people",
+        "dek": "The insurer detected unauthorised activity on some online functions on 24 November; the Privacy Commissioner is conducting a compliance check."
+      },
+      "zh": {
+        "headline": "富衛指資料外洩事件或影響約4300人",
+        "dek": "保險公司於11月24日偵測到部分網上功能出現未經授權活動，私隱專員公署已展開循規審查。"
+      }
+    },
+    {
+      "id": "2026-11-30-interpol-ga-starts",
+      "published_at": "2026-11-30T02:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "interpol",
+        "security",
+        "crime"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-interpol-ga-starts.json",
+      "en": {
+        "headline": "Interpol's 94th General Assembly opens in Hong Kong today",
+        "dek": "More than 700 delegates from about 160 member countries gather for four days of discussions on fugitives, asset tracing and AI-enabled crime."
+      },
+      "zh": {
+        "headline": "國際刑警組織第94屆全體大會今日在港開幕",
+        "dek": "超過700名來自約160個成員國的代表齊集香港，一連四日討論逃犯追查、資產追蹤及人工智能相關罪案。"
+      }
+    },
+    {
+      "id": "2026-11-30-lifestyle-gourmet-month-ends",
+      "published_at": "2026-11-30T02:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "events"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-lifestyle-gourmet-month-ends.json",
+      "en": {
+        "headline": "Hong Kong Gourmet Month ends today after citywide dining offers",
+        "dek": "The month-long programme of special menus at hundreds of restaurants and bars concludes on 30 November following the Wine and Dine Festival."
+      },
+      "zh": {
+        "headline": "香港美食月今日結束 全城餐廳特別菜單告一段落",
+        "dek": "為期一個月的美食月隨美酒佳餚巡禮結束，數百家餐廳及酒吧的特別套餐及優惠今日截止。"
+      }
+    },
+    {
+      "id": "2026-11-30-lifestyle-hk-squash-open-starts",
+      "published_at": "2026-11-30T02:05:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "lifestyle",
+        "sport",
+        "squash"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-lifestyle-hk-squash-open-starts.json",
+      "en": {
+        "headline": "Hong Kong Squash Open begins at Squash Centre and Football Club today",
+        "dek": "The annual professional tournament runs through 6 December with local and international players competing in the PSA World Tour Platinum event."
+      },
+      "zh": {
+        "headline": "香港壁球公開賽今日於壁球中心及足球會揭幕",
+        "dek": "年度職業賽事一連舉行至12月6日，本地及國際球員在PSA世界巡迴賽白金級賽事中較量。"
+      }
+    },
     {
       "id": "2026-11-29-customs-airport-cannabis-67kg",
       "published_at": "2026-11-29T23:45:00+08:00",
@@ -1590,50 +1676,6 @@
       "zh": {
         "headline": "科大35周年Impact Fiesta今日中環海濱開幕",
         "dek": "免費兩日活動於AIA Vitality Park舉行，展出太空機械人、AI電影、混合實境藝術，周六有1991架無人機燈光秀。"
-      }
-    },
-    {
-      "id": "2026-11-27-immigration-passport-tampering-arrests",
-      "published_at": "2026-11-27T01:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "immigration",
-        "passport"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-27/2026-11-27-immigration-passport-tampering-arrests.json",
-      "en": {
-        "headline": "Immigration Department arrests couple over suspected passport tampering",
-        "dek": "A 27-year-old woman and her 34-year-old boyfriend were arrested in Lam Tin after laboratory tests confirmed human alteration to a SAR passport that had missing pages."
-      },
-      "zh": {
-        "headline": "入境處拘捕情侶 涉非法改動特區護照",
-        "dek": "27歲女子及其34歲男友在藍田平田邨被捕，政府化驗所證實護照缺頁屬人為造成，兩人涉嫌改動旅行證件等三罪。"
-      }
-    },
-    {
-      "id": "2026-11-27-lifestyle-fiba-3x3-victoria-park",
-      "published_at": "2026-11-27T01:15:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "lifestyle",
-        "sport",
-        "basketball",
-        "victoria-park",
-        "causeway-bay"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-27/2026-11-27-lifestyle-fiba-3x3-victoria-park.json",
-      "en": {
-        "headline": "FIBA 3x3 World Tour returns to Victoria Park this weekend",
-        "dek": "Sixteen professional teams compete at Causeway Bay on 28 and 29 November, with a free carnival village opening on Friday; Team Hong Kong is among the sides."
-      },
-      "zh": {
-        "headline": "FIBA 3x3世界巡迴賽本周末重臨維多利亞公園",
-        "dek": "16支職業球隊28及29日於銅鑼灣競逐，周五起設免費嘉年華；香港隊亦有出賽。"
       }
     }
   ]
