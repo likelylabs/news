@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-11-29T04:18:14+08:00",
+  "generated_at": "2026-11-29T08:07:39+08:00",
   "live_window_hours": 72,
-  "count": 83,
+  "count": 81,
   "articles": [
+    {
+      "id": "2026-11-29-hk-sevens-svns3-dubai-qualify",
+      "published_at": "2026-11-29T08:06:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "sport",
+        "rugby",
+        "sevens",
+        "dubai"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-hk-sevens-svns3-dubai-qualify.json",
+      "en": {
+        "headline": "Hong Kong men beat Canada 40-7 to qualify for SVNS 2 in Dubai",
+        "dek": "The side scored six tries including doubles from Max Denmark and Liam Herbert, then defeated Italy to finish second behind Samoa and book a place in the higher division."
+      },
+      "zh": {
+        "headline": "港隊杜拜七人賽大勝加拿大40比7 晉級SVNS 2",
+        "dek": "港隊全場入六球，丹馬克及靴貝特各入兩球，其後再勝意大利，以亞軍身份取得升班資格。"
+      }
+    },
+    {
+      "id": "2026-11-29-palace-museum-interpol-closure-nov30",
+      "published_at": "2026-11-29T08:06:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "west-kowloon",
+        "palace-museum",
+        "transport",
+        "events"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-palace-museum-interpol-closure-nov30.json",
+      "en": {
+        "headline": "Palace Museum closes Monday for Interpol assembly with West Kowloon traffic changes",
+        "dek": "The museum will shut all day on 30 November and reopen Tuesday, while three car parks close from midnight, the ferry pier from 4.45pm and parts of Museum Road from 5pm."
+      },
+      "zh": {
+        "headline": "故宮文化博物館周一全日關閉 配合國際刑警大會 西九交通有變",
+        "dek": "博物館30日全日暫停開放，周二原定休館日重開；三個停車場由午夜起關閉，西九碼頭下午4時45分起關閉，博物館道部分路段下午5時起封路。"
+      }
+    },
     {
       "id": "2026-11-29-lifestyle-detour-2026-final-day",
       "published_at": "2026-11-29T04:20:00+08:00",
@@ -1767,94 +1811,6 @@
       "zh": {
         "headline": "沙田路兩私家車相撞翻側 往馬鞍山方向一度全線封閉",
         "dek": "周四早上約7時45分沙田路近博康商場兩部私家車相撞，一部四輪朝天、一部翻側，往馬鞍山方向道路封閉，獅子山隧道往沙田方向間封，車龍延至九龍塘。"
-      }
-    },
-    {
-      "id": "2026-11-26-clear-water-bay-minibus-driver-death",
-      "published_at": "2026-11-26T08:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "traffic",
-        "clear-water-bay",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-clear-water-bay-minibus-driver-death.json",
-      "en": {
-        "headline": "Police investigate death of 69-year-old minibus driver dragged under vehicle in Clear…",
-        "dek": "A 69-year-old green minibus driver died in hospital on Wednesday evening after the vehicle rolled forward while he was outside it at the junction of Clear Water Bay Road and Tai Au Mun Road."
-      },
-      "zh": {
-        "headline": "清水灣道小巴司機被捲車底死亡 警方調查中",
-        "dek": "一名69歲綠色小巴司機周三傍晚在清水灣道近大埉門路交界下車後，小巴溜前將他捲入車底，送院後不治，警方正調查事件。"
-      }
-    },
-    {
-      "id": "2026-11-26-mong-kok-gambling-raid",
-      "published_at": "2026-11-26T08:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "mong-kok",
-        "gambling"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-mong-kok-gambling-raid.json",
-      "en": {
-        "headline": "Police arrest 23 in Mong Kok raid on suspected illegal gambling den",
-        "dek": "Officers from the Mong Kok special duties squad raided a unit on Soy Street on Wednesday, seizing seven mahjong tables and about HK$20,000 in cash while detaining 23 people for investigation."
-      },
-      "zh": {
-        "headline": "警旺角豉油街搗破非法賭檔拘捕23人",
-        "dek": "旺角特別職務隊周三突擊搜查豉油街一單位，搗破懷疑非法賭檔，檢獲7張麻雀柁及約2萬元現金，拘捕23人。"
-      }
-    },
-    {
-      "id": "2026-11-26-mtr-tuen-ma-line-delay-tin-shui-wai",
-      "published_at": "2026-11-26T08:05:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "mtr",
-        "transport",
-        "tuen-ma-line",
-        "tin-shui-wai"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-mtr-tuen-ma-line-delay-tin-shui-wai.json",
-      "en": {
-        "headline": "MTR Tuen Ma Line resumes after engineering vehicle fault at Tin Shui Wai",
-        "dek": "The MTR said a defective engineering train at Tin Shui Wai Station had been moved clear by 6:20 this morning, with services gradually returning to normal after temporary delays of 10 to 15 minutes."
-      },
-      "zh": {
-        "headline": "天水圍站工程車故障已處理 屯馬綫服務逐步回復正常",
-        "dek": "港鐵表示今早天水圍站有工程車設備故障，列車已於6時20分左右駛離行車綫，屯馬綫服務逐步回復正常，較早時候候車時間曾延長10至15分鐘。"
-      }
-    },
-    {
-      "id": "2026-11-26-wang-fuk-court-fire-anniversary",
-      "published_at": "2026-11-26T08:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "tai-po",
-        "wang-fuk-court",
-        "fire"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-wang-fuk-court-fire-anniversary.json",
-      "en": {
-        "headline": "Wang Fuk Court fire marks first anniversary as community holds memorials",
-        "dek": "One year after the blaze that killed 168 people at the Tai Po estate, religious groups are holding memorial services while the government has said it will not organise an official ceremony but will not obstruct lawful…"
-      },
-      "zh": {
-        "headline": "宏福苑火災一周年 社區舉行悼念活動",
-        "dek": "大埔宏福苑火災今日滿一周年，造成168人死亡。政府表示不會舉辦官方悼念儀式，但不會阻止合法悼念活動，多個宗教團體已舉行追思彌撒。"
       }
     }
   ]
