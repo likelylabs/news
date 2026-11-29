@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-11-29T18:12:21+08:00",
+  "generated_at": "2026-11-29T20:26:36+08:00",
   "live_window_hours": 72,
-  "count": 78,
+  "count": 73,
   "articles": [
+    {
+      "id": "2026-11-29-tsing-yi-warehouse-no3-fire",
+      "published_at": "2026-11-29T20:26:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "tsing-yi",
+        "fire",
+        "fire-services"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-tsing-yi-warehouse-no3-fire.json",
+      "en": {
+        "headline": "Firefighters surround No. 3 alarm blaze at Tsing Yi warehouse near oil depot",
+        "dek": "The Fire Services Department said the fire at a tin-sheet logistics warehouse on Tsing Yi Road started at 5.36pm and was upgraded less than 20 minutes later, with no injuries reported."
+      },
+      "zh": {
+        "headline": "青衣南物流鐵皮倉三級火 火勢已被包圍 暫無傷亡",
+        "dek": "消防處指下午5時36分接報青衣路鐵皮貨倉火警，17分鐘後升為三級，鄰近油庫已加強防護，暫未接獲受傷報告。"
+      }
+    },
     {
       "id": "2026-11-29-paul-chan-uk-netherlands-it-ties",
       "published_at": "2026-11-29T18:11:00+08:00",
@@ -1613,138 +1635,6 @@
       "zh": {
         "headline": "印度海灣節於亞洲協會香港中心開幕",
         "dek": "第十一屆由今日起至11月29日舉行，包括音樂、舞蹈、文學及美食節目，由Teamwork Arts與亞洲協會合辦。"
-      }
-    },
-    {
-      "id": "2026-11-26-ombudsman-lcsd-study-rooms",
-      "published_at": "2026-11-26T20:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "ombudsman",
-        "lcsd",
-        "education",
-        "libraries"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-ombudsman-lcsd-study-rooms.json",
-      "en": {
-        "headline": "Ombudsman launches investigation into LCSD management of public study rooms",
-        "dek": "The probe examines reports of seat abuse, noise and misuse in library and sports centre study rooms that affect students with genuine revision needs."
-      },
-      "zh": {
-        "headline": "申訴專員主動調查康文署自修室管理 關注霸位及濫用問題",
-        "dek": "公署指圖書館及體育場館自修室不時出現霸位不用、噪音氣味滋擾等情況，影響真正有需要溫習的學生。"
-      }
-    },
-    {
-      "id": "2026-11-26-privacy-commissioner-data-security",
-      "published_at": "2026-11-26T20:25:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "privacy",
-        "data-security",
-        "cybersecurity"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-privacy-commissioner-data-security.json",
-      "en": {
-        "headline": "Privacy Commissioner urges businesses to invest more in data security amid AI-assisted…",
-        "dek": "Ada Chung said recent breaches affecting more than one million users show hackers are using AI to speed up attacks, and organisations must strengthen systems even when using third parties."
-      },
-      "zh": {
-        "headline": "私隱專員促企業加強資料保安投資 指黑客用AI加快攻擊",
-        "dek": "鍾麗玲表示近期多宗事故影響逾百萬人，黑客借助人工智能加速入侵，機構即使外判亦須負責。"
-      }
-    },
-    {
-      "id": "2026-11-26-yau-ma-tei-vice-arrests",
-      "published_at": "2026-11-26T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "yau-ma-tei",
-        "vice"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-yau-ma-tei-vice-arrests.json",
-      "en": {
-        "headline": "Police arrest 20 after raiding three suspected vice venues in Yau Ma Tei",
-        "dek": "Officers detained four local men, one local woman and 15 foreign women aged 20 to 57; some face charges of managing or permitting prostitution premises."
-      },
-      "zh": {
-        "headline": "警油麻地搞破三個懷疑賣淫場所 拘捕20人",
-        "dek": "行動拘捕4名本地男子、1名本地女子及15名外籍女子，部分人涉嫌經營或准許處所用作賣淫場所。"
-      }
-    },
-    {
-      "id": "2026-11-26-247-fitness-data-breach",
-      "published_at": "2026-11-26T18:15:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "data-breach",
-        "privacy",
-        "fitness"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-247-fitness-data-breach.json",
-      "en": {
-        "headline": "24/7 Fitness reports unauthorised access to membership system",
-        "dek": "The chain said contact details, photos and, for some, identity numbers and health records of current and former members were affected; passwords and payment data were not."
-      },
-      "zh": {
-        "headline": "24/7 FITNESS會員系統遭未經授權存取 部分現有及前會員資料受影響",
-        "dek": "連鎖健身中心表示上周五發現事件，涉及聯絡資料、會員照片，部分人身份證明文件號碼及健康申報資料；登入密碼及付款資料不受影響。"
-      }
-    },
-    {
-      "id": "2026-11-26-hang-seng-close",
-      "published_at": "2026-11-26T18:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "stocks",
-        "hang-seng"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-hang-seng-close.json",
-      "en": {
-        "headline": "Hang Seng Index closes up 260 points to end seven-day slide",
-        "dek": "The benchmark finished at 22,226 points, up about 1.2 percent, after gains narrowed in the afternoon; turnover exceeded HK$212.4 billion."
-      },
-      "zh": {
-        "headline": "恒指收市升260點結束7連跌 報22226點",
-        "dek": "指數午後升幅收窄，全日成交逾2124億元；科技指數升逾1%結束11連跌。"
-      }
-    },
-    {
-      "id": "2026-11-26-october-exports-surge",
-      "published_at": "2026-11-26T18:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "trade",
-        "exports",
-        "ai"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-october-exports-surge.json",
-      "en": {
-        "headline": "Hong Kong October exports surge 65.6 percent on AI-related goods",
-        "dek": "Census and Statistics Department figures showed exports rose to HK$764.5 billion and imports by 56.2 percent, driven by sustained strong demand for AI electronic products."
-      },
-      "zh": {
-        "headline": "本港10月出口按年大升65.6% 受人工智能相關電子產品帶動",
-        "dek": "統計處公布10月出口貨值7645億元，進口升56.2%，有形貿易逆差193億元；首10個月出口升47.4%。"
       }
     }
   ]
