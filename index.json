@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-11-29T12:12:09+08:00",
+  "generated_at": "2026-11-29T14:15:54+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-11-29-cic-app-data-breach-500k",
+      "published_at": "2026-11-29T14:15:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "construction",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-cic-app-data-breach-500k.json",
+      "en": {
+        "headline": "Construction Industry Council app breach may expose data of 500,000 workers",
+        "dek": "The statutory body said unauthorised access on Friday may have involved names, birth dates, phone numbers and ID numbers of registered workers; no financial data was affected."
+      },
+      "zh": {
+        "headline": "建造業議會應用程式疑遭未經授權存取 或涉50萬工人資料",
+        "dek": "法定機構指周五發現可疑活動，可能涉及註冊工人姓名、出生日期、電話及身份證明文件號碼，並不涉及財務資料。"
+      }
+    },
+    {
+      "id": "2026-11-29-pak-tam-chung-trail-run-bee-stings",
+      "published_at": "2026-11-29T14:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "sai-kung",
+        "health",
+        "trail-running"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-pak-tam-chung-trail-run-bee-stings.json",
+      "en": {
+        "headline": "Two men stung by bees during Sai Kung trail run sent to hospital",
+        "dek": "Police said the men in their 20s and 40s were conscious after being stung near Pak Tam Chung during a mountain race on Sunday morning and were taken to Tseung Kwan O Hospital."
+      },
+      "zh": {
+        "headline": "西貢北潭涌越野跑兩男遭蜂螫傷送院",
+        "dek": "警方表示，兩名分別二十多歲及四十多歲男子周日早上在北潭涌附近比賽時遭蜂螫，清醒後送將軍澳醫院。"
+      }
+    },
+    {
+      "id": "2026-11-29-tuen-mun-scaffolding-fire-inspections",
+      "published_at": "2026-11-29T14:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "tuen-mun",
+        "fire",
+        "labour-department",
+        "scaffolding"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-tuen-mun-scaffolding-fire-inspections.json",
+      "en": {
+        "headline": "Labour Department to inspect scaffolding sites after Tuen Mun fire",
+        "dek": "Security chief Chris Tang said cigarette butts were found at the scene of Saturday’s scaffolding blaze that evacuated about 200 people; the Labour Department starts special checks Monday."
+      },
+      "zh": {
+        "headline": "勞工處周一特別巡查全港棚架工地 因應屯門工廈棚網火警",
+        "dek": "保安局局長鄧炳強指現場發現多個煙頭，周六火警疏散約200人；勞工處將加強執法禁止地盤吸煙。"
+      }
+    },
+    {
+      "id": "2026-11-29-workweek-weather-outlook-nov30-dec4",
+      "published_at": "2026-11-29T14:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "observatory",
+        "forecast"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-workweek-weather-outlook-nov30-dec4.json",
+      "en": {
+        "headline": "Observatory forecasts mainly fine and warmer conditions for the work week",
+        "dek": "Temperatures are expected to climb into the mid-20s with sunny intervals midweek before a more humid easterly brings isolated showers later."
+      },
+      "zh": {
+        "headline": "天文台展望本周工作日大致天晴日間轉暖",
+        "dek": "氣溫料升至20度中段，周中有陽光時段，後期受偏東氣流影響有一兩陣雨。"
+      }
+    },
     {
       "id": "2026-11-29-anti-bid-rigging-hotline-150-reports",
       "published_at": "2026-11-29T12:25:00+08:00",
@@ -1739,142 +1827,6 @@
       "zh": {
         "headline": "政府下月接觸拒收購的13戶宏福苑業主",
         "dek": "財政司副司長黃偉綸表示，逾96%住戶已簽署出售協議，強制收回只會作為最後手段。"
-      }
-    },
-    {
-      "id": "2026-11-26-lifestyle-space-museum-tiangong",
-      "published_at": "2026-11-26T12:25:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "culture",
-        "exhibition",
-        "space-museum",
-        "tiangong",
-        "lai-ka-ying"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-lifestyle-space-museum-tiangong.json",
-      "en": {
-        "headline": "Space Museum opens free exhibition on astronauts' life aboard Tiangong",
-        "dek": "The display runs until 19 July next year and features a full-scale model of Hong Kong's first scientific payload on the station plus interactive exhibits."
-      },
-      "zh": {
-        "headline": "香港太空館舉辦免費展覽 展出航天員天宮日誌",
-        "dek": "展覽即日起至明年7月19日，設有天韻相機全尺寸模型及互動機械臂體驗，介紹香港首位載荷專家黎家盈的任務。"
-      }
-    },
-    {
-      "id": "2026-11-26-private-home-prices-fall-october",
-      "published_at": "2026-11-26T12:25:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "property",
-        "housing",
-        "rating-valuation"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-private-home-prices-fall-october.json",
-      "en": {
-        "headline": "Private home prices fall 0.6 percent in October after two-month rise",
-        "dek": "The Rating and Valuation Department index slipped to 319 points while the private rental index reached a fresh record high of 213.2."
-      },
-      "zh": {
-        "headline": "差估署：10月私人住宅樓價指數按月跌0.6% 結束兩個月升勢",
-        "dek": "指數報319點，按年仍升8.17%；租金指數升至213.2，續創歷史新高。"
-      }
-    },
-    {
-      "id": "2026-11-26-tuen-mun-light-rail-truck-collision",
-      "published_at": "2026-11-26T12:25:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "mtr",
-        "light-rail",
-        "tuen-mun",
-        "accident"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-tuen-mun-light-rail-truck-collision.json",
-      "en": {
-        "headline": "Truck collides with empty Light Rail train in Tuen Mun",
-        "dek": "The MTR diverted three routes and ran free shuttle buses after the 10:30 collision at Lung Mun Road and Wu Chui Road; services began returning to normal by 11:03."
-      },
-      "zh": {
-        "headline": "屯門龍門路貨車撞無乘客輕鐵 三條路綫一度改道",
-        "dek": "早上約10時30分湖翠路交界發生碰撞，港鐵安排免費接駁巴士，至11時03分宣布事件處理完畢，服務逐步回復正常。"
-      }
-    },
-    {
-      "id": "2026-11-26-lifestyle-ganso-hakata-yatai",
-      "published_at": "2026-11-26T12:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "causeway-bay",
-        "japanese",
-        "opening"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-lifestyle-ganso-hakata-yatai.json",
-      "en": {
-        "headline": "Fukuoka yatai restaurant Ganso Hakata Yatai opens at One Causeway Bay",
-        "dek": "The first overseas outpost of Yatai Keiji brings charcoal-grilled yakitori, robatayaki and ramen to a 106-seat venue overlooking the typhoon shelter."
-      },
-      "zh": {
-        "headline": "福岡屋台「元祖博多屋台」進駐銅鑼灣港島壹號中心",
-        "dek": "屋台けいじ首家海外分店在告士打道281號開業，設106個座位，供應炭火燒鳥、爐端燒及拉麵等福岡風味。"
-      }
-    },
-    {
-      "id": "2026-11-26-platform-workers-compensation-bill",
-      "published_at": "2026-11-26T12:15:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "labour",
-        "delivery",
-        "legco"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-platform-workers-compensation-bill.json",
-      "en": {
-        "headline": "Government proposes up to one year of paid sick leave for injured platform delivery…",
-        "dek": "The Digital Platform Workers Compensation Bill sets a three-tier system based on working hours, with platforms required to carry insurance for food and goods delivery staff."
-      },
-      "zh": {
-        "headline": "政府擬為平台外送員工傷設三級制 最高可獲一年有薪病假",
-        "dek": "《數碼平台工作者補償條例草案》按工時劃分三級，食物及貨物外送平台須購買保險，保障工傷及死亡個案。"
-      }
-    },
-    {
-      "id": "2026-11-26-william-wong-sentencing",
-      "published_at": "2026-11-26T12:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "court",
-        "cuhk",
-        "traffic"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-william-wong-sentencing.json",
-      "en": {
-        "headline": "Former lawmaker William Wong sentenced to community service over CUHK drink-driving crash",
-        "dek": "Sha Tin Court ordered 120 hours of community service, a one-year driving ban and a HK$6,000 fine after Wong pleaded guilty to four traffic offences."
-      },
-      "zh": {
-        "headline": "前立法會議員黃錦輝中大醉駕撞車被判120小時社會服務令",
-        "dek": "沙田裁判法院周四判處黃錦輝120小時社會服務令、停牌一年及罰款共6000元，他早前承認四項交通罪行。"
       }
     }
   ]
