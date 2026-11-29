@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-11-30T02:07:46+08:00",
+  "generated_at": "2026-11-30T04:22:40+08:00",
   "live_window_hours": 72,
-  "count": 75,
+  "count": 78,
   "articles": [
+    {
+      "id": "2026-11-30-lifestyle-open-house-hk",
+      "published_at": "2026-11-30T04:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "architecture",
+        "events",
+        "open-house"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-lifestyle-open-house-hk.json",
+      "en": {
+        "headline": "Open House Hong Kong continues with guided tours of buildings until mid-December",
+        "dek": "The third edition of the architecture programme offers free and ticketed guided tours, walks and talks across more than 80 sites through 13 December."
+      },
+      "zh": {
+        "headline": "開放香港建築活動持續至12月中 多個地點開放導賞",
+        "dek": "第三屆Open House Hong Kong由11月28日至12月13日舉行，涵蓋超過80個建築物及城市空間的導賞團、主題散步及講座。"
+      }
+    },
+    {
+      "id": "2026-11-30-tin-shui-wai-light-rail-trespass",
+      "published_at": "2026-11-30T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "mtr",
+        "light-rail",
+        "tin-shui-wai",
+        "safety"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-tin-shui-wai-light-rail-trespass.json",
+      "en": {
+        "headline": "Two women filmed walking on Tin Shui Wai Light Rail tracks for photos",
+        "dek": "Footage shared on social media showed the pair on a reserve track section near Tin Shui Stop, ignoring warning signs that prohibit entry."
+      },
+      "zh": {
+        "headline": "天水圍兩女擅闕輕鐵路軌拍照引關注",
+        "dek": "社交平台周日流傳影片，顯示兩名女子在天水圍輕鐵後備路軌行走拍照，其中一人張開雙手踏在路軌上，現場有嚴禁進入告示。"
+      }
+    },
+    {
+      "id": "2026-11-30-tsing-yi-fire-extinguished",
+      "published_at": "2026-11-30T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "tsing-yi",
+        "fire",
+        "fire-services"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-tsing-yi-fire-extinguished.json",
+      "en": {
+        "headline": "Firefighters put out No. 3 alarm blaze at Tsing Yi warehouse",
+        "dek": "The Fire Services Department said the fire at a tin-sheet logistics warehouse near an oil depot was largely extinguished by 9.26pm on Sunday, with no injuries reported."
+      },
+      "zh": {
+        "headline": "青衣鐵皮倉三級火晚上大致救熄 暫無傷亡",
+        "dek": "消防處表示，青衣路鐵皮貨倉火警於周日晚上約9時26分大致被救熄，10人自行疏散，沒有接獲受傷報告。"
+      }
+    },
+    {
+      "id": "2026-11-30-wan-chai-mother-attack-arrest",
+      "published_at": "2026-11-30T04:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "wan-chai",
+        "assault"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-wan-chai-mother-attack-arrest.json",
+      "en": {
+        "headline": "Police arrest mainland man after alleged attack on mother in Wan Chai",
+        "dek": "A 31-year-old man is held on suspicion of wounding after police said he used a fruit knife and stick on his 57-year-old mother at a Hennessy Road flat."
+      },
+      "zh": {
+        "headline": "灣仔內地男涉持刀棍襲母被捕 母子同告受傷送院",
+        "dek": "警方表示，31歲姓熊男子周日晚在軒尼詩道單位以生果刀及木棍襲擊57歲母親，涉嫌傷人被捕，兩人清醒送院。"
+      }
+    },
     {
       "id": "2026-11-30-fwd-data-breach",
       "published_at": "2026-11-30T02:05:00+08:00",
@@ -1653,29 +1743,6 @@
       "zh": {
         "headline": "運輸署將網約車車輛許可證申請延至明年初",
         "dek": "網約車車輛駕駛許可證下周一接受申請，數量不設上限；但一萬個車輛許可證要到明年初才公開邀請，平台未能如期在年底前營運。"
-      }
-    },
-    {
-      "id": "2026-11-27-lifestyle-hkust-impact-fiesta",
-      "published_at": "2026-11-27T04:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "culture",
-        "hkust",
-        "central",
-        "exhibition"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-27/2026-11-27-lifestyle-hkust-impact-fiesta.json",
-      "en": {
-        "headline": "HKUST 35th anniversary Impact Fiesta opens at Central harbourfront today",
-        "dek": "The free two-day event at AIA Vitality Park features space robots, AI cinema, mixed-reality art and a 1991-drone light show on Saturday."
-      },
-      "zh": {
-        "headline": "科大35周年Impact Fiesta今日中環海濱開幕",
-        "dek": "免費兩日活動於AIA Vitality Park舉行，展出太空機械人、AI電影、混合實境藝術，周六有1991架無人機燈光秀。"
       }
     }
   ]
