@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-29-cic-app-data-breach-500k",
+  "published_at": "2026-11-29T14:15:00+08:00",
+  "category": "technology",
+  "tags": ["technology", "cybersecurity", "construction", "privacy"],
+  "ai_generated": true,
+  "story_key": "cic-app-data-breach-nov28",
+  "en": {
+    "headline": "Construction Industry Council app breach may expose data of 500,000 workers",
+    "dek": "The statutory body said unauthorised access on Friday may have involved names, birth dates, phone numbers and ID numbers of registered workers; no financial data was affected.",
+    "body": [
+      "The Construction Industry Council said it detected suspicious activity involving the server of its mobile application on Friday and identified unauthorised access to personal data.",
+      "Based on a preliminary investigation, the incident may involve the personal data of about 500,000 registered workers, including names, dates of birth, gender, telephone numbers and identity document numbers. No financial data was involved.",
+      "The council has suspended the mobile application, engaged an independent cybersecurity forensic specialist, and reported the matter to the police, the Privacy Commissioner for Personal Data and the Digital Policy Office. It said other systems remain unaffected and the workers’ site access system continues to operate normally.",
+      "The council urged users to remain vigilant and not to provide personal information in response to suspicious calls, messages or links."
+    ]
+  },
+  "zh": {
+    "headline": "建造業議會應用程式疑遭未經授權存取 或涉50萬工人資料",
+    "dek": "法定機構指周五發現可疑活動，可能涉及註冊工人姓名、出生日期、電話及身份證明文件號碼，並不涉及財務資料。",
+    "body": [
+      "建造業議會表示，周五偵測到其手機應用程式伺服器出現可疑活動，並發現有未經授權人士存取個人資料。",
+      "初步調查顯示，事件可能涉及約50萬名註冊工人的個人資料，包括姓名、出生日期、性別、電話號碼及身份證明文件號碼。事件並不涉及任何財務資料。",
+      "議會已暫停該應用程式運作，委聘獨立第三方網絡安全鑒證專家協助調查，並已向警方、私隱專員公署及數字政策辦公室報案。其他系統不受影響，工人的工地出入系統繼續正常運作。",
+      "議會呼籲用戶提高警覺，不要回應可疑電話、訊息或連結而提供個人資料。"
+    ]
+  }
+}
