@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-11-29T10:15:38+08:00",
+  "generated_at": "2026-11-29T12:12:09+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 84,
   "articles": [
+    {
+      "id": "2026-11-29-anti-bid-rigging-hotline-150-reports",
+      "published_at": "2026-11-29T12:25:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "crime",
+        "government",
+        "security-bureau"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-anti-bid-rigging-hotline-150-reports.json",
+      "en": {
+        "headline": "Anti-bid-rigging hotline receives about 150 reports",
+        "dek": "Security Bureau chief Chris Tang said the 182000 line has taken nearly 150 calls in just over two weeks, mostly from owners, and witness protection plus rewards are available."
+      },
+      "zh": {
+        "headline": "反圍標熱線接獲約150宗舉報",
+        "dek": "保安局局長鄧炳強表示，182000熱線運作兩周多已接近約150宗舉報，多數來自業主，並設有證人保護及懸紅機制。"
+      }
+    },
+    {
+      "id": "2026-11-29-pak-mong-lantau-wounding",
+      "published_at": "2026-11-29T12:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "lantau",
+        "wounding"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-pak-mong-lantau-wounding.json",
+      "en": {
+        "headline": "Man found with knife wounds in Pak Mong on Lantau",
+        "dek": "Police discovered the man semi-conscious with injuries to his right arm and the back of his head early Sunday; he was taken to Princess Margaret Hospital and later regained consciousness."
+      },
+      "zh": {
+        "headline": "大嶼山白芒發現男子身有刀傷",
+        "dek": "警方凌晨巡邏時發現該名男子半昏迷，右手臂及後腦有刀傷，送瑪嘉烈醫院後已回復清醒。"
+      }
+    },
+    {
+      "id": "2026-11-29-red-fire-danger-warning-still-in-force",
+      "published_at": "2026-11-29T12:25:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "fire-danger",
+        "observatory"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-red-fire-danger-warning-still-in-force.json",
+      "en": {
+        "headline": "Observatory Red Fire Danger Warning remains in force",
+        "dek": "The Hong Kong Observatory issued the Red warning at 6am on Saturday indicating extreme fire risk; it has not been cancelled."
+      },
+      "zh": {
+        "headline": "天文台紅色火災危險警告繼續生效",
+        "dek": "天文台週六上午6時發出紅色警告，表示火災危險性極高，目前仍未取消。"
+      }
+    },
+    {
+      "id": "2026-11-29-route-6-kowloon-bay-section-opening-dec6",
+      "published_at": "2026-11-29T12:25:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "route-6",
+        "kowloon",
+        "government"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-route-6-kowloon-bay-section-opening-dec6.json",
+      "en": {
+        "headline": "Central Kowloon Bypass Kowloon Bay section opens 6 December",
+        "dek": "Transport chief Mable Chan said the opening will complete Route 6 and is expected to cut Kwun Tong Bypass traffic by another 10 per cent."
+      },
+      "zh": {
+        "headline": "中九龍繞道九龍灣段12月6日通車",
+        "dek": "運輸局局長陳美寶表示，通車後六號幹線全線貫通，料可再分流觀塘繞道一成車流。"
+      }
+    },
     {
       "id": "2026-11-29-hang-hau-velodrome-death-arson",
       "published_at": "2026-11-29T10:16:00+08:00",
