@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-11-29T20:26:36+08:00",
+  "generated_at": "2026-11-29T22:12:40+08:00",
   "live_window_hours": 72,
-  "count": 73,
+  "count": 74,
   "articles": [
+    {
+      "id": "2026-11-29-hsbc-shau-kei-wan-atm-skimmer",
+      "published_at": "2026-11-29T22:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "shau-kei-wan",
+        "atm",
+        "fraud"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-hsbc-shau-kei-wan-atm-skimmer.json",
+      "en": {
+        "headline": "Police remove card skimmer and camera from Shau Kei Wan HSBC ATM",
+        "dek": "Officers took away a card-reading device and miniature camera found at the Express Banking Centre on Shau Kei Wan Road on Sunday afternoon, with no arrests made."
+      },
+      "zh": {
+        "headline": "警方在筱箕灣滙豐櫃員機拆走讀卡器及微型攝影機",
+        "dek": "周日下午筱箕灣道理財易中心一部櫃員機發現讀卡裝置及針孔鏡頭，警方檢走調查，暫無拘捕。"
+      }
+    },
+    {
+      "id": "2026-11-29-tai-lam-hiker-collapse-death",
+      "published_at": "2026-11-29T22:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "tuen-mun",
+        "hiking",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-tai-lam-hiker-collapse-death.json",
+      "en": {
+        "headline": "Man dies after collapsing while hiking near Tai Lam reservoir",
+        "dek": "Police said the man fainted near Wong Nai Tun Reservoir around 3pm on Sunday and was taken to Tuen Mun Hospital, where he was later confirmed dead."
+      },
+      "zh": {
+        "headline": "大欖郊野公園男子行山暈倒送院後不治",
+        "dek": "警方表示，事主周日下午約3時在黃泥墩水塘附近突然暈倒，送往屯門醫院後證實死亡。"
+      }
+    },
     {
       "id": "2026-11-29-tsing-yi-warehouse-no3-fire",
       "published_at": "2026-11-29T20:26:00+08:00",
@@ -1612,29 +1657,6 @@
       "zh": {
         "headline": "黃大仙醫院再多4名男病人帶有耳念珠菌",
         "dek": "院方經接觸追蹤在同一護養病房發現4名44至72歲男病人帶菌，均無病徵，正接受隔離，情況穩定。"
-      }
-    },
-    {
-      "id": "2026-11-26-lifestyle-india-by-the-bay",
-      "published_at": "2026-11-26T20:30:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "culture",
-        "festival",
-        "asia-society",
-        "admiralty"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-lifestyle-india-by-the-bay.json",
-      "en": {
-        "headline": "India by the Bay festival opens at Asia Society Hong Kong Center",
-        "dek": "The 11th edition runs from today to 29 November with music, dance, literature and cuisine programmes co-presented by Teamwork Arts and the Asia Society."
-      },
-      "zh": {
-        "headline": "印度海灣節於亞洲協會香港中心開幕",
-        "dek": "第十一屆由今日起至11月29日舉行，包括音樂、舞蹈、文學及美食節目，由Teamwork Arts與亞洲協會合辦。"
       }
     }
   ]
