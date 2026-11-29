@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-11-29T16:26:06+08:00",
+  "generated_at": "2026-11-29T18:12:21+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 78,
   "articles": [
+    {
+      "id": "2026-11-29-paul-chan-uk-netherlands-it-ties",
+      "published_at": "2026-11-29T18:11:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "innovation",
+        "government",
+        "trade",
+        "europe"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-29/2026-11-29-paul-chan-uk-netherlands-it-ties.json",
+      "en": {
+        "headline": "Financial Secretary sees room for closer innovation ties with UK and Netherlands",
+        "dek": "Paul Chan said after a week-long visit that Hong Kong shares similar approaches to building tech ecosystems with Britain and the Netherlands, citing rising bilateral trade."
+      },
+      "zh": {
+        "headline": "財政司司長指與英荷在創科生態圈有合作空間",
+        "dek": "陳茂波結束為期一星期訪問後表示，香港與英國及荷蘭構建創科生態圈思路相近，雙邊貿易持續增長。"
+      }
+    },
     {
       "id": "2026-11-29-chris-tang-ai-cyber-defences",
       "published_at": "2026-11-29T16:25:00+08:00",
@@ -1722,70 +1745,6 @@
       "zh": {
         "headline": "本港10月出口按年大升65.6% 受人工智能相關電子產品帶動",
         "dek": "統計處公布10月出口貨值7645億元，進口升56.2%，有形貿易逆差193億元；首10個月出口升47.4%。"
-      }
-    },
-    {
-      "id": "2026-11-26-mental-bot-teachers-launch",
-      "published_at": "2026-11-26T16:30:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "education",
-        "technology",
-        "mental-health"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-mental-bot-teachers-launch.json",
-      "en": {
-        "headline": "Universities launch MentAl Bot to train teachers on student mental health",
-        "dek": "The digital platform, based on WHO standards, starts with 300 teachers and 300 university students across 20 schools."
-      },
-      "zh": {
-        "headline": "三所大學推出MentAl Bot 助教師辨識學生精神健康需要",
-        "dek": "平台以世衛標準為基礎，首階段涵蓋20所學校的300名教師及300名大學生。"
-      }
-    },
-    {
-      "id": "2026-11-26-ride-hailing-driver-permit-applications",
-      "published_at": "2026-11-26T16:30:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "ride-hailing",
-        "transport-department"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-ride-hailing-driver-permit-applications.json",
-      "en": {
-        "headline": "Transport Department to accept ride-hailing driver permit applications from Monday",
-        "dek": "Applications open at 10am on 30 November via the GovHK portal using iAM Smart; there is no quota."
-      },
-      "zh": {
-        "headline": "運輸署下周一上午10時接受網約車駕駛許可證申請",
-        "dek": "申請透過智方便在一站通專頁提交，並無配額上限，非先到先得。"
-      }
-    },
-    {
-      "id": "2026-11-26-smartone-network-instability",
-      "published_at": "2026-11-26T16:30:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "telecommunications",
-        "smartone"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-26/2026-11-26-smartone-network-instability.json",
-      "en": {
-        "headline": "SmarTone network instability affects some areas this afternoon",
-        "dek": "Users reported loss of mobile service from around 2:30pm; the company said services were recovering by mid-afternoon and apologised."
-      },
-      "zh": {
-        "headline": "數碼通部分地區網絡不穩 服務陸續恢復",
-        "dek": "下午約2時半起有用戶報稱訊號中斷，公司表示正調查，至約3時45分逐步恢復並致歉。"
       }
     }
   ]
