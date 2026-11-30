@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-01T00:14:15+08:00",
+  "generated_at": "2026-12-01T02:05:08+08:00",
   "live_window_hours": 72,
-  "count": 79,
+  "count": 81,
   "articles": [
+    {
+      "id": "2026-12-01-lifestyle-your-nocturno-flamenco-tai-kwun",
+      "published_at": "2026-12-01T02:01:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "tai-kwun",
+        "flamenco",
+        "performance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-lifestyle-your-nocturno-flamenco-tai-kwun.json",
+      "en": {
+        "headline": "Contemporary flamenco Your Nocturno opens at Tai Kwun Prison Yard",
+        "dek": "Spanish artists Leonor Leal and Antonio Moreno perform the non-narrative piece on 1 and 2 December as part of World in Harmony."
+      },
+      "zh": {
+        "headline": "當代佛蘭明高《佛蘭明高夜曲》大館監獄操場上演",
+        "dek": "西班牙舞者Leonor Leal與敲擊樂手Antonio Moreno於12月1及2日演出，屬「和弦不同」節目。"
+      }
+    },
+    {
+      "id": "2026-12-01-shenzhou-23-lai-ka-ying-return",
+      "published_at": "2026-12-01T02:01:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "space",
+        "astronaut",
+        "lai-ka-ying",
+        "shenzhou"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-shenzhou-23-lai-ka-ying-return.json",
+      "en": {
+        "headline": "Hong Kong's first astronaut Lai Ka-ying returns safely from space",
+        "dek": "The Shenzhou-23 return capsule landed in Inner Mongolia on Monday morning with Lai Ka-ying, commander Zhang Zhiyuan and Pakistani astronaut Muhammad Zeeshan Ali."
+      },
+      "zh": {
+        "headline": "香港首位太空人賴嘉盈平安返回地球",
+        "dek": "神舟二十三號返回艙周一清晨在內蒙古東風著陸場著陸，載有賴嘉盈、指令長張志遠及巴基斯坦太空人穆罕默德·澤山·阿里。"
+      }
+    },
     {
       "id": "2026-12-01-lifestyle-milwaukee-hk-squash-open",
       "published_at": "2026-12-01T00:15:00+08:00",
