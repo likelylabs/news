@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-01T02:05:08+08:00",
+  "generated_at": "2026-12-01T04:27:32+08:00",
   "live_window_hours": 72,
-  "count": 81,
+  "count": 79,
   "articles": [
+    {
+      "id": "2026-12-01-lifestyle-nostalgia-in-tune-concert",
+      "published_at": "2026-12-01T04:26:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "concert",
+        "city-hall",
+        "music"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-lifestyle-nostalgia-in-tune-concert.json",
+      "en": {
+        "headline": "Charity concert Nostalgia in Tune stages at Hong Kong City Hall tonight",
+        "dek": "Huaqiao University Hong Kong Education Foundation presents the fundraising show of Chinese and Western pieces from 7:30pm."
+      },
+      "zh": {
+        "headline": "「僑音」公益籌款音樂會今晚香港大會堂上演",
+        "dek": "華僑大學香港教育基金會舉辦中西合璧演出，晚上7時30分開始，善款資助僑生助學。"
+      }
+    },
     {
       "id": "2026-12-01-lifestyle-your-nocturno-flamenco-tai-kwun",
       "published_at": "2026-12-01T02:01:00+08:00",
@@ -1743,76 +1766,6 @@
       "zh": {
         "headline": "黃大仙醫院職員疑遭非禮 警方拘捕64歲已出院男病人",
         "dek": "東華三院黃大仙醫院一名女職員周四在病房執勤期間懷疑被非禮，警方周五拘捕一名已出院的64歲男病人。"
-      }
-    },
-    {
-      "id": "2026-11-28-lifestyle-hkust-35th-impact-fiesta",
-      "published_at": "2026-11-28T04:25:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "hkust",
-        "central",
-        "events",
-        "technology",
-        "education"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-lifestyle-hkust-35th-impact-fiesta.json",
-      "en": {
-        "headline": "HKUST 35th anniversary science showcase continues free at Central Harbourfront",
-        "dek": "AIA Vitality Park event runs until 7pm today with research models, workshops and a 1991-drone light show over the harbour at 6:20pm."
-      },
-      "zh": {
-        "headline": "科大35周年成果共享節今日中環海濱免費開放",
-        "dek": "AIA Vitality公園活動至晚上7時，展出科研模型及工作坊，晚上6時20分維港有1991架無人機匯演。"
-      }
-    },
-    {
-      "id": "2026-11-28-lifestyle-merry-balloon-causeway-bay",
-      "published_at": "2026-11-28T02:10:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "causeway-bay",
-        "events",
-        "christmas",
-        "family"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-lifestyle-merry-balloon-causeway-bay.json",
-      "en": {
-        "headline": "Giant character balloons fill Causeway Bay as Merry Balloon preview continues",
-        "dek": "Free displays of Cookie Monster, Snoopy and other characters run on Pak Sha Road through Sunday as a preview to the December event at Kai Tak."
-      },
-      "zh": {
-        "headline": "巨型角色氣球進駐銅鑼灣 白沙道預熱活動續至周日",
-        "dek": "Cookie Monster、Snoopy等巨型氣球在銅鑼灣白沙道免費展出至周日，為十二月啟德大型活動預熱。"
-      }
-    },
-    {
-      "id": "2026-11-28-wong-chuk-hang-citybus-crash",
-      "published_at": "2026-11-28T02:10:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "citybus",
-        "accident",
-        "wong-chuk-hang",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-wong-chuk-hang-citybus-crash.json",
-      "en": {
-        "headline": "Citybus driver suspended after Wong Chuk Hang crash injures five",
-        "dek": "A Citybus lost control while descending Nam Fung Road on Friday evening, colliding with three other vehicles and injuring the driver and four passengers."
-      },
-      "zh": {
-        "headline": "黃竹坑城巴落斜失控撞三車 五人受傷車長暫停職務",
-        "dek": "周五晚上約八時半，一輛城巴沿南風道落斜時懷疑失控，越過對面行車線並撞及鐵欄及三輛車輛，車長及四名乘客受傷。"
       }
     }
   ]
