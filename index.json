@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-11-30T04:23:28+08:00",
+  "generated_at": "2026-11-30T08:07:04+08:00",
   "live_window_hours": 72,
-  "count": 78,
+  "count": 77,
   "articles": [
+    {
+      "id": "2026-11-30-hk-astronaut-lai-returns",
+      "published_at": "2026-11-30T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "space",
+        "science",
+        "hong-kong",
+        "astronaut"
+      ],
+      "breaking": true,
+      "path": "articles/2026-11-30/2026-11-30-hk-astronaut-lai-returns.json",
+      "en": {
+        "headline": "Hong Kong's first astronaut Lai Ka-ying returns safely to Earth",
+        "dek": "The Shenzhou-23 capsule landed in Inner Mongolia at 5:22am on Monday, with all three crew members reported in good health after a six-month mission."
+      },
+      "zh": {
+        "headline": "香港首位航天員黎家盈安全返回地球",
+        "dek": "神舟二十三號返回艙周一凌晨5時22分在內蒙古東風著陸場著陸，三名航天員身體狀況良好，完成約半年任務。"
+      }
+    },
+    {
+      "id": "2026-11-30-lifestyle-space-museum-tiangong-exhibition",
+      "published_at": "2026-11-30T08:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "space",
+        "exhibition",
+        "tsim-sha-tsui"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-lifestyle-space-museum-tiangong-exhibition.json",
+      "en": {
+        "headline": "Free Space Museum exhibition on Tiangong life continues after astronaut's return",
+        "dek": "The Hong Kong Space Museum's foyer show, open until mid-July, uses interactive displays and footage to follow Lai Ka-ying's mission and daily routines on the station."
+      },
+      "zh": {
+        "headline": "太空館天宮日常免費展覽持續 配合航天員返回",
+        "dek": "香港太空館大堂展覽開放至明年7月中，以互動展品及片段介紹黎家盈任務及航天員在站上的日常。"
+      }
+    },
+    {
+      "id": "2026-11-30-red-fire-danger-warning-cancelled",
+      "published_at": "2026-11-30T08:05:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "fire-danger",
+        "observatory",
+        "warning"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-red-fire-danger-warning-cancelled.json",
+      "en": {
+        "headline": "Observatory cancels Red Fire Danger Warning",
+        "dek": "The Hong Kong Observatory cancelled the Red Fire Danger Warning at 11:30pm on Sunday, and no weather warnings are currently in force."
+      },
+      "zh": {
+        "headline": "天文台取消紅色火災危險警告",
+        "dek": "香港天文台於周日晚上11時30分取消紅色火災危險警告，目前沒有任何天氣警告生效。"
+      }
+    },
     {
       "id": "2026-11-30-lifestyle-open-house-hk",
       "published_at": "2026-11-30T04:20:00+08:00",
@@ -1655,94 +1723,6 @@
       "zh": {
         "headline": "亞洲戶外寵物節今日於啟德體育園東營開幕",
         "dek": "由ZA Bank冠名贊助的三日活動，今日起至周日在逾八萬平方呎草坪舉行，設寵物市集、戶外活動及貓咪專區。"
-      }
-    },
-    {
-      "id": "2026-11-27-customs-airport-cannabis",
-      "published_at": "2026-11-27T08:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "customs",
-        "drugs",
-        "airport"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-27/2026-11-27-customs-airport-cannabis.json",
-      "en": {
-        "headline": "Customs seizes 7.3kg of suspected cannabis buds at airport, man charged",
-        "dek": "A 23-year-old mainland man arriving from Bangkok was arrested after officers found the drugs in his carry-on baggage; he is due in West Kowloon Magistrates' Court today."
-      },
-      "zh": {
-        "headline": "海關機場檢獲7.3公斤懷疑大麻花 內地男被控販毒今日提堂",
-        "dek": "23歲內地男子從曼谷抵港，海關在其隨身行李發現毒品，估計市值160萬元，案件今日於西九龍裁判法院提堂。"
-      }
-    },
-    {
-      "id": "2026-11-27-hilltop-gardens-burglaries",
-      "published_at": "2026-11-27T08:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "burglary",
-        "ngau-chi-wan",
-        "wong-tai-sin"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-27/2026-11-27-hilltop-gardens-burglaries.json",
-      "en": {
-        "headline": "Two flats burgled at Ngau Chi Wan estate during major renovation",
-        "dek": "Police are treating the cases at Hilltop Gardens as a serial burglary after gold jewellery worth about HK$320,000 was taken from two units in the same block."
-      },
-      "zh": {
-        "headline": "牛池灣海港花園大維修期間兩單位遭連環爆竊失約32萬金器",
-        "dek": "警方將案件合併列作連環爆竊調查，同座兩個單位窗戶被撬，共失約32萬元金器珠寶，暫未有人被捕。"
-      }
-    },
-    {
-      "id": "2026-11-27-lifestyle-open-house-hong-kong",
-      "published_at": "2026-11-27T08:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "culture",
-        "architecture",
-        "open-house",
-        "events"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-27/2026-11-27-lifestyle-open-house-hong-kong.json",
-      "en": {
-        "headline": "Open House Hong Kong returns for third edition from 28 November",
-        "dek": "The festival of architecture and urban spaces runs until 13 December with guided tours of more than 80 buildings and specially opened sites across the city."
-      },
-      "zh": {
-        "headline": "Open House Hong Kong第三屆今日起至12月13日舉行",
-        "dek": "建築與城市空間節日由11月28日至12月13日，提供超過80個建築及特別開放場地的導賞團、主題步行及講座。"
-      }
-    },
-    {
-      "id": "2026-11-27-ride-hailing-permits-delayed",
-      "published_at": "2026-11-27T08:05:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "ride-hailing",
-        "transport-department"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-27/2026-11-27-ride-hailing-permits-delayed.json",
-      "en": {
-        "headline": "Transport Department delays ride-hailing vehicle permits to early 2027",
-        "dek": "Driving permit applications open on 30 November with no cap, but vehicle permits limited to 10,000 will not open until early next year, postponing licensed platform operations."
-      },
-      "zh": {
-        "headline": "運輸署將網約車車輛許可證申請延至明年初",
-        "dek": "網約車車輛駕駛許可證下周一接受申請，數量不設上限；但一萬個車輛許可證要到明年初才公開邀請，平台未能如期在年底前營運。"
       }
     }
   ]
