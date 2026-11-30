@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-11-30T22:15:53+08:00",
+  "generated_at": "2026-12-01T00:14:15+08:00",
   "live_window_hours": 72,
-  "count": 78,
+  "count": 79,
   "articles": [
+    {
+      "id": "2026-12-01-lifestyle-milwaukee-hk-squash-open",
+      "published_at": "2026-12-01T00:15:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "lifestyle",
+        "sport",
+        "squash",
+        "edinburgh-place"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-lifestyle-milwaukee-hk-squash-open.json",
+      "en": {
+        "headline": "Milwaukee Hong Kong Squash Open begins with PSA Platinum action",
+        "dek": "The tournament runs until 6 December with early rounds at the Squash Centre and Football Club before moving to Edinburgh Place."
+      },
+      "zh": {
+        "headline": "密爾沃基香港壁球公開賽開打 PSA白金級賽事至12月6日",
+        "dek": "賽事周一開打至下周日，初賽在香港壁球中心及足球會進行，八強起移師愛丁堡廣場玻璃場。"
+      }
+    },
+    {
+      "id": "2026-12-01-quality-healthcare-ehealth-suspension",
+      "published_at": "2026-12-01T00:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "cybersecurity",
+        "data-breach",
+        "ehealth",
+        "quality-healthcare"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-quality-healthcare-ehealth-suspension.json",
+      "en": {
+        "headline": "Health Bureau suspends Quality HealthCare eHealth connection after data breach",
+        "dek": "The bureau acted after the provider reported unauthorised access to personal data including names and identity numbers; eHealth operations remain normal."
+      },
+      "zh": {
+        "headline": "衛生局暫停卓健醫療與醫健通系統連接 涉資料庫未經授權存取",
+        "dek": "卓健通報部分個人資料遭未經授權存取後，局方即時暫停連接以保障系統安全，醫健通運作正常，無證據顯示外泄。"
+      }
+    },
     {
       "id": "2026-11-30-cuhk-physical-activity-report-card",
       "published_at": "2026-11-30T22:20:00+08:00",
@@ -1723,29 +1768,6 @@
       "zh": {
         "headline": "黃竹坑城巴落斜失控撞三車 五人受傷車長暫停職務",
         "dek": "周五晚上約八時半，一輛城巴沿南風道落斜時懷疑失控，越過對面行車線並撞及鐵欄及三輛車輛，車長及四名乘客受傷。"
-      }
-    },
-    {
-      "id": "2026-11-28-lifestyle-hive-christmas-markets",
-      "published_at": "2026-11-28T00:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "market",
-        "christmas",
-        "sai-ying-pun",
-        "sai-kung"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-lifestyle-hive-christmas-markets.json",
-      "en": {
-        "headline": "Hive Christmas markets open today in Sai Ying Pun and Sai Kung",
-        "dek": "The Hive holds free community Christmas markets from 1pm to 6pm today at its Poho and Sai Kung venues, featuring local makers, food and live music."
-      },
-      "zh": {
-        "headline": "Hive今日西營盤及西貢舉辦聖誕市集",
-        "dek": "Hive今日下午1時至6時在西營盤Poho及西貢場地舉辦免費社區聖誕市集，設本地手作、美食及現場音樂。"
       }
     }
   ]
