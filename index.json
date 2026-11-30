@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-11-30T14:15:50+08:00",
+  "generated_at": "2026-11-30T14:16:13+08:00",
   "live_window_hours": 72,
-  "count": 75,
+  "count": 76,
   "articles": [
+    {
+      "id": "2026-11-30-ride-hailing-driver-permit-open",
+      "published_at": "2026-11-30T14:25:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "ride-hailing",
+        "transport-department"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-ride-hailing-driver-permit-open.json",
+      "en": {
+        "headline": "Transport Department opens ride-hailing driver permit applications",
+        "dek": "Eligible drivers can submit online applications from 10am Monday through GovHK; there is no quota and applications will be accepted year-round."
+      },
+      "zh": {
+        "headline": "運輸署開放申請網約車車輛駕駛許可證",
+        "dek": "合資格司機由周一上午10時起可透過香港政府一站通網上申請，許可證數目不設上限，全年接受申請。"
+      }
+    },
     {
       "id": "2026-11-30-edb-school-merger-subsidies",
       "published_at": "2026-11-30T12:15:00+08:00",
