@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-11-30T10:04:39+08:00",
+  "generated_at": "2026-11-30T10:13:54+08:00",
   "live_window_hours": 72,
-  "count": 77,
+  "count": 79,
   "articles": [
+    {
+      "id": "2026-11-30-kowloon-east-cancer-centre-trial",
+      "published_at": "2026-11-30T10:20:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "hospital-authority",
+        "kwun-tong",
+        "cancer",
+        "united-christian"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-kowloon-east-cancer-centre-trial.json",
+      "en": {
+        "headline": "Kowloon East cancer centre begins trial operations on Tuesday",
+        "dek": "The new facility at United Christian Hospital will offer integrated radiotherapy and other services so most local patients no longer need to travel to Queen Elizabeth Hospital."
+      },
+      "zh": {
+        "headline": "九龍東腫瘤科中心周二起試行運作",
+        "dek": "聯合醫院新設的九龍東腫瘤科中心將提供一站式放射治療等服務，大部分區內病人毋須再跨區到伊利沙伯醫院接受電療。"
+      }
+    },
+    {
+      "id": "2026-11-30-lung-cheung-road-taxi-fatal-crash",
+      "published_at": "2026-11-30T10:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "transport",
+        "kwun-tong",
+        "police",
+        "accident"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-lung-cheung-road-taxi-fatal-crash.json",
+      "en": {
+        "headline": "Taxi driver dies after secondary crash on Lung Cheung Road",
+        "dek": "A 74-year-old taxi driver was killed early Monday when a second taxi struck him after he left his vehicle to help an injured motorcyclist near Ping Shek Estate."
+      },
+      "zh": {
+        "headline": "龍翔道七旬的士司機遭尾隨的士撞斃",
+        "dek": "周一清晨近5時，龍翔道往觀塘方向近坪石邨，74歲的士司機落車查看受傷鐵騎士時，遭另一輛的士撞及，送院後不治。"
+      }
+    },
     {
       "id": "2026-11-30-hk-astronaut-lai-returns",
       "published_at": "2026-11-30T08:05:00+08:00",
