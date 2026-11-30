@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-01-quality-healthcare-ehealth-suspension",
+  "published_at": "2026-12-01T00:15:00+08:00",
+  "category": "health",
+  "tags": ["health", "cybersecurity", "data-breach", "ehealth", "quality-healthcare"],
+  "ai_generated": true,
+  "story_key": "quality-healthcare-ehealth-suspension-nov30",
+  "en": {
+    "headline": "Health Bureau suspends Quality HealthCare eHealth connection after data breach",
+    "dek": "The bureau acted after the provider reported unauthorised access to personal data including names and identity numbers; eHealth operations remain normal.",
+    "body": [
+      "The Electronic Health Record Office under the Health Bureau was notified by Quality HealthCare Medical Services on Monday of unauthorised access to certain personal data in one of its databases, including names, dates of birth, Hong Kong identity card numbers and telephone numbers.",
+      "The bureau said it was highly concerned and, as a precautionary measure, immediately suspended the provider’s connection to the eHealth system until security risks are confirmed under control. It noted the affected database has no direct connection to eHealth, overall operations remain normal, and there is no evidence the system was compromised or any data within it leaked.",
+      "Quality HealthCare said its investigation is ongoing, it has reported the matter to relevant authorities and will notify affected individuals. During the suspension the provider cannot access or provide electronic health records through eHealth. The bureau has asked it to activate contingency plans so patient care continues, and the connection will resume once risks are confirmed controlled. The Department of Health has also requested a detailed report within four weeks."
+    ]
+  },
+  "zh": {
+    "headline": "衛生局暫停卓健醫療與醫健通系統連接 涉資料庫未經授權存取",
+    "dek": "卓健通報部分個人資料遭未經授權存取後，局方即時暫停連接以保障系統安全，醫健通運作正常，無證據顯示外泄。",
+    "body": [
+      "衛生局電子健康紀錄辦事處於周一接獲卓健醫療服務通報，其一個資料庫的部分個人資料遭未經授權存取，包括姓名、出生日期、香港身份證號碼及電話號碼。",
+      "局方表示高度關注，作為預防措施，已即時暫停卓健與醫健通系統的連接，直至確認其系統保安風險已受控。涉事資料庫與醫健通並無直接連接，期間醫健通整體運作維持正常，沒有證據顯示系統遭入侵或內部個人資料外泄。",
+      "卓健表示調查仍在進行，已向相關執法及監管機構報告，並會通知受影響人士。暫停期間卓健無法透過醫健通存取或提供電子健康紀錄。局方要求卓健立即啟動應變計劃，確保病人護理不受影響，並在確認風險受控後盡快恢復連接。衛生署亦要求在四週內提交詳細調查報告。"
+    ]
+  }
+}
