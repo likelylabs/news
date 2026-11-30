@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-11-30T20:26:44+08:00",
+  "generated_at": "2026-11-30T22:15:53+08:00",
   "live_window_hours": 72,
-  "count": 79,
+  "count": 78,
   "articles": [
+    {
+      "id": "2026-11-30-cuhk-physical-activity-report-card",
+      "published_at": "2026-11-30T22:20:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "education",
+        "health",
+        "sport",
+        "cuhk"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-cuhk-physical-activity-report-card.json",
+      "en": {
+        "headline": "CUHK report finds children's physical activity still low after a decade",
+        "dek": "Only about a quarter of Hong Kong children and adolescents meet daily activity guidelines, with active outdoor play graded F in the university's fourth report card."
+      },
+      "zh": {
+        "headline": "中大報告：兒童及青少年體力活動水平十年來仍偏低",
+        "dek": "第四份香港兒童及青少年體力活動報告卡顯示，約兩成四達每日活動建議，動態遊戲評為F級。"
+      }
+    },
+    {
+      "id": "2026-11-30-tuen-mun-scaffolding-labour-prosecution",
+      "published_at": "2026-11-30T22:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "tuen-mun",
+        "scaffolding",
+        "labour-department",
+        "fire",
+        "construction",
+        "safety"
+      ],
+      "breaking": false,
+      "path": "articles/2026-11-30/2026-11-30-tuen-mun-scaffolding-labour-prosecution.json",
+      "en": {
+        "headline": "Labour Department plans to prosecute contractor over Tuen Mun scaffolding fire",
+        "dek": "The department has issued a stop-work notice and is preparing charges for failing to ensure no smoking on the site where cigarette butts were found after Saturday's blaze."
+      },
+      "zh": {
+        "headline": "勞工處擬控屯門棚架火承建商 未確保地盤無人吸煙",
+        "dek": "勞工處發出暫時停工通知書，並擬向未確保地盤無人吸煙的承建商提出檢控，事涉周六棚架火警後發現多個煙頭。"
+      }
+    },
     {
       "id": "2026-11-30-development-bureau-preapproval-misleading",
       "published_at": "2026-11-30T20:30:00+08:00",
@@ -1700,72 +1746,6 @@
       "zh": {
         "headline": "Hive今日西營盤及西貢舉辦聖誕市集",
         "dek": "Hive今日下午1時至6時在西營盤Poho及西貢場地舉辦免費社區聖誕市集，設本地手作、美食及現場音樂。"
-      }
-    },
-    {
-      "id": "2026-11-27-fu-shin-estate-robbery-arrest",
-      "published_at": "2026-11-27T22:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "tai-po",
-        "robbery"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-27/2026-11-27-fu-shin-estate-robbery-arrest.json",
-      "en": {
-        "headline": "Police arrest 58-year-old man over Tai Po Fu Shin Estate robbery of elderly man",
-        "dek": "Police said a 58-year-old local man was arrested on Friday afternoon in connection with Wednesday's robbery in which an 84-year-old man was attacked and lost gold ornaments and cash worth about HK$650,000."
-      },
-      "zh": {
-        "headline": "警方大埔拘捕58歲男子 涉富善邨長者行劫案",
-        "dek": "警方表示周五下午在大埔拘捕一名58歲本地男子，他涉嫌與周三富善邨一名84歲長者被襲及搶去約65萬元金飾現金有關。"
-      }
-    },
-    {
-      "id": "2026-11-27-octopus-cyber-attack",
-      "published_at": "2026-11-27T22:15:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "octopus",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-27/2026-11-27-octopus-cyber-attack.json",
-      "en": {
-        "headline": "Octopus reports cyber attack affecting 7500 customers and 22000 merchants",
-        "dek": "Octopus said it detected a network attack this morning that exposed names and photos of about 7500 customers plus contact details of 22000 merchants, with no financial losses found so far."
-      },
-      "zh": {
-        "headline": "八達通系統遭網絡攻擊 涉約7500名客戶及2.2萬商戶資料",
-        "dek": "八達通表示今早偵測到系統受網絡攻擊，涉及約7500名客戶的姓名及相片，以及約2.2萬名商戶聯絡資料，目前未發現客戶有財務損失。"
-      }
-    },
-    {
-      "id": "2026-11-27-sham-shui-po-sports-ground-bombs",
-      "published_at": "2026-11-27T22:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "police",
-        "sham-shui-po",
-        "safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-27/2026-11-27-sham-shui-po-sports-ground-bombs.json",
-      "en": {
-        "headline": "Two suspected wartime bombs found at Sham Shui Po sports ground site",
-        "dek": "Police said two small suspected wartime bombs about 5 centimetres long were found at a construction site in Sham Shui Po Sports Ground on Friday evening and removed after checks found no danger."
-      },
-      "zh": {
-        "headline": "深水埗運動場地盤發現兩枚懷疑戰時炸彈",
-        "dek": "警方表示周五傍晚深水埗運動場內地盤發現兩枚約5厘米長的懷疑戰時炸彈，爆炸品處理人員檢查後認為無危險並已帶走。"
       }
     }
   ]
