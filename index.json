@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-02T00:06:10+08:00",
+  "generated_at": "2026-12-02T02:04:50+08:00",
   "live_window_hours": 72,
   "count": 88,
   "articles": [
+    {
+      "id": "2026-12-02-asian-sports-lawyers-association-hk-hq",
+      "published_at": "2026-12-02T02:10:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "sports",
+        "law",
+        "justice",
+        "hong-kong",
+        "association"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-asian-sports-lawyers-association-hk-hq.json",
+      "en": {
+        "headline": "Asian Sports Lawyers Association to establish headquarters in Hong Kong",
+        "dek": "Deputy Secretary for Justice Horace Cheung announced the move at a Sports Dispute Resolution Summit, with a signing ceremony set for 8 December."
+      },
+      "zh": {
+        "headline": "亞洲體育律師協會將在香港設立總部",
+        "dek": "律政司副司長張國鈞在體育爭議解決高峰會宣布，簽署儀式定於12月8日舉行。"
+      }
+    },
+    {
+      "id": "2026-12-02-lifestyle-mtr-railway-parts-exhibition",
+      "published_at": "2026-12-02T02:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "mtr",
+        "exhibition",
+        "community",
+        "railway"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-lifestyle-mtr-railway-parts-exhibition.json",
+      "en": {
+        "headline": "MTR exhibition shows retired railway parts given second life in community",
+        "dek": "More than 600 components donated over five years feature in a display at Hong Kong and Central stations running until 20 December."
+      },
+      "zh": {
+        "headline": "港鐵展覽展示退役部件在社區獲第二生命",
+        "dek": "過去五年捐出逾600件組件，在香港站及中環站展出至12月20日。"
+      }
+    },
     {
       "id": "2026-12-02-lifestyle-oi-garden-of-possibilities",
       "published_at": "2026-12-02T00:10:00+08:00",
@@ -1936,50 +1982,6 @@
       "zh": {
         "headline": "元朗Uptown會所遊戲室天花燈板墜落",
         "dek": "洪水橋Uptown住戶表示，周六下午會所遊戲室一段懸掛燈板突然跌下，暫無受傷報告。"
-      }
-    },
-    {
-      "id": "2026-11-29-fehd-hawker-officers-leave-investigation",
-      "published_at": "2026-11-29T00:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "government",
-        "police",
-        "fehd"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-fehd-hawker-officers-leave-investigation.json",
-      "en": {
-        "headline": "Food hygiene department reports officers to police over alleged fraudulent leave",
-        "dek": "Several hawker control officers face investigation after they allegedly obtained temporary absence approvals for union activities but were filmed shopping and at a gym."
-      },
-      "zh": {
-        "headline": "食環署向警方舉報小販管理隊人員涉詐騙請假",
-        "dek": "數名小販管理隊人員疑以參與職工會事務為由申請暫時離職，但電視節目拍攝到他們購物及健身，署方已報警並展開紀律調查。"
-      }
-    },
-    {
-      "id": "2026-11-29-lifestyle-hkia-sunflower-programme",
-      "published_at": "2026-11-29T00:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "airport",
-        "accessibility",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-lifestyle-hkia-sunflower-programme.json",
-      "en": {
-        "headline": "Hong Kong airport offers free sunflower lanyards for hidden disabilities",
-        "dek": "Passengers with non-visible conditions can pick up free lanyards at five customer service centres so staff know they may need extra time or support."
-      },
-      "zh": {
-        "headline": "香港國際機場免費提供向日葵掛繩支援隱性障礙旅客",
-        "dek": "有非可見殘障或狀況的乘客可在五個顧客服務中心免費領取掛繩，讓職員知道他們可能需要額外時間或協助。"
       }
     }
   ]
