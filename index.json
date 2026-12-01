@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-01T10:24:02+08:00",
+  "generated_at": "2026-12-01T12:12:16+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 83,
   "articles": [
+    {
+      "id": "2026-12-01-gleneagles-ehealth-connection-restored",
+      "published_at": "2026-12-01T12:12:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "ehealth",
+        "cybersecurity",
+        "gleneagles",
+        "data-breach"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-gleneagles-ehealth-connection-restored.json",
+      "en": {
+        "headline": "Health Bureau restores Gleneagles Hospital connection to eHealth system",
+        "dek": "Authorities resumed the link from 30 November after reviewing independent security reports and confirming risks to the platform are under control."
+      },
+      "zh": {
+        "headline": "衛生局恢復港怡醫院與醫健通系統連接",
+        "dek": "當局審閱獨立安全報告後，確認對平台風險可控，由11月30日起恢復連接。"
+      }
+    },
+    {
+      "id": "2026-12-01-lifestyle-lin-heung-tea-house-price-hike-apology",
+      "published_at": "2026-12-01T12:12:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "sheung-wan",
+        "lin-heung",
+        "restaurant"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-lifestyle-lin-heung-tea-house-price-hike-apology.json",
+      "en": {
+        "headline": "Lin Heung Tea House apologises after late price rise for elderly group booking",
+        "dek": "The historic Sheung Wan dim sum restaurant said a communication error led staff to raise the agreed per-person charge from $80 to $200 two days before the event."
+      },
+      "zh": {
+        "headline": "蓮香樓就安老院團餐突加價致歉 指內部溝通失誤",
+        "dek": "上環老字號茶樓原訂人均80元，活動前兩日改收200元，院舍需另覓場地。"
+      }
+    },
+    {
+      "id": "2026-12-01-tai-kok-tsui-motorcycle-truck-arrest",
+      "published_at": "2026-12-01T12:12:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "tai-kok-tsui",
+        "theft",
+        "motorcycle"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-tai-kok-tsui-motorcycle-truck-arrest.json",
+      "en": {
+        "headline": "Truck driver arrested after motorcycle loaded onto vehicle in Tai Kok Tsui",
+        "dek": "Police arrested a man on suspicion of taking a conveyance without authority after a parked motorcycle was found in his truck on Monday night."
+      },
+      "zh": {
+        "headline": "大角咀貨車司機涉未獲授權取用電單車被捕",
+        "dek": "警方周一晚在利得街截獲貨車，車廂內發現電單車，男司機被捕。"
+      }
+    },
     {
       "id": "2026-12-01-ai-security-scans-begin",
       "published_at": "2026-12-01T10:22:00+08:00",
