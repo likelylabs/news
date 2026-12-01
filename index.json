@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-02T02:04:50+08:00",
+  "generated_at": "2026-12-02T02:07:49+08:00",
   "live_window_hours": 72,
-  "count": 88,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-02-hawker-officers-fake-leave-probe",
+      "published_at": "2026-12-02T02:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "fehd",
+        "investigation",
+        "civil-service",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-hawker-officers-fake-leave-probe.json",
+      "en": {
+        "headline": "Environment bureau condemns hawker officers over alleged fake leave for leisure",
+        "dek": "The Environment and Ecology Bureau called the conduct abhorrent after a television programme showed officers dining out, watching films and visiting a gym during claimed union leave."
+      },
+      "zh": {
+        "headline": "環境局譴責小販管理人員涉嫌虛假請假消遣",
+        "dek": "環境及生態局稱有關行為令人憎惡，電視台節目顯示人員在聲稱工會請假期間出外用膳、睇戲及健身。"
+      }
+    },
+    {
+      "id": "2026-12-02-jimmy-lai-asset-ruling-postponed",
+      "published_at": "2026-12-02T02:25:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "national-security",
+        "court",
+        "jimmy-lai",
+        "assets"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-jimmy-lai-asset-ruling-postponed.json",
+      "en": {
+        "headline": "High Court postpones Jimmy Lai asset seizure ruling for up to six months",
+        "dek": "National security judges delayed a decision on the government's bid to forfeit about US$15.7 million after defence arguments that it would amount to extra punishment."
+      },
+      "zh": {
+        "headline": "高等法院將黎智英資產沒收裁決推遲最多六個月",
+        "dek": "國安法官在辯方指此舉構成額外懲罰後，延遲就政府申請沒收約1570萬美元資產的裁決。"
+      }
+    },
+    {
+      "id": "2026-12-02-lifestyle-tai-kwun-festive-programme",
+      "published_at": "2026-12-02T02:25:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "tai-kwun",
+        "christmas",
+        "exhibition",
+        "central"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-lifestyle-tai-kwun-festive-programme.json",
+      "en": {
+        "headline": "Tai Kwun opens festive programme with 12-metre Christmas tree",
+        "dek": "The free HKJC x Tai Kwun Simple Gifts of Joy event runs until 3 January at the Central heritage site, with a tree-lighting ceremony on the opening day."
+      },
+      "zh": {
+        "headline": "大館開幕節慶節目 十二米聖誕樹亮燈",
+        "dek": "馬會x大館小心意大眾樂免費活動於中環歷史建築舉行至1月3日，開幕當日有亮燈儀式。"
+      }
+    },
     {
       "id": "2026-12-02-asian-sports-lawyers-association-hk-hq",
       "published_at": "2026-12-02T02:10:00+08:00",
@@ -1937,51 +2004,6 @@
       "zh": {
         "headline": "Lantau Live第三屆梅窩音樂藝術節首度兩日舉行",
         "dek": "活動周六及周日在The Hideout舉行，有現場樂隊、DJ、劇場、工作坊及兒童專區。"
-      }
-    },
-    {
-      "id": "2026-11-29-lifestyle-merry-balloon-preheat",
-      "published_at": "2026-11-29T02:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "causeway-bay",
-        "events",
-        "festival",
-        "kai-tak"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-lifestyle-merry-balloon-preheat.json",
-      "en": {
-        "headline": "Giant character balloons fill Causeway Bay street for free Merry Balloon preview",
-        "dek": "Cookie Monster, Snoopy and a SpongeBob figure hang above Pak Sha Road through Sunday as a free warm-up for the December Kai Tak event."
-      },
-      "zh": {
-        "headline": "銅鑼灣白沙道巨型角色氣球免費預熱Merry Balloon",
-        "dek": "芝麻街Cookie Monster、Snoopy及海綿寶寶角色氣球懸掛白沙道至周日，為12月啟德活動預熱，免費入場。"
-      }
-    },
-    {
-      "id": "2026-11-29-uptown-clubhouse-ceiling-panel",
-      "published_at": "2026-11-29T02:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "yuen-long",
-        "housing",
-        "safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-uptown-clubhouse-ceiling-panel.json",
-      "en": {
-        "headline": "Ceiling light panel falls in Yuen Long estate clubhouse playroom",
-        "dek": "A resident of Uptown in Hung Shui Kiu said a section of suspended lights dropped in the clubhouse playroom on Saturday afternoon, with no injuries reported."
-      },
-      "zh": {
-        "headline": "元朗Uptown會所遊戲室天花燈板墜落",
-        "dek": "洪水橋Uptown住戶表示，周六下午會所遊戲室一段懸掛燈板突然跌下，暫無受傷報告。"
       }
     }
   ]
