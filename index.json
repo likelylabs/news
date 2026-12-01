@@ -1,8 +1,78 @@
 {
-  "generated_at": "2026-12-01T22:22:23+08:00",
+  "generated_at": "2026-12-02T00:06:10+08:00",
   "live_window_hours": 72,
-  "count": 85,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-02-lifestyle-oi-garden-of-possibilities",
+      "published_at": "2026-12-02T00:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "north-point",
+        "oi",
+        "culture",
+        "free"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-lifestyle-oi-garden-of-possibilities.json",
+      "en": {
+        "headline": "Garden of Possibilities opens at Oi! in North Point",
+        "dek": "The free community programme blending art, local history, music and sport runs until 27 December at the Oil Street art space."
+      },
+      "zh": {
+        "headline": "油街實現舉辦《園來無限》 免費社區藝術節目開幕",
+        "dek": "融合藝術、本地歷史、音樂及體育的免費節目由12月2日起在北角油街實現舉行，直至27日。"
+      }
+    },
+    {
+      "id": "2026-12-02-mpox-case-28yo",
+      "published_at": "2026-12-02T00:10:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "mpox",
+        "chp",
+        "vaccine",
+        "yan-chai"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-mpox-case-28yo.json",
+      "en": {
+        "headline": "Health authorities investigate new mpox case in 28-year-old man",
+        "dek": "The patient developed a genital rash on 28 November, sought care at Yan Chai Hospital and is in stable condition after high-risk sexual contact in Hong Kong."
+      },
+      "zh": {
+        "headline": "衛生防護中心調查一宗猴痘確診個案 涉及28歲男子",
+        "dek": "病人11月28日生殖器官出現皮疹，於仁濟醫院求診後留院隔離，目前情況穩定，曾於香港與其他男子有高風險性接觸。"
+      }
+    },
+    {
+      "id": "2026-12-02-shue-yan-university-cyberattack",
+      "published_at": "2026-12-02T00:10:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "data-breach",
+        "university",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-shue-yan-university-cyberattack.json",
+      "en": {
+        "headline": "Shue Yan University reports cyberattacks affecting more than 700 users",
+        "dek": "The university discovered on 30 November that its student information and postgraduate admissions systems had been compromised, exposing names and contact details."
+      },
+      "zh": {
+        "headline": "樹仁大學兩個系統遭黑客入侵 涉逾700名用戶資料",
+        "dek": "校方11月30日發現學生資訊系統及研究院課程入學申請系統被攻擊，部分姓名及聯絡資料外洩。"
+      }
+    },
     {
       "id": "2026-12-01-dog-control-penalties-proposal",
       "published_at": "2026-12-01T22:21:00+08:00",
