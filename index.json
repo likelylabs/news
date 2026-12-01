@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-01T18:12:20+08:00",
+  "generated_at": "2026-12-01T20:27:16+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 86,
   "articles": [
+    {
+      "id": "2026-12-01-adventist-hospital-data-incident",
+      "published_at": "2026-12-01T20:27:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "cybersecurity",
+        "data-breach",
+        "hospital",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-adventist-hospital-data-incident.json",
+      "en": {
+        "headline": "Adventist Hospital says website activity risked data of 1244 people",
+        "dek": "Hong Kong Adventist Hospital on Stubbs Road detected abnormal website activity on 18 November that may have put personal details of 1244 patients and others at risk of unauthorised disclosure."
+      },
+      "zh": {
+        "headline": "港安醫院指網站異常活動或涉1244人資料未獲授權披露風險",
+        "dek": "司徒拔道香港港安醫院公布，11月18日偵測到公眾網站出現異常活動，可能令1244名病人及其他人士個人資料面臨未經授權披露風險。"
+      }
+    },
+    {
+      "id": "2026-12-01-hung-hom-rolex-robbery",
+      "published_at": "2026-12-01T20:27:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "hung-hom",
+        "robbery",
+        "rolex"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-hung-hom-rolex-robbery.json",
+      "en": {
+        "headline": "Police hunt two men after Rolex suitcases snatched in Hung Hom",
+        "dek": "Two suspects confronted a man outside a Hung Hom serviced apartment on Tuesday afternoon and fled with luggage believed to hold about 300 new Rolex watches."
+      },
+      "zh": {
+        "headline": "紅磡兩男搶走行李箱 疑藏約300隻新勞力士 警方追緝",
+        "dek": "周二下午兩名男子在紅磡海灣軒外截停事主搶走兩個行李箱後逃去，據報箱內有約300隻全新勞力士。"
+      }
+    },
+    {
+      "id": "2026-12-01-social-career-platform-breach",
+      "published_at": "2026-12-01T20:27:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "data-breach",
+        "volunteer",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-social-career-platform-breach.json",
+      "en": {
+        "headline": "Volunteer platform Social Career reports unauthorised access to personal data",
+        "dek": "The platform connecting more than 160,000 volunteers detected abnormal server activity on Monday and suspended operations while investigating possible exposure of names, contact details and addresses."
+      },
+      "zh": {
+        "headline": "義工配對平台「社職」稱伺服器異常 部分個人資料遭未經授權查閱",
+        "dek": "連接逾16萬名義工的平台周一偵測到伺服器異常網絡活動，已暫停運作，正調查姓名、聯絡方式及地址等資料可能外洩範圍。"
+      }
+    },
     {
       "id": "2026-12-01-cross-boundary-ambulance-nansha",
       "published_at": "2026-12-01T18:15:00+08:00",
@@ -1863,139 +1932,6 @@
       "zh": {
         "headline": "消防初步相信煙頭導致屯門工廈棚架火警",
         "dek": "初步調查發現棚架及天台有多個煙頭，火警由三樓平台由下而上蔓延，當日工程並無使用明火工具。"
-      }
-    },
-    {
-      "id": "2026-11-28-chan-kin-por-ha-insurance-comments",
-      "published_at": "2026-11-28T20:25:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "hospital-authority",
-        "insurance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-chan-kin-por-ha-insurance-comments.json",
-      "en": {
-        "headline": "Incoming Hospital Authority chairman Chan Kin-por flags insurance premium rises",
-        "dek": "Chan said more creative ways are needed to raise medical revenue and that sharp increases in medical insurance premiums must be addressed, while stressing he would not favour the industry."
-      },
-      "zh": {
-        "headline": "下月出任醫管局主席陳健波稱需正視醫保加幅大",
-        "dek": "陳健波表示需更有創意增加醫療收入，並正視醫療保險保費大幅上升的問題，同時強調絕不會偏袒保險業界。"
-      }
-    },
-    {
-      "id": "2026-11-28-digital-policy-office-cybersecurity-checks",
-      "published_at": "2026-11-28T20:25:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "government",
-        "ai"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-digital-policy-office-cybersecurity-checks.json",
-      "en": {
-        "headline": "Digital Policy Office orders departments to check systems after cyber incidents",
-        "dek": "The office said it has instructed bureaus to prioritise reviews of systems holding personal data and strengthen incident reporting amid a rise in AI-assisted attacks."
-      },
-      "zh": {
-        "headline": "數字辦指示各部門優先檢查涉及個人資料系統",
-        "dek": "數字政策辦公室表示高度關注近期網絡安全事故，已指示各部門優先檢查涉個人及敏感資料的重要系統，並強化事故通報機制。"
-      }
-    },
-    {
-      "id": "2026-11-28-mtr-tung-chung-line-early-end",
-      "published_at": "2026-11-28T20:25:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "mtr",
-        "tung-chung",
-        "extension"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-mtr-tung-chung-line-early-end.json",
-      "en": {
-        "headline": "Tung Chung Line trains end early tonight for extension track works",
-        "dek": "Services between Tung Chung and Sunny Bay stations conclude around 11pm on Saturday so engineers can install a critical turnout, with free shuttle buses provided afterwards."
-      },
-      "zh": {
-        "headline": "東涌綫往來東涌及欣澳站列車今晚提早約11時完結",
-        "dek": "港鐵為配合東涌綫延綫關鍵波口安裝工程，周六晚上往來東涌站及欣澳站服務約於晚上11時完結，其後安排免費接駁巴士。"
-      }
-    },
-    {
-      "id": "2026-11-28-police-nt-south-anti-burglary",
-      "published_at": "2026-11-28T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "new-territories",
-        "burglary"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-police-nt-south-anti-burglary.json",
-      "en": {
-        "headline": "Police run multi-agency anti-burglary operation across New Territories South",
-        "dek": "Officers from New Territories South, marine police and the Government Flying Service conducted land, sea and air patrols over two days, deploying drones for high-altitude checks near housing estates."
-      },
-      "zh": {
-        "headline": "新界南警方展開海陸空跨部門反爆竊行動",
-        "dek": "新界南總區聯同水警及政府飛行服務隊一連兩日進行海陸空巡邏，並引入無人機在屋苑附近作高空監察。"
-      }
-    },
-    {
-      "id": "2026-11-28-cic-app-unauthorized-access",
-      "published_at": "2026-11-28T18:30:00+08:00",
-      "updated_at": "2026-11-28T18:40:00+08:00",
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "privacy",
-        "data-breach",
-        "construction"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-cic-app-unauthorized-access.json",
-      "en": {
-        "headline": "Construction Industry Council suspends app after access to half a million workers data",
-        "dek": "The council said suspicious activity on Friday exposed names, identity document numbers and contact details of about 500000 registered workers, with no financial information involved."
-      },
-      "zh": {
-        "headline": "建造業議會暫停應用程式 涉約50萬工人資料遭未經授權存取",
-        "dek": "議會表示周五偵測到伺服器可疑活動，可能涉及約50萬名註冊工人的姓名、身份證明文件號碼及聯絡資料，並無財務資料受影響。"
-      }
-    },
-    {
-      "id": "2026-11-28-firefighter-ho-posthumous-medal",
-      "published_at": "2026-11-28T18:30:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "honours",
-        "firefighter",
-        "tai-po",
-        "wang-fuk-court"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-firefighter-ho-posthumous-medal.json",
-      "en": {
-        "headline": "Firefighter Ho Wai-ho receives posthumous Gold Medal for Bravery at honours ceremony",
-        "dek": "His fiancee and brother accepted the award from Chief Executive John Lee at Government House, two days after the first anniversary of the Tai Po fire that killed 168 people."
-      },
-      "zh": {
-        "headline": "消防員何偉豪獲追授金英勇勳章 兄長及未婚妻代領",
-        "dek": "行政長官李家超周六在禮賓府頒授勳章，何偉豪未婚妻及兄長代為接受，典禮於大埔火警一周年後兩日舉行。"
       }
     }
   ]
