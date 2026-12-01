@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-02T02:07:49+08:00",
+  "generated_at": "2026-12-02T04:28:45+08:00",
   "live_window_hours": 72,
   "count": 89,
   "articles": [
+    {
+      "id": "2026-12-02-dongjiang-water-yuan-payment",
+      "published_at": "2026-12-02T04:30:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "water",
+        "dongjiang",
+        "yuan",
+        "guangdong",
+        "development"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-dongjiang-water-yuan-payment.json",
+      "en": {
+        "headline": "Hong Kong to pay for Dongjiang water in yuan from 2028 under new agreement",
+        "dek": "The Development Bureau said a three-year deal with Guangdong keeps the 820 million cubic metre annual ceiling and cuts the basic price by 1.27 percent each year."
+      },
+      "zh": {
+        "headline": "港府明年起以人民幣支付東江水費 新協議每年減價1.27%",
+        "dek": "發展局向立法會表示，與廣東簽訂2027至2029年協議，維持每年8.2億立方米上限，基本水價每年下調1.27%。"
+      }
+    },
+    {
+      "id": "2026-12-02-lifestyle-wedding-spending-survey",
+      "published_at": "2026-12-02T04:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "wedding",
+        "survey",
+        "esdlife",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-lifestyle-wedding-spending-survey.json",
+      "en": {
+        "headline": "Wedding spending holds near HK$400,000 as child-free couples reach 42 percent",
+        "dek": "ESDlife’s 2026 survey of 881 couples found average spending steady at about HK$396,000, with banquet gift money rising for the first time in six years."
+      },
+      "zh": {
+        "headline": "結婚平均開支近40萬 不生育比例升至42%",
+        "dek": "生活易2026年調查訪問881對準新人，平均開支約39.6萬元維持平穩，婚宴人情六年來首次上調。"
+      }
+    },
     {
       "id": "2026-12-02-hawker-officers-fake-leave-probe",
       "published_at": "2026-12-02T02:25:00+08:00",
@@ -1957,53 +2003,6 @@
       "zh": {
         "headline": "故宮文化博物館周一全日關閉 配合國際刑警大會 西九交通有變",
         "dek": "博物館30日全日暫停開放，周二原定休館日重開；三個停車場由午夜起關閉，西九碼頭下午4時45分起關閉，博物館道部分路段下午5時起封路。"
-      }
-    },
-    {
-      "id": "2026-11-29-lifestyle-detour-2026-final-day",
-      "published_at": "2026-11-29T04:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "design",
-        "pmq",
-        "central",
-        "exhibition"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-lifestyle-detour-2026-final-day.json",
-      "en": {
-        "headline": "deTour design festival ends today at PMQ after ten-day run",
-        "dek": "The free annual event themed Better Not Perfect closes at 8pm with 14 installations, workshops and a pop-up shop still open."
-      },
-      "zh": {
-        "headline": "deTour設計節今日元創方閉幕 十日本地及國際作品展出",
-        "dek": "免費年度設計節以「不完美更美好」為主題，晚上8時結束，仍有14件裝置、工作坊及快閃店開放。"
-      }
-    },
-    {
-      "id": "2026-11-29-lifestyle-lantau-live-mui-wo",
-      "published_at": "2026-11-29T04:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "music",
-        "mui-wo",
-        "lantau",
-        "festival",
-        "events"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-lifestyle-lantau-live-mui-wo.json",
-      "en": {
-        "headline": "Lantau Live returns for two-day music and arts weekend in Mui Wo",
-        "dek": "The festival's third edition runs Saturday and Sunday at The Hideout with live bands, DJs, theatre, workshops and a kids' zone."
-      },
-      "zh": {
-        "headline": "Lantau Live第三屆梅窩音樂藝術節首度兩日舉行",
-        "dek": "活動周六及周日在The Hideout舉行，有現場樂隊、DJ、劇場、工作坊及兒童專區。"
       }
     }
   ]
