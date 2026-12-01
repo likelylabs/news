@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-01T12:12:16+08:00",
+  "generated_at": "2026-12-01T14:18:22+08:00",
   "live_window_hours": 72,
   "count": 83,
   "articles": [
+    {
+      "id": "2026-12-01-ce-counter-terrorism-drill-early-2027",
+      "published_at": "2026-12-01T14:20:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "counter-terrorism",
+        "government",
+        "john-lee"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-ce-counter-terrorism-drill-early-2027.json",
+      "en": {
+        "headline": "Lee directs large-scale counter-terrorism drill for early 2027",
+        "dek": "The Chief Executive chaired the second meeting of the Counter-terrorism Steering Group on 27 November and ordered a four-phase interdepartmental exercise simulating attacks on critical infrastructure."
+      },
+      "zh": {
+        "headline": "李家超指示明年初舉行跨部門大型反恐演練",
+        "dek": "特首上月27日主持反恐督導組第二次會議，指示明年年初進行四階段跨部門演練，模擬針對重要基礎設施的襲擊。"
+      }
+    },
+    {
+      "id": "2026-12-01-pok-fu-lam-construction-worker-injury",
+      "published_at": "2026-12-01T14:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "construction",
+        "accident",
+        "pok-fu-lam",
+        "wah-fu"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-pok-fu-lam-construction-worker-injury.json",
+      "en": {
+        "headline": "Construction worker injured by iron rod at Pok Fu Lam site",
+        "dek": "A worker at a Wah Fu Estate reconstruction site was struck in the thigh by an iron rod from a suspended gondola on Tuesday morning and taken to Queen Mary Hospital."
+      },
+      "zh": {
+        "headline": "薄扶林華景街工地工人被吊船鐵枝插傷大腿",
+        "dek": "華富邨重建地盤一名工人周二早上被吊船鐵通插中大腿，清醒送瑪麗醫院治理。"
+      }
+    },
+    {
+      "id": "2026-12-01-shue-yan-university-cyberattack",
+      "published_at": "2026-12-01T14:20:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "data-breach",
+        "education",
+        "shue-yan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-shue-yan-university-cyberattack.json",
+      "en": {
+        "headline": "Shue Yan University reports cyberattacks exposing data of more than 700 users",
+        "dek": "The university said two systems were compromised on Monday, with passwords changed for 227 student accounts and personal details of 490 postgraduate applicants accessed."
+      },
+      "zh": {
+        "headline": "樹仁大學兩系統遭黑客入侵 逾700名用戶資料外洩",
+        "dek": "校方周一發現學生資訊系統及研究院入學申請系統受攻擊，227名學生密碼被改，490名申請者姓名及聯絡資料外洩。"
+      }
+    },
     {
       "id": "2026-12-01-gleneagles-ehealth-connection-restored",
       "published_at": "2026-12-01T12:12:00+08:00",
@@ -1791,72 +1859,6 @@
       "zh": {
         "headline": "屯門工廈外牆棚架起火 約200人疏散",
         "dek": "警方及消防於下午2時許接報建發里工廈外牆棚架起火，疏散約200人，暫無受傷報告。"
-      }
-    },
-    {
-      "id": "2026-11-28-wang-fuk-court-site-future-years",
-      "published_at": "2026-11-28T14:15:00+08:00",
-      "updated_at": "2026-11-28T14:30:00+08:00",
-      "category": "community",
-      "tags": [
-        "community",
-        "housing",
-        "tai-po",
-        "wang-fuk-court"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-wang-fuk-court-site-future-years.json",
-      "en": {
-        "headline": "Acting housing chief says Wang Fuk Court site future may take years",
-        "dek": "Michael Wong said consolidating ownership and demolishing the fire-damaged buildings will take years, with the site planned for community facilities or a park after recovery."
-      },
-      "zh": {
-        "headline": "署理房屋局長稱廣福邨用地未來用途或需數年決定",
-        "dek": "黃偉綸表示整合業權及清拆火警損毀樓宇需時，用地收回後計劃作社區設施或公園用途。"
-      }
-    },
-    {
-      "id": "2026-11-28-public-housing-waiting-time-4-4-years",
-      "published_at": "2026-11-28T12:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "public-housing",
-        "housing-bureau",
-        "waiting-time"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-public-housing-waiting-time-4-4-years.json",
-      "en": {
-        "headline": "Acting housing chief says 4.4-year public housing wait is 10-year low",
-        "dek": "Wong Wai-lun said the composite waiting time has fallen to 4.4 years and expressed confidence in future supply, including over 36000 traditional units in 2026-27."
-      },
-      "zh": {
-        "headline": "署理房屋局長稱公屋綜合輪候時間4.4年為十年新低",
-        "dek": "黃偉綸表示綜合輪候時間已降至4.4年，並對未來供應有信心，2026/27年度傳統公屋落成量將逾3.6萬伙。"
-      }
-    },
-    {
-      "id": "2026-11-28-route-6-temporary-signs",
-      "published_at": "2026-11-28T12:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "route-6",
-        "kowloon-bay",
-        "central-kowloon-bypass"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-route-6-temporary-signs.json",
-      "en": {
-        "headline": "Officials install temporary signs to guide drivers for Route 6 opening",
-        "dek": "More than 80 yellow temporary signs will help motorists adapt when the Kowloon Bay section of the Central Kowloon Bypass opens on 6 December, completing Route 6."
-      },
-      "zh": {
-        "headline": "運輸署增設逾80個臨時路牌 助司機適應中九龍繞道九龍灣段開通",
-        "dek": "九龍灣段將於12月6日早上7時開通，完成6號幹線，當局以黃色臨時路牌及導航影片協助駕駛者熟悉新路段。"
       }
     }
   ]
