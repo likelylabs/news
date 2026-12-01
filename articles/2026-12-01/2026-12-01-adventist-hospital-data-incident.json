@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-01-adventist-hospital-data-incident",
+  "published_at": "2026-12-01T20:27:00+08:00",
+  "category": "health",
+  "tags": ["health", "cybersecurity", "data-breach", "hospital", "privacy"],
+  "ai_generated": true,
+  "story_key": "adventist-hospital-stubbs-road-website-data",
+  "en": {
+    "headline": "Adventist Hospital says website activity risked data of 1244 people",
+    "dek": "Hong Kong Adventist Hospital on Stubbs Road detected abnormal website activity on 18 November that may have put personal details of 1244 patients and others at risk of unauthorised disclosure.",
+    "body": [
+      "Hong Kong Adventist Hospital on Stubbs Road said on Tuesday that it detected abnormal activity on its public website on 18 November.",
+      "A preliminary investigation found that an unauthorised program tried to bypass some access controls, creating a risk of unauthorised disclosure of personal data involving 1,244 patients and other people. The hospital said there is currently no evidence that the data was downloaded, used or published.",
+      "Potentially affected information includes self-service pre-registration details such as ward and bed information, as well as names, patient numbers, gender, Hong Kong identity card and passport numbers, dates of birth, attending doctors' names, payment methods and remarks. Clinical records, diagnostic reports, treatment records and credit card or payment details were not involved.",
+      "The hospital immediately suspended external online services, launched a technical investigation and has restored services after confirming system security. Clinical services were unaffected. It has notified the Privacy Commissioner for Personal Data and the police, and is contacting affected people while advising them to watch for suspicious messages claiming to be from the hospital."
+    ]
+  },
+  "zh": {
+    "headline": "港安醫院指網站異常活動或涉1244人資料未獲授權披露風險",
+    "dek": "司徒拔道香港港安醫院公布，11月18日偵測到公眾網站出現異常活動，可能令1244名病人及其他人士個人資料面臨未經授權披露風險。",
+    "body": [
+      "香港港安醫院—司徒拔道周二表示，11月18日偵測到供公眾使用的網站曾出現異常活動。",
+      "初步調查發現，有未經授權程式嘗試繞過部分存取控制機制，導致涉及1244名病人及其他人士的個人資料可能面臨未經授權披露的風險。院方指，目前沒有證據顯示資料曾被下載、使用或公開。",
+      "可能受影響的資料包括自助預先登記入院資料（如病房及床位）、姓名、病人編號、性別、香港身份證及護照號碼、出生日期、主診醫生姓名、付款方式及備註。臨床病歷、診斷報告、治療紀錄及信用卡或付款資料並不涉及。",
+      "院方即時暫停所有對外網上服務並展開技術調查，在確認系統安全後已逐步恢復服務。臨床服務未受影響。院方已通報個人資料私隱專員公署及警方，正陸續通知受影響人士，並呼籲他們提防任何聲稱來自醫院的可疑訊息。"
+    ]
+  }
+}

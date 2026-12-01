@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-01-social-career-platform-breach",
+  "published_at": "2026-12-01T20:27:00+08:00",
+  "category": "technology",
+  "tags": ["technology", "cybersecurity", "data-breach", "volunteer", "privacy"],
+  "ai_generated": true,
+  "story_key": "social-career-volunteer-platform-breach",
+  "en": {
+    "headline": "Volunteer platform Social Career reports unauthorised access to personal data",
+    "dek": "The platform connecting more than 160,000 volunteers detected abnormal server activity on Monday and suspended operations while investigating possible exposure of names, contact details and addresses.",
+    "body": [
+      "The volunteer-matching platform Social Career said it detected abnormal network activity on its servers on Monday, leading to unauthorised access to some personal data.",
+      "The platform, which links more than 160,000 volunteers with more than 1,900 partner non-profit organisations and social enterprises, said the information that may have been accessed includes names, dates of birth, phone numbers, email addresses and mailing addresses. No credit card information was involved.",
+      "As a precaution, the affected servers were suspended. An investigation is under way to verify the full scope of the impact and whether data from partner institutions was affected. The platform has notified the Privacy Commissioner for Personal Data and filed a report with police.",
+      "Users were advised to stay alert to suspicious emails, text messages or calls claiming to be from the platform. The organisation apologised for the inconvenience and said it would update the public once more details are confirmed."
+    ]
+  },
+  "zh": {
+    "headline": "義工配對平台「社職」稱伺服器異常 部分個人資料遭未經授權查閱",
+    "dek": "連接逾16萬名義工的平台周一偵測到伺服器異常網絡活動，已暫停運作，正調查姓名、聯絡方式及地址等資料可能外洩範圍。",
+    "body": [
+      "義工配對平台「社職」表示，周一偵測到平台伺服器出現異常網絡活動，部分個人資料曾被未經授權查閱。",
+      "該平台連接超過16萬名義工與逾1900間非牟利機構及社企合作。可能被查閱的資料包括姓名、出生日期、電話號碼、電郵地址及通訊地址。事件不涉及信用卡資料。",
+      "作為審慎措施，相關伺服器已暫停運作。調查仍在進行，以核實影響範圍及是否牽涉合作機構資料。平台已通報個人資料私隱專員公署並向警方備案。",
+      "平台呼籲用戶提防任何聲稱來自「社職」的可疑電郵、短訊或來電，並就事件造成的不便致歉，表示會在有進一步核實資料時公布最新進展。"
+    ]
+  }
+}
