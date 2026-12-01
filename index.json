@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-01T17:27:53+08:00",
+  "generated_at": "2026-12-01T18:12:20+08:00",
   "live_window_hours": 72,
-  "count": 86,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-01-cross-boundary-ambulance-nansha",
+      "published_at": "2026-12-01T18:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "ambulance",
+        "greater-bay-area",
+        "nansha",
+        "hospital"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-cross-boundary-ambulance-nansha.json",
+      "en": {
+        "headline": "Cross-boundary ambulance scheme expands to Nansha effective today",
+        "dek": "The pilot is extended for one year to 29 November 2027 as authorities explore making it permanent, with St John Ambulance preparing to join next year."
+      },
+      "zh": {
+        "headline": "大灣區跨境直通救護車雙向轉運即日起擴展至南沙",
+        "dek": "試行計劃延續至明年11月29日，當局將探討恆常化，香港聖約翰救護機構準備明年加入。"
+      }
+    },
+    {
+      "id": "2026-12-01-hang-seng-closes-lower",
+      "published_at": "2026-12-01T18:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hang-seng",
+        "stocks",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-hang-seng-closes-lower.json",
+      "en": {
+        "headline": "Hang Seng Index closes 0.44 percent lower at 22,800",
+        "dek": "The benchmark fell 101 points on Tuesday after three days of gains, with tech shares under pressure and mainland property stocks rising against the trend."
+      },
+      "zh": {
+        "headline": "恒生指數低收0.44%報22,800點",
+        "dek": "指數周二跌101點，結束三日升勢，科技股受壓，內房股則逆市上升。"
+      }
+    },
+    {
+      "id": "2026-12-01-october-retail-sales-up",
+      "published_at": "2026-12-01T18:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "retail",
+        "economy",
+        "census-statistics"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-october-retail-sales-up.json",
+      "en": {
+        "headline": "October retail sales edge up 0.3 percent to HK$35.3 billion",
+        "dek": "Provisional figures show an 18th consecutive month of growth, though volume fell 1.7 percent and online sales dropped sharply."
+      },
+      "zh": {
+        "headline": "十月零售業總銷貨價值升 0.3%至 353億元",
+        "dek": "統計處公布暫估數字，連續18個月上升，但銷貨數量跌1.7%，網上銷售跌22.5%。"
+      }
+    },
     {
       "id": "2026-12-01-abby-choi-trial-summing-up",
       "published_at": "2026-12-01T16:26:00+08:00",
