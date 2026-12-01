@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-01T20:27:16+08:00",
+  "generated_at": "2026-12-01T22:22:23+08:00",
   "live_window_hours": 72,
-  "count": 86,
+  "count": 85,
   "articles": [
+    {
+      "id": "2026-12-01-dog-control-penalties-proposal",
+      "published_at": "2026-12-01T22:21:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "dogs",
+        "legislation",
+        "animal-welfare",
+        "environment",
+        "government"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-dog-control-penalties-proposal.json",
+      "en": {
+        "headline": "Government proposes higher penalties for uncontrolled dogs and animal cruelty",
+        "dek": "The Environment and Ecology Bureau suggests raising the maximum fine for off-leash dog bites to HK$100,000 and one year in prison, with fixed penalties of HK$5,000 for some offences."
+      },
+      "zh": {
+        "headline": "政府建議修例大幅提高狗隻管束及虐畜罰則",
+        "dek": "環境及生態局建議將未牽引狗隻咬人最高罰則提升至罰款10萬元及監禁一年，並引入部分違例定額罰款5000元。"
+      }
+    },
+    {
+      "id": "2026-12-01-interpol-silver-notice-permanent",
+      "published_at": "2026-12-01T22:21:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "interpol",
+        "crime",
+        "silver-notice",
+        "assets",
+        "international"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-01/2026-12-01-interpol-silver-notice-permanent.json",
+      "en": {
+        "headline": "Interpol makes Silver Notice permanent to track criminal assets across borders",
+        "dek": "Member states unanimously voted at the Hong Kong General Assembly to make the pilot alert permanent, the first new colour-coded notice in over 20 years."
+      },
+      "zh": {
+        "headline": "國際刑警在港大會通過銀色通緝令恆常化 助跨境追查犯罪資產",
+        "dek": "會員國在香港舉行的全體大會上一致表決，將試行中的銀色通緝令定為永久工具，為逾20年來首個新顏色通緝令。"
+      }
+    },
     {
       "id": "2026-12-01-adventist-hospital-data-incident",
       "published_at": "2026-12-01T20:27:00+08:00",
@@ -1864,74 +1910,6 @@
       "zh": {
         "headline": "香港國際機場免費提供向日葵掛繩支援隱性障礙旅客",
         "dek": "有非可見殘障或狀況的乘客可在五個顧客服務中心免費領取掛繩，讓職員知道他們可能需要額外時間或協助。"
-      }
-    },
-    {
-      "id": "2026-11-28-disneyland-mainland-tourist-theft",
-      "published_at": "2026-11-28T22:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "disneyland",
-        "theft"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-disneyland-mainland-tourist-theft.json",
-      "en": {
-        "headline": "Police arrest 28-year-old over alleged theft of more than 100 items at Disneyland",
-        "dek": "A mainland tourist was held after security reported he took keychains and reusable bags valued at about HK$20,000 from park shops on Friday evening."
-      },
-      "zh": {
-        "headline": "警方拘捕28歲內地男 涉迪士尼樂園偷逾百件商品",
-        "dek": "保安報稱該名持雙程證來港的遊客於周五晚在園內偷取大量鎖匙扣及環保袋，總值約2萬元，因數量多至晚上11時許才報案。"
-      }
-    },
-    {
-      "id": "2026-11-28-lifestyle-family-style-food-fest",
-      "published_at": "2026-11-28T22:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "west-kowloon",
-        "festival",
-        "events"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-lifestyle-family-style-food-fest.json",
-      "en": {
-        "headline": "Family Style Food Fest brings chef-led outdoor dining to West Kowloon this weekend",
-        "dek": "The two-day event at Art Park Great Lawn features visiting chefs including Eddie Huang and local talent, with food stalls, music and limited seating experiences."
-      },
-      "zh": {
-        "headline": "Family Style Food Fest本周末西九藝術公園舉行戶外美食節",
-        "dek": "為期兩天的活動邀請Eddie Huang等主廚參與，設有美食攤檔、音樂及限量長桌體驗。"
-      }
-    },
-    {
-      "id": "2026-11-28-tuen-mun-scaffolding-fire-cigarette-cause",
-      "published_at": "2026-11-28T22:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "fire",
-        "tuen-mun",
-        "scaffolding",
-        "fire-services"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-28/2026-11-28-tuen-mun-scaffolding-fire-cigarette-cause.json",
-      "en": {
-        "headline": "Fire Services say cigarette butts likely caused Tuen Mun scaffolding blaze",
-        "dek": "Preliminary investigation found multiple cigarette butts on the scaffolding and rooftop, with the fire starting from a third-floor platform at the industrial building."
-      },
-      "zh": {
-        "headline": "消防初步相信煙頭導致屯門工廈棚架火警",
-        "dek": "初步調查發現棚架及天台有多個煙頭，火警由三樓平台由下而上蔓延，當日工程並無使用明火工具。"
       }
     }
   ]
