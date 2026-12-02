@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-02T12:15:21+08:00",
+  "generated_at": "2026-12-02T14:16:20+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 87,
   "articles": [
+    {
+      "id": "2026-12-02-civil-service-disciplinary-pay-withholding",
+      "published_at": "2026-12-02T14:15:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "civil-service",
+        "government",
+        "discipline",
+        "pay"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-civil-service-disciplinary-pay-withholding.json",
+      "en": {
+        "headline": "Civil service disciplinary rules allow pay withholding from Friday",
+        "dek": "Amendments taking effect on 4 December let authorities withhold up to half an interdicted officer’s salary during investigations and expand forfeiture of withheld pay."
+      },
+      "zh": {
+        "headline": "公務員紀律機制周五生效 停職受查可扣最多半薪",
+        "dek": "修訂容許扣起正接受調查的停職公務員最多一半薪酬，並擴大沒收已扣薪酬的安排，本周五刊憲生效。"
+      }
+    },
+    {
+      "id": "2026-12-02-hsbc-shau-kei-wan-atm-skimming-arrest",
+      "published_at": "2026-12-02T14:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "crime",
+        "atm",
+        "banking",
+        "shau-kei-wan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-hsbc-shau-kei-wan-atm-skimming-arrest.json",
+      "en": {
+        "headline": "Police arrest Canadian man over skimming devices on Shau Kei Wan HSBC ATM",
+        "dek": "A 42-year-old Canadian was detained in Central on Monday after a card reader and mini camera were found on a machine used by more than 20 customers. He is due in court on Thursday."
+      },
+      "zh": {
+        "headline": "警拘42歲加拿大籍男子 涉筲箕灣滙豐提款機裝讀卡器",
+        "dek": "男子周一在中區被捕，事發於周日發現讀卡晶片及微型攝影機，逾20名客戶曾使用該機，案件周四提堂。"
+      }
+    },
     {
       "id": "2026-12-02-hung-hom-rolex-robbery-arrests",
       "published_at": "2026-12-02T12:15:00+08:00",
@@ -1915,181 +1960,6 @@
       "zh": {
         "headline": "Family Style Food Fest今日西九藝術公園最後一天",
         "dek": "兩日戶外美食節有Eddie Huang、Jason Oh及David Lai等名廚參與，今日中午至晚上8時於大草坪舉行，設美食攤檔、音樂及街頭文化元素。"
-      }
-    },
-    {
-      "id": "2026-11-29-cic-app-data-breach-500k",
-      "published_at": "2026-11-29T14:15:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "construction",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-cic-app-data-breach-500k.json",
-      "en": {
-        "headline": "Construction Industry Council app breach may expose data of 500,000 workers",
-        "dek": "The statutory body said unauthorised access on Friday may have involved names, birth dates, phone numbers and ID numbers of registered workers; no financial data was affected."
-      },
-      "zh": {
-        "headline": "建造業議會應用程式疑遭未經授權存取 或涉50萬工人資料",
-        "dek": "法定機構指周五發現可疑活動，可能涉及註冊工人姓名、出生日期、電話及身份證明文件號碼，並不涉及財務資料。"
-      }
-    },
-    {
-      "id": "2026-11-29-pak-tam-chung-trail-run-bee-stings",
-      "published_at": "2026-11-29T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "sai-kung",
-        "health",
-        "trail-running"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-pak-tam-chung-trail-run-bee-stings.json",
-      "en": {
-        "headline": "Two men stung by bees during Sai Kung trail run sent to hospital",
-        "dek": "Police said the men in their 20s and 40s were conscious after being stung near Pak Tam Chung during a mountain race on Sunday morning and were taken to Tseung Kwan O Hospital."
-      },
-      "zh": {
-        "headline": "西貢北潭涌越野跑兩男遭蜂螫傷送院",
-        "dek": "警方表示，兩名分別二十多歲及四十多歲男子周日早上在北潭涌附近比賽時遭蜂螫，清醒後送將軍澳醫院。"
-      }
-    },
-    {
-      "id": "2026-11-29-tuen-mun-scaffolding-fire-inspections",
-      "published_at": "2026-11-29T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "tuen-mun",
-        "fire",
-        "labour-department",
-        "scaffolding"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-tuen-mun-scaffolding-fire-inspections.json",
-      "en": {
-        "headline": "Labour Department to inspect scaffolding sites after Tuen Mun fire",
-        "dek": "Security chief Chris Tang said cigarette butts were found at the scene of Saturday’s scaffolding blaze that evacuated about 200 people; the Labour Department starts special checks Monday."
-      },
-      "zh": {
-        "headline": "勞工處周一特別巡查全港棚架工地 因應屯門工廈棚網火警",
-        "dek": "保安局局長鄧炳強指現場發現多個煙頭，周六火警疏散約200人；勞工處將加強執法禁止地盤吸煙。"
-      }
-    },
-    {
-      "id": "2026-11-29-workweek-weather-outlook-nov30-dec4",
-      "published_at": "2026-11-29T14:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "observatory",
-        "forecast"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-workweek-weather-outlook-nov30-dec4.json",
-      "en": {
-        "headline": "Observatory forecasts mainly fine and warmer conditions for the work week",
-        "dek": "Temperatures are expected to climb into the mid-20s with sunny intervals midweek before a more humid easterly brings isolated showers later."
-      },
-      "zh": {
-        "headline": "天文台展望本周工作日大致天晴日間轉暖",
-        "dek": "氣溫料升至20度中段，周中有陽光時段，後期受偏東氣流影響有一兩陣雨。"
-      }
-    },
-    {
-      "id": "2026-11-29-anti-bid-rigging-hotline-150-reports",
-      "published_at": "2026-11-29T12:25:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "crime",
-        "government",
-        "security-bureau"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-anti-bid-rigging-hotline-150-reports.json",
-      "en": {
-        "headline": "Anti-bid-rigging hotline receives about 150 reports",
-        "dek": "Security Bureau chief Chris Tang said the 182000 line has taken nearly 150 calls in just over two weeks, mostly from owners, and witness protection plus rewards are available."
-      },
-      "zh": {
-        "headline": "反圍標熱線接獲約150宗舉報",
-        "dek": "保安局局長鄧炳強表示，182000熱線運作兩周多已接近約150宗舉報，多數來自業主，並設有證人保護及懸紅機制。"
-      }
-    },
-    {
-      "id": "2026-11-29-pak-mong-lantau-wounding",
-      "published_at": "2026-11-29T12:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "lantau",
-        "wounding"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-pak-mong-lantau-wounding.json",
-      "en": {
-        "headline": "Man found with knife wounds in Pak Mong on Lantau",
-        "dek": "Police discovered the man semi-conscious with injuries to his right arm and the back of his head early Sunday; he was taken to Princess Margaret Hospital and later regained consciousness."
-      },
-      "zh": {
-        "headline": "大嶼山白芒發現男子身有刀傷",
-        "dek": "警方凌晨巡邏時發現該名男子半昏迷，右手臂及後腦有刀傷，送瑪嘉烈醫院後已回復清醒。"
-      }
-    },
-    {
-      "id": "2026-11-29-red-fire-danger-warning-still-in-force",
-      "published_at": "2026-11-29T12:25:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "fire-danger",
-        "observatory"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-red-fire-danger-warning-still-in-force.json",
-      "en": {
-        "headline": "Observatory Red Fire Danger Warning remains in force",
-        "dek": "The Hong Kong Observatory issued the Red warning at 6am on Saturday indicating extreme fire risk; it has not been cancelled."
-      },
-      "zh": {
-        "headline": "天文台紅色火災危險警告繼續生效",
-        "dek": "天文台週六上午6時發出紅色警告，表示火災危險性極高，目前仍未取消。"
-      }
-    },
-    {
-      "id": "2026-11-29-route-6-kowloon-bay-section-opening-dec6",
-      "published_at": "2026-11-29T12:25:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "route-6",
-        "kowloon",
-        "government"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-route-6-kowloon-bay-section-opening-dec6.json",
-      "en": {
-        "headline": "Central Kowloon Bypass Kowloon Bay section opens 6 December",
-        "dek": "Transport chief Mable Chan said the opening will complete Route 6 and is expected to cut Kwun Tong Bypass traffic by another 10 per cent."
-      },
-      "zh": {
-        "headline": "中九龍繞道九龍灣段12月6日通車",
-        "dek": "運輸局局長陳美寶表示，通車後六號幹線全線貫通，料可再分流觀塘繞道一成車流。"
       }
     }
   ]
