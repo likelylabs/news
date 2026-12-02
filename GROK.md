@@ -503,6 +503,11 @@ for every article, and with extra care on a breaking one:
    paragraph must be written `\"like this\"` (or use curly “ ” / 「」).
    A bare `"` ends the string early and makes the file invalid JSON. The
    Action can repair simple cases, but `--check` still reports them.
+   **Every string starts and ends with a plain `"`, even Chinese text.**
+   `「」` are characters inside the text, never the string's delimiters:
+   write `"「1+」機制於…"`, not `「1+」機制於…"` or `「甯漢豪指…」`. A
+   paragraph or dek opened with `「` instead of `"` is invalid JSON (this
+   blocked two stories for six hours on 2026-12-02).
 11. **Re-verify the Pre-flight checklist.** If any required item is still
     missing, write and include it before the final commit. If the run would
     otherwise publish nothing, find and publish at least one current
