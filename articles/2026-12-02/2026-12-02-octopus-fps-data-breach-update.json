@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-02-octopus-fps-data-breach-update",
+  "published_at": "2026-12-02T22:12:00+08:00",
+  "category": "technology",
+  "tags": ["octopus", "cybersecurity", "fps", "data-breach", "privacy"],
+  "breaking": false,
+  "ai_generated": true,
+  "story_key": "octopus-fps-payee-records-breach-dec2",
+  "en": {
+    "headline": "Octopus says cyberattack accessed 600000 FPS payee records",
+    "dek": "The company said a third party accessed payees’ names, phone numbers and bank or wallet operator names via its Faster Payment System link, plus 700 identity document copies.",
+    "body": [
+      "Octopus Cards Limited said on Wednesday that a third party accessed about 600,000 payee records through its connection to the Faster Payment System during a cyberattack last week.",
+      "In an update on the investigation into the 27 November incident, the company said the compromised data included the payees’ names, mobile phone numbers, and the names of the banks or stored-value-facility operators they used. Around 100 partial records relating to the Public Transport Fare Subsidy Scheme and copies of identity documents belonging to about 700 applicants for personalised Octopus cards were also accessed without authorisation.",
+      "Octopus said the accessed information did not involve any bank account numbers, credit card details, account login credentials or passwords, and did not involve any transfer of funds. It said it had not identified any customer financial loss to date, and that balances on Octopus cards and in Octopus Wallets remain protected.",
+      "The company said it had provided further details to the Office of the Privacy Commissioner for Personal Data and other regulators, and would contact affected customers. Immediate measures have been taken to enhance security. Some customers may experience temporary disruption when transferring funds from Octopus Wallet to bank accounts using mobile phone numbers, but can continue to use bank account numbers for transfers. Other services are unaffected."
+    ]
+  },
+  "zh": {
+    "headline": "八達通稱網絡攻擊存取約60萬項轉數快收款人資料",
+    "dek": "公司指第三方經其轉數快連接存取收款人姓名、手機號碼及銀行或儲值工具營運商名稱，另有約700份身分證明文件副本被存取。",
+    "body": [
+      "八達通卡有限公司星期三表示，上星期一次網絡攻擊期間，第三方透過其與轉數快的連接，未經授權存取約60萬項收款人資料。",
+      "公司就11月27日事件的調查進度作出更新，指被存取的資料包括收款人姓名、手機號碼，以及他們使用的銀行或儲值支付工具營運商名稱。另外，約100個公共交通費用補貼計劃的部分紀錄，以及約700名申請個人八達通客戶的身分證明文件副本，亦在未經授權下被存取。",
+      "八達通表示，被存取的資料不涉及任何銀行戶口號碼、信用卡資料、戶口登入資料或密碼，亦不涉及任何資金轉移。公司至今未發現有客戶蒙受財務損失，八達通卡及八達通銀包內的儲值餘額繼續受到保障。",
+      "公司已向個人資料私隱專員公署及其他監管機構提供進一步詳情，並會聯絡受影響客戶。已採取即時措施加強系統保安。部分客戶使用手機號碼由八達通銀包轉帳至銀行戶口時可能短暫受影響，但仍可使用銀行戶口號碼進行轉帳，其他服務不受影響。"
+    ]
+  }
+}
