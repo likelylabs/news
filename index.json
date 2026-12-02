@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-03T02:04:00+08:00",
+  "generated_at": "2026-12-03T04:29:58+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 85,
   "articles": [
+    {
+      "id": "2026-12-03-lifestyle-westk-christmas-2026",
+      "published_at": "2026-12-03T04:30:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "west-kowloon",
+        "festival",
+        "art-park"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-lifestyle-westk-christmas-2026.json",
+      "en": {
+        "headline": "West Kowloon Art Park opens Christmas festival with 12-metre tree from Friday",
+        "dek": "The free WestK Christmas runs from 4 December to 3 January under the theme Where Wishes Set Sail, with a waterfront market and more than 100 performances."
+      },
+      "zh": {
+        "headline": "西九文化區星期五開始聖誕節目 12米聖誕樹面對維多利亞港",
+        "dek": "免費西九聖誕由星期五至1月3日舉行，以「願望啟航」為主題，設有海濱市集及逾百場表演。"
+      }
+    },
     {
       "id": "2026-12-03-hung-hom-rolex-robbery-arrests",
       "published_at": "2026-12-03T02:05:00+08:00",
@@ -1895,182 +1918,6 @@
       "zh": {
         "headline": "天文台取消紅色火災危險警告",
         "dek": "香港天文台於周日晚上11時30分取消紅色火災危險警告，目前沒有任何天氣警告生效。"
-      }
-    },
-    {
-      "id": "2026-11-30-lifestyle-open-house-hk",
-      "published_at": "2026-11-30T04:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "culture",
-        "architecture",
-        "events",
-        "open-house"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-lifestyle-open-house-hk.json",
-      "en": {
-        "headline": "Open House Hong Kong continues with guided tours of buildings until mid-December",
-        "dek": "The third edition of the architecture programme offers free and ticketed guided tours, walks and talks across more than 80 sites through 13 December."
-      },
-      "zh": {
-        "headline": "開放香港建築活動持續至12月中 多個地點開放導賞",
-        "dek": "第三屆Open House Hong Kong由11月28日至12月13日舉行，涵蓋超過80個建築物及城市空間的導賞團、主題散步及講座。"
-      }
-    },
-    {
-      "id": "2026-11-30-tin-shui-wai-light-rail-trespass",
-      "published_at": "2026-11-30T04:20:00+08:00",
-      "updated_at": "2026-11-30T04:25:00+08:00",
-      "category": "community",
-      "tags": [
-        "community",
-        "mtr",
-        "light-rail",
-        "tin-shui-wai",
-        "safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-tin-shui-wai-light-rail-trespass.json",
-      "en": {
-        "headline": "Two women filmed walking on Tin Shui Wai Light Rail tracks for photos",
-        "dek": "Footage shared on social media showed the pair on a reserve track section near Tin Shui Stop, ignoring warning signs that prohibit entry."
-      },
-      "zh": {
-        "headline": "天水圍兩女擅闖輕鐵路軌拍照引關注",
-        "dek": "社交平台周日流傳影片，顯示兩名女子在天水圍輕鐵後備路軌行走拍照，其中一人張開雙手踏在路軌上，現場有嚴禁進入告示。"
-      }
-    },
-    {
-      "id": "2026-11-30-tsing-yi-fire-extinguished",
-      "published_at": "2026-11-30T04:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "tsing-yi",
-        "fire",
-        "fire-services"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-tsing-yi-fire-extinguished.json",
-      "en": {
-        "headline": "Firefighters put out No. 3 alarm blaze at Tsing Yi warehouse",
-        "dek": "The Fire Services Department said the fire at a tin-sheet logistics warehouse near an oil depot was largely extinguished by 9.26pm on Sunday, with no injuries reported."
-      },
-      "zh": {
-        "headline": "青衣鐵皮倉三級火晚上大致救熄 暫無傷亡",
-        "dek": "消防處表示，青衣路鐵皮貨倉火警於周日晚上約9時26分大致被救熄，10人自行疏散，沒有接獲受傷報告。"
-      }
-    },
-    {
-      "id": "2026-11-30-wan-chai-mother-attack-arrest",
-      "published_at": "2026-11-30T04:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "wan-chai",
-        "assault"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-wan-chai-mother-attack-arrest.json",
-      "en": {
-        "headline": "Police arrest mainland man after alleged attack on mother in Wan Chai",
-        "dek": "A 31-year-old man is held on suspicion of wounding after police said he used a fruit knife and stick on his 57-year-old mother at a Hennessy Road flat."
-      },
-      "zh": {
-        "headline": "灣仔內地男涉持刀棍襲母被捕 母子同告受傷送院",
-        "dek": "警方表示，31歲姓熊男子周日晚在軒尼詩道單位以生果刀及木棍襲擊57歲母親，涉嫌傷人被捕，兩人清醒送院。"
-      }
-    },
-    {
-      "id": "2026-11-30-fwd-data-breach",
-      "published_at": "2026-11-30T02:05:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "cybersecurity",
-        "data-breach",
-        "privacy",
-        "insurance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-fwd-data-breach.json",
-      "en": {
-        "headline": "FWD says data breach may have affected about 4300 people",
-        "dek": "The insurer detected unauthorised activity on some online functions on 24 November; the Privacy Commissioner is conducting a compliance check."
-      },
-      "zh": {
-        "headline": "富衛指資料外洩事件或影響約4300人",
-        "dek": "保險公司於11月24日偵測到部分網上功能出現未經授權活動，私隱專員公署已展開循規審查。"
-      }
-    },
-    {
-      "id": "2026-11-30-interpol-ga-starts",
-      "published_at": "2026-11-30T02:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "interpol",
-        "security",
-        "crime"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-interpol-ga-starts.json",
-      "en": {
-        "headline": "Interpol's 94th General Assembly opens in Hong Kong today",
-        "dek": "More than 700 delegates from about 160 member countries gather for four days of discussions on fugitives, asset tracing and AI-enabled crime."
-      },
-      "zh": {
-        "headline": "國際刑警組織第94屆全體大會今日在港開幕",
-        "dek": "超過700名來自約160個成員國的代表齊集香港，一連四日討論逃犯追查、資產追蹤及人工智能相關罪案。"
-      }
-    },
-    {
-      "id": "2026-11-30-lifestyle-gourmet-month-ends",
-      "published_at": "2026-11-30T02:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "events"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-lifestyle-gourmet-month-ends.json",
-      "en": {
-        "headline": "Hong Kong Gourmet Month ends today after citywide dining offers",
-        "dek": "The month-long programme of special menus at hundreds of restaurants and bars concludes on 30 November following the Wine and Dine Festival."
-      },
-      "zh": {
-        "headline": "香港美食月今日結束 全城餐廳特別菜單告一段落",
-        "dek": "為期一個月的美食月隨美酒佳餚巡禮結束，數百家餐廳及酒吧的特別套餐及優惠今日截止。"
-      }
-    },
-    {
-      "id": "2026-11-30-lifestyle-hk-squash-open-starts",
-      "published_at": "2026-11-30T02:05:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "lifestyle",
-        "sport",
-        "squash"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-lifestyle-hk-squash-open-starts.json",
-      "en": {
-        "headline": "Hong Kong Squash Open begins at Squash Centre and Football Club today",
-        "dek": "The annual professional tournament runs through 6 December with local and international players competing in the PSA World Tour Platinum event."
-      },
-      "zh": {
-        "headline": "香港壁球公開賽今日於壁球中心及足球會揭幕",
-        "dek": "年度職業賽事一連舉行至12月6日，本地及國際球員在PSA世界巡迴賽白金級賽事中較量。"
       }
     }
   ]
