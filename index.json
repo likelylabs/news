@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:13:27+08:00",
+  "generated_at": "2026-12-02T22:19:02+08:00",
   "live_window_hours": 72,
   "count": 91,
   "articles": [
@@ -160,6 +160,29 @@
       }
     },
     {
+      "id": "2026-12-02-1plus-drugs-formulary-update",
+      "published_at": "2026-12-02T16:20:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "drugs",
+        "hospital-authority",
+        "1plus",
+        "lo-chung-mau"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-1plus-drugs-formulary-update.json",
+      "en": {
+        "headline": "Eight of 23 drugs approved under 1+ mechanism now on HA formulary",
+        "dek": "Secretary for Health Lo Chung-mau said eight of the 23 new drugs registered under the 1+ mechanism had been listed in the Hospital Authority Drug Formulary, six of them as Special Drugs."
+      },
+      "zh": {
+        "headline": "1+機制23款新藥中8款已納入醫管局藥物名冊",
+        "dek": "醫務衞生局局長盧寵茂表示，截至11月透過1+機制獲批的23款新藥中，已有8款納入醫管局藥物名冊，其中6款屬專用藥物。"
+      }
+    },
+    {
       "id": "2026-12-02-interpol-drone-arrest-central",
       "published_at": "2026-12-02T16:20:00+08:00",
       "updated_at": null,
@@ -180,6 +203,29 @@
       "zh": {
         "headline": "中環男子涉國際刑警大會期間非法放無人機被捕",
         "dek": "警方周三早上約9時在中環拘捕一名32歲內地男子，涉嫌在全港臨時限制飛行區內未經許可操控小型無人機。"
+      }
+    },
+    {
+      "id": "2026-12-02-northern-metropolis-land-resumption",
+      "published_at": "2026-12-02T16:20:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "northern-metropolis",
+        "land",
+        "development",
+        "housing",
+        "government"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-northern-metropolis-land-resumption.json",
+      "en": {
+        "headline": "Northern Metropolis has resumed over 520 hectares of private land",
+        "dek": "Development Bureau chief Bernadette Linn said more than HK$41.3 billion in special compensation had been paid and about 120 hectares of formed land produced as of end-March."
+      },
+      "zh": {
+        "headline": "北都累計收回逾520公頃私人土地 發放逾413億補償",
+        "dek": "發展局局長甯漢豪表示，截至3月底已收回逾520公頃私人土地，發放超過413億元特惠補償，並產出約120公頃熟地。"
       }
     },
     {
@@ -2003,51 +2049,6 @@
       "zh": {
         "headline": "警方拘捕51歲男子 因11歲男童獨留屯門公園",
         "dek": "途人周五晚上發現男童獨自在興貴街公園徘徊後報警，警方以涉嫌虐待或忽略所看管兒童拘捕該名男子。"
-      }
-    },
-    {
-      "id": "2026-11-29-hsbc-shau-kei-wan-atm-skimmer",
-      "published_at": "2026-11-29T22:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "shau-kei-wan",
-        "atm",
-        "fraud"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-hsbc-shau-kei-wan-atm-skimmer.json",
-      "en": {
-        "headline": "Police remove card skimmer and camera from Shau Kei Wan HSBC ATM",
-        "dek": "Officers took away a card-reading device and miniature camera found at the Express Banking Centre on Shau Kei Wan Road on Sunday afternoon, with no arrests made."
-      },
-      "zh": {
-        "headline": "警方在筱箕灣滙豐櫃員機拆走讀卡器及微型攝影機",
-        "dek": "周日下午筱箕灣道理財易中心一部櫃員機發現讀卡裝置及針孔鏡頭，警方檢走調查，暫無拘捕。"
-      }
-    },
-    {
-      "id": "2026-11-29-tai-lam-hiker-collapse-death",
-      "published_at": "2026-11-29T22:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "tuen-mun",
-        "hiking",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-tai-lam-hiker-collapse-death.json",
-      "en": {
-        "headline": "Man dies after collapsing while hiking near Tai Lam reservoir",
-        "dek": "Police said the man fainted near Wong Nai Tun Reservoir around 3pm on Sunday and was taken to Tuen Mun Hospital, where he was later confirmed dead."
-      },
-      "zh": {
-        "headline": "大欖郊野公園男子行山暈倒送院後不治",
-        "dek": "警方表示，事主周日下午約3時在黃泥墩水塘附近突然暈倒，送往屯門醫院後證實死亡。"
       }
     }
   ]
