@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-02T16:20:59+08:00",
+  "generated_at": "2026-12-02T18:13:19+08:00",
   "live_window_hours": 72,
   "count": 88,
   "articles": [
+    {
+      "id": "2026-12-02-hang-seng-closes-down-dec2",
+      "published_at": "2026-12-02T18:11:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "market",
+        "hkex"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-hang-seng-closes-down-dec2.json",
+      "en": {
+        "headline": "Hang Seng Index closes 0.6 percent lower at 22663 points",
+        "dek": "The main board turnover fell to HK$191.5 billion, the first time in two weeks it dropped below HK$200 billion, as technology and auto shares led declines."
+      },
+      "zh": {
+        "headline": "恒生指數收跌137點報22663 主板成交縮至1915億元",
+        "dek": "主板成交額降至1915億元，兩星期來首次不足2000億元，科技股及汽車股領跌。"
+      }
+    },
+    {
+      "id": "2026-12-02-hkex-carbon-credit-tokenisation-pilot",
+      "published_at": "2026-12-02T18:11:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hkex",
+        "carbon",
+        "tokenisation",
+        "sustainable-finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-hkex-carbon-credit-tokenisation-pilot.json",
+      "en": {
+        "headline": "HKEX completes tokenised carbon credit settlement pilot on Core Climate",
+        "dek": "The exchange settled an over-the-counter trade using a blockchain-backed platform under development, with Core Climate acting as settlement agent."
+      },
+      "zh": {
+        "headline": "港交所完成Core Climate碳信用代幣化結算試點",
+        "dek": "交易所透過一宗場外交易測試代幣化結算，Core Climate擔任結算代理，碳信用按哥倫比亞Cercarbono標準簽發。"
+      }
+    },
+    {
+      "id": "2026-12-02-warmest-autumn-on-record",
+      "published_at": "2026-12-02T18:11:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "temperature",
+        "climate"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-warmest-autumn-on-record.json",
+      "en": {
+        "headline": "Hong Kong records warmest autumn on record from September to November",
+        "dek": "The Observatory said the average temperature for September to November was 26.6 degrees, with the average maximum reaching 29.3 degrees, both the highest on record for the period."
+      },
+      "zh": {
+        "headline": "今年9至11月成有紀錄以來最暖秋季 平均最高氣溫29.3度",
+        "dek": "天文台指9至11月平均氣溫26.6度、平均最高氣溫29.3度，均為同期最高紀錄。"
+      }
+    },
     {
       "id": "2026-12-02-interpol-drone-arrest-central",
       "published_at": "2026-12-02T16:20:00+08:00",
@@ -1914,75 +1980,6 @@
       "zh": {
         "headline": "青衣南物流鐵皮倉三級火 火勢已被包圍 暫無傷亡",
         "dek": "消防處指下午5時36分接報青衣路鐵皮貨倉火警，17分鐘後升為三級，鄰近油庫已加強防護，暫未接獲受傷報告。"
-      }
-    },
-    {
-      "id": "2026-11-29-paul-chan-uk-netherlands-it-ties",
-      "published_at": "2026-11-29T18:11:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "innovation",
-        "government",
-        "trade",
-        "europe"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-paul-chan-uk-netherlands-it-ties.json",
-      "en": {
-        "headline": "Financial Secretary sees room for closer innovation ties with UK and Netherlands",
-        "dek": "Paul Chan said after a week-long visit that Hong Kong shares similar approaches to building tech ecosystems with Britain and the Netherlands, citing rising bilateral trade."
-      },
-      "zh": {
-        "headline": "財政司司長指與英荷在創科生態圈有合作空間",
-        "dek": "陳茂波結束為期一星期訪問後表示，香港與英國及荷蘭構建創科生態圈思路相近，雙邊貿易持續增長。"
-      }
-    },
-    {
-      "id": "2026-11-29-chris-tang-ai-cyber-defences",
-      "published_at": "2026-11-29T16:25:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "government",
-        "ai",
-        "security-bureau"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-chris-tang-ai-cyber-defences.json",
-      "en": {
-        "headline": "Security chief says AI will scan major infrastructure for cyber loopholes",
-        "dek": "Chris Tang said the critical infrastructure security office and cyber crime bureau are stepping up efforts after a rise in data leaks involving government, public services, a hospital and companies."
-      },
-      "zh": {
-        "headline": "保安局局長指將用人工智能掃描基建系統漏洞",
-        "dek": "鄧炳強表示，關鍵基礎設施保安辦公室及網絡安全及科技罪案調查科正加強防範，因過去兩個月政府部門、公共服務、醫院及公司出現數據洩漏上升。"
-      }
-    },
-    {
-      "id": "2026-11-29-lifestyle-family-style-food-fest-west-kowloon",
-      "published_at": "2026-11-29T16:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "west-kowloon",
-        "festival",
-        "events"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-lifestyle-family-style-food-fest-west-kowloon.json",
-      "en": {
-        "headline": "Family Style Food Fest holds final day at West Kowloon Art Park",
-        "dek": "The two-day outdoor festival featuring chefs Eddie Huang, Jason Oh and David Lai runs until 8pm today on the Great Lawn with food stalls, music and street culture elements."
-      },
-      "zh": {
-        "headline": "Family Style Food Fest今日西九藝術公園最後一天",
-        "dek": "兩日戶外美食節有Eddie Huang、Jason Oh及David Lai等名廚參與，今日中午至晚上8時於大草坪舉行，設美食攤檔、音樂及街頭文化元素。"
       }
     }
   ]
