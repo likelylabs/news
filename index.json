@@ -1,8 +1,51 @@
 {
-  "generated_at": "2026-12-02T22:19:02+08:00",
+  "generated_at": "2026-12-03T00:04:30+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-03-lifestyle-oil-street-garden-of-possibilities",
+      "published_at": "2026-12-03T00:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "north-point",
+        "art"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-lifestyle-oil-street-garden-of-possibilities.json",
+      "en": {
+        "headline": "Oil Street Art Space opens Garden of Possibilities through December 27",
+        "dek": "The free programme at North Point’s Oi! features art installations, workshops and performances until the end of the month."
+      },
+      "zh": {
+        "headline": "油街實現「園來無限」活動開幕 至12月27日免費開放",
+        "dek": "北角油街藝術空間即日起至本月底推出藝術裝置、工作坊及表演，入場免費。"
+      }
+    },
+    {
+      "id": "2026-12-03-peng-chau-drowning",
+      "published_at": "2026-12-03T00:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "peng-chau",
+        "accident",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-peng-chau-drowning.json",
+      "en": {
+        "headline": "Man dies after suspected drowning off Peng Chau Ferry Pier",
+        "dek": "Police said a 67-year-old man was found in the water about 800 metres from the pier on Wednesday afternoon and was certified dead at the scene."
+      },
+      "zh": {
+        "headline": "67歲男子疑在坪洲碼頭外溺斃",
+        "dek": "警方指星期三下午約800米外海面發現一名67歲男子，到場後證實死亡。"
+      }
+    },
     {
       "id": "2026-12-02-government-laboratory-chemist-report-destruction",
       "published_at": "2026-12-02T22:12:00+08:00",
@@ -1983,72 +2026,6 @@
       "zh": {
         "headline": "香港壁球公開賽今日於壁球中心及足球會揭幕",
         "dek": "年度職業賽事一連舉行至12月6日，本地及國際球員在PSA世界巡迴賽白金級賽事中較量。"
-      }
-    },
-    {
-      "id": "2026-11-29-customs-airport-cannabis-67kg",
-      "published_at": "2026-11-29T23:45:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "customs",
-        "airport",
-        "drugs"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-customs-airport-cannabis-67kg.json",
-      "en": {
-        "headline": "Customs seize 6.7 kg of suspected cannabis at airport, charge two men",
-        "dek": "Two mainland men arriving from Vietnam and Thailand were arrested after officers found the drugs in one passenger's baggage; the case goes to court tomorrow."
-      },
-      "zh": {
-        "headline": "海關機場檢獲6.7公斤懷疑大麻花 兩內地男被捕",
-        "dek": "兩名分別從越南及泰國抵港的內地男旅客被拘捕，案件周一在西九龍裁判法院提堂。"
-      }
-    },
-    {
-      "id": "2026-11-29-lo-wu-correctional-inmate-attack",
-      "published_at": "2026-11-29T23:45:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "correctional-services",
-        "lo-wu",
-        "assault"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-lo-wu-correctional-inmate-attack.json",
-      "en": {
-        "headline": "Correctional officers stop inmate attack on staff at Lo Wu",
-        "dek": "A 39-year-old female person in custody attacked an officer outside a cell on Sunday afternoon; both were taken to hospital after the incident."
-      },
-      "zh": {
-        "headline": "羅湖懲教所職員制止女在囚人士襲擊",
-        "dek": "一名39歲女性在囚人士周日下午在囚室外襲擊懲教人員，兩人其後送院。"
-      }
-    },
-    {
-      "id": "2026-11-29-tuen-mun-boy-park-neglect-arrest",
-      "published_at": "2026-11-29T23:45:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "tuen-mun",
-        "child-protection"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-tuen-mun-boy-park-neglect-arrest.json",
-      "en": {
-        "headline": "Police arrest man after 11-year-old found alone in Tuen Mun park",
-        "dek": "A 51-year-old man was arrested on suspicion of ill-treating or neglecting a child after the boy was reported wandering alone in a park on Friday evening."
-      },
-      "zh": {
-        "headline": "警方拘捕51歲男子 因11歲男童獨留屯門公園",
-        "dek": "途人周五晚上發現男童獨自在興貴街公園徘徊後報警，警方以涉嫌虐待或忽略所看管兒童拘捕該名男子。"
       }
     }
   ]
