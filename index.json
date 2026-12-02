@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-02T18:13:19+08:00",
+  "generated_at": "2026-12-02T20:31:35+08:00",
   "live_window_hours": 72,
-  "count": 88,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-02-hkust-medical-programme-accreditation",
+      "published_at": "2026-12-02T20:35:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "education",
+        "health",
+        "government",
+        "university"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-hkust-medical-programme-accreditation.json",
+      "en": {
+        "headline": "Medical Council grants conditional temporary accreditation to HKUST medical programme",
+        "dek": "The four-year second-degree MBBS course receives accreditation until 30 June 2027, marking a key step towards Hong Kong's third medical school."
+      },
+      "zh": {
+        "headline": "醫委會給予科大醫學課程有條件臨時認證",
+        "dek": "四年制第二學位內外全科醫學士課程獲認證至2027年6月30日，標誌籌建第三所醫學院邁出關鍵一步。"
+      }
+    },
+    {
+      "id": "2026-12-02-interpol-drone-arrest-hung-hom",
+      "published_at": "2026-12-02T20:35:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "crime",
+        "drone",
+        "interpol",
+        "hung-hom"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-interpol-drone-arrest-hung-hom.json",
+      "en": {
+        "headline": "Police arrest 66-year-old man for drone flight in Hung Hom restricted zone",
+        "dek": "A local man was detained on Wednesday afternoon after allegedly flying a small drone without permission during the citywide ban for the Interpol assembly."
+      },
+      "zh": {
+        "headline": "警方紅磚拘捕66歲男子 涉國際刑警大會限飛區放無人機",
+        "dek": "本地男子星期三下午在黃埔一帶被截獲，涉嫌在全港臨時限制飛行區內未經許可操控小型無人機。"
+      }
+    },
     {
       "id": "2026-12-02-hang-seng-closes-down-dec2",
       "published_at": "2026-12-02T18:11:00+08:00",
@@ -1958,28 +2003,6 @@
       "zh": {
         "headline": "大欖郊野公園男子行山暈倒送院後不治",
         "dek": "警方表示，事主周日下午約3時在黃泥墩水塘附近突然暈倒，送往屯門醫院後證實死亡。"
-      }
-    },
-    {
-      "id": "2026-11-29-tsing-yi-warehouse-no3-fire",
-      "published_at": "2026-11-29T20:26:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "tsing-yi",
-        "fire",
-        "fire-services"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-29/2026-11-29-tsing-yi-warehouse-no3-fire.json",
-      "en": {
-        "headline": "Firefighters surround No. 3 alarm blaze at Tsing Yi warehouse near oil depot",
-        "dek": "The Fire Services Department said the fire at a tin-sheet logistics warehouse on Tsing Yi Road started at 5.36pm and was upgraded less than 20 minutes later, with no injuries reported."
-      },
-      "zh": {
-        "headline": "青衣南物流鐵皮倉三級火 火勢已被包圍 暫無傷亡",
-        "dek": "消防處指下午5時36分接報青衣路鐵皮貨倉火警，17分鐘後升為三級，鄰近油庫已加強防護，暫未接獲受傷報告。"
       }
     }
   ]
