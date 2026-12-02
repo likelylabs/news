@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-02T20:33:14+08:00",
+  "generated_at": "2026-12-02T22:13:27+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-02-government-laboratory-chemist-report-destruction",
+      "published_at": "2026-12-02T22:12:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "government",
+        "crime",
+        "forensics"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-government-laboratory-chemist-report-destruction.json",
+      "en": {
+        "headline": "Police probe alleged destruction of drug case reports by lab chemist",
+        "dek": "A Government Laboratory staff member is alleged to have taken and destroyed reports linked to a drug manufacturing case in October. No arrest has been made."
+      },
+      "zh": {
+        "headline": "警方調查政府化驗師涉銷毀毒品案報告",
+        "dek": "一名政府化驗所人員被指於十月帶走並銷毀與製毒工場案相關的化驗報告。暫未有人被捕。"
+      }
+    },
+    {
+      "id": "2026-12-02-octopus-fps-data-breach-update",
+      "published_at": "2026-12-02T22:12:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "octopus",
+        "cybersecurity",
+        "fps",
+        "data-breach",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-octopus-fps-data-breach-update.json",
+      "en": {
+        "headline": "Octopus says cyberattack accessed 600000 FPS payee records",
+        "dek": "The company said a third party accessed payees’ names, phone numbers and bank or wallet operator names via its Faster Payment System link, plus 700 identity document copies."
+      },
+      "zh": {
+        "headline": "八達通稱網絡攻擊存取約60萬項轉數快收款人資料",
+        "dek": "公司指第三方經其轉數快連接存取收款人姓名、手機號碼及銀行或儲值工具營運商名稱，另有約700份身分證明文件副本被存取。"
+      }
+    },
     {
       "id": "2026-12-02-hkust-medical-programme-accreditation",
       "published_at": "2026-12-02T20:35:00+08:00",
