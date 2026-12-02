@@ -70,7 +70,8 @@ removes duplicate tags in order, and keeps at most six (retaining `lifestyle`
 when present). It also trims overlong headlines and deks to their display
 caps, and escapes bare ASCII double quotes inside string values (quoted
 speech typed as `"` instead of `\"`), which otherwise make the file invalid
-JSON. Every repair is printed in the build log and written back to the source
+JSON, and adds the missing quotes around a value the writer opened with
+`「` instead of `"` (keeping every character of the text). Every repair is printed in the build log and written back to the source
 article so article and index agree.
 
 Repairs are applied only to articles that pass validation. Invalid JSON

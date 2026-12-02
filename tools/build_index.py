@@ -188,24 +188,57 @@ def repair_unescaped_quotes(text):
     return "".join(out) if changed else None
 
 
-def load_article(path):
-    """Parse an article, repairing bare inner quotes if that is the only fault.
+# A string value written with a Chinese corner bracket where its opening
+# ASCII quote belongs:   「1+」機制...",   or   「甯漢豪指，...」
+# (one value per line, as the writer emits). Captures the line's prefix (an
+# array element or "key": ), the value, and an optional trailing comma.
+CJK_OPEN_VALUE_RE = re.compile(r'^(\s*(?:"[^"\n]*"\s*:\s*)?)(「[^\n]*?)(,?)[ \t]*$', re.M)
 
-    Returns (art, note). note is None for clean files and a description of
-    the repair otherwise. Raises json.JSONDecodeError (the original error)
-    when the file is invalid and the repair does not produce valid JSON.
+
+def repair_missing_open_quotes(text):
+    """Add the ASCII quotes a value starting with 「 is missing.
+
+    Inserts `"` before the 「, and a closing `"` at the end of the line when
+    that is missing too. Never removes a character, so the writer's text is
+    kept exactly. Returns the repaired text, or None if nothing matched.
+    """
+    def fix(m):
+        prefix, value, comma = m.groups()
+        closing = "" if value.endswith('"') and not value.endswith('\\"') else '"'
+        return f'{prefix}"{value}{closing}{comma}'
+    repaired, count = CJK_OPEN_VALUE_RE.subn(fix, text)
+    return repaired if count else None
+
+
+def load_article(path):
+    """Parse an article, repairing known writer slips if that is the only fault.
+
+    The repairs are mechanical and keep every character of the text: bare
+    inner double quotes get escaped, and a value opened with 「 instead of
+    `"` gets its missing quotes. Returns (art, note). note is None for clean
+    files and a description of the repair otherwise. Raises
+    json.JSONDecodeError (the original error) when no repair produces valid
+    JSON.
     """
     text = path.read_text(encoding="utf-8")
     try:
         return json.loads(text), None
     except json.JSONDecodeError as original:
-        repaired = repair_unescaped_quotes(text)
-        if repaired is None:
-            raise
-        try:
-            return json.loads(repaired), f"escaped unescaped double quotes ({original})"
-        except json.JSONDecodeError:
-            raise original from None
+        opened = repair_missing_open_quotes(text)
+        candidates = [(opened, "added missing quotes around a value starting with 「")]
+        candidates.append((repair_unescaped_quotes(text), "escaped unescaped double quotes"))
+        if opened is not None:
+            candidates.append((repair_unescaped_quotes(opened),
+                               "added missing quotes around a value starting with 「 "
+                               "and escaped unescaped double quotes"))
+        for repaired, what in candidates:
+            if repaired is None:
+                continue
+            try:
+                return json.loads(repaired), f"{what} ({original})"
+            except json.JSONDecodeError:
+                continue
+        raise original from None
 
 
 def valid_timestamp(value):

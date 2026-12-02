@@ -245,6 +245,46 @@ class BuildIndexTests(unittest.TestCase):
         with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
             build_index.main(["--check", "--quarantine"])
 
+    def test_values_opened_with_cjk_bracket_are_repaired_without_losing_text(self):
+        # 2026-11-10 dek and two 2026-12-02 body paragraphs: the writer typed
+        # 「 where the opening ASCII quote belongs, sometimes 」 for the closing.
+        cases = (
+            ("dek", '「今後香港」展覽即日起舉行。', lambda a: a["zh"]["dek"]),
+            ("body-open", '「1+」機制於2023年推出。', lambda a: a["zh"]["body"][-1]),
+            ("body-both", '「甯漢豪指，明年分批遷出。」', lambda a: a["zh"]["body"][-1]),
+        )
+        for name, text, get in cases:
+            with self.subTest(name=name):
+                art = article(f"cjk-{name}")
+                if name == "dek":
+                    art["zh"]["dek"] = text
+                else:
+                    art["zh"]["body"][-1] = text
+                path = self.write_article(art)
+                raw = json.dumps(art, ensure_ascii=False, indent=2)
+                quoted = json.dumps(text, ensure_ascii=False)
+                broken = quoted[1:] if name != "body-both" else quoted[1:-1]
+                raw = raw.replace(quoted, broken)
+                path.write_text(raw, encoding="utf-8")
+                with self.assertRaises(json.JSONDecodeError):
+                    json.loads(raw)
+
+                status, stdout, stderr = self.run_build()
+                self.assertEqual(status, 0, stderr)
+                self.assertIn("starting with 「", stdout)
+                self.assertEqual(get(json.loads(path.read_text(encoding="utf-8"))), text)
+                path.unlink()
+
+    def test_cjk_bracket_repair_still_reported_by_check(self):
+        art = article()
+        art["zh"]["body"][-1] = "「甯漢豪指。」"
+        path = self.write_article(art)
+        raw = json.dumps(art, ensure_ascii=False, indent=2).replace('"「甯漢豪指。」"', "「甯漢豪指。」")
+        path.write_text(raw, encoding="utf-8")
+        status, _, stderr = self.run_build("--check")
+        self.assertEqual(status, 1)
+        self.assertIn("build would repair", stderr)
+
     def test_unescaped_quotes_in_body_are_repaired_and_written_back(self):
         art = article("quoted-speech")
         art["en"]["body"][0] = 'He said "we will explore ways for cooperation," then left.'
