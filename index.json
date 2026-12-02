@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-02T14:16:20+08:00",
+  "generated_at": "2026-12-02T16:20:59+08:00",
   "live_window_hours": 72,
-  "count": 87,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-02-interpol-drone-arrest-central",
+      "published_at": "2026-12-02T16:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "crime",
+        "drone",
+        "interpol",
+        "central"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-02/2026-12-02-interpol-drone-arrest-central.json",
+      "en": {
+        "headline": "Police arrest mainland man over drone flight during Interpol ban",
+        "dek": "A 32-year-old man was detained in Central on Wednesday morning after allegedly flying a small drone without permission under the citywide temporary restriction for the Interpol assembly."
+      },
+      "zh": {
+        "headline": "中環男子涉國際刑警大會期間非法放無人機被捕",
+        "dek": "警方周三早上約9時在中環拘捕一名32歲內地男子，涉嫌在全港臨時限制飛行區內未經許可操控小型無人機。"
+      }
+    },
     {
       "id": "2026-12-02-civil-service-disciplinary-pay-withholding",
       "published_at": "2026-12-02T14:15:00+08:00",
