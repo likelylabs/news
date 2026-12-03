@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-03T14:16:23+08:00",
+  "generated_at": "2026-12-03T16:27:10+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-03-fanling-odour-hospitalizations",
+      "published_at": "2026-12-03T16:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fanling",
+        "health",
+        "fire-services",
+        "schools"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-fanling-odour-hospitalizations.json",
+      "en": {
+        "headline": "Nine people taken to hospital after strange odour reported near Fanling schools",
+        "dek": "Fire Services and police investigated reports of a pungent smell across parts of Fanling from about 10.24am, with no source found by the hazardous materials team."
+      },
+      "zh": {
+        "headline": "粉嶺出現奇怪氣味 九人送院治療",
+        "dek": "消防與警方星期四上午10時24分起調查粉嶺多處出現的刺鼻氣味，危險物料小組未找到來源。"
+      }
+    },
+    {
+      "id": "2026-12-03-record-december-temperature",
+      "published_at": "2026-12-03T16:30:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "temperature",
+        "observatory",
+        "record"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-record-december-temperature.json",
+      "en": {
+        "headline": "Observatory records 28.9 degrees, highest December temperature since 1884",
+        "dek": "The Hong Kong Observatory measured 28.9 degrees Celsius at its Tsim Sha Tsui headquarters by 1pm on Thursday, surpassing the previous December high of 28.7 degrees from 1953."
+      },
+      "zh": {
+        "headline": "天文台錄得28.9度 十二月最高氣溫紀錄",
+        "dek": "天文台總部星期四下午1時測得28.9度，是自1884年有紀錄以來十二月最高，超越1953年的28.7度。"
+      }
+    },
     {
       "id": "2026-12-03-hang-seng-midday-drop",
       "published_at": "2026-12-03T14:20:00+08:00",
@@ -2024,94 +2068,6 @@
       "zh": {
         "headline": "筲箕灣匯豐櫃員機發現讀卡裝置 警方追緝兩名疑犯",
         "dek": "銀行已預防性暫停數十張卡片，事發機台曾有數十名顧客使用，現場發現隱藏晶片及微型攝影機。"
-      }
-    },
-    {
-      "id": "2026-11-30-government-cybersecurity-18-measures",
-      "published_at": "2026-11-30T14:25:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "cybersecurity",
-        "privacy",
-        "government",
-        "data-breach"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-government-cybersecurity-18-measures.json",
-      "en": {
-        "headline": "Government announces 18 measures to strengthen cybersecurity",
-        "dek": "The measures cover AI security scans, proposed mandatory breach notifications and tighter rules on data retention after a series of leaks."
-      },
-      "zh": {
-        "headline": "政府公布18項強化網絡安全措施",
-        "dek": "措施涵蓋人工智能保安掃描、擬引入強制外泄通報及收緊資料保留規定，回應一連串資料外泄事件。"
-      }
-    },
-    {
-      "id": "2026-11-30-lifestyle-four-mountains-tourism",
-      "published_at": "2026-11-30T14:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "tourism",
-        "nature",
-        "afcd",
-        "hiking"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-lifestyle-four-mountains-tourism.json",
-      "en": {
-        "headline": "AFCD launches Four Mountains tourism project and stamp activity",
-        "dek": "The Peak, Lantau Peak, Tai Mo Shan and Sai Kung Hoi are promoted under the theme of mountain-and-sea scenery, with stamp collection until May 2027."
-      },
-      "zh": {
-        "headline": "漁護署推出「四山」旅遊項目及印章活動",
-        "dek": "以「咫尺山海、城嶺風光」為主題推廣太平山、鳳凰山、大帽山及西貢海，印章收集活動至2027年5月。"
-      }
-    },
-    {
-      "id": "2026-11-30-ride-hailing-driver-permit-open",
-      "published_at": "2026-11-30T14:25:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "ride-hailing",
-        "transport-department"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-ride-hailing-driver-permit-open.json",
-      "en": {
-        "headline": "Transport Department opens ride-hailing driver permit applications",
-        "dek": "Eligible drivers can submit online applications from 10am Monday through GovHK; there is no quota and applications will be accepted year-round."
-      },
-      "zh": {
-        "headline": "運輸署開放申請網約車車輛駕駛許可證",
-        "dek": "合資格司機由周一上午10時起可透過香港政府一站通網上申請，許可證數目不設上限，全年接受申請。"
-      }
-    },
-    {
-      "id": "2026-11-30-sau-mau-ping-quarters-fire",
-      "published_at": "2026-11-30T14:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "fire",
-        "sau-mau-ping",
-        "fire-services"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-sau-mau-ping-quarters-fire.json",
-      "en": {
-        "headline": "Fire at Sau Mau Ping disciplined services quarters leaves two men unwell",
-        "dek": "Firefighters put out a unit blaze in about 20 minutes on Monday morning; about 150 residents evacuated and a power strip short circuit is suspected."
-      },
-      "zh": {
-        "headline": "秀茂坪紀律部隊宿舍單位火警兩男吸入濃煙不適",
-        "dek": "消防周一早上約20分鐘將火救熄，約150名居民自行疏散，初步懷疑拖板短路引致。"
       }
     }
   ]
