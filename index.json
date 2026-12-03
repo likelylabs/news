@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-04T02:04:13+08:00",
+  "generated_at": "2026-12-04T04:29:27+08:00",
   "live_window_hours": 72,
-  "count": 88,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-04-constitution-day-seminar",
+      "published_at": "2026-12-04T04:28:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "constitution",
+        "seminar",
+        "politics",
+        "hkcec"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-constitution-day-seminar.json",
+      "en": {
+        "headline": "Government and Liaison Office hold Constitution Day seminar this afternoon",
+        "dek": "The event at the Convention and Exhibition Centre from 3pm explores the Constitution and national development planning, with a keynote by Professor Zhai Guoqiang."
+      },
+      "zh": {
+        "headline": "政府與中聯辦今午舉行國家憲法日座談會",
+        "dek": "座談會下午3時在會展舉行，主題為憲法與國家發展規劃，由翟國強教授主講。"
+      }
+    },
+    {
+      "id": "2026-12-04-lifestyle-charlie-chocolate-factory",
+      "published_at": "2026-12-04T04:28:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "musical",
+        "cultural-centre",
+        "tsim-sha-tsui",
+        "theatre"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-lifestyle-charlie-chocolate-factory.json",
+      "en": {
+        "headline": "Charlie and the Chocolate Factory musical ends Hong Kong run this weekend",
+        "dek": "The Broadway production at the Cultural Centre Grand Theatre, which added eight shows after strong demand, closes on Sunday after performances since early November."
+      },
+      "zh": {
+        "headline": "百老匯音樂劇《朱古力獎門人》本周末香港站結束",
+        "dek": "文化中心大劇院的演出因反應熱烈加開八場，自11月初起上演，星期日閉幕。"
+      }
+    },
     {
       "id": "2026-12-04-land-based-mass-transit-bill",
       "published_at": "2026-12-04T02:01:00+08:00",
@@ -1957,29 +2002,6 @@
       "zh": {
         "headline": "乒聯混團世界盃港隊1比8不敵國家隊",
         "dek": "杜凱琹/陳顥樺混雙1比2落敗，關文皓及蘇籽童單打亦告負，國家隊以8比1大勝。"
-      }
-    },
-    {
-      "id": "2026-12-01-lifestyle-nostalgia-in-tune-concert",
-      "published_at": "2026-12-01T04:26:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "culture",
-        "concert",
-        "city-hall",
-        "music"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-lifestyle-nostalgia-in-tune-concert.json",
-      "en": {
-        "headline": "Charity concert Nostalgia in Tune stages at Hong Kong City Hall tonight",
-        "dek": "Huaqiao University Hong Kong Education Foundation presents the fundraising show of Chinese and Western pieces from 7:30pm."
-      },
-      "zh": {
-        "headline": "「僑音」公益籌款音樂會今晚香港大會堂上演",
-        "dek": "華僑大學香港教育基金會舉辦中西合璧演出，晚上7時30分開始，善款資助僑生助學。"
       }
     }
   ]
