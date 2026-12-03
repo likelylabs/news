@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-03T12:16:02+08:00",
+  "generated_at": "2026-12-03T14:16:23+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-03-hang-seng-midday-drop",
+      "published_at": "2026-12-03T14:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "market",
+        "hkex"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-hang-seng-midday-drop.json",
+      "en": {
+        "headline": "Hang Seng Index falls 190 points to 22472 at midday on light turnover",
+        "dek": "The main board closed the morning session 0.84 percent lower after an early rise faded, with turnover at about HK$85.7 billion, according to market data."
+      },
+      "zh": {
+        "headline": "恒生指數半日跌190點報22472 成交不足900億元",
+        "dek": "主板早段一度上升後轉跌，半日收報22472點，跌幅0.84%，成交約857.2億元。"
+      }
+    },
+    {
+      "id": "2026-12-03-west-kowloon-bamboo-park-turf-staining",
+      "published_at": "2026-12-03T14:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "west-kowloon",
+        "culture",
+        "concert",
+        "turf"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-west-kowloon-bamboo-park-turf-staining.json",
+      "en": {
+        "headline": "West Kowloon Authority orders probe after artificial turf stains shoes at Bamboo Park…",
+        "dek": "Concertgoers reported green staining on footwear and elsewhere following a show on Wednesday; the Authority has told the site operator to investigate thoroughly and submit a report."
+      },
+      "zh": {
+        "headline": "西九竹翠公園人造草疑染色鞋履 管理局要求營運商徹底調查",
+        "dek": "有市民指星期三演唱會後鞋履染上綠色，西九文化區管理局已敦促場地營運商嚴肅跟進並提交報告。"
+      }
+    },
     {
       "id": "2026-12-03-kai-tak-kitchen-fire-evacuation",
       "published_at": "2026-12-03T12:35:00+08:00",
