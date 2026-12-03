@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-03T04:30:20+08:00",
+  "generated_at": "2026-12-03T08:07:35+08:00",
   "live_window_hours": 72,
-  "count": 85,
+  "count": 84,
   "articles": [
+    {
+      "id": "2026-12-03-aberdeen-shek-pai-wan-fatal-accident",
+      "published_at": "2026-12-03T08:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "accident",
+        "aberdeen",
+        "traffic"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-aberdeen-shek-pai-wan-fatal-accident.json",
+      "en": {
+        "headline": "Police arrest 73-year-old driver after van kills 84-year-old woman in Aberdeen",
+        "dek": "The woman died at Queen Mary Hospital on Wednesday after being struck while crossing Shek Pai Wan Road, police said."
+      },
+      "zh": {
+        "headline": "香港仔石排灣道客貨車撞毙84歲婦人 73歲司機涉危駕致死被捕",
+        "dek": "警方指婦人星期三過路時被撞，頭部重傷送瑪麗醫院後不治。"
+      }
+    },
+    {
+      "id": "2026-12-03-lifestyle-tuen-mun-abandoned-geckos",
+      "published_at": "2026-12-03T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "animals",
+        "tuen-mun",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-lifestyle-tuen-mun-abandoned-geckos.json",
+      "en": {
+        "headline": "Residents rescue 56 leopard geckos dumped near Tuen Mun refuse point",
+        "dek": "A local woman and volunteers recovered dozens of the reptiles from sealed bags over several days after finding some dead or crushed."
+      },
+      "zh": {
+        "headline": "屯門垃圾站附近棄置守宮 居民及義工救回56條",
+        "dek": "一名本地女子與志願者連日從密封膠袋中救回大量豹紋守宮，部分已死亡或被轆毙。"
+      }
+    },
     {
       "id": "2026-12-03-lifestyle-westk-christmas-2026",
       "published_at": "2026-12-03T04:30:00+08:00",
@@ -1850,74 +1894,6 @@
       "zh": {
         "headline": "龍翔道七旬的士司機遭尾隨的士撞斃",
         "dek": "周一清晨近5時，龍翔道往觀塘方向近坪石邨，74歲的士司機落車查看受傷鐵騎士時，遭另一輛的士撞及，送院後不治。"
-      }
-    },
-    {
-      "id": "2026-11-30-hk-astronaut-lai-returns",
-      "published_at": "2026-11-30T08:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "space",
-        "science",
-        "hong-kong",
-        "astronaut"
-      ],
-      "breaking": true,
-      "path": "articles/2026-11-30/2026-11-30-hk-astronaut-lai-returns.json",
-      "en": {
-        "headline": "Hong Kong's first astronaut Lai Ka-ying returns safely to Earth",
-        "dek": "The Shenzhou-23 capsule landed in Inner Mongolia at 5:22am on Monday, with all three crew members reported in good health after a six-month mission."
-      },
-      "zh": {
-        "headline": "香港首位航天員黎家盈安全返回地球",
-        "dek": "神舟二十三號返回艙周一凌晨5時22分在內蒙古東風著陸場著陸，三名航天員身體狀況良好，完成約半年任務。"
-      }
-    },
-    {
-      "id": "2026-11-30-lifestyle-space-museum-tiangong-exhibition",
-      "published_at": "2026-11-30T08:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "culture",
-        "space",
-        "exhibition",
-        "tsim-sha-tsui"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-lifestyle-space-museum-tiangong-exhibition.json",
-      "en": {
-        "headline": "Free Space Museum exhibition on Tiangong life continues after astronaut's return",
-        "dek": "The Hong Kong Space Museum's foyer show, open until mid-July, uses interactive displays and footage to follow Lai Ka-ying's mission and daily routines on the station."
-      },
-      "zh": {
-        "headline": "太空館天宮日常免費展覽持續 配合航天員返回",
-        "dek": "香港太空館大堂展覽開放至明年7月中，以互動展品及片段介紹黎家盈任務及航天員在站上的日常。"
-      }
-    },
-    {
-      "id": "2026-11-30-red-fire-danger-warning-cancelled",
-      "published_at": "2026-11-30T08:05:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "fire-danger",
-        "observatory",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-red-fire-danger-warning-cancelled.json",
-      "en": {
-        "headline": "Observatory cancels Red Fire Danger Warning",
-        "dek": "The Hong Kong Observatory cancelled the Red Fire Danger Warning at 11:30pm on Sunday, and no weather warnings are currently in force."
-      },
-      "zh": {
-        "headline": "天文台取消紅色火災危險警告",
-        "dek": "香港天文台於周日晚上11時30分取消紅色火災危險警告，目前沒有任何天氣警告生效。"
       }
     }
   ]
