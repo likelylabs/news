@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-03T12:11:41+08:00",
+  "generated_at": "2026-12-03T12:13:37+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-03-kai-tak-kitchen-fire-evacuation",
+      "published_at": "2026-12-03T12:35:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "kai-tak",
+        "fire",
+        "public-housing",
+        "tak-long-estate"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-kai-tak-kitchen-fire-evacuation.json",
+      "en": {
+        "headline": "Kitchen fire at Tak Long Estate in Kai Tak forces evacuation of more than 100 residents",
+        "dek": "Firefighters responded at about 6.35am to a 29th-floor flat in Tak Pui House where a stove flared up during breakfast preparation, the Fire Services Department said."
+      },
+      "zh": {
+        "headline": "啟德德朗邨德佩樓廚房火警 逾百居民疏散",
+        "dek": "消防處指，星期四約早上6時35分接獲多宗報案，德佩樓29樓單位爐頭疑在煮早餐時突然燒起，消防到場將火救熄。"
+      }
+    },
+    {
+      "id": "2026-12-03-lifestyle-clockenflap-2026",
+      "published_at": "2026-12-03T12:35:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "music",
+        "central",
+        "festival",
+        "clockenflap"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-lifestyle-clockenflap-2026.json",
+      "en": {
+        "headline": "Clockenflap returns to Central Harbourfront from Friday with keshi, Hayley Williams and…",
+        "dek": "The three-day music and arts festival opens at 5pm on 4 December at Central Harbourfront Event Space, with general admission single-day tickets at HK$1,380."
+      },
+      "zh": {
+        "headline": "Clockenflap星期五起中環海濱舉行 壓軸包括keshi、Hayley Williams及Turnstile",
+        "dek": "三日音樂及藝術節12月4日下午5時於中環海濱活動空間開幕，一般入場單日票價1380元。"
+      }
+    },
     {
       "id": "2026-12-03-abby-choi-murder-trial-jury-retires",
       "published_at": "2026-12-03T12:15:00+08:00",
