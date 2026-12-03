@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-03T20:31:54+08:00",
+  "generated_at": "2026-12-03T22:20:49+08:00",
   "live_window_hours": 72,
-  "count": 88,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-03-interpol-general-assembly-closes",
+      "published_at": "2026-12-03T22:17:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "interpol",
+        "police",
+        "john-lee",
+        "wan-chai",
+        "international"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-interpol-general-assembly-closes.json",
+      "en": {
+        "headline": "94th INTERPOL General Assembly closes in Hong Kong after four days",
+        "dek": "Chief Executive John Lee said the gathering produced coordinated plans on digital threats and cross-border crime, with Qatar set to host next year."
+      },
+      "zh": {
+        "headline": "國際刑警組織第94屆全體大會在香港閉幕",
+        "dek": "行政長官李家超指大會成果豐碩，涵蓋數碼威脅及跨境罪行等議題，下屆將由卡塔爾主辦。"
+      }
+    },
+    {
+      "id": "2026-12-03-lifestyle-hk-international-boat-show",
+      "published_at": "2026-12-03T22:17:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "boat-show",
+        "sai-kung",
+        "yachts",
+        "marina"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-lifestyle-hk-international-boat-show.json",
+      "en": {
+        "headline": "Hong Kong International Boat Show opens in Sai Kung with free admission",
+        "dek": "The 27th edition runs from Thursday to Sunday at Club Marina Cove, displaying yachts from brands including Ferretti, Azimut and Princess."
+      },
+      "zh": {
+        "headline": "香港國際遊艇展西貢開幕 免費入場",
+        "dek": "第27屆展覽星期四至星期日於西貢匡湖居舉行，展出包括法拉帝、阿茲慕及公主等品牌遊艇。"
+      }
+    },
+    {
+      "id": "2026-12-03-three-year-old-influenza-a-death",
+      "published_at": "2026-12-03T22:17:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "influenza",
+        "chp",
+        "children",
+        "vaccination"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-three-year-old-influenza-a-death.json",
+      "en": {
+        "headline": "Three-year-old boy dies of influenza A after more than a month in hospital",
+        "dek": "The Centre for Health Protection said the unvaccinated child with underlying conditions became the fourth paediatric death of the current flu season."
+      },
+      "zh": {
+        "headline": "三歲男童染甲型流感留院逾月不治 今季第四宗兒童死亡",
+        "dek": "衞生防護中心指，該名有長期病患且未接種流感疫苗的男童成為今個流感季節第四名死亡兒童。"
+      }
+    },
     {
       "id": "2026-12-03-hkex-extended-trading-hours-discussion",
       "published_at": "2026-12-03T20:30:00+08:00",
@@ -1932,52 +2001,6 @@
       "zh": {
         "headline": "衛生局暫停卓健醫療與醫健通系統連接 涉資料庫未經授權存取",
         "dek": "卓健通報部分個人資料遭未經授權存取後，局方即時暫停連接以保障系統安全，醫健通運作正常，無證據顯示外泄。"
-      }
-    },
-    {
-      "id": "2026-11-30-cuhk-physical-activity-report-card",
-      "published_at": "2026-11-30T22:20:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "education",
-        "health",
-        "sport",
-        "cuhk"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-cuhk-physical-activity-report-card.json",
-      "en": {
-        "headline": "CUHK report finds children's physical activity still low after a decade",
-        "dek": "Only about a quarter of Hong Kong children and adolescents meet daily activity guidelines, with active outdoor play graded F in the university's fourth report card."
-      },
-      "zh": {
-        "headline": "中大報告：兒童及青少年體力活動水平十年來仍偏低",
-        "dek": "第四份香港兒童及青少年體力活動報告卡顯示，約兩成四達每日活動建議，動態遊戲評為F級。"
-      }
-    },
-    {
-      "id": "2026-11-30-tuen-mun-scaffolding-labour-prosecution",
-      "published_at": "2026-11-30T22:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "tuen-mun",
-        "scaffolding",
-        "labour-department",
-        "fire",
-        "construction",
-        "safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-tuen-mun-scaffolding-labour-prosecution.json",
-      "en": {
-        "headline": "Labour Department plans to prosecute contractor over Tuen Mun scaffolding fire",
-        "dek": "The department has issued a stop-work notice and is preparing charges for failing to ensure no smoking on the site where cigarette butts were found after Saturday's blaze."
-      },
-      "zh": {
-        "headline": "勞工處擬控屯門棚架火承建商 未確保地盤無人吸煙",
-        "dek": "勞工處發出暫時停工通知書，並擬向未確保地盤無人吸煙的承建商提出檢控，事涉周六棚架火警後發現多個煙頭。"
       }
     }
   ]
