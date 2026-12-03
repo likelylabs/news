@@ -1,8 +1,115 @@
 {
-  "generated_at": "2026-12-03T10:18:00+08:00",
+  "generated_at": "2026-12-03T12:11:41+08:00",
   "live_window_hours": 72,
-  "count": 88,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-03-abby-choi-murder-trial-jury-retires",
+      "published_at": "2026-12-03T12:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "court",
+        "crime",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-abby-choi-murder-trial-jury-retires.json",
+      "en": {
+        "headline": "Jury retires in Abby Choi murder trial after judge completes summing-up",
+        "dek": "The eight-member panel began deliberating at about 10:17am on Thursday in the High Court case against three members of the Kwong family."
+      },
+      "zh": {
+        "headline": "蔡天鳳案陪審團退庭商議 法官完成引導",
+        "dek": "高等法院八人陪審團星期四約上午10時17分開始審議鄺氏三父子謀殺罪名。"
+      }
+    },
+    {
+      "id": "2026-12-03-central-drone-arrest-interpol-zone",
+      "published_at": "2026-12-03T12:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "crime",
+        "central"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-central-drone-arrest-interpol-zone.json",
+      "en": {
+        "headline": "Police arrest 32-year-old man for flying drone in Central during INTERPOL restricted zone",
+        "dek": "Officers seized a small unmanned aircraft on Wednesday morning while a territory-wide temporary flying ban linked to the 94th INTERPOL General Assembly remained in force."
+      },
+      "zh": {
+        "headline": "中環男子在全港禁飛區放無人機被捕 涉國際刑警大會",
+        "dek": "警方星期三早上在中環拘捕一名32歲內地男子，並檢獲小型無人機；禁飛區至今日下午5時結束。"
+      }
+    },
+    {
+      "id": "2026-12-03-fehd-skiving-scandal-yuen-comments",
+      "published_at": "2026-12-03T12:15:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "government",
+        "fehd",
+        "civil-service"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-fehd-skiving-scandal-yuen-comments.json",
+      "en": {
+        "headline": "FEHD director says department learned of skiving scandal only after media inquiries",
+        "dek": "Albert Yuen told a radio programme on Thursday that no internal complaint had been received before mid-November and that the case had been reported to police."
+      },
+      "zh": {
+        "headline": "食環署長：11月中才從傳媒查詢得知「蛇王」事件 已報警",
+        "dek": "袁旭健星期四在電台節目表示，事前未接獲內部舉報或投訴，案件已交警方調查。"
+      }
+    },
+    {
+      "id": "2026-12-03-hung-hom-rolex-robbery-seven-arrests",
+      "published_at": "2026-12-03T12:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "crime",
+        "hung-hom",
+        "robbery"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-hung-hom-rolex-robbery-seven-arrests.json",
+      "en": {
+        "headline": "Police arrest seven men over Hung Hom HK$12 million Rolex robbery",
+        "dek": "West Kowloon detectives detained four suspects locally and three more in Shenzhen, recovering some watches, the getaway car and clothing used in the Tuesday heist."
+      },
+      "zh": {
+        "headline": "紅磡1200萬勞力士劫案 警方拘捕7名男子 包括深圳落網3人",
+        "dek": "西九龍重案組本地拘捕4人，內地協助在深圳截獲另外3人，起回部分手錶、賊車及犯案衣物。"
+      }
+    },
+    {
+      "id": "2026-12-03-lifestyle-yu-sang-cloth-closing",
+      "published_at": "2026-12-03T12:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "sham-shui-po",
+        "shops",
+        "closing"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-lifestyle-yu-sang-cloth-closing.json",
+      "en": {
+        "headline": "Long-running Sham Shui Po fabric shop faces closure after premises sold",
+        "dek": "Yu Sang Cloth on Wong Chuk Street, run by an elderly couple for more than 40 years, has been told to vacate by mid-February after the landlord sold the unit."
+      },
+      "zh": {
+        "headline": "深水埗逾40年布料店裕生布業面臨結業 業主已賣舖",
+        "dek": "黃竹街舖位由一對年長夫婦經營，業主要求明年2月中交吉，店內仍有逾百萬元存貨。"
+      }
+    },
     {
       "id": "2026-12-03-hang-seng-opens-higher",
       "published_at": "2026-12-03T10:12:00+08:00",
@@ -1936,52 +2043,6 @@
       "zh": {
         "headline": "11月私人飛機平均每日升降26班 商用航空中心稱",
         "dek": "香港商用航空中心表示，月初連續10日停機位全滿，單日最高超過40班升降，受大型活動及APEC外溢效應帶動。"
-      }
-    },
-    {
-      "id": "2026-11-30-kowloon-east-cancer-centre-trial",
-      "published_at": "2026-11-30T10:20:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "hospital-authority",
-        "kwun-tong",
-        "cancer",
-        "united-christian"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-kowloon-east-cancer-centre-trial.json",
-      "en": {
-        "headline": "Kowloon East cancer centre begins trial operations on Tuesday",
-        "dek": "The new facility at United Christian Hospital will offer integrated radiotherapy and other services so most local patients no longer need to travel to Queen Elizabeth Hospital."
-      },
-      "zh": {
-        "headline": "九龍東腫瘤科中心周二起試行運作",
-        "dek": "聯合醫院新設的九龍東腫瘤科中心將提供一站式放射治療等服務，大部分區內病人毋須再跨區到伊利沙伯醫院接受電療。"
-      }
-    },
-    {
-      "id": "2026-11-30-lung-cheung-road-taxi-fatal-crash",
-      "published_at": "2026-11-30T10:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "transport",
-        "kwun-tong",
-        "police",
-        "accident"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-lung-cheung-road-taxi-fatal-crash.json",
-      "en": {
-        "headline": "Taxi driver dies after secondary crash on Lung Cheung Road",
-        "dek": "A 74-year-old taxi driver was killed early Monday when a second taxi struck him after he left his vehicle to help an injured motorcyclist near Ping Shek Estate."
-      },
-      "zh": {
-        "headline": "龍翔道七旬的士司機遭尾隨的士撞斃",
-        "dek": "周一清晨近5時，龍翔道往觀塘方向近坪石邨，74歲的士司機落車查看受傷鐵騎士時，遭另一輛的士撞及，送院後不治。"
       }
     }
   ]
