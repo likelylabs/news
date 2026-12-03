@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-04T00:08:39+08:00",
+  "generated_at": "2026-12-04T02:04:13+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-04-land-based-mass-transit-bill",
+      "published_at": "2026-12-04T02:01:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "transport",
+        "legislation",
+        "kai-tak",
+        "northern-metropolis",
+        "legco"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-land-based-mass-transit-bill.json",
+      "en": {
+        "headline": "Government gazettes bill for new land-based mass transit systems",
+        "dek": "The Land-based Mass Transit Systems Bill, published on Friday, creates a technology-neutral franchise framework for projects such as smart systems in Kai Tak and East Kowloon."
+      },
+      "zh": {
+        "headline": "政府刊憲規管陸上集體運輸系統新法",
+        "dek": "《陸上集體運輸系統條例草案》星期五刊憲，為啟德及東九龍等地智慧綠色系統引入技術中立的專營權框架。"
+      }
+    },
+    {
+      "id": "2026-12-04-lifestyle-firsts-hong-kong",
+      "published_at": "2026-12-04T02:01:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "books",
+        "central",
+        "maritime-museum",
+        "exhibition"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-lifestyle-firsts-hong-kong.json",
+      "en": {
+        "headline": "Firsts Hong Kong rare book fair opens at Maritime Museum",
+        "dek": "The three-day fair, running from Friday to Sunday at the Hong Kong Maritime Museum, gathers international dealers offering rare books, manuscripts and works on paper related to Asia."
+      },
+      "zh": {
+        "headline": "Firsts Hong Kong古書展中環海事博物館開幕",
+        "dek": "為期三日的書展星期五至星期日在香港海事博物館舉行，國際書商帶來與亞洲相關的珍稀書籍、手稿及紙本文獻。"
+      }
+    },
     {
       "id": "2026-12-04-lifestyle-westk-christmas-2026",
       "published_at": "2026-12-04T00:08:00+08:00",
@@ -1934,96 +1980,6 @@
       "zh": {
         "headline": "「僑音」公益籌款音樂會今晚香港大會堂上演",
         "dek": "華僑大學香港教育基金會舉辦中西合璧演出，晚上7時30分開始，善款資助僑生助學。"
-      }
-    },
-    {
-      "id": "2026-12-01-lifestyle-your-nocturno-flamenco-tai-kwun",
-      "published_at": "2026-12-01T02:01:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "culture",
-        "tai-kwun",
-        "flamenco",
-        "performance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-lifestyle-your-nocturno-flamenco-tai-kwun.json",
-      "en": {
-        "headline": "Contemporary flamenco Your Nocturno opens at Tai Kwun Prison Yard",
-        "dek": "Spanish artists Leonor Leal and Antonio Moreno perform the non-narrative piece on 1 and 2 December as part of World in Harmony."
-      },
-      "zh": {
-        "headline": "當代佛蘭明高《佛蘭明高夜曲》大館監獄操場上演",
-        "dek": "西班牙舞者Leonor Leal與敲擊樂手Antonio Moreno於12月1及2日演出，屬「和弦不同」節目。"
-      }
-    },
-    {
-      "id": "2026-12-01-shenzhou-23-lai-ka-ying-return",
-      "published_at": "2026-12-01T02:01:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "space",
-        "astronaut",
-        "lai-ka-ying",
-        "shenzhou"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-shenzhou-23-lai-ka-ying-return.json",
-      "en": {
-        "headline": "Hong Kong's first astronaut Lai Ka-ying returns safely from space",
-        "dek": "The Shenzhou-23 return capsule landed in Inner Mongolia on Monday morning with Lai Ka-ying, commander Zhang Zhiyuan and Pakistani astronaut Muhammad Zeeshan Ali."
-      },
-      "zh": {
-        "headline": "香港首位太空人賴嘉盈平安返回地球",
-        "dek": "神舟二十三號返回艙周一清晨在內蒙古東風著陸場著陸，載有賴嘉盈、指令長張志遠及巴基斯坦太空人穆罕默德·澤山·阿里。"
-      }
-    },
-    {
-      "id": "2026-12-01-lifestyle-milwaukee-hk-squash-open",
-      "published_at": "2026-12-01T00:15:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "lifestyle",
-        "sport",
-        "squash",
-        "edinburgh-place"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-lifestyle-milwaukee-hk-squash-open.json",
-      "en": {
-        "headline": "Milwaukee Hong Kong Squash Open begins with PSA Platinum action",
-        "dek": "The tournament runs until 6 December with early rounds at the Squash Centre and Football Club before moving to Edinburgh Place."
-      },
-      "zh": {
-        "headline": "密爾沃基香港壁球公開賽開打 PSA白金級賽事至12月6日",
-        "dek": "賽事周一開打至下周日，初賽在香港壁球中心及足球會進行，八強起移師愛丁堡廣場玻璃場。"
-      }
-    },
-    {
-      "id": "2026-12-01-quality-healthcare-ehealth-suspension",
-      "published_at": "2026-12-01T00:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "cybersecurity",
-        "data-breach",
-        "ehealth",
-        "quality-healthcare"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-quality-healthcare-ehealth-suspension.json",
-      "en": {
-        "headline": "Health Bureau suspends Quality HealthCare eHealth connection after data breach",
-        "dek": "The bureau acted after the provider reported unauthorised access to personal data including names and identity numbers; eHealth operations remain normal."
-      },
-      "zh": {
-        "headline": "衛生局暫停卓健醫療與醫健通系統連接 涉資料庫未經授權存取",
-        "dek": "卓健通報部分個人資料遭未經授權存取後，局方即時暫停連接以保障系統安全，醫健通運作正常，無證據顯示外泄。"
       }
     }
   ]
