@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-03T20:29:40+08:00",
+  "generated_at": "2026-12-03T20:30:31+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-03-hkex-extended-trading-hours-discussion",
+      "published_at": "2026-12-03T20:30:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hkex",
+        "stocks",
+        "market",
+        "trading"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-hkex-extended-trading-hours-discussion.json",
+      "en": {
+        "headline": "HKEX seeks market views on early morning and evening trading sessions",
+        "dek": "The exchange published a discussion paper on Thursday proposing sessions from 6am to 9am and from 6pm to 1am, with feedback due by 29 January 2027."
+      },
+      "zh": {
+        "headline": "港交所刊發討論文件 徵詢增設早間及晚間交易時段意見",
+        "dek": "交易所星期四發布討論文件，探討上午6時至9時早市及下午6時至翌日凌晨1時晚市的可行性，意見收集至明年1月29日。"
+      }
+    },
+    {
+      "id": "2026-12-03-north-point-saltwater-pipe-burst",
+      "published_at": "2026-12-03T20:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "north-point",
+        "water-supplies",
+        "transport",
+        "infrastructure"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-03/2026-12-03-north-point-saltwater-pipe-burst.json",
+      "en": {
+        "headline": "Saltwater pipe bursts in North Point sending jet several metres high",
+        "dek": "The Water Supplies Department said a 600mm flushing main ruptured near 187 Tsat Tsz Mui Road at about 3:15pm, closing a section of the road and aiming for restoration by 6am Friday."
+      },
+      "zh": {
+        "headline": "北角七姊妹道鹹水管爆裂 水柱噴出數米高",
+        "dek": "水務署指約下午3時15分近七姊妹道187號一條600毫米鹹水管破裂，來回車道已封閉，爭取星期五早上6時前恢復供應。"
+      }
+    },
     {
       "id": "2026-12-03-hang-seng-close-down",
       "published_at": "2026-12-03T18:10:00+08:00",
@@ -1934,72 +1978,6 @@
       "zh": {
         "headline": "勞工處擬控屯門棚架火承建商 未確保地盤無人吸煙",
         "dek": "勞工處發出暫時停工通知書，並擬向未確保地盤無人吸煙的承建商提出檢控，事涉周六棚架火警後發現多個煙頭。"
-      }
-    },
-    {
-      "id": "2026-11-30-development-bureau-preapproval-misleading",
-      "published_at": "2026-11-30T20:30:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "development-bureau",
-        "building-repair",
-        "preapproval",
-        "owners-corporations"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-development-bureau-preapproval-misleading.json",
-      "en": {
-        "headline": "Development Bureau warns companies claiming building-repair preapproval may be misleading",
-        "dek": "Approvals for the new pre-qualification lists are still under way and no company has been told it has or will receive eligibility, the bureau said."
-      },
-      "zh": {
-        "headline": "發展局：有公司聲稱已具樓宇維修預審資格似有誤導之嫌",
-        "dek": "預審名單審批仍在進行，至今未有公司獲告知已取得或將取得資格，局方呼籲市民提高警覺。"
-      }
-    },
-    {
-      "id": "2026-11-30-ha-chair-henry-fan-steps-down",
-      "published_at": "2026-11-30T20:30:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "hospital-authority",
-        "henry-fan",
-        "chan-kin-por"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-ha-chair-henry-fan-steps-down.json",
-      "en": {
-        "headline": "Outgoing HA chair Henry Fan says key development goals achieved",
-        "dek": "Henry Fan ends his seven-year term on Monday and is succeeded by Chan Kin-por from Tuesday, after progress on smart hospitals, waiting times and manpower."
-      },
-      "zh": {
-        "headline": "醫管局主席范鴻齡卸任 指三大發展目標進展不錯",
-        "dek": "范鴻齡周一結束七年任期，陳健波周二起接任，任內智慧醫院、輪候時間及人手方面均有進展。"
-      }
-    },
-    {
-      "id": "2026-11-30-luk-fook-dark-web-probe",
-      "published_at": "2026-11-30T20:30:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "cybersecurity",
-        "luk-fook",
-        "data-breach"
-      ],
-      "breaking": false,
-      "path": "articles/2026-11-30/2026-11-30-luk-fook-dark-web-probe.json",
-      "en": {
-        "headline": "Luk Fook launches probe after dark-web post offers customer records",
-        "dek": "The jewellery group has notified police and the privacy commissioner and says it cannot yet confirm whether any records were actually leaked."
-      },
-      "zh": {
-        "headline": "六福集團展開調查及報警 暗網帖文聲稱兜售客戶記錄",
-        "dek": "集團已通知警方及私隱專員公署，目前未能確定客戶記錄是否外洩。"
       }
     }
   ]
