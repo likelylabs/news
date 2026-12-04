@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-12-04T20:24:15+08:00",
+  "generated_at": "2026-12-04T22:35:16+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-04-ai-city-brain-task-force-meeting",
+      "published_at": "2026-12-04T22:30:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "ai",
+        "government",
+        "emergency"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-ai-city-brain-task-force-meeting.json",
+      "en": {
+        "headline": "Chief Secretary chairs first meeting of AI City Brain Task Force",
+        "dek": "Chan Kwok-ki instructed bureaux and departments to support data sharing and technical integration so the system can launch its extreme-weather interface before the 2027 typhoon season."
+      },
+      "zh": {
+        "headline": "陳國基主持AI城市大腦系統工作組首次會議",
+        "dek": "政務司長指示各政策局及部門全力支援數據共享和技術整合，目標在2027年風季前推出極端天氣情境的主要界面。"
+      }
+    },
+    {
+      "id": "2026-12-04-customs-airport-cannabis-seizure",
+      "published_at": "2026-12-04T22:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "drugs",
+        "crime"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-customs-airport-cannabis-seizure.json",
+      "en": {
+        "headline": "Customs seize 15 kg of suspected cannabis from two airport passengers",
+        "dek": "A 39-year-old Mainland man and a 29-year-old South African man were arrested after officers found the drugs in their check-in baggage on consecutive days."
+      },
+      "zh": {
+        "headline": "海關機場檢獲約15公斤懷疑大麻花 兩名旅客被捕",
+        "dek": "一名39歲內地男子及一名29歲南非男子分別在12月3日及4日入境時，行李箱內被發現藏有懷疑大麻花，已被拘捕。"
+      }
+    },
+    {
+      "id": "2026-12-04-hkmu-data-breach-potential-670k",
+      "published_at": "2026-12-04T22:30:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "data-breach",
+        "privacy",
+        "hkmu"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-hkmu-data-breach-potential-670k.json",
+      "en": {
+        "headline": "Metropolitan University data breach may have affected about 670,000 people",
+        "dek": "The university said an unauthorised intrusion into its IT systems was discovered last month and the Privacy Commissioner has received two enquiries and two complaints."
+      },
+      "zh": {
+        "headline": "都會大學資料外泄事故潛在受影響人士約67萬",
+        "dek": "大學上月發現資訊系統遭未經授權入侵，私隱專員公署已接獲兩宗查詢及兩宗投訴，涉個人資料包括身分證及護照號碼。"
+      }
+    },
+    {
+      "id": "2026-12-04-immigration-illegal-worker-23-arrests",
+      "published_at": "2026-12-04T22:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "immigration",
+        "crime",
+        "illegal-workers"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-immigration-illegal-worker-23-arrests.json",
+      "en": {
+        "headline": "Immigration officers arrest 23 in anti-illegal worker operations",
+        "dek": "Nineteen suspected illegal workers and four suspected employers were detained during territory-wide raids on restaurants, renovation flats and construction sites from 27 November to 3 December."
+      },
+      "zh": {
+        "headline": "入境處反非法勞工行動拘捕23人",
+        "dek": "11月27日至12月3日期間，入境處在全港多個目標地點進行行動，拘捕19名懷疑非法勞工及4名懷疑僱主。"
+      }
+    },
     {
       "id": "2026-12-04-constitution-day-security-statement",
       "published_at": "2026-12-04T20:25:00+08:00",
@@ -1905,121 +1992,6 @@
       "zh": {
         "headline": "樹仁大學兩個系統遭黑客入侵 涉逾700名用戶資料",
         "dek": "校方11月30日發現學生資訊系統及研究院課程入學申請系統被攻擊，部分姓名及聯絡資料外洩。"
-      }
-    },
-    {
-      "id": "2026-12-01-dog-control-penalties-proposal",
-      "published_at": "2026-12-01T22:21:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "dogs",
-        "legislation",
-        "animal-welfare",
-        "environment",
-        "government"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-dog-control-penalties-proposal.json",
-      "en": {
-        "headline": "Government proposes higher penalties for uncontrolled dogs and animal cruelty",
-        "dek": "The Environment and Ecology Bureau suggests raising the maximum fine for off-leash dog bites to HK$100,000 and one year in prison, with fixed penalties of HK$5,000 for some offences."
-      },
-      "zh": {
-        "headline": "政府建議修例大幅提高狗隻管束及虐畜罰則",
-        "dek": "環境及生態局建議將未牽引狗隻咬人最高罰則提升至罰款10萬元及監禁一年，並引入部分違例定額罰款5000元。"
-      }
-    },
-    {
-      "id": "2026-12-01-interpol-silver-notice-permanent",
-      "published_at": "2026-12-01T22:21:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "interpol",
-        "crime",
-        "silver-notice",
-        "assets",
-        "international"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-interpol-silver-notice-permanent.json",
-      "en": {
-        "headline": "Interpol makes Silver Notice permanent to track criminal assets across borders",
-        "dek": "Member states unanimously voted at the Hong Kong General Assembly to make the pilot alert permanent, the first new colour-coded notice in over 20 years."
-      },
-      "zh": {
-        "headline": "國際刑警在港大會通過銀色通緝令恆常化 助跨境追查犯罪資產",
-        "dek": "會員國在香港舉行的全體大會上一致表決，將試行中的銀色通緝令定為永久工具，為逾20年來首個新顏色通緝令。"
-      }
-    },
-    {
-      "id": "2026-12-01-adventist-hospital-data-incident",
-      "published_at": "2026-12-01T20:27:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "cybersecurity",
-        "data-breach",
-        "hospital",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-adventist-hospital-data-incident.json",
-      "en": {
-        "headline": "Adventist Hospital says website activity risked data of 1244 people",
-        "dek": "Hong Kong Adventist Hospital on Stubbs Road detected abnormal website activity on 18 November that may have put personal details of 1244 patients and others at risk of unauthorised disclosure."
-      },
-      "zh": {
-        "headline": "港安醫院指網站異常活動或涉1244人資料未獲授權披露風險",
-        "dek": "司徒拔道香港港安醫院公布，11月18日偵測到公眾網站出現異常活動，可能令1244名病人及其他人士個人資料面臨未經授權披露風險。"
-      }
-    },
-    {
-      "id": "2026-12-01-hung-hom-rolex-robbery",
-      "published_at": "2026-12-01T20:27:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "hung-hom",
-        "robbery",
-        "rolex"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-hung-hom-rolex-robbery.json",
-      "en": {
-        "headline": "Police hunt two men after Rolex suitcases snatched in Hung Hom",
-        "dek": "Two suspects confronted a man outside a Hung Hom serviced apartment on Tuesday afternoon and fled with luggage believed to hold about 300 new Rolex watches."
-      },
-      "zh": {
-        "headline": "紅磡兩男搶走行李箱 疑藏約300隻新勞力士 警方追緝",
-        "dek": "周二下午兩名男子在紅磡海灣軒外截停事主搶走兩個行李箱後逃去，據報箱內有約300隻全新勞力士。"
-      }
-    },
-    {
-      "id": "2026-12-01-social-career-platform-breach",
-      "published_at": "2026-12-01T20:27:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "data-breach",
-        "volunteer",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-social-career-platform-breach.json",
-      "en": {
-        "headline": "Volunteer platform Social Career reports unauthorised access to personal data",
-        "dek": "The platform connecting more than 160,000 volunteers detected abnormal server activity on Monday and suspended operations while investigating possible exposure of names, contact details and addresses."
-      },
-      "zh": {
-        "headline": "義工配對平台「社職」稱伺服器異常 部分個人資料遭未經授權查閱",
-        "dek": "連接逾16萬名義工的平台周一偵測到伺服器異常網絡活動，已暫停運作，正調查姓名、聯絡方式及地址等資料可能外洩範圍。"
       }
     }
   ]
