@@ -1,8 +1,100 @@
 {
-  "generated_at": "2026-12-04T12:10:10+08:00",
+  "generated_at": "2026-12-04T14:15:53+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-04-abby-choi-murder-verdict-life-sentences",
+      "published_at": "2026-12-04T14:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "court",
+        "high-court",
+        "jury",
+        "abby-choi"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-abby-choi-murder-verdict-life-sentences.json",
+      "en": {
+        "headline": "High Court jury convicts three men of murdering Abby Choi and sentences them to life",
+        "dek": "Deputy Judge Brian Keith called the 2023 killing slaughter after the eight-member jury found Alex Kwong, Anthony Kwong and Kwong Kau guilty of murder."
+      },
+      "zh": {
+        "headline": "高等法院陪審團裁定三名男子謀殺蔡天鳳罪成 即時判處終身監禁",
+        "dek": "副法官祁彥輝形容2023年的殺害行為是屠殺，陪審團裁定鄧港傑、鄧港智及鄧球謀殺罪成。"
+      }
+    },
+    {
+      "id": "2026-12-04-cathay-pacific-harbin-flights",
+      "published_at": "2026-12-04T14:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "tourism",
+        "airport",
+        "transport",
+        "greater-bay-area"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-cathay-pacific-harbin-flights.json",
+      "en": {
+        "headline": "Cathay Pacific to launch four-times-weekly direct flights to Harbin from 8 January",
+        "dek": "The Airbus A321neo service will take the Cathay Group’s Chinese mainland network to 27 destinations, with the airline saying it will support trade and tourism links with northeastern China."
+      },
+      "zh": {
+        "headline": "國泰航空明年1月8日起開辦每周四班香港直飛哈爾濱航班",
+        "dek": "航線以空中巴士A321neo營運，集團中國內地航點將增至27個，國泰表示有助促進東北地區與世界的商貿及旅遊聯繫。"
+      }
+    },
+    {
+      "id": "2026-12-04-plastic-beverage-carton-prs-consultation",
+      "published_at": "2026-12-04T14:15:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "environment",
+        "legislation",
+        "legco",
+        "recycling",
+        "government"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-plastic-beverage-carton-prs-consultation.json",
+      "en": {
+        "headline": "Government consults on producer scheme for plastic bottles and cartons with 10-cent rebate",
+        "dek": "The Environment and Ecology Bureau has submitted proposals to LegCo for a scheme covering containers from 100 ml to 2 litres, with phased recovery targets from 2029 and full rollout in 2031."
+      },
+      "zh": {
+        "headline": "政府就膠樽及紙包飲品盒生產者責任計劃諮詢 建議每容器回贈不少於1角",
+        "dek": "環境及生態局向立法會提交文件，計劃涵蓋100毫升至2公升容器，2029年起分階段設定回收目標，2031年全面推行。"
+      }
+    },
+    {
+      "id": "2026-12-04-private-healthcare-price-transparency-regulation",
+      "published_at": "2026-12-04T14:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "legislation",
+        "lo-chung-mau",
+        "legco",
+        "hospital"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-private-healthcare-price-transparency-regulation.json",
+      "en": {
+        "headline": "Government gazettes rule requiring price transparency at private healthcare sites",
+        "dek": "The Private Healthcare Facilities (Price Transparency) Regulation requires licensed facilities to publish fee information, with private hospitals also providing patient-specific budget estimates from 2027."
+      },
+      "zh": {
+        "headline": "政府刊憲規定私營醫療機構須提高收費透明度",
+        "dek": "《私營醫療機構（收費透明度）規例》要求持牌機構公開價目資料，私家醫院亦須由2027年起向病人提供服務費用預算。"
+      }
+    },
     {
       "id": "2026-12-04-lifestyle-nordic-christmas-market-lee-tung",
       "published_at": "2026-12-04T12:15:00+08:00",
@@ -1956,75 +2048,6 @@
       "zh": {
         "headline": "樹仁大學兩系統遭黑客入侵 逾700名用戶資料外洩",
         "dek": "校方周一發現學生資訊系統及研究院入學申請系統受攻擊，227名學生密碼被改，490名申請者姓名及聯絡資料外洩。"
-      }
-    },
-    {
-      "id": "2026-12-01-gleneagles-ehealth-connection-restored",
-      "published_at": "2026-12-01T12:12:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "ehealth",
-        "cybersecurity",
-        "gleneagles",
-        "data-breach"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-gleneagles-ehealth-connection-restored.json",
-      "en": {
-        "headline": "Health Bureau restores Gleneagles Hospital connection to eHealth system",
-        "dek": "Authorities resumed the link from 30 November after reviewing independent security reports and confirming risks to the platform are under control."
-      },
-      "zh": {
-        "headline": "衛生局恢復港怡醫院與醫健通系統連接",
-        "dek": "當局審閱獨立安全報告後，確認對平台風險可控，由11月30日起恢復連接。"
-      }
-    },
-    {
-      "id": "2026-12-01-lifestyle-lin-heung-tea-house-price-hike-apology",
-      "published_at": "2026-12-01T12:12:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "sheung-wan",
-        "lin-heung",
-        "restaurant"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-lifestyle-lin-heung-tea-house-price-hike-apology.json",
-      "en": {
-        "headline": "Lin Heung Tea House apologises after late price rise for elderly group booking",
-        "dek": "The historic Sheung Wan dim sum restaurant said a communication error led staff to raise the agreed per-person charge from $80 to $200 two days before the event."
-      },
-      "zh": {
-        "headline": "蓮香樓就安老院團餐突加價致歉 指內部溝通失誤",
-        "dek": "上環老字號茶樓原訂人均80元，活動前兩日改收200元，院舍需另覓場地。"
-      }
-    },
-    {
-      "id": "2026-12-01-tai-kok-tsui-motorcycle-truck-arrest",
-      "published_at": "2026-12-01T12:12:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "tai-kok-tsui",
-        "theft",
-        "motorcycle"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-tai-kok-tsui-motorcycle-truck-arrest.json",
-      "en": {
-        "headline": "Truck driver arrested after motorcycle loaded onto vehicle in Tai Kok Tsui",
-        "dek": "Police arrested a man on suspicion of taking a conveyance without authority after a parked motorcycle was found in his truck on Monday night."
-      },
-      "zh": {
-        "headline": "大角咀貨車司機涉未獲授權取用電單車被捕",
-        "dek": "警方周一晚在利得街截獲貨車，車廂內發現電單車，男司機被捕。"
       }
     }
   ]
