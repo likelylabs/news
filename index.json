@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-04T10:14:44+08:00",
+  "generated_at": "2026-12-04T12:10:10+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-04-lifestyle-nordic-christmas-market-lee-tung",
+      "published_at": "2026-12-04T12:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "wan-chai",
+        "market",
+        "lee-tung-avenue"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-lifestyle-nordic-christmas-market-lee-tung.json",
+      "en": {
+        "headline": "Nordic Christmas Market opens at Lee Tung Avenue for three days",
+        "dek": "The free market, organised with the Swedish, Danish and Finnish chambers of commerce, runs from Friday to Sunday with more than 20 stalls, gingerbread workshops and Santa appearances."
+      },
+      "zh": {
+        "headline": "利東街北歐聖誕市集今起一連三日舉行",
+        "dek": "由瑞典、丹麥及芬蘭駐港商會合辦的免費市集，星期五至星期日中午至晚上8時開放，設逾20個攤位、薑餅裝飾及聖誕老人見面。"
+      }
+    },
+    {
+      "id": "2026-12-04-weekend-weather-outlook-dec5-6",
+      "published_at": "2026-12-04T12:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "weekend",
+        "forecast"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-weekend-weather-outlook-dec5-6.json",
+      "en": {
+        "headline": "Observatory forecasts cloudy Saturday with afternoon sun then hot Sunday",
+        "dek": "Hong Kong can expect mainly cloudy conditions with early rain patches on Saturday, turning to sunny intervals later, while Sunday brings sunny periods and daytime heat with possible coastal mist."
+      },
+      "zh": {
+        "headline": "天文台預報星期六大致多雲午後有陽光 星期日日間炎熱",
+        "dek": "香港星期六初時有一兩陣雨，午後有陽光，晚上沿岸有薄霧；星期日部分時間有陽光，日間炎熱，早上沿岸或有薄霧。"
+      }
+    },
     {
       "id": "2026-12-04-fehd-staff-arrests-conspiracy",
       "published_at": "2026-12-04T10:13:00+08:00",
@@ -1980,73 +2025,6 @@
       "zh": {
         "headline": "大角咀貨車司機涉未獲授權取用電單車被捕",
         "dek": "警方周一晚在利得街截獲貨車，車廂內發現電單車，男司機被捕。"
-      }
-    },
-    {
-      "id": "2026-12-01-ai-security-scans-begin",
-      "published_at": "2026-12-01T10:22:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "government",
-        "ai"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-ai-security-scans-begin.json",
-      "en": {
-        "headline": "Government begins AI-powered security scans for systems starting today",
-        "dek": "Free one-off scans for high-risk SME and NGO systems also start as part of 18 cybersecurity measures."
-      },
-      "zh": {
-        "headline": "政府系統今日起推行AI安全掃描",
-        "dek": "中小企及非政府組織高風險系統亦可獲免費一次性掃描，屬18項網絡安全措施之一。"
-      }
-    },
-    {
-      "id": "2026-12-01-hang-seng-opens-lower",
-      "published_at": "2026-12-01T10:22:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "hang-seng",
-        "stocks",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-hang-seng-opens-lower.json",
-      "en": {
-        "headline": "Hang Seng Index opens 1.14 percent lower at 22,641",
-        "dek": "The benchmark lost 261 points at the open on Tuesday after closing higher on Monday."
-      },
-      "zh": {
-        "headline": "恒生指數低開1.14% 報22,641點",
-        "dek": "指數周二低開261點，前一交易日則高收。"
-      }
-    },
-    {
-      "id": "2026-12-01-lifestyle-tai-kwun-gifts-of-joy",
-      "published_at": "2026-12-01T10:22:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "culture",
-        "tai-kwun",
-        "christmas",
-        "central"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-lifestyle-tai-kwun-gifts-of-joy.json",
-      "en": {
-        "headline": "Tai Kwun Simple Gifts of Joy programme begins today with tree lighting",
-        "dek": "The free site-wide festive programme runs to 3 January, with a tree-lighting ceremony at 6:30pm on the Parade Ground."
-      },
-      "zh": {
-        "headline": "大館「小心意·大眾樂」今日開幕 晚上檢閱廣場點樹",
-        "dek": "免費節慶活動至一月三日，今晚六時30分在檢閱廣場舉行點樹儀式。"
       }
     }
   ]
