@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-04T08:05:28+08:00",
+  "generated_at": "2026-12-04T10:14:44+08:00",
   "live_window_hours": 72,
   "count": 91,
   "articles": [
+    {
+      "id": "2026-12-04-fehd-staff-arrests-conspiracy",
+      "published_at": "2026-12-04T10:13:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "fehd",
+        "crime",
+        "civil-service",
+        "hawker"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-fehd-staff-arrests-conspiracy.json",
+      "en": {
+        "headline": "Police arrest 13 FEHD staff over alleged duty shirking",
+        "dek": "Sources said the 13 people, aged 38 to 59, were held on suspicion of conspiracy to defraud after the department reported the case last month."
+      },
+      "zh": {
+        "headline": "警方拘捕13名食環署職員 涉串謀詐騙",
+        "dek": "消息指，13人年齡介乎38至59歲，涉嫌串謀詐騙被捕，案件上月由部門報警。"
+      }
+    },
+    {
+      "id": "2026-12-04-mark-six-calendar-draw-high-payout",
+      "published_at": "2026-12-04T10:13:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "mark-six",
+        "lottery",
+        "jockey-club",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-mark-six-calendar-draw-high-payout.json",
+      "en": {
+        "headline": "Calendar-date numbers lift Mark Six winners above 160000",
+        "dek": "Thursday’s draw of 1, 2, 3, 6, 10 and 17 produced over 160000 winning bets and payouts exceeding HK$37 million."
+      },
+      "zh": {
+        "headline": "六合彩日曆數字中獎注碼逾16萬 派彩逾3700萬",
+        "dek": "星期四攪出1、2、3、6、10、17，中獎注碼逾16萬，總派彩逾3700萬元。"
+      }
+    },
     {
       "id": "2026-12-04-fanling-odour-23-hospitalized",
       "published_at": "2026-12-04T08:05:00+08:00",
@@ -2002,52 +2047,6 @@
       "zh": {
         "headline": "大館「小心意·大眾樂」今日開幕 晚上檢閱廣場點樹",
         "dek": "免費節慶活動至一月三日，今晚六時30分在檢閱廣場舉行點樹儀式。"
-      }
-    },
-    {
-      "id": "2026-12-01-fuk-loi-estate-kitchen-inspection",
-      "published_at": "2026-12-01T08:06:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "public-housing",
-        "tsuen-wan",
-        "fuk-loi-estate",
-        "housing-department"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-fuk-loi-estate-kitchen-inspection.json",
-      "en": {
-        "headline": "Housing Department to inspect Fuk Loi Estate flat over alleged kitchen wall removal",
-        "dek": "Estate officers will check the Tsuen Wan public housing unit on Tuesday morning after online claims that a kitchen partition was removed during renovation."
-      },
-      "zh": {
-        "headline": "房屋署將視察福來邨單位 涉疑違規拆除廚房間隔牆",
-        "dek": "荃灣福來邨公屋單位被指裝修時拆除梗廚間隔牆，屋邨辦事處周二早上將到場核實，確認違規將要求修復。"
-      }
-    },
-    {
-      "id": "2026-12-01-ittf-mixed-team-world-cup-hk-loss",
-      "published_at": "2026-12-01T08:06:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "sport",
-        "table-tennis",
-        "ittf",
-        "chengdu",
-        "hong-kong-team"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-ittf-mixed-team-world-cup-hk-loss.json",
-      "en": {
-        "headline": "Hong Kong loses 1-8 to China at ITTF Mixed Team World Cup",
-        "dek": "Doo Hoi-kem and Baldwin Chan fell 1-2 in mixed doubles before Kwan Man-ho and Su Tsz-tung lost their singles in Chengdu."
-      },
-      "zh": {
-        "headline": "乒聯混團世界盃港隊1比8不敵國家隊",
-        "dek": "杜凱琹/陳顥樺混雙1比2落敗，關文皓及蘇籽童單打亦告負，國家隊以8比1大勝。"
       }
     }
   ]
