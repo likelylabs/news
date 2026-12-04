@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T16:25:15+08:00",
+  "generated_at": "2026-12-04T16:27:09+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 88,
   "articles": [
     {
       "id": "2026-12-04-fehd-staff-suspended-half-pay",
@@ -47,6 +47,50 @@
       "zh": {
         "headline": "紅磡1200萬勞力士劫案兩男被控今早提堂",
         "dek": "28歲本地男子被控行劫，21歲巴基斯坦裔男子被控協助罪犯，警方早前拘捕7人，涉搶走221隻勞力士手錶。"
+      }
+    },
+    {
+      "id": "2026-12-04-joshua-wong-appeal-sentence",
+      "published_at": "2026-12-04T16:26:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "crime",
+        "court",
+        "national-security"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-joshua-wong-appeal-sentence.json",
+      "en": {
+        "headline": "Joshua Wong appeals 10-year sentence for foreign collusion",
+        "dek": "The former activist filed the appeal on Thursday against the High Court term imposed last month after he pleaded guilty to conspiracy to collude with foreign forces."
+      },
+      "zh": {
+        "headline": "黃之鋒就 10年監禁刑罰提出上訴",
+        "dek": "前社運人士星期四就高等法院上月因他承認串謀勾結外國勢力罪名判處的刑期提出上訴。"
+      }
+    },
+    {
+      "id": "2026-12-04-lee-ying-chi-arrest-restriction",
+      "published_at": "2026-12-04T16:26:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "national-security",
+        "court"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-lee-ying-chi-arrest-restriction.json",
+      "en": {
+        "headline": "National security police arrest woman over alleged breach of restriction order",
+        "dek": "Police detained a 58-year-old woman in Sham Shui Po on Thursday after she was found to have entered prohibited places twice, in breach of a court order issued following an earlier arrest."
+      },
+      "zh": {
+        "headline": "國安處拘捕女子 涉違反行動限制令",
+        "dek": "警方星期四在深水埗拘捕一名58歲女子，指她兩度進入行動限制令指明不得進入的地方，違反法庭命令。"
       }
     },
     {
@@ -1934,98 +1978,6 @@
       "zh": {
         "headline": "十月零售業總銷貨價值升 0.3%至 353億元",
         "dek": "統計處公布暫估數字，連續18個月上升，但銷貨數量跌1.7%，網上銷售跌22.5%。"
-      }
-    },
-    {
-      "id": "2026-12-01-abby-choi-trial-summing-up",
-      "published_at": "2026-12-01T16:26:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "court",
-        "abby-choi",
-        "high-court",
-        "jury"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-abby-choi-trial-summing-up.json",
-      "en": {
-        "headline": "Judge begins summing up in Abby Choi murder trial",
-        "dek": "Deputy High Court Judge Brian Keith directed the jury on Tuesday that the key question is whether a conspiracy to kill existed, as the eight-member panel prepares to deliberate later this week."
-      },
-      "zh": {
-        "headline": "蔡天鳳案法官開始引導陪審團 重點在有否計劃殺害",
-        "dek": "高等法院副法官Keith周二指，即使只有一人下手，若有合謀殺害計劃並付諸實行，參與者均有罪。"
-      }
-    },
-    {
-      "id": "2026-12-01-chinese-medicine-hospital-special-programmes",
-      "published_at": "2026-12-01T16:26:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "chinese-medicine",
-        "hospital",
-        "cancer",
-        "tseung-kwan-o"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-chinese-medicine-hospital-special-programmes.json",
-      "en": {
-        "headline": "Chinese Medicine Hospital launches cancer and Parkinson's special programmes",
-        "dek": "The hospital began five new special disease programmes today, including collaborative cancer care for patients who have completed Western treatment."
-      },
-      "zh": {
-        "headline": "中醫醫院即日起推腫瘤協同及柏金遜等五項專病服務",
-        "dek": "院方今日推出第三階段專病項目，包括為完成西醫治療的腫瘤患者提供中醫為主的協同治療。"
-      }
-    },
-    {
-      "id": "2026-12-01-dongjiang-water-new-agreement",
-      "published_at": "2026-12-01T16:26:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "water",
-        "dongjiang",
-        "development-bureau",
-        "guangdong"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-dongjiang-water-new-agreement.json",
-      "en": {
-        "headline": "Hong Kong and Guangdong agree new Dongjiang water deal with price cut",
-        "dek": "The Development Bureau told LegCo the 2027-2029 agreement keeps the 820 million cubic metre annual ceiling and cuts the basic price by 1.27 percent each year."
-      },
-      "zh": {
-        "headline": "粵港敲定2027至2029年東江水新協議 基本水價每年減1.27%",
-        "dek": "發展局向立法會表示，新協議維持每年8.2億立方米供水量上限，並原則上同意2028年前以人民幣支付。"
-      }
-    },
-    {
-      "id": "2026-12-01-icac-airport-t2-bribery-charges",
-      "published_at": "2026-12-01T16:26:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "icac",
-        "airport",
-        "bribery",
-        "corruption"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-icac-airport-t2-bribery-charges.json",
-      "en": {
-        "headline": "ICAC charges three over $2 million bribes on airport Terminal 2 works",
-        "dek": "A former chief surveyor of the main contractor and two surveying subcontractor bosses appeared at West Kowloon Magistrates' Courts on Tuesday."
-      },
-      "zh": {
-        "headline": "廉署起訴機場T2擴建涉收賄逾200萬 三人提堂",
-        "dek": "總承建商前首席測量師及兩名分判商東主被控串謀使代理人接受利益，周二在西九龍裁判法院提堂。"
       }
     }
   ]
