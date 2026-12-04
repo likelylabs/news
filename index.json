@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-04T14:17:26+08:00",
+  "generated_at": "2026-12-04T16:25:15+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-04-fehd-staff-suspended-half-pay",
+      "published_at": "2026-12-04T16:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "fehd",
+        "police",
+        "crime",
+        "civil-service",
+        "hawker"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-fehd-staff-suspended-half-pay.json",
+      "en": {
+        "headline": "FEHD director suspends 13 staff and withholds half pay after fraud arrests",
+        "dek": "Albert Yuen said the 13 hawker control officers were suspended immediately with half their salary withheld after police arrested them on suspicion of conspiracy to defraud."
+      },
+      "zh": {
+        "headline": "食環署署長即時停職13名職員並扣起一半薪酬",
+        "dek": "袁旭健表示，警方以涉嫌串謀詐騙拘捕13名小販管理人員後，部門已即時將他們停職，並在停職期間扣起一半薪酬。"
+      }
+    },
+    {
+      "id": "2026-12-04-hung-hom-rolex-charges-court",
+      "published_at": "2026-12-04T16:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "court",
+        "police",
+        "hung-hom",
+        "robbery"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-hung-hom-rolex-charges-court.json",
+      "en": {
+        "headline": "Two men charged over HK$12 million Hung Hom Rolex robbery appear in court",
+        "dek": "A 28-year-old local man faces a robbery charge and a 21-year-old Pakistani man faces assisting an offender after seven were arrested over the theft of 221 Rolex watches."
+      },
+      "zh": {
+        "headline": "紅磡1200萬勞力士劫案兩男被控今早提堂",
+        "dek": "28歲本地男子被控行劫，21歲巴基斯坦裔男子被控協助罪犯，警方早前拘捕7人，涉搶走221隻勞力士手錶。"
+      }
+    },
     {
       "id": "2026-12-04-abby-choi-murder-verdict-life-sentences",
       "published_at": "2026-12-04T14:15:00+08:00",
@@ -1980,74 +2026,6 @@
       "zh": {
         "headline": "廉署起訴機場T2擴建涉收賄逾200萬 三人提堂",
         "dek": "總承建商前首席測量師及兩名分判商東主被控串謀使代理人接受利益，周二在西九龍裁判法院提堂。"
-      }
-    },
-    {
-      "id": "2026-12-01-ce-counter-terrorism-drill-early-2027",
-      "published_at": "2026-12-01T14:20:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "counter-terrorism",
-        "government",
-        "john-lee"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-ce-counter-terrorism-drill-early-2027.json",
-      "en": {
-        "headline": "Lee directs large-scale counter-terrorism drill for early 2027",
-        "dek": "The Chief Executive chaired the second meeting of the Counter-terrorism Steering Group on 27 November and ordered a four-phase interdepartmental exercise simulating attacks on critical infrastructure."
-      },
-      "zh": {
-        "headline": "李家超指示明年初舉行跨部門大型反恐演練",
-        "dek": "特首上月27日主持反恐督導組第二次會議，指示明年年初進行四階段跨部門演練，模擬針對重要基礎設施的襲擊。"
-      }
-    },
-    {
-      "id": "2026-12-01-pok-fu-lam-construction-worker-injury",
-      "published_at": "2026-12-01T14:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "construction",
-        "accident",
-        "pok-fu-lam",
-        "wah-fu"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-pok-fu-lam-construction-worker-injury.json",
-      "en": {
-        "headline": "Construction worker injured by iron rod at Pok Fu Lam site",
-        "dek": "A worker at a Wah Fu Estate reconstruction site was struck in the thigh by an iron rod from a suspended gondola on Tuesday morning and taken to Queen Mary Hospital."
-      },
-      "zh": {
-        "headline": "薄扶林華景街工地工人被吊船鐵枝插傷大腿",
-        "dek": "華富邨重建地盤一名工人周二早上被吊船鐵通插中大腿，清醒送瑪麗醫院治理。"
-      }
-    },
-    {
-      "id": "2026-12-01-shue-yan-university-cyberattack",
-      "published_at": "2026-12-01T14:20:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "data-breach",
-        "education",
-        "shue-yan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-shue-yan-university-cyberattack.json",
-      "en": {
-        "headline": "Shue Yan University reports cyberattacks exposing data of more than 700 users",
-        "dek": "The university said two systems were compromised on Monday, with passwords changed for 227 student accounts and personal details of 490 postgraduate applicants accessed."
-      },
-      "zh": {
-        "headline": "樹仁大學兩系統遭黑客入侵 逾700名用戶資料外洩",
-        "dek": "校方周一發現學生資訊系統及研究院入學申請系統受攻擊，227名學生密碼被改，490名申請者姓名及聯絡資料外洩。"
       }
     }
   ]
