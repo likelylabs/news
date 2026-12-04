@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-04T04:37:20+08:00",
+  "generated_at": "2026-12-04T08:05:28+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-04-fanling-odour-23-hospitalized",
+      "published_at": "2026-12-04T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fanling",
+        "health",
+        "fire-services",
+        "schools",
+        "environmental-protection"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-fanling-odour-23-hospitalized.json",
+      "en": {
+        "headline": "Fire Services confirm 23 people hospitalised after Fanling odour reports",
+        "dek": "The department said seven reports between 10.23am and 12.17pm on Thursday involved five schools and two residences, with no toxic or flammable gases detected."
+      },
+      "zh": {
+        "headline": "消防確認粉嶺異味事件23人送院",
+        "dek": "消防處表示，星期四上午10時23分至中午12時17分共接獲7宗報案，涉及5間學校及2處住宅，探測未發現有毒或可燃氣體。"
+      }
+    },
+    {
+      "id": "2026-12-04-lifestyle-blake-foyer-opening",
+      "published_at": "2026-12-04T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "central",
+        "mandarin-oriental",
+        "afternoon-tea"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-lifestyle-blake-foyer-opening.json",
+      "en": {
+        "headline": "Blake Foyer tea salon opens at Mandarin Oriental Hong Kong",
+        "dek": "The hotel’s new living lobby, named after the historic Blake Pier, begins service today with a tea sommelier programme and afternoon tea from 1pm to 6pm."
+      },
+      "zh": {
+        "headline": "文華東方酒店Blake Foyer茶廊今日開業",
+        "dek": "酒店新生活大堂以歷史悠久的卜公碼頭命名，今日起提供茶侍應服務，下午茶時段為下午1時至6時。"
+      }
+    },
     {
       "id": "2026-12-04-constitution-day-seminar",
       "published_at": "2026-12-04T04:28:00+08:00",
