@@ -1,8 +1,51 @@
 {
-  "generated_at": "2026-12-04T18:10:19+08:00",
+  "generated_at": "2026-12-04T20:24:15+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-04-constitution-day-security-statement",
+      "published_at": "2026-12-04T20:25:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "national-security",
+        "constitution-day"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-constitution-day-security-statement.json",
+      "en": {
+        "headline": "Security Bureau warns of absconders exploiting disasters on Constitution Day",
+        "dek": "A spokesperson said overseas individuals and groups are using foreign media and social issues, including the Tai Po fire, to try to destabilise Hong Kong."
+      },
+      "zh": {
+        "headline": "保安局憲法日指在逃人士藉災難圖動搖香港",
+        "dek": "發言人表示，海外個人及組織透過外國媒體及社會議題，包括大埔火災，企圖破壞社會穩定。"
+      }
+    },
+    {
+      "id": "2026-12-04-tai-po-fire-memorial-flowers-moved",
+      "published_at": "2026-12-04T20:25:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "tai-po",
+        "memorial",
+        "fire"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-04/2026-12-04-tai-po-fire-memorial-flowers-moved.json",
+      "en": {
+        "headline": "Authorities move Tai Po fire memorial flowers to Fanling temple",
+        "dek": "Government staff relocated floral tributes from a Tai Po park to Fung Ying Seen Koon a week after the anniversary of the blaze that killed 168 people."
+      },
+      "zh": {
+        "headline": "大埔火災悼念花束移至粉嶺道觀",
+        "dek": "政府人員在周年紀念後一星期，將大埔公園的花束及悼念品移至粉嶺蓬瀛仙館，妥善處理。"
+      }
+    },
     {
       "id": "2026-12-04-ccl-secondary-prices-rebound",
       "published_at": "2026-12-04T18:10:00+08:00",
@@ -1977,73 +2020,6 @@
       "zh": {
         "headline": "義工配對平台「社職」稱伺服器異常 部分個人資料遭未經授權查閱",
         "dek": "連接逾16萬名義工的平台周一偵測到伺服器異常網絡活動，已暫停運作，正調查姓名、聯絡方式及地址等資料可能外洩範圍。"
-      }
-    },
-    {
-      "id": "2026-12-01-cross-boundary-ambulance-nansha",
-      "published_at": "2026-12-01T18:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "ambulance",
-        "greater-bay-area",
-        "nansha",
-        "hospital"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-cross-boundary-ambulance-nansha.json",
-      "en": {
-        "headline": "Cross-boundary ambulance scheme expands to Nansha effective today",
-        "dek": "The pilot is extended for one year to 29 November 2027 as authorities explore making it permanent, with St John Ambulance preparing to join next year."
-      },
-      "zh": {
-        "headline": "大灣區跨境直通救護車雙向轉運即日起擴展至南沙",
-        "dek": "試行計劃延續至明年11月29日，當局將探討恆常化，香港聖約翰救護機構準備明年加入。"
-      }
-    },
-    {
-      "id": "2026-12-01-hang-seng-closes-lower",
-      "published_at": "2026-12-01T18:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "hang-seng",
-        "stocks",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-hang-seng-closes-lower.json",
-      "en": {
-        "headline": "Hang Seng Index closes 0.44 percent lower at 22,800",
-        "dek": "The benchmark fell 101 points on Tuesday after three days of gains, with tech shares under pressure and mainland property stocks rising against the trend."
-      },
-      "zh": {
-        "headline": "恒生指數低收0.44%報22,800點",
-        "dek": "指數周二跌101點，結束三日升勢，科技股受壓，內房股則逆市上升。"
-      }
-    },
-    {
-      "id": "2026-12-01-october-retail-sales-up",
-      "published_at": "2026-12-01T18:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "retail",
-        "economy",
-        "census-statistics"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-01/2026-12-01-october-retail-sales-up.json",
-      "en": {
-        "headline": "October retail sales edge up 0.3 percent to HK$35.3 billion",
-        "dek": "Provisional figures show an 18th consecutive month of growth, though volume fell 1.7 percent and online sales dropped sharply."
-      },
-      "zh": {
-        "headline": "十月零售業總銷貨價值升 0.3%至 353億元",
-        "dek": "統計處公布暫估數字，連續18個月上升，但銷貨數量跌1.7%，網上銷售跌22.5%。"
       }
     }
   ]
