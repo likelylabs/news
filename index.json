@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-05T02:06:09+08:00",
+  "generated_at": "2026-12-05T04:22:40+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-05-hkicpa-data-breach",
+      "published_at": "2026-12-05T04:35:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "data-breach",
+        "privacy",
+        "hkicpa"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-hkicpa-data-breach.json",
+      "en": {
+        "headline": "Hong Kong Institute of CPAs reports data breach affecting about 110,000 members",
+        "dek": "The professional body said hackers accessed names, identity numbers and contact details of current, former and student members, and it has notified police and the privacy commissioner."
+      },
+      "zh": {
+        "headline": "香港會計師公會遭黑客入侵 約11萬會員資料外洩",
+        "dek": "公會表示，黑客未經授權存取及盜取現任、前任及學生會員的姓名、身份證明文件號碼及聯絡資料，已向警方及私隱專員公署通報。"
+      }
+    },
+    {
+      "id": "2026-12-05-lifestyle-white-christmas-street-fair",
+      "published_at": "2026-12-05T04:35:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "taikoo-place",
+        "events",
+        "quarry-bay"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-lifestyle-white-christmas-street-fair.json",
+      "en": {
+        "headline": "White Christmas Street Fair continues at Taikoo Place until Sunday",
+        "dek": "The free event at Tong Chong Street and Taikoo Square features 61 retail and food booths, a weekend Kid Zone and performances, with proceeds supporting charities."
+      },
+      "zh": {
+        "headline": "太古坊白色聖誕市集本週末繼續舉行至星期日",
+        "dek": "免費活動在糖廠街及太古廣場設有61個零售及美食攤檔、週末兒童區及表演，收益支持慈善機構。"
+      }
+    },
     {
       "id": "2026-12-05-fehd-hawker-officers-interdiction",
       "published_at": "2026-12-05T02:10:00+08:00",
@@ -1965,119 +2010,6 @@
       "zh": {
         "headline": "結婚平均開支近40萬 不生育比例升至42%",
         "dek": "生活易2026年調查訪問881對準新人，平均開支約39.6萬元維持平穩，婚宴人情六年來首次上調。"
-      }
-    },
-    {
-      "id": "2026-12-02-hawker-officers-fake-leave-probe",
-      "published_at": "2026-12-02T02:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "fehd",
-        "investigation",
-        "civil-service",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-02/2026-12-02-hawker-officers-fake-leave-probe.json",
-      "en": {
-        "headline": "Environment bureau condemns hawker officers over alleged fake leave for leisure",
-        "dek": "The Environment and Ecology Bureau called the conduct abhorrent after a television programme showed officers dining out, watching films and visiting a gym during claimed union leave."
-      },
-      "zh": {
-        "headline": "環境局譴責小販管理人員涉嫌虛假請假消遣",
-        "dek": "環境及生態局稱有關行為令人憎惡，電視台節目顯示人員在聲稱工會請假期間出外用膳、睇戲及健身。"
-      }
-    },
-    {
-      "id": "2026-12-02-jimmy-lai-asset-ruling-postponed",
-      "published_at": "2026-12-02T02:25:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "national-security",
-        "court",
-        "jimmy-lai",
-        "assets"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-02/2026-12-02-jimmy-lai-asset-ruling-postponed.json",
-      "en": {
-        "headline": "High Court postpones Jimmy Lai asset seizure ruling for up to six months",
-        "dek": "National security judges delayed a decision on the government's bid to forfeit about US$15.7 million after defence arguments that it would amount to extra punishment."
-      },
-      "zh": {
-        "headline": "高等法院將黎智英資產沒收裁決推遲最多六個月",
-        "dek": "國安法官在辯方指此舉構成額外懲罰後，延遲就政府申請沒收約1570萬美元資產的裁決。"
-      }
-    },
-    {
-      "id": "2026-12-02-lifestyle-tai-kwun-festive-programme",
-      "published_at": "2026-12-02T02:25:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "tai-kwun",
-        "christmas",
-        "exhibition",
-        "central"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-02/2026-12-02-lifestyle-tai-kwun-festive-programme.json",
-      "en": {
-        "headline": "Tai Kwun opens festive programme with 12-metre Christmas tree",
-        "dek": "The free HKJC x Tai Kwun Simple Gifts of Joy event runs until 3 January at the Central heritage site, with a tree-lighting ceremony on the opening day."
-      },
-      "zh": {
-        "headline": "大館開幕節慶節目 十二米聖誕樹亮燈",
-        "dek": "馬會x大館小心意大眾樂免費活動於中環歷史建築舉行至1月3日，開幕當日有亮燈儀式。"
-      }
-    },
-    {
-      "id": "2026-12-02-asian-sports-lawyers-association-hk-hq",
-      "published_at": "2026-12-02T02:10:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "sports",
-        "law",
-        "justice",
-        "hong-kong",
-        "association"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-02/2026-12-02-asian-sports-lawyers-association-hk-hq.json",
-      "en": {
-        "headline": "Asian Sports Lawyers Association to establish headquarters in Hong Kong",
-        "dek": "Deputy Secretary for Justice Horace Cheung announced the move at a Sports Dispute Resolution Summit, with a signing ceremony set for 8 December."
-      },
-      "zh": {
-        "headline": "亞洲體育律師協會將在香港設立總部",
-        "dek": "律政司副司長張國鈞在體育爭議解決高峰會宣布，簽署儀式定於12月8日舉行。"
-      }
-    },
-    {
-      "id": "2026-12-02-lifestyle-mtr-railway-parts-exhibition",
-      "published_at": "2026-12-02T02:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "mtr",
-        "exhibition",
-        "community",
-        "railway"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-02/2026-12-02-lifestyle-mtr-railway-parts-exhibition.json",
-      "en": {
-        "headline": "MTR exhibition shows retired railway parts given second life in community",
-        "dek": "More than 600 components donated over five years feature in a display at Hong Kong and Central stations running until 20 December."
-      },
-      "zh": {
-        "headline": "港鐵展覽展示退役部件在社區獲第二生命",
-        "dek": "過去五年捐出逾600件組件，在香港站及中環站展出至12月20日。"
       }
     }
   ]
