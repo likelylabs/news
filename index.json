@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-05T02:03:26+08:00",
+  "generated_at": "2026-12-05T02:06:09+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-05-fehd-hawker-officers-interdiction",
+      "published_at": "2026-12-05T02:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "fehd",
+        "police",
+        "government",
+        "civil-service"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-fehd-hawker-officers-interdiction.json",
+      "en": {
+        "headline": "FEHD interdicts 13 hawker control officers and withholds half pay after fraud arrests",
+        "dek": "The department said the officers, arrested by police on suspicion of conspiracy to defraud, had used union leave for private matters on seven occasions between August and November."
+      },
+      "zh": {
+        "headline": "食環署即時停職13名小販管理人員並扣減半薪 涉串謀詐騙被捕",
+        "dek": "署方表示，該批人員被警方以涉嫌串謀詐騙拘捕，曾於8月至11月間七次以工會事務為由申請離職處理私人事務。"
+      }
+    },
+    {
+      "id": "2026-12-05-lifestyle-open-house-hong-kong",
+      "published_at": "2026-12-05T02:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "architecture",
+        "heritage",
+        "events",
+        "open-house"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-lifestyle-open-house-hong-kong.json",
+      "en": {
+        "headline": "Open House Hong Kong opens more than 80 sites this weekend including Haw Par Mansion",
+        "dek": "The third edition of the architecture festival runs until 13 December, with guided tours and self-guided visits across heritage buildings and urban spaces."
+      },
+      "zh": {
+        "headline": "打開香港建築節本週末開放逾80個場地 包括虎豹別墅",
+        "dek": "第三屆活動至12月13日結束，提供導賞團及自由參觀，涵蓋歷史建築及城市空間。"
+      }
+    },
     {
       "id": "2026-12-05-beverage-container-recycling",
       "published_at": "2026-12-05T02:05:00+08:00",
