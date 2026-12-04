@@ -1,8 +1,51 @@
 {
-  "generated_at": "2026-12-04T22:35:16+08:00",
+  "generated_at": "2026-12-05T00:04:58+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-05-lifestyle-stray-kids-kai-tak",
+      "published_at": "2026-12-05T00:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "concert",
+        "k-pop",
+        "kai-tak"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-lifestyle-stray-kids-kai-tak.json",
+      "en": {
+        "headline": "Stray Kids perform at Kai Tak Stadium this afternoon",
+        "dek": "The K-pop group holds a one-night concert as part of their Run It world tour, with tickets from HK$799 and no public parking at the venue."
+      },
+      "zh": {
+        "headline": "Stray Kids今天下午在啟德主場館演唱",
+        "dek": "韓國組合於啟德體育園主場館舉行一晚演唱會，票價由港幣799元起，場館不設公眾停車位。"
+      }
+    },
+    {
+      "id": "2026-12-05-weekend-weather-outlook-dec5-6",
+      "published_at": "2026-12-05T00:05:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "outlook",
+        "weekend"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-weekend-weather-outlook-dec5-6.json",
+      "en": {
+        "headline": "Observatory forecasts warm humid weekend with highs around 27 degrees",
+        "dek": "A fresh easterly airstream brings mainly cloudy skies and possible early rain patches, with afternoon sunny intervals and coastal mist overnight."
+      },
+      "zh": {
+        "headline": "天文台預計週末溫暖潮濕 市區最高約27度",
+        "dek": "清勁偏東氣流影響廣東沿岸，本港大致多雲，初時有一兩陣雨，下午有陽光，晚上沿岸有薄霧。"
+      }
+    },
     {
       "id": "2026-12-04-ai-city-brain-task-force-meeting",
       "published_at": "2026-12-04T22:30:00+08:00",
