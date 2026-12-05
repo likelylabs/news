@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-06T01:30:06+08:00",
+  "generated_at": "2026-12-06T02:05:34+08:00",
   "live_window_hours": 72,
   "count": 80,
   "articles": [
+    {
+      "id": "2026-12-06-ma-on-shan-sun-yi-new-village-fire",
+      "published_at": "2026-12-06T02:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "ma-on-shan",
+        "fire",
+        "village",
+        "emergency"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-ma-on-shan-sun-yi-new-village-fire.json",
+      "en": {
+        "headline": "Firefighters put out village house blaze in Ma On Shan after explosion sound",
+        "dek": "Crews extinguished a fire at a village house in Sun Yi New Village in about 27 minutes on Saturday evening; no injuries were reported."
+      },
+      "zh": {
+        "headline": "馬鞍山信義新村村屋起火傳爆炸聲 消防約半小時救熄無人傷",
+        "dek": "警方晚上8時43分接報信義新村有村屋起火並傳出爆炸聲，消防派出煙帽隊及一條喉灌救，約27分鐘後將火撲熄。"
+      }
+    },
+    {
+      "id": "2026-12-06-yau-tsim-rental-scam-students-arrests",
+      "published_at": "2026-12-06T02:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "scam",
+        "police",
+        "yau-tsim",
+        "students"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-yau-tsim-rental-scam-students-arrests.json",
+      "en": {
+        "headline": "Police arrest two women in rental scam targeting mainland students",
+        "dek": "Yau Tsim officers arrested two women after an undercover operation into fake listings that cost at least 10 students HK$150,000; three suspects remain at large."
+      },
+      "zh": {
+        "headline": "警方拘捕兩名女子 涉針對港漂學生的假租盤詐騙案",
+        "dek": "油尖警區透過放蛇行動拘捕兩名女子，涉及至少八宗假租盤詐騙案，最少十名學生損失合15萬元，三名嫌疑人仍在逃。"
+      }
+    },
     {
       "id": "2026-12-05-cold-front-next-week",
       "published_at": "2026-12-05T20:20:00+08:00",
@@ -1743,51 +1788,6 @@
       "zh": {
         "headline": "西九文化區星期五開始聖誕節目 12米聖誕樹面對維多利亞港",
         "dek": "免費西九聖誕由星期五至1月3日舉行，以「願望啟航」為主題，設有海濱市集及逾百場表演。"
-      }
-    },
-    {
-      "id": "2026-12-03-hung-hom-rolex-robbery-arrests",
-      "published_at": "2026-12-03T02:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "crime",
-        "hung-hom",
-        "robbery"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-hung-hom-rolex-robbery-arrests.json",
-      "en": {
-        "headline": "Police arrest two men over Hung Hom robbery of Rolex watches",
-        "dek": "Officers detained two Pakistani men after an Italian man was robbed of suitcases holding about 221 Rolex watches valued at HK$12 million outside a Hung Hom serviced apartment on Tuesday."
-      },
-      "zh": {
-        "headline": "警方拘捕兩名男子涉紅磡搶劫案 損失約221隻勞力士手錶",
-        "dek": "西九龍重案組扣查兩名巴基斯坦籍男子，一名意大利籍男子星期二在紅磡服務式公寓外被搶走兩個行李箱，內有約221隻勞力士手錶，總值約1200萬港元。"
-      }
-    },
-    {
-      "id": "2026-12-03-lifestyle-white-christmas-street-fair",
-      "published_at": "2026-12-03T02:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "quarry-bay",
-        "taikoo-place",
-        "fair"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-lifestyle-white-christmas-street-fair.json",
-      "en": {
-        "headline": "White Christmas Street Fair returns to Taikoo Place from 3 to 6 December",
-        "dek": "The free community event at Quarry Bay features installations, performances and stalls under the theme The Present of Moments, with proceeds supporting two charities."
-      },
-      "zh": {
-        "headline": "太古坊白色聖誕市集回歸 12月3至6日免費開放",
-        "dek": "鰂魚涌社區活動以「The Present of Moments」為主題，設有裝置、表演及攤檔，收益撥捐兩間慈善機構。"
       }
     }
   ]
