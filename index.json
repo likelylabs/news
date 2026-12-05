@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-06T02:05:34+08:00",
+  "generated_at": "2026-12-06T04:15:36+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-12-06-central-kowloon-bypass-full-opening",
+      "published_at": "2026-12-06T04:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "route-6",
+        "kowloon",
+        "toll"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-central-kowloon-bypass-full-opening.json",
+      "en": {
+        "headline": "Central Kowloon Bypass fully opens at 7am completing Route 6",
+        "dek": "The Kowloon Bay section opens this morning with an $8 flat toll, cutting peak travel between Tseung Kwan O and Yau Ma Tei to about 12 minutes."
+      },
+      "zh": {
+        "headline": "中九龍繞道九龍灣段今早七時通車 六號幹線全線開通",
+        "dek": "九龍灣段今早通車，全日劃一收費八元，繁忙時段將軍澳往油麻地行車時間料可減至約十二分鐘。"
+      }
+    },
+    {
+      "id": "2026-12-06-chikungunya-local-case-tsing-yi",
+      "published_at": "2026-12-06T04:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "chikungunya",
+        "tsing-yi",
+        "mosquito"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-chikungunya-local-case-tsing-yi.json",
+      "en": {
+        "headline": "Centre for Health Protection records new local Chikungunya case linked to Tsing Yi trail",
+        "dek": "A 67-year-old woman from Kwai Tsing who hiked the Tsing Yi Nature Trails on 29 November is stable in hospital after testing positive."
+      },
+      "zh": {
+        "headline": "衞生防護中心錄得新一宗本地基孔肯雅熱個案 涉青衣自然徑行山",
+        "dek": "一名居於葵青區的六十七歲女子十一月二十九日在青衣自然徑行山後確診，目前情況穩定。"
+      }
+    },
     {
       "id": "2026-12-06-ma-on-shan-sun-yi-new-village-fire",
       "published_at": "2026-12-06T02:15:00+08:00",
