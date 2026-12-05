@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-05T12:09:34+08:00",
+  "generated_at": "2026-12-05T14:13:51+08:00",
   "live_window_hours": 72,
-  "count": 87,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-05-tolo-highway-truck-fire",
+      "published_at": "2026-12-05T14:20:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "fire",
+        "tolo-highway",
+        "traffic"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-tolo-highway-truck-fire.json",
+      "en": {
+        "headline": "Vegetable truck catches fire on Tolo Highway after tyre blowout",
+        "dek": "A driver escaped unharmed early Saturday when his vegetable delivery truck caught fire near Chinese University after the front left tyre burst."
+      },
+      "zh": {
+        "headline": "吐露港公路蔬菜貨車爆胎後起火 司機無恙",
+        "dek": "一輛蔬菜運送貨車周六清晨在中文大學對開吐露港公路因左前胎爆裂後起火，司機及時逃生，無人受傷。"
+      }
+    },
+    {
+      "id": "2026-12-05-tsing-yi-watch-robbery",
+      "published_at": "2026-12-05T14:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "tsing-yi",
+        "robbery"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-tsing-yi-watch-robbery.json",
+      "en": {
+        "headline": "Police hunt three suspects after Tsing Yi watch robbery",
+        "dek": "A 25-year-old man was robbed of a HK$200,000 watch and cash at a park near Tsing Yi promenade on Friday evening after arranging to meet online buyers."
+      },
+      "zh": {
+        "headline": "警方追查三名涉青衣海濱名錶劫案疑犯",
+        "dek": "一名25歲男子周五傍晚在青衣海濱附近公園被劫走約20萬元名錶及現金，事源他約了網上買家交易。"
+      }
+    },
     {
       "id": "2026-12-05-west-kowloon-turf-removal-water",
       "published_at": "2026-12-05T12:10:00+08:00",
@@ -1922,29 +1966,6 @@
       "zh": {
         "headline": "警拘42歲加拿大籍男子 涉筲箕灣滙豐提款機裝讀卡器",
         "dek": "男子周一在中區被捕，事發於周日發現讀卡晶片及微型攝影機，逾20名客戶曾使用該機，案件周四提堂。"
-      }
-    },
-    {
-      "id": "2026-12-02-hung-hom-rolex-robbery-arrests",
-      "published_at": "2026-12-02T12:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "robbery",
-        "hung-hom",
-        "watches",
-        "crime"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-02/2026-12-02-hung-hom-rolex-robbery-arrests.json",
-      "en": {
-        "headline": "Police arrest two men over Hung Hom Rolex robbery",
-        "dek": "Officers detained two Pakistani suspects after a knifepoint robbery of 221 Rolex watches worth HK$12 million outside a Hung Hom serviced apartment on Tuesday. At least two others remain at large."
-      },
-      "zh": {
-        "headline": "紅磸勞力士劫案 警方拘捕兩名巴基斯坦籍男子",
-        "dek": "警方在紅磸海灣軒外持刀搶劫案中拘捕兩名巴基斯坦籍疑犯，事主損失221隻價值1200萬元勞力士手錶。至少兩名同黨仍在逃。"
       }
     }
   ]
