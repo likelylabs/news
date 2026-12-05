@@ -65,7 +65,8 @@ mechanical repairs do not change identity, timestamps, body, or news flags.
 
 ## Metadata repair and validation
 
-The index builder normalizes ASCII tag spelling (for example `i&t` → `i-t`),
+The index builder drops optional fields set to `null` (`updated_at`, `tags`,
+`breaking`, `story_key`; `null` means the same as leaving them out), normalizes ASCII tag spelling (for example `i&t` → `i-t`),
 removes duplicate tags in order, and keeps at most six (retaining `lifestyle`
 when present). It also trims overlong headlines and deks to their display
 caps, and escapes bare ASCII double quotes inside string values (quoted

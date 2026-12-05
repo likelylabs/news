@@ -285,6 +285,40 @@ class BuildIndexTests(unittest.TestCase):
         self.assertEqual(status, 1)
         self.assertIn("build would repair", stderr)
 
+    def test_null_optional_fields_are_dropped_and_written_back(self):
+        # 2026-12-05: "updated_at": null on a new article quarantined it.
+        art = article("nulls")
+        art.update({"updated_at": None, "breaking": None, "tags": None, "story_key": None})
+        path = self.write_article(art)
+        status, stdout, stderr = self.run_build()
+        self.assertEqual(status, 0, stderr)
+        self.assertIn("dropped null optional field 'updated_at'", stdout)
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        for key in ("updated_at", "breaking", "tags", "story_key"):
+            self.assertNotIn(key, saved)
+        entry = json.loads(self.index.read_text(encoding="utf-8"))["articles"][0]
+        self.assertIsNone(entry["updated_at"])
+        self.assertIs(entry["breaking"], False)
+
+    def test_null_optional_fields_still_rejected_by_check(self):
+        art = article()
+        art["updated_at"] = None
+        self.write_article(art)
+        before = self.snapshot()
+        status, _, stderr = self.run_build("--check")
+        self.assertEqual(status, 1)
+        self.assertIn("updated_at", stderr)
+        self.assertEqual(self.snapshot(), before)
+
+    def test_null_required_top_level_fields_stay_invalid(self):
+        for key in ("published_at", "category", "ai_generated"):
+            with self.subTest(key=key):
+                art = article(f"null-{key.replace('_', '-')}")
+                art[key] = None
+                path = self.write_article(art)
+                self.assertEqual(self.run_build()[0], 1)
+                path.unlink()
+
     def test_unescaped_quotes_in_body_are_repaired_and_written_back(self):
         art = article("quoted-speech")
         art["en"]["body"][0] = 'He said "we will explore ways for cooperation," then left.'
@@ -356,11 +390,13 @@ class BuildIndexTests(unittest.TestCase):
         cases = [None, [], "text", 1]
         for field, values in (
             ("category", [[], {}, None, 1]),
-            ("tags", [None, "tag", {}, 1, [{}], [[]]]),
+            # null optional fields are dropped by the build; see
+            # test_null_optional_fields_are_dropped_and_written_back.
+            ("tags", ["tag", {}, 1, [{}], [[]]]),
             ("en", [None, [], "text"]),
             ("published_at", [None, [], {}, 1]),
-            ("updated_at", [None, [], {}]),
-            ("story_key", [None, [], {}]),
+            ("updated_at", [[], {}]),
+            ("story_key", [[], {}]),
         ):
             cases.extend({**article(), field: value} for value in values)
         for original in cases:

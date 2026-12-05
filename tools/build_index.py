@@ -142,6 +142,22 @@ def normalize_tags(art):
     return [f"tags {tags!r} → {normalized!r}"]
 
 
+# Optional fields where an explicit null means the same as leaving the field
+# out (2026-12-05: "updated_at": null on a brand-new article quarantined it).
+# Dropping them is safe: a null breaking can only become "not breaking".
+NULLABLE_OPTIONAL_KEYS = ("updated_at", "tags", "breaking", "story_key")
+
+
+def normalize_null_optionals(art):
+    """Remove optional top-level fields whose value is null."""
+    if not isinstance(art, dict):
+        return []
+    dropped = [k for k in NULLABLE_OPTIONAL_KEYS if k in art and art[k] is None]
+    for k in dropped:
+        del art[k]
+    return [f"dropped null optional field {k!r}" for k in dropped]
+
+
 def repair_unescaped_quotes(text):
     """Escape bare ASCII double quotes inside JSON string values.
 
@@ -381,7 +397,8 @@ def main(argv=None):
         # Normalize only during builds.
         notes = []
         if not args.check:
-            notes = ([json_note] if json_note else []) + normalize_lengths(art) + normalize_tags(art)
+            notes = (([json_note] if json_note else []) + normalize_null_optionals(art)
+                     + normalize_lengths(art) + normalize_tags(art))
 
         problems = validate(art, path, expected_date)
         if not problems and art["id"] in seen_ids:
