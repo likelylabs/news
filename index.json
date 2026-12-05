@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-05T18:11:56+08:00",
+  "generated_at": "2026-12-05T20:21:33+08:00",
   "live_window_hours": 72,
-  "count": 82,
+  "count": 85,
   "articles": [
+    {
+      "id": "2026-12-05-cold-front-next-week",
+      "published_at": "2026-12-05T20:20:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "cold-front"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-cold-front-next-week.json",
+      "en": {
+        "headline": "Observatory expects cold front to cool Hong Kong to around 17 degrees next week",
+        "dek": "After a humid and warm spell, a cold front is forecast to reach southern China midweek, bringing cloud, rain and cooler weather in the latter part of the week."
+      },
+      "zh": {
+        "headline": "天文台預計冷鋒下周中抵華南 本港下周後半段轉涼",
+        "dek": "受潮濕偏南氣流影響，未來數日早晚有霧、日間炎熱；冷鋒預計下周中抵達，其後轉多雲有雨，氣溫逐步下降。"
+      }
+    },
+    {
+      "id": "2026-12-05-lifestyle-clockenflap-saturday",
+      "published_at": "2026-12-05T20:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "music",
+        "festival",
+        "central",
+        "clockenflap"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-lifestyle-clockenflap-saturday.json",
+      "en": {
+        "headline": "Clockenflap continues at Central Harbourfront with Hayley Williams headlining Saturday",
+        "dek": "The three-day music and arts festival runs until Sunday at the Central Harbourfront Event Space, with gates open from 1pm today and a full bill across multiple stages."
+      },
+      "zh": {
+        "headline": "Clockenflap中環海濱繼續舉行 周六由Hayley Williams壓軸",
+        "dek": "三日音樂藝術節至星期日在中環海濱活動空間舉行，今日下午1時開門，多個舞台有演出。"
+      }
+    },
+    {
+      "id": "2026-12-05-yuen-long-customs-drug-seizure",
+      "published_at": "2026-12-05T20:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "customs",
+        "yuen-long",
+        "drugs",
+        "arrest"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-yuen-long-customs-drug-seizure.json",
+      "en": {
+        "headline": "Customs seize HK$5 million in suspected drugs after Yuen Long village house raid",
+        "dek": "Officers found 1.7kg of crack cocaine in a thermal bag and another 4.5kg of cocaine plus manufacturing tools inside a secluded flat; a 27-year-old man faces two trafficking charges."
+      },
+      "zh": {
+        "headline": "海關搞元朗村屋製毒工場 檢約值500萬元懷疑毒品拘27歲內地男",
+        "dek": "關員在元朗截查一名男子，在其保溫袋內發現約1.7公斤霹靂可卡因，其後在附近村屋再檢獲約4.5公斤可卡因及製毒工具，男子被控兩項販運危險藥物罪。"
+      }
+    },
     {
       "id": "2026-12-05-district-flag-day",
       "published_at": "2026-12-05T16:25:00+08:00",
