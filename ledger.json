@@ -1,12 +1,6 @@
 {
   "covered": [
     {
-      "key": "regional-flag-day-nov21",
-      "id": "2026-11-21-regional-flag-day",
-      "first_seen": "2026-11-21T10:13:00+08:00",
-      "headline_en": "Three charities hold regional flag days across Hong Kong this morning"
-    },
-    {
       "key": "sports-dispute-resolution-summit-dec1",
       "id": "2026-11-21-sports-dispute-resolution-summit",
       "first_seen": "2026-11-21T12:12:00+08:00",
@@ -89,6 +83,12 @@
       "id": "2026-11-21-lifestyle-asian-gaelic-games-2026",
       "first_seen": "2026-11-21T22:15:00+08:00",
       "headline_en": "Asian Gaelic Games mark 30th anniversary at Tseung Kwan O training centre"
+    },
+    {
+      "key": "red-fire-danger-warning-nov21",
+      "id": "2026-11-21-red-fire-danger-warning",
+      "first_seen": "2026-11-21T22:15:00+08:00",
+      "headline_en": "Observatory issues Red Fire Danger Warning as risk reaches extreme"
     },
     {
       "key": "election-committee-voting-day-nov22",
@@ -2381,7 +2381,19 @@
       "id": "2026-12-05-taxi-overcharge-east-dam",
       "first_seen": "2026-12-05T08:10:00+08:00",
       "headline_en": "Police arrest two taxi drivers for overcharging near High Island Reservoir East Dam"
+    },
+    {
+      "key": "ccl-secondary-prices-rebound-dec4",
+      "id": "2026-12-05-ccl-secondary-prices-rebound",
+      "first_seen": "2026-12-05T10:20:00+08:00",
+      "headline_en": "Secondary home prices end seven-week decline with 0.34 per cent weekly rise"
+    },
+    {
+      "key": "hkmu-cyberattack-670k-affected",
+      "id": "2026-12-05-hkmu-data-breach-670k",
+      "first_seen": "2026-12-05T10:20:00+08:00",
+      "headline_en": "Metropolitan University data breach may have affected about 670,000 people"
     }
   ],
-  "updated_at": "2026-12-05T08:07:51+08:00"
+  "updated_at": "2026-12-05T10:15:43+08:00"
 }
