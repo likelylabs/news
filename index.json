@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T20:21:33+08:00",
+  "generated_at": "2026-12-06T01:30:06+08:00",
   "live_window_hours": 72,
-  "count": 85,
+  "count": 80,
   "articles": [
     {
       "id": "2026-12-05-cold-front-next-week",
@@ -68,6 +68,29 @@
       "zh": {
         "headline": "海關搞元朗村屋製毒工場 檢約值500萬元懷疑毒品拘27歲內地男",
         "dek": "關員在元朗截查一名男子，在其保溫袋內發現約1.7公斤霹靂可卡因，其後在附近村屋再檢獲約4.5公斤可卡因及製毒工具，男子被控兩項販運危險藥物罪。"
+      }
+    },
+    {
+      "id": "2026-12-05-fake-tenant-crypto-romance-scam",
+      "published_at": "2026-12-05T18:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "scam",
+        "police",
+        "crypto",
+        "romance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-05/2026-12-05-fake-tenant-crypto-romance-scam.json",
+      "en": {
+        "headline": "Woman loses nearly HK$2m in fake-tenant romance and crypto scam",
+        "dek": "Police warn that rental listings can open the door to romance investment fraud after a 58-year-old transferred cryptocurrency to a scammer posing as a tenant."
+      },
+      "zh": {
+        "headline": "58歲女業主放租墮網戀騙案 損失近200萬元加密貨幣",
+        "dek": "警方警告放盤留電話可成騙徒入口，事主先被扮租客聯絡，發展網戀後再被誘投資虛擬貨幣，最終轉走近189萬元。"
       }
     },
     {
@@ -1765,139 +1788,6 @@
       "zh": {
         "headline": "太古坊白色聖誕市集回歸 12月3至6日免費開放",
         "dek": "鰂魚涌社區活動以「The Present of Moments」為主題，設有裝置、表演及攤檔，收益撥捐兩間慈善機構。"
-      }
-    },
-    {
-      "id": "2026-12-03-lifestyle-oil-street-garden-of-possibilities",
-      "published_at": "2026-12-03T00:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "exhibition",
-        "north-point",
-        "art"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-lifestyle-oil-street-garden-of-possibilities.json",
-      "en": {
-        "headline": "Oil Street Art Space opens Garden of Possibilities through December 27",
-        "dek": "The free programme at North Point’s Oi! features art installations, workshops and performances until the end of the month."
-      },
-      "zh": {
-        "headline": "油街實現「園來無限」活動開幕 至12月27日免費開放",
-        "dek": "北角油街藝術空間即日起至本月底推出藝術裝置、工作坊及表演，入場免費。"
-      }
-    },
-    {
-      "id": "2026-12-03-peng-chau-drowning",
-      "published_at": "2026-12-03T00:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "peng-chau",
-        "accident",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-peng-chau-drowning.json",
-      "en": {
-        "headline": "Man dies after suspected drowning off Peng Chau Ferry Pier",
-        "dek": "Police said a 67-year-old man was found in the water about 800 metres from the pier on Wednesday afternoon and was certified dead at the scene."
-      },
-      "zh": {
-        "headline": "67歲男子疑在坪洲碼頭外溺斃",
-        "dek": "警方指星期三下午約800米外海面發現一名67歲男子，到場後證實死亡。"
-      }
-    },
-    {
-      "id": "2026-12-02-government-laboratory-chemist-report-destruction",
-      "published_at": "2026-12-02T22:12:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "government",
-        "crime",
-        "forensics"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-02/2026-12-02-government-laboratory-chemist-report-destruction.json",
-      "en": {
-        "headline": "Police probe alleged destruction of drug case reports by lab chemist",
-        "dek": "A Government Laboratory staff member is alleged to have taken and destroyed reports linked to a drug manufacturing case in October. No arrest has been made."
-      },
-      "zh": {
-        "headline": "警方調查政府化驗師涉銷毀毒品案報告",
-        "dek": "一名政府化驗所人員被指於十月帶走並銷毀與製毒工場案相關的化驗報告。暫未有人被捕。"
-      }
-    },
-    {
-      "id": "2026-12-02-octopus-fps-data-breach-update",
-      "published_at": "2026-12-02T22:12:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "octopus",
-        "cybersecurity",
-        "fps",
-        "data-breach",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-02/2026-12-02-octopus-fps-data-breach-update.json",
-      "en": {
-        "headline": "Octopus says cyberattack accessed 600000 FPS payee records",
-        "dek": "The company said a third party accessed payees’ names, phone numbers and bank or wallet operator names via its Faster Payment System link, plus 700 identity document copies."
-      },
-      "zh": {
-        "headline": "八達通稱網絡攻擊存取約60萬項轉數快收款人資料",
-        "dek": "公司指第三方經其轉數快連接存取收款人姓名、手機號碼及銀行或儲值工具營運商名稱，另有約700份身分證明文件副本被存取。"
-      }
-    },
-    {
-      "id": "2026-12-02-hkust-medical-programme-accreditation",
-      "published_at": "2026-12-02T20:35:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "education",
-        "health",
-        "government",
-        "university"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-02/2026-12-02-hkust-medical-programme-accreditation.json",
-      "en": {
-        "headline": "Medical Council grants conditional temporary accreditation to HKUST medical programme",
-        "dek": "The four-year second-degree MBBS course receives accreditation until 30 June 2027, marking a key step towards Hong Kong's third medical school."
-      },
-      "zh": {
-        "headline": "醫委會給予科大醫學課程有條件臨時認證",
-        "dek": "四年制第二學位內外全科醫學士課程獲認證至2027年6月30日，標誌籌建第三所醫學院邁出關鍵一步。"
-      }
-    },
-    {
-      "id": "2026-12-02-interpol-drone-arrest-hung-hom",
-      "published_at": "2026-12-02T20:35:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "crime",
-        "drone",
-        "interpol",
-        "hung-hom"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-02/2026-12-02-interpol-drone-arrest-hung-hom.json",
-      "en": {
-        "headline": "Police arrest 66-year-old man for drone flight in Hung Hom restricted zone",
-        "dek": "A local man was detained on Wednesday afternoon after allegedly flying a small drone without permission during the citywide ban for the Interpol assembly."
-      },
-      "zh": {
-        "headline": "警方紅磡拘捕66歲男子 涉國際刑警大會限飛區放無人機",
-        "dek": "本地男子星期三下午在黃埔一帶被截獲，涉嫌在全港臨時限制飛行區內未經許可操控小型無人機。"
       }
     }
   ]
