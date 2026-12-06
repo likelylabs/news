@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-06T22:16:03+08:00",
+  "generated_at": "2026-12-07T00:03:25+08:00",
   "live_window_hours": 72,
-  "count": 74,
+  "count": 73,
   "articles": [
+    {
+      "id": "2026-12-06-hong-kong-squash-open-finals",
+      "published_at": "2026-12-06T22:35:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "sport",
+        "squash",
+        "hong-kong-open"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-hong-kong-squash-open-finals.json",
+      "en": {
+        "headline": "El Sherbini and Asal win Hong Kong Squash Open titles",
+        "dek": "Nour El Sherbini came from two games down to claim the women's title, while Mostafa Asal took the men's final in straight games."
+      },
+      "zh": {
+        "headline": "埃爾謝爾比尼與阿薩爾奪香港壁球公開賽冠軍",
+        "dek": "女子方面，諾爾·埃爾謝爾比尼從落後兩盤追回勝利；男子方面，莫斯塔法·阿薩爾以三比零奪冠。"
+      }
+    },
+    {
+      "id": "2026-12-06-hung-hom-rolex-robbery-further-arrests",
+      "published_at": "2026-12-06T22:35:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "robbery",
+        "hung-hom",
+        "police",
+        "watches"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-hung-hom-rolex-robbery-further-arrests.json",
+      "en": {
+        "headline": "Police arrest six more men in Hung Hom Rolex robbery probe",
+        "dek": "Investigators have now detained 13 suspects and recovered 17 of the 221 stolen luxury watches valued at about HK$12 million."
+      },
+      "zh": {
+        "headline": "紅礫勞力士劫案再捕六男 累計十三人落網起回十七隻名錶",
+        "dek": "警方稱經進一步調查，至今共拘捕十三名男子，起回其中十七隻被盜勞力士手錶，涉值約一千二百萬元。"
+      }
+    },
     {
       "id": "2026-12-06-hksar-gov-rejects-us-human-rights-statement",
       "published_at": "2026-12-06T22:20:00+08:00",
@@ -1592,75 +1636,6 @@
       "zh": {
         "headline": "西九聖誕藝術公園開幕 12米聖誕樹免費入場",
         "dek": "為期一個月的海濱節日活動至1月3日在西九文化區藝術公園舉行，設有燈光裝置及指定日子的市集。"
-      }
-    },
-    {
-      "id": "2026-12-03-interpol-general-assembly-closes",
-      "published_at": "2026-12-03T22:17:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "interpol",
-        "police",
-        "john-lee",
-        "wan-chai",
-        "international"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-interpol-general-assembly-closes.json",
-      "en": {
-        "headline": "94th INTERPOL General Assembly closes in Hong Kong after four days",
-        "dek": "Chief Executive John Lee said the gathering produced coordinated plans on digital threats and cross-border crime, with Qatar set to host next year."
-      },
-      "zh": {
-        "headline": "國際刑警組織第94屆全體大會在香港閉幕",
-        "dek": "行政長官李家超指大會成果豐碩，涵蓋數碼威脅及跨境罪行等議題，下屆將由卡塔爾主辦。"
-      }
-    },
-    {
-      "id": "2026-12-03-lifestyle-hk-international-boat-show",
-      "published_at": "2026-12-03T22:17:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "boat-show",
-        "sai-kung",
-        "yachts",
-        "marina"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-lifestyle-hk-international-boat-show.json",
-      "en": {
-        "headline": "Hong Kong International Boat Show opens in Sai Kung with free admission",
-        "dek": "The 27th edition runs from Thursday to Sunday at Club Marina Cove, displaying yachts from brands including Ferretti, Azimut and Princess."
-      },
-      "zh": {
-        "headline": "香港國際遊艇展西貢開幕 免費入場",
-        "dek": "第27屆展覽星期四至星期日於西貢匡湖居舉行，展出包括法拉帝、阿茲慕及公主等品牌遊艇。"
-      }
-    },
-    {
-      "id": "2026-12-03-three-year-old-influenza-a-death",
-      "published_at": "2026-12-03T22:17:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "influenza",
-        "chp",
-        "children",
-        "vaccination"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-three-year-old-influenza-a-death.json",
-      "en": {
-        "headline": "Three-year-old boy dies of influenza A after more than a month in hospital",
-        "dek": "The Centre for Health Protection said the unvaccinated child with underlying conditions became the fourth paediatric death of the current flu season."
-      },
-      "zh": {
-        "headline": "三歲男童染甲型流感留院逾月不治 今季第四宗兒童死亡",
-        "dek": "衞生防護中心指，該名有長期病患且未接種流感疫苗的男童成為今個流感季節第四名死亡兒童。"
       }
     }
   ]
