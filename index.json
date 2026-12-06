@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-06T20:23:02+08:00",
+  "generated_at": "2026-12-06T22:16:03+08:00",
   "live_window_hours": 72,
   "count": 74,
   "articles": [
+    {
+      "id": "2026-12-06-hksar-gov-rejects-us-human-rights-statement",
+      "published_at": "2026-12-06T22:20:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "national-security",
+        "human-rights",
+        "united-states"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-hksar-gov-rejects-us-human-rights-statement.json",
+      "en": {
+        "headline": "HKSAR Government rejects joint statement on China's human rights situation",
+        "dek": "The government said a statement by the United States and other countries was untrue and biased, and called on them to stop interfering in Hong Kong affairs."
+      },
+      "zh": {
+        "headline": "特區政府強烈不滿堅決反對美等國發表所謂中國人權狀況聯合聲明",
+        "dek": "政府指有關聲明以失實偏頗言論污衧抹黑香港維護國家安全及保障人權的情況，敦促有關國家停止干涉香港事務。"
+      }
+    },
+    {
+      "id": "2026-12-06-paul-chan-to-visit-xian-chongqing-chengdu",
+      "published_at": "2026-12-06T22:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "finance",
+        "mainland",
+        "innovation",
+        "paul-chan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-paul-chan-to-visit-xian-chongqing-chengdu.json",
+      "en": {
+        "headline": "Financial Secretary to lead delegation to Xi'an, Chongqing and Chengdu",
+        "dek": "Paul Chan will depart tomorrow with more than 20 representatives to promote Hong Kong as a platform for mainland enterprises expanding overseas and deepen innovation exchanges."
+      },
+      "zh": {
+        "headline": "財政司司長率團訪西安重慶成都 推廣香港作內地企業出海平台",
+        "dek": "陳茂波明日起程，率領超過20名公營機構、創科園區及專業團體代表，深化三地創科交流及產業合作。"
+      }
+    },
     {
       "id": "2026-12-06-causeway-bay-bar-man-found-dead",
       "published_at": "2026-12-06T20:21:00+08:00",
@@ -1616,50 +1661,6 @@
       "zh": {
         "headline": "三歲男童染甲型流感留院逾月不治 今季第四宗兒童死亡",
         "dek": "衞生防護中心指，該名有長期病患且未接種流感疫苗的男童成為今個流感季節第四名死亡兒童。"
-      }
-    },
-    {
-      "id": "2026-12-03-hkex-extended-trading-hours-discussion",
-      "published_at": "2026-12-03T20:30:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hkex",
-        "stocks",
-        "market",
-        "trading"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-hkex-extended-trading-hours-discussion.json",
-      "en": {
-        "headline": "HKEX seeks market views on early morning and evening trading sessions",
-        "dek": "The exchange published a discussion paper on Thursday proposing sessions from 6am to 9am and from 6pm to 1am, with feedback due by 29 January 2027."
-      },
-      "zh": {
-        "headline": "港交所刊發討論文件 徵詢增設早間及晚間交易時段意見",
-        "dek": "交易所星期四發布討論文件，探討上午6時至9時早市及下午6時至翌日凌晨1時晚市的可行性，意見收集至明年1月29日。"
-      }
-    },
-    {
-      "id": "2026-12-03-north-point-saltwater-pipe-burst",
-      "published_at": "2026-12-03T20:30:00+08:00",
-      "updated_at": "2026-12-03T20:50:00+08:00",
-      "category": "community",
-      "tags": [
-        "north-point",
-        "water-supplies",
-        "transport",
-        "infrastructure"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-north-point-saltwater-pipe-burst.json",
-      "en": {
-        "headline": "Saltwater pipe bursts in North Point sending jet several metres high",
-        "dek": "The Water Supplies Department said a 600mm flushing main ruptured near 187 Tsat Tsz Mui Road at about 3:15pm, closing a section of the road and aiming for restoration by 6am Friday."
-      },
-      "zh": {
-        "headline": "北角七姊妹道鹹水管爆裂 水柱噴出數米高",
-        "dek": "水務署指約下午3時15分近七姊妹道187號一條600毫米鹹水管破裂，來回車道已封閉，爭取星期五早上6時前恢復供應。"
       }
     }
   ]
