@@ -1,12 +1,6 @@
 {
   "covered": [
     {
-      "key": "election-committee-turnout-11am-nov22",
-      "id": "2026-11-22-election-committee-turnout-11am",
-      "first_seen": "2026-11-22T12:15:00+08:00",
-      "headline_en": "Election Committee turnout reaches 69.61 per cent by 11am"
-    },
-    {
       "key": "election-committee-turnout-1pm",
       "id": "2026-11-22-election-committee-turnout-1pm",
       "first_seen": "2026-11-22T14:15:00+08:00",
@@ -2363,7 +2357,13 @@
       "id": "2026-12-06-nsd-first-arrest-section88-disclose",
       "first_seen": "2026-12-06T12:15:00+08:00",
       "headline_en": "National Security Department makes first arrest under section 88 for disclosing probe"
+    },
+    {
+      "key": "workweek-weather-outlook-dec7-11",
+      "id": "2026-12-06-workweek-weather-outlook-dec7-11",
+      "first_seen": "2026-12-06T14:15:00+08:00",
+      "headline_en": "Observatory expects cooler weather later in the coming work week"
     }
   ],
-  "updated_at": "2026-12-06T12:11:15+08:00"
+  "updated_at": "2026-12-06T14:13:48+08:00"
 }
