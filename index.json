@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-06T16:25:00+08:00",
+  "generated_at": "2026-12-06T18:09:57+08:00",
   "live_window_hours": 72,
-  "count": 75,
+  "count": 74,
   "articles": [
+    {
+      "id": "2026-12-06-standard-chartered-online-suspension",
+      "published_at": "2026-12-06T18:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "banking",
+        "cybersecurity",
+        "standard-chartered"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-standard-chartered-online-suspension.json",
+      "en": {
+        "headline": "Standard Chartered suspends Hong Kong online banking for security upgrades",
+        "dek": "The bank said online services remain temporarily unavailable while it implements additional measures, with the mobile app restored and other channels open."
+      },
+      "zh": {
+        "headline": "渣打暫停香港網上銀行服務 實施額外保安措施",
+        "dek": "銀行表示網上服務暫時未能使用，正實施額外防護措施，手機應用程式已恢復，其他渠道照常。"
+      }
+    },
     {
       "id": "2026-12-06-hko-december-min-temp-record",
       "published_at": "2026-12-06T16:25:00+08:00",
@@ -1638,50 +1659,6 @@
       "zh": {
         "headline": "太子弼街客貨車撞倒80歲老翁昏迷送院 52歲司機被捕",
         "dek": "警方指下午約1時36分老翁在上海街交界過馬路時被右轉客貨車撞到，重創昏迷送伊利沙伯醫院搶救。"
-      }
-    },
-    {
-      "id": "2026-12-03-fanling-odour-hospitalizations",
-      "published_at": "2026-12-03T16:30:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fanling",
-        "health",
-        "fire-services",
-        "schools"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-fanling-odour-hospitalizations.json",
-      "en": {
-        "headline": "Nine people taken to hospital after strange odour reported near Fanling schools",
-        "dek": "Fire Services and police investigated reports of a pungent smell across parts of Fanling from about 10.24am, with no source found by the hazardous materials team."
-      },
-      "zh": {
-        "headline": "粉嶺出現奇怪氣味 九人送院治療",
-        "dek": "消防與警方星期四上午10時24分起調查粉嶺多處出現的刺鼻氣味，危險物料小組未找到來源。"
-      }
-    },
-    {
-      "id": "2026-12-03-record-december-temperature",
-      "published_at": "2026-12-03T16:30:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "temperature",
-        "observatory",
-        "record"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-record-december-temperature.json",
-      "en": {
-        "headline": "Observatory records 28.9 degrees, highest December temperature since 1884",
-        "dek": "The Hong Kong Observatory measured 28.9 degrees Celsius at its Tsim Sha Tsui headquarters by 1pm on Thursday, surpassing the previous December high of 28.7 degrees from 1953."
-      },
-      "zh": {
-        "headline": "天文台錄得28.9度 十二月最高氣溫紀錄",
-        "dek": "天文台總部星期四下午1時測得28.9度，是自1884年有紀錄以來十二月最高，超越1953年的28.7度。"
       }
     }
   ]
