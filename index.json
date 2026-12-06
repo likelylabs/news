@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-07T02:04:08+08:00",
+  "generated_at": "2026-12-07T02:04:34+08:00",
   "live_window_hours": 72,
-  "count": 70,
+  "count": 73,
   "articles": [
+    {
+      "id": "2026-12-07-baptist-hospital-data-breach",
+      "published_at": "2026-12-07T02:10:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "privacy",
+        "data-breach",
+        "baptist-hospital"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-baptist-hospital-data-breach.json",
+      "en": {
+        "headline": "Department of Health probes Baptist Hospital website data access",
+        "dek": "The hospital reported unauthorised access in November to personal details of about 102 patients and staff; it must submit a full report within four weeks."
+      },
+      "zh": {
+        "headline": "衞生署跟進浸會醫院網站個人資料遭未經授權存取",
+        "dek": "醫院上月通報網站個人資料外洩，涉約102名病人及員工；衞生署要求四星期內提交詳細報告。"
+      }
+    },
+    {
+      "id": "2026-12-07-customs-airport-drug-seizures",
+      "published_at": "2026-12-07T02:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "customs",
+        "airport",
+        "drugs"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-customs-airport-drug-seizures.json",
+      "en": {
+        "headline": "Customs seize drugs worth about HK$6 million in four airport cases",
+        "dek": "Officers arrested four male passengers over two days and recovered about 20 kilograms of suspected cannabis buds and 3.6 kilograms of suspected methamphetamine."
+      },
+      "zh": {
+        "headline": "海關機場兩日破四宗販毒案 檢約六百萬元毒品",
+        "dek": "海關拘捕四名男旅客，起回約20公斤懷疑大麻花及3.6公斤懷疑冰毒。"
+      }
+    },
+    {
+      "id": "2026-12-07-lifestyle-palace-museum-silk-roads",
+      "published_at": "2026-12-07T02:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "palace-museum",
+        "west-kowloon",
+        "culture"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-lifestyle-palace-museum-silk-roads.json",
+      "en": {
+        "headline": "Palace Museum opens Silk Roads Buddhist art exhibition on 11 December",
+        "dek": "The special show at the Hong Kong Palace Museum brings together nearly 150 works tracing cultural exchange from Afghanistan to Japan."
+      },
+      "zh": {
+        "headline": "故宮文化博物館12月11日開設絲路佛教藝術特展",
+        "dek": "展覽展出近150件展品，追溯佛教藝術由阿富汗至日本的交流軌跡。"
+      }
+    },
     {
       "id": "2026-12-06-hong-kong-squash-open-finals",
       "published_at": "2026-12-06T22:35:00+08:00",
