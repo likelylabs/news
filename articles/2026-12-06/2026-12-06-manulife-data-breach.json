@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-06-manulife-data-breach",
+  "published_at": "2026-12-06T16:25:00+08:00",
+  "category": "business",
+  "tags": ["business", "cyber", "insurance", "data-breach"],
+  "breaking": false,
+  "ai_generated": true,
+  "story_key": "manulife-data-breach-dec6",
+  "en": {
+    "headline": "Manulife reports unauthorised access to internal app affecting client records",
+    "dek": "The insurer said an internal application not used by customers directly suffered a breach on 3 December, with no passwords compromised and core services unaffected.",
+    "body": [
+      "Manulife said an internal application not intended for direct customer use suffered unauthorised access on 3 December, compromising records belonging to certain clients and insurance agents.",
+      "The company stressed that no password data was involved. It has deployed containment measures and reported the incident to law enforcement, privacy and regulatory authorities in Hong Kong and Macau. Core services remain unaffected and continue to operate normally.",
+      "Manulife said an investigation is underway and that it will notify affected individuals directly. About 300 private institutions have sought government assistance for emergency checks of their online systems amid a recent wave of cyber incidents."
+    ]
+  },
+  "zh": {
+    "headline": "宏利公布內部應用程式遭未經授權存取 部分客戶資料受影響",
+    "dek": "保險公司指一個非供客戶直接使用的內部應用程式於12月3日遭入侵，不涉及密碼，核心服務未受影響。",
+    "body": [
+      "宏利表示，一個並非供客戶直接使用的內部應用程式於12月3日遭未經授權存取，部分客戶及保險代理人的紀錄受影響。",
+      "公司強調事件不涉及密碼資料，已採取管控措施阻截進一步未經授權存取，並已向香港及澳門的執法、私隱及監管機構通報。核心服務未受影響，繼續如常運作。",
+      "宏利指調查仍在進行，會直接通知受影響人士。近日有約300間私人機構向政府尋求緊急檢查網上系統的協助。"
+    ]
+  }
+}
