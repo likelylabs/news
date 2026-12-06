@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-06T04:15:36+08:00",
+  "generated_at": "2026-12-06T08:09:59+08:00",
   "live_window_hours": 72,
-  "count": 82,
+  "count": 81,
   "articles": [
+    {
+      "id": "2026-12-06-lifestyle-clockenflap-final-day",
+      "published_at": "2026-12-06T08:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "music",
+        "festival",
+        "central",
+        "clockenflap"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-lifestyle-clockenflap-final-day.json",
+      "en": {
+        "headline": "Clockenflap closes at Central Harbourfront with Turnstile headlining Sunday",
+        "dek": "The three-day music and arts festival ends tonight at the Central Harbourfront Event Space, with gates open from 1pm and Turnstile closing the bill."
+      },
+      "zh": {
+        "headline": "Clockenflap中環海濱尾日舉行 Turnstile壓軸",
+        "dek": "三日音樂藝術節今於中環海濱活動空間舉行最後一天，下午1時開門，晚上由Turnstile壓軸演出。"
+      }
+    },
+    {
+      "id": "2026-12-06-lifestyle-white-christmas-street-fair-final-day",
+      "published_at": "2026-12-06T08:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "taikoo",
+        "quarry-bay",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-lifestyle-white-christmas-street-fair-final-day.json",
+      "en": {
+        "headline": "White Christmas Street Fair ends today at Taikoo Place",
+        "dek": "Swire Properties’ four-day market at Tong Chong Street and Taikoo Square runs until 8pm, with a weekend Kid Zone and free entry."
+      },
+      "zh": {
+        "headline": "太古坊白色聖誕市集今日最後一天",
+        "dek": "太古地產主辦的四日市集在糖廠街及太古廣場進行，至晚上8時結束，周末設兒童區，免費入場。"
+      }
+    },
     {
       "id": "2026-12-06-central-kowloon-bypass-full-opening",
       "published_at": "2026-12-06T04:15:00+08:00",
@@ -1765,73 +1811,6 @@
       "zh": {
         "headline": "油麻地連翔道電單車疑失控撞壆 25歲非華裔男不治",
         "dek": "警方指男子凌晨頭部受傷昏迷送廣華醫院，於2時41分證實死亡。"
-      }
-    },
-    {
-      "id": "2026-12-03-aberdeen-shek-pai-wan-fatal-accident",
-      "published_at": "2026-12-03T08:05:00+08:00",
-      "updated_at": "2026-12-03T08:08:00+08:00",
-      "category": "crime",
-      "tags": [
-        "police",
-        "accident",
-        "aberdeen",
-        "traffic"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-aberdeen-shek-pai-wan-fatal-accident.json",
-      "en": {
-        "headline": "Police arrest 73-year-old driver after van kills 84-year-old woman in Aberdeen",
-        "dek": "The woman died at Queen Mary Hospital on Wednesday after being struck while crossing Shek Pai Wan Road, police said."
-      },
-      "zh": {
-        "headline": "香港仔石排灣道客貨車撞毙84歲婦人 73歲司機涉危駕致死被捕",
-        "dek": "警方指婦人星期三過路時被撞，頭部重傷送瑪麗醫院後不治。"
-      }
-    },
-    {
-      "id": "2026-12-03-lifestyle-tuen-mun-abandoned-geckos",
-      "published_at": "2026-12-03T08:05:00+08:00",
-      "updated_at": "2026-12-03T08:10:00+08:00",
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "animals",
-        "tuen-mun",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-lifestyle-tuen-mun-abandoned-geckos.json",
-      "en": {
-        "headline": "Residents rescue 56 leopard geckos dumped near Tuen Mun refuse point",
-        "dek": "A local woman and volunteers recovered dozens of the reptiles from sealed bags over several days after finding some dead or crushed."
-      },
-      "zh": {
-        "headline": "屯門垃圾站附近棄置守宮 居民及義工救回56條",
-        "dek": "一名本地女子與志願者連日從密封膠袋中救回大量豹紋守宮，部分已死亡或被轆毙。"
-      }
-    },
-    {
-      "id": "2026-12-03-lifestyle-westk-christmas-2026",
-      "published_at": "2026-12-03T04:30:00+08:00",
-      "updated_at": "2026-12-03T04:32:00+08:00",
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "west-kowloon",
-        "festival",
-        "art-park"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-lifestyle-westk-christmas-2026.json",
-      "en": {
-        "headline": "West Kowloon Art Park opens Christmas festival with 12-metre tree from Friday",
-        "dek": "The free WestK Christmas runs from 4 December to 3 January under the theme Where Wishes Set Sail, with a waterfront market and more than 100 performances."
-      },
-      "zh": {
-        "headline": "西九文化區星期五開始聖誕節目 12米聖誕樹面對維多利亞港",
-        "dek": "免費西九聖誕由星期五至1月3日舉行，以「願望啟航」為主題，設有海濱市集及逾百場表演。"
       }
     }
   ]
