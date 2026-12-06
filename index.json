@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-06T14:13:48+08:00",
+  "generated_at": "2026-12-06T16:23:49+08:00",
   "live_window_hours": 72,
-  "count": 73,
+  "count": 75,
   "articles": [
+    {
+      "id": "2026-12-06-hko-december-min-temp-record",
+      "published_at": "2026-12-06T16:25:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "temperature",
+        "record"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-hko-december-min-temp-record.json",
+      "en": {
+        "headline": "Observatory records highest December minimum temperature of 24.4 degrees",
+        "dek": "A humid southerly airstream brought the warmest December morning on record at the Observatory headquarters, with hot daytime conditions continuing."
+      },
+      "zh": {
+        "headline": "天文台錄得12月最高最低氣溫24.4度 創紀錄",
+        "dek": "受潮濕偏南氣流影響，天文台總部今早錄得有紀錄以來12月最高的最低氣溫，日間仍然炎熱。"
+      }
+    },
+    {
+      "id": "2026-12-06-hsbc-uk-atm-withdrawals",
+      "published_at": "2026-12-06T16:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "banking",
+        "scam",
+        "hsbc"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-hsbc-uk-atm-withdrawals.json",
+      "en": {
+        "headline": "Two HSBC clients report unauthorised ATM withdrawals in Britain",
+        "dek": "The bank has frozen the cards and police have been alerted after the clients lost about £2,450 and £1,500 respectively while they were in Hong Kong."
+      },
+      "zh": {
+        "headline": "兩名滙豐客戶稱在英國遭未經授權提款",
+        "dek": "事主身在香港期間戶口被分批提走約2450及1500英鎊，銀行已凍結提款卡，警方已接報。"
+      }
+    },
+    {
+      "id": "2026-12-06-manulife-data-breach",
+      "published_at": "2026-12-06T16:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "cyber",
+        "insurance",
+        "data-breach"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-manulife-data-breach.json",
+      "en": {
+        "headline": "Manulife reports unauthorised access to internal app affecting client records",
+        "dek": "The insurer said an internal application not used by customers directly suffered a breach on 3 December, with no passwords compromised and core services unaffected."
+      },
+      "zh": {
+        "headline": "宏利公布內部應用程式遭未經授權存取 部分客戶資料受影響",
+        "dek": "保險公司指一個非供客戶直接使用的內部應用程式於12月3日遭入侵，不涉及密碼，核心服務未受影響。"
+      }
+    },
+    {
+      "id": "2026-12-06-wilson-trail-hiker-death",
+      "published_at": "2026-12-06T16:25:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "hiking",
+        "emergency",
+        "wilson-trail"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-wilson-trail-hiker-death.json",
+      "en": {
+        "headline": "Man dies after collapsing on Wilson Trail near Twin Hills",
+        "dek": "A man in his sixties fell ill while hiking with friends on Sunday morning, was airlifted to Eastern Hospital and later pronounced dead."
+      },
+      "zh": {
+        "headline": "六旬男子在衛奕信徑近孪崗山行山暈倒不治",
+        "dek": "事主星期日早上與友人行山時不適昏迷，由直升機送往東區醫院後證實不治。"
+      }
+    },
     {
       "id": "2026-12-06-workweek-weather-outlook-dec7-11",
       "published_at": "2026-12-06T14:15:00+08:00",
@@ -1594,50 +1682,6 @@
       "zh": {
         "headline": "天文台錄得28.9度 十二月最高氣溫紀錄",
         "dek": "天文台總部星期四下午1時測得28.9度，是自1884年有紀錄以來十二月最高，超越1953年的28.7度。"
-      }
-    },
-    {
-      "id": "2026-12-03-hang-seng-midday-drop",
-      "published_at": "2026-12-03T14:20:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "market",
-        "hkex"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-hang-seng-midday-drop.json",
-      "en": {
-        "headline": "Hang Seng Index falls 190 points to 22472 at midday on light turnover",
-        "dek": "The main board closed the morning session 0.84 percent lower after an early rise faded, with turnover at about HK$85.7 billion, according to market data."
-      },
-      "zh": {
-        "headline": "恒生指數半日跌190點報22472 成交不足900億元",
-        "dek": "主板早段一度上升後轉跌，半日收報22472點，跌幅0.84%，成交約857.2億元。"
-      }
-    },
-    {
-      "id": "2026-12-03-west-kowloon-bamboo-park-turf-staining",
-      "published_at": "2026-12-03T14:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "west-kowloon",
-        "culture",
-        "concert",
-        "turf"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-west-kowloon-bamboo-park-turf-staining.json",
-      "en": {
-        "headline": "West Kowloon Authority orders probe after artificial turf stains shoes at Bamboo Park…",
-        "dek": "Concertgoers reported green staining on footwear and elsewhere following a show on Wednesday; the Authority has told the site operator to investigate thoroughly and submit a report."
-      },
-      "zh": {
-        "headline": "西九竹翠公園人造草疑染色鞋履 管理局要求營運商徹底調查",
-        "dek": "有市民指星期三演唱會後鞋履染上綠色，西九文化區管理局已敦促場地營運商嚴肅跟進並提交報告。"
       }
     }
   ]
