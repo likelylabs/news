@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-06T18:09:57+08:00",
+  "generated_at": "2026-12-06T20:22:24+08:00",
   "live_window_hours": 72,
   "count": 74,
   "articles": [
+    {
+      "id": "2026-12-06-causeway-bay-bar-man-found-dead",
+      "published_at": "2026-12-06T20:21:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "causeway-bay",
+        "death",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-causeway-bay-bar-man-found-dead.json",
+      "en": {
+        "headline": "Man found dead inside Causeway Bay bar after partner arrives to open",
+        "dek": "Police received a report around 1:40pm of a 38-year-old man collapsed in a bar on Yiu Wa Street; he was certified dead at the scene."
+      },
+      "zh": {
+        "headline": "銅鑼灣酒吧38歲男子倒斃 拍檔開門發現",
+        "dek": "警方下午約1時40分接報耀華街一酒吧內有男子暈倒，到場後證實當場死亡，列作屍體發現案。"
+      }
+    },
+    {
+      "id": "2026-12-06-san-tin-minibus-roundabout-crash",
+      "published_at": "2026-12-06T20:21:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "transport",
+        "accident",
+        "yuen-long",
+        "minibus",
+        "san-tin"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-06/2026-12-06-san-tin-minibus-roundabout-crash.json",
+      "en": {
+        "headline": "Minibus ploughs into grass verge near Fairview Park, injuring about a dozen",
+        "dek": "A green minibus left the road at a San Tin roundabout on Sunday evening after a suspected collision, with at least 11 people taken to hospital."
+      },
+      "zh": {
+        "headline": "新田錦繡花園迴旋處綠Van創落草叢 約十餘人受傷",
+        "dek": "一輛綠色專線小巴星期日傍晚在新田迴旋處疑與私家車相撞後衝出路面，最少11人送院，大部分屬輕傷。"
+      }
+    },
     {
       "id": "2026-12-06-standard-chartered-online-suspension",
       "published_at": "2026-12-06T18:10:00+08:00",
@@ -1615,50 +1660,6 @@
       "zh": {
         "headline": "北角七姊妹道鹹水管爆裂 水柱噴出數米高",
         "dek": "水務署指約下午3時15分近七姊妹道187號一條600毫米鹹水管破裂，來回車道已封閉，爭取星期五早上6時前恢復供應。"
-      }
-    },
-    {
-      "id": "2026-12-03-hang-seng-close-down",
-      "published_at": "2026-12-03T18:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "market",
-        "hkex"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-hang-seng-close-down.json",
-      "en": {
-        "headline": "Hang Seng Index closes 127 points lower at 22536 on third straight decline",
-        "dek": "The main board ended Thursday 0.56 percent down after an early gain faded, with turnover at about HK$174.2 billion, according to market data."
-      },
-      "zh": {
-        "headline": "恒生指數收市跌126點報22536 連跌三日",
-        "dek": "港股星期四高開低走，恒指收報22536點，跌幅0.56%，成交約1742億元。"
-      }
-    },
-    {
-      "id": "2026-12-03-prince-edward-van-accident",
-      "published_at": "2026-12-03T18:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "prince-edward",
-        "traffic",
-        "accident",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-03/2026-12-03-prince-edward-van-accident.json",
-      "en": {
-        "headline": "80-year-old man unconscious after van hits him on Bute Street in Prince Edward",
-        "dek": "Police arrested the 52-year-old male driver for dangerous driving causing grievous bodily harm after the collision at about 1.36pm near Shanghai Street."
-      },
-      "zh": {
-        "headline": "太子弼街客貨車撞倒80歲老翁昏迷送院 52歲司機被捕",
-        "dek": "警方指下午約1時36分老翁在上海街交界過馬路時被右轉客貨車撞到，重創昏迷送伊利沙伯醫院搶救。"
       }
     }
   ]
