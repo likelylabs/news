@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-08T00:04:26+08:00",
+  "generated_at": "2026-12-08T02:03:16+08:00",
   "live_window_hours": 72,
   "count": 73,
   "articles": [
+    {
+      "id": "2026-12-08-bute-street-van-crash-death",
+      "published_at": "2026-12-08T02:10:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "accident",
+        "prince-edward",
+        "transport",
+        "death"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-bute-street-van-crash-death.json",
+      "en": {
+        "headline": "Elderly man dies days after Bute Street van crash in Prince Edward",
+        "dek": "An 80-year-old man surnamed Chan died in hospital more than three days after being struck by a van near Shanghai Street."
+      },
+      "zh": {
+        "headline": "太子弼街客貨車撞倒老翁 事主三天後不治",
+        "dek": "80歲陳姓男子在上海街附近被客貨車撞倒，頭部重傷送院，周一凌晨不治。"
+      }
+    },
+    {
+      "id": "2026-12-08-lifestyle-brands-products-expo-60th",
+      "published_at": "2026-12-08T02:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "expo",
+        "victoria-park",
+        "shopping",
+        "causeway-bay"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-lifestyle-brands-products-expo-60th.json",
+      "en": {
+        "headline": "60th Hong Kong Brands and Products Expo opens at Victoria Park on 12 December",
+        "dek": "The diamond-jubilee edition runs to 4 January with over 900 booths across 11 zones, organised by the Chinese Manufacturers’ Association."
+      },
+      "zh": {
+        "headline": "第60屆工展會12月12日維園開鑼 鑽禧設逾900攤位",
+        "dek": "由香港中華廠商聯合會主辦，展期至1月4日，11個主題展區涵蓋美食、雜貨及生活用品。"
+      }
+    },
     {
       "id": "2026-12-08-contiocean-sfc-suspension",
       "published_at": "2026-12-08T00:05:00+08:00",
@@ -1598,49 +1643,6 @@
       "zh": {
         "headline": "Clockenflap音樂及藝術節本週末繼續在中環海濱舉行",
         "dek": "三日活動至星期日結束，星期六由Hayley Williams壓軸，星期日由Turnstile壓軸，場地為中環海濱活動空間。"
-      }
-    },
-    {
-      "id": "2026-12-05-lifestyle-stray-kids-kai-tak",
-      "published_at": "2026-12-05T00:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "concert",
-        "k-pop",
-        "kai-tak"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-lifestyle-stray-kids-kai-tak.json",
-      "en": {
-        "headline": "Stray Kids perform at Kai Tak Stadium this afternoon",
-        "dek": "The K-pop group holds a one-night concert as part of their Run It world tour, with tickets from HK$799 and no public parking at the venue."
-      },
-      "zh": {
-        "headline": "Stray Kids今天下午在啟德主場館演唱",
-        "dek": "韓國組合於啟德體育園主場館舉行一晚演唱會，票價由港幣799元起，場館不設公眾停車位。"
-      }
-    },
-    {
-      "id": "2026-12-05-weekend-weather-outlook-dec5-6",
-      "published_at": "2026-12-05T00:05:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "outlook",
-        "weekend"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-weekend-weather-outlook-dec5-6.json",
-      "en": {
-        "headline": "Observatory forecasts warm humid weekend with highs around 27 degrees",
-        "dek": "A fresh easterly airstream brings mainly cloudy skies and possible early rain patches, with afternoon sunny intervals and coastal mist overnight."
-      },
-      "zh": {
-        "headline": "天文台預計週末溫暖潮濕 市區最高約27度",
-        "dek": "清勁偏東氣流影響廣東沿岸，本港大致多雲，初時有一兩陣雨，下午有陽光，晚上沿岸有薄霧。"
       }
     }
   ]
