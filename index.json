@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-07T12:11:28+08:00",
+  "generated_at": "2026-12-07T14:14:55+08:00",
   "live_window_hours": 72,
-  "count": 76,
+  "count": 77,
   "articles": [
+    {
+      "id": "2026-12-07-francis-chan-hkbu-president",
+      "published_at": "2026-12-07T14:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "education",
+        "hkbu",
+        "university",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-francis-chan-hkbu-president.json",
+      "en": {
+        "headline": "Former CUHK medical dean Francis Chan named sole candidate for HKBU president",
+        "dek": "Chan met staff and alumni on Monday and called for selective ambition rather than expansion to match larger local universities."
+      },
+      "zh": {
+        "headline": "前中大醫學院院長陳家亮成浸大校長唯一候選人",
+        "dek": "陳家亮周一與教職員及校友會面，強調選擇性雄心，而非盲目擴張模仿大型院校。"
+      }
+    },
+    {
+      "id": "2026-12-07-hang-seng-midday-lower",
+      "published_at": "2026-12-07T14:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hang-seng",
+        "stocks",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-hang-seng-midday-lower.json",
+      "en": {
+        "headline": "Hang Seng closes midday down 5 points at 22266",
+        "dek": "The index reversed early gains to finish the morning session lower on turnover of about HK$99 billion, while the expanded Tech Index rose 0.5 percent."
+      },
+      "zh": {
+        "headline": "恒指半日收市跌5點報22266 科指升0.5%",
+        "dek": "指數早段升逾130點後回落，半日主板成交額約992億元，擴容後的科技指數升17點。"
+      }
+    },
+    {
+      "id": "2026-12-07-po-pin-chau-reservation-ban",
+      "published_at": "2026-12-07T14:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "sai-kung",
+        "geopark",
+        "reservation",
+        "hiking",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-po-pin-chau-reservation-ban.json",
+      "en": {
+        "headline": "Authorities to ban Po Pin Chau no-shows for six months from Christmas",
+        "dek": "The Agriculture, Fisheries and Conservation Department said visitors who miss slots at the Sai Kung site face a booking ban, with a paid system under HK$100 planned by mid-2027."
+      },
+      "zh": {
+        "headline": "破邊洲爽約者聖誕起禁預訂半年 漁護署擬明年中推付費制度",
+        "dek": "漁農自然護理署表示，西貢破邊洲預約時段爽約者將被禁預訂半年，並計劃2027年中完成立法引入少於100元的付費預約。"
+      }
+    },
     {
       "id": "2026-12-07-lifestyle-victorinox-tai-hang-popup",
       "published_at": "2026-12-07T12:15:00+08:00",
@@ -1659,51 +1726,6 @@
       "zh": {
         "headline": "政府刊憲規定私營醫療機構須提高收費透明度",
         "dek": "《私營醫療機構（收費透明度）規例》要求持牌機構公開價目資料，私家醫院亦須由2027年起向病人提供服務費用預算。"
-      }
-    },
-    {
-      "id": "2026-12-04-lifestyle-nordic-christmas-market-lee-tung",
-      "published_at": "2026-12-04T12:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "wan-chai",
-        "market",
-        "lee-tung-avenue"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-lifestyle-nordic-christmas-market-lee-tung.json",
-      "en": {
-        "headline": "Nordic Christmas Market opens at Lee Tung Avenue for three days",
-        "dek": "The free market, organised with the Swedish, Danish and Finnish chambers of commerce, runs from Friday to Sunday with more than 20 stalls, gingerbread workshops and Santa appearances."
-      },
-      "zh": {
-        "headline": "利東街北歐聖誕市集今起一連三日舉行",
-        "dek": "由瑞典、丹麥及芬蘭駐港商會合辦的免費市集，星期五至星期日中午至晚上8時開放，設逾20個攤位、薑餅裝飾及聖誕老人見面。"
-      }
-    },
-    {
-      "id": "2026-12-04-weekend-weather-outlook-dec5-6",
-      "published_at": "2026-12-04T12:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "weekend",
-        "forecast"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-weekend-weather-outlook-dec5-6.json",
-      "en": {
-        "headline": "Observatory forecasts cloudy Saturday with afternoon sun then hot Sunday",
-        "dek": "Hong Kong can expect mainly cloudy conditions with early rain patches on Saturday, turning to sunny intervals later, while Sunday brings sunny periods and daytime heat with possible coastal mist."
-      },
-      "zh": {
-        "headline": "天文台預報星期六大致多雲午後有陽光 星期日日間炎熱",
-        "dek": "香港星期六初時有一兩陣雨，午後有陽光，晚上沿岸有薄霧；星期日部分時間有陽光，日間炎熱，早上沿岸或有薄霧。"
       }
     }
   ]
