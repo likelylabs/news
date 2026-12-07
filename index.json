@@ -1,8 +1,78 @@
 {
-  "generated_at": "2026-12-07T09:57:28+08:00",
+  "generated_at": "2026-12-07T10:15:02+08:00",
   "live_window_hours": 72,
-  "count": 73,
+  "count": 74,
   "articles": [
+    {
+      "id": "2026-12-07-hong-kong-gold-exchange-associate-members",
+      "published_at": "2026-12-07T10:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "gold",
+        "finance",
+        "commodity",
+        "hong-kong"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-hong-kong-gold-exchange-associate-members.json",
+      "en": {
+        "headline": "Hong Kong Gold Exchange to open associate membership to mainland and overseas firms",
+        "dek": "Chairman Haywood Cheung said shareholder seats stay capped at 172 while an unlimited associate tier opens by April 2027 under set capital and trading thresholds."
+      },
+      "zh": {
+        "headline": "香港金銀業貿易場明年4月起開放內地及海外企業附屬會員",
+        "dek": "主席張德熙稱股東席位維持172個上限，附屬會員不持股份但達門檻後可參選董事會，制度不設名額上限。"
+      }
+    },
+    {
+      "id": "2026-12-07-lifestyle-letterpress-international-2026",
+      "published_at": "2026-12-07T10:15:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "pmq",
+        "central",
+        "culture",
+        "print"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-lifestyle-letterpress-international-2026.json",
+      "en": {
+        "headline": "Letterpress International returns to PMQ with market from 11 to 13 December",
+        "dek": "Print Art Contemporary organises the three-day market of 20 studios at the Central courtyard, with an ongoing free exhibition of international works until 10 January."
+      },
+      "zh": {
+        "headline": "國際活版節12月11至13日在元創方舉行市集",
+        "dek": "當代印藝主辦，地面廣場匯聚全球20間活版工作室，預售票20元正價30元；同期作品展免費開放至明年1月10日。"
+      }
+    },
+    {
+      "id": "2026-12-07-tianyun-camera-performance-update",
+      "published_at": "2026-12-07T10:15:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "hkust",
+        "aerospace",
+        "climate",
+        "science"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-tianyun-camera-performance-update.json",
+      "en": {
+        "headline": "HKUST scientist says Tianyun Camera meets expectations after resolving imaging issues",
+        "dek": "Project lead Su Hui said the greenhouse gas detector on Tiangong produced clear images and can locate emission sources to within 0.5 to 1 per cent of ambient levels."
+      },
+      "zh": {
+        "headline": "科大教授指天韻相機影像達預期 已解決黑屏及光譜偏差問題",
+        "dek": "項目負責人蘇慧稱儀器運行良好、影像清晰，能以環境濃度0.5%至1%精準定位排放源，並可偵測煤氣管道泄漏。"
+      }
+    },
     {
       "id": "2026-12-07-central-kowloon-bypass-first-workday",
       "published_at": "2026-12-07T08:05:00+08:00",
@@ -1589,51 +1659,6 @@
       "zh": {
         "headline": "天文台預報星期六大致多雲午後有陽光 星期日日間炎熱",
         "dek": "香港星期六初時有一兩陣雨，午後有陽光，晚上沿岸有薄霧；星期日部分時間有陽光，日間炎熱，早上沿岸或有薄霧。"
-      }
-    },
-    {
-      "id": "2026-12-04-fehd-staff-arrests-conspiracy",
-      "published_at": "2026-12-04T10:13:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "fehd",
-        "crime",
-        "civil-service",
-        "hawker"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-fehd-staff-arrests-conspiracy.json",
-      "en": {
-        "headline": "Police arrest 13 FEHD staff over alleged duty shirking",
-        "dek": "Sources said the 13 people, aged 38 to 59, were held on suspicion of conspiracy to defraud after the department reported the case last month."
-      },
-      "zh": {
-        "headline": "警方拘捕13名食環署職員 涉串謀詐騙",
-        "dek": "消息指，13人年齡介乎38至59歲，涉嫌串謀詐騙被捕，案件上月由部門報警。"
-      }
-    },
-    {
-      "id": "2026-12-04-mark-six-calendar-draw-high-payout",
-      "published_at": "2026-12-04T10:13:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "mark-six",
-        "lottery",
-        "jockey-club",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-mark-six-calendar-draw-high-payout.json",
-      "en": {
-        "headline": "Calendar-date numbers lift Mark Six winners above 160000",
-        "dek": "Thursday’s draw of 1, 2, 3, 6, 10 and 17 produced over 160000 winning bets and payouts exceeding HK$37 million."
-      },
-      "zh": {
-        "headline": "六合彩日曆數字中獎注碼逾16萬 派彩逾3700萬",
-        "dek": "星期四攪出1、2、3、6、10、17，中獎注碼逾16萬，總派彩逾3700萬元。"
       }
     }
   ]
