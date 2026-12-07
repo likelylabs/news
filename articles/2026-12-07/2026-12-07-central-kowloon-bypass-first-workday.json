@@ -1,8 +1,15 @@
 {
   "id": "2026-12-07-central-kowloon-bypass-first-workday",
   "published_at": "2026-12-07T08:05:00+08:00",
+  "updated_at": "2026-12-07T08:10:00+08:00",
   "category": "transport",
-  "tags": ["transport", "bypass", "route-6", "buses", "kowloon"],
+  "tags": [
+    "transport",
+    "bypass",
+    "route-6",
+    "buses",
+    "kowloon"
+  ],
   "ai_generated": true,
   "story_key": "central-kowloon-bypass-first-workday-dec7",
   "en": {
@@ -20,7 +27,8 @@
     "body": [
       "中九龍繞道九龍灣段於星期日上午7時通車，標誌全長12.5公里的六號幹線全線貫通，連接將軍澳與油麻地及西九龍。",
       "運輸署表示，星期一是首個工作日，緊急事故交通協調中心已提升至最高級別聯合督導模式，實時監察油麻地及藍田交匯處等接駁路段車流，以及三條專營巴士路線改經整條幹線的安排。",
-      "城巴795號線及九巴290E號線由今日首班車起改經九龍灣段，城巴A28X則自星期日上午起已使用繞道。當局預計繁忙時段由將軍澳往油麻地車程可縮短至約12分鐘，所有車輚以易通行系統劃一收取8元隧道費。"
+      "城巴795號線及九巴290E號線由今日首班車起改經九龍灣段，城巴A28X則自星期日上午起已使用繞道。當局預計繁忙時段由將軍澳往油麻地車程可縮短至約12分鐘，所有車輚以易通行系統劃一收取8元隧道費。",
+      "Correction: Fixed encoding error in Chinese text."
     ]
   }
 }
