@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-07T10:15:02+08:00",
+  "generated_at": "2026-12-07T12:11:28+08:00",
   "live_window_hours": 72,
-  "count": 74,
+  "count": 76,
   "articles": [
+    {
+      "id": "2026-12-07-lifestyle-victorinox-tai-hang-popup",
+      "published_at": "2026-12-07T12:15:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "tai-hang",
+        "pop-up",
+        "workshop",
+        "design"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-lifestyle-victorinox-tai-hang-popup.json",
+      "en": {
+        "headline": "Victorinox opens Tai Hang experience hub until 14 December",
+        "dek": "The Swiss brand’s pop-up at 27-28 Shepherd Street features a knife installation, short films and workshops, open until mid-month."
+      },
+      "zh": {
+        "headline": "維氏大坑體驗店展出至12月14日 設軍刀裝置及工作坊",
+        "dek": "瑞士品牌於施弼街27至28號開設期間限定體驗店，展出拆解軍刀裝置、短片及手作工作坊，平日中午至晚上8時開放。"
+      }
+    },
+    {
+      "id": "2026-12-07-standard-chartered-mobile-resumes",
+      "published_at": "2026-12-07T12:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "banking",
+        "cybersecurity",
+        "standard-chartered"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-standard-chartered-mobile-resumes.json",
+      "en": {
+        "headline": "Standard Chartered resumes Hong Kong mobile banking after security suspension",
+        "dek": "The bank said its mobile app has returned to normal while it tests extra measures for online services, with ATMs and branches unaffected."
+      },
+      "zh": {
+        "headline": "渣打恢復香港手機銀行服務 網上銀行仍測試保安措施",
+        "dek": "銀行表示手機應用程式已回復正常運作，正測試網上銀行的額外安全措施，自助銀行及分行服務未受影響。"
+      }
+    },
     {
       "id": "2026-12-07-hong-kong-gold-exchange-associate-members",
       "published_at": "2026-12-07T10:15:00+08:00",
