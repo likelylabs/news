@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-07T14:14:55+08:00",
+  "generated_at": "2026-12-07T16:37:52+08:00",
   "live_window_hours": 72,
-  "count": 77,
+  "count": 72,
   "articles": [
+    {
+      "id": "2026-12-07-eac-ce-election-guidelines-consultation",
+      "published_at": "2026-12-07T16:36:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "election",
+        "eac",
+        "chief-executive",
+        "consultation",
+        "politics"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-eac-ce-election-guidelines-consultation.json",
+      "en": {
+        "headline": "Electoral Affairs Commission opens consultation on 2027 Chief Executive election…",
+        "dek": "The public can submit views until 21 December on proposed updates based on the 2022 guidelines and recent election rules."
+      },
+      "zh": {
+        "headline": "選管會就 2027年行政長官選舉活動指引展開公眾諮詢",
+        "dek": "公眾可於12月21日前提交意見，指引基於2022年版本及近期選舉規則更新。"
+      }
+    },
+    {
+      "id": "2026-12-07-hkma-rmb-liquidity-tender",
+      "published_at": "2026-12-07T16:36:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hkma",
+        "rmb",
+        "finance",
+        "liquidity"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-hkma-rmb-liquidity-tender.json",
+      "en": {
+        "headline": "HKMA launches weekly 7-day offshore RMB liquidity tender from 23 December",
+        "dek": "The facility offers RMB10 billion in short-term funds via competitive tenders to participating banks of the RMB Business Facility."
+      },
+      "zh": {
+        "headline": "金管局推出7天離岸人民幣流動資金投標安排 12月23日起每周進行",
+        "dek": "安排總額度100億元人民幣，供人民幣業務資金安排參與銀行以競投方式獲取短期資金。"
+      }
+    },
+    {
+      "id": "2026-12-07-san-po-kong-kmb-bus-collision",
+      "published_at": "2026-12-07T16:36:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "accident",
+        "kmb",
+        "san-po-kong",
+        "kowloon"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-07/2026-12-07-san-po-kong-kmb-bus-collision.json",
+      "en": {
+        "headline": "Thirty-three injured in San Po Kong double-decker bus collision",
+        "dek": "Police said 12 men and 21 women suffered minor injuries after two KMB buses collided on Choi Hung Road around 12:30pm."
+      },
+      "zh": {
+        "headline": "新蒲崗兩輛九巴相撞 33人輕傷",
+        "dek": "警方表示，彩虹道近韻園約下午12時半發生九巴相撞，12男21女受輕傷。"
+      }
+    },
     {
       "id": "2026-12-07-francis-chan-hkbu-president",
       "published_at": "2026-12-07T14:15:00+08:00",
@@ -1544,188 +1613,6 @@
       "zh": {
         "headline": "衞生防護中心調查一宗26歲男子猴痘確診個案",
         "dek": "病人上月下旬出現發燒，星期三轉往瑪嘉烈醫院隔離治療，並報稱在港與一名陌生男子有高風險性接觸。"
-      }
-    },
-    {
-      "id": "2026-12-04-fehd-staff-suspended-half-pay",
-      "published_at": "2026-12-04T16:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "fehd",
-        "police",
-        "crime",
-        "civil-service",
-        "hawker"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-fehd-staff-suspended-half-pay.json",
-      "en": {
-        "headline": "FEHD director suspends 13 staff and withholds half pay after fraud arrests",
-        "dek": "Albert Yuen said the 13 hawker control officers were suspended immediately with half their salary withheld after police arrested them on suspicion of conspiracy to defraud."
-      },
-      "zh": {
-        "headline": "食環署署長即時停職13名職員並扣起一半薪酬",
-        "dek": "袁旭健表示，警方以涉嫌串謀詐騙拘捕13名小販管理人員後，部門已即時將他們停職，並在停職期間扣起一半薪酬。"
-      }
-    },
-    {
-      "id": "2026-12-04-hung-hom-rolex-charges-court",
-      "published_at": "2026-12-04T16:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "court",
-        "police",
-        "hung-hom",
-        "robbery"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-hung-hom-rolex-charges-court.json",
-      "en": {
-        "headline": "Two men charged over HK$12 million Hung Hom Rolex robbery appear in court",
-        "dek": "A 28-year-old local man faces a robbery charge and a 21-year-old Pakistani man faces assisting an offender after seven were arrested over the theft of 221 Rolex watches."
-      },
-      "zh": {
-        "headline": "紅磡1200萬勞力士劫案兩男被控今早提堂",
-        "dek": "28歲本地男子被控行劫，21歲巴基斯坦裔男子被控協助罪犯，警方早前拘捕7人，涉搶走221隻勞力士手錶。"
-      }
-    },
-    {
-      "id": "2026-12-04-joshua-wong-appeal-sentence",
-      "published_at": "2026-12-04T16:26:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "crime",
-        "court",
-        "national-security"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-joshua-wong-appeal-sentence.json",
-      "en": {
-        "headline": "Joshua Wong appeals 10-year sentence for foreign collusion",
-        "dek": "The former activist filed the appeal on Thursday against the High Court term imposed last month after he pleaded guilty to conspiracy to collude with foreign forces."
-      },
-      "zh": {
-        "headline": "黃之鋒就 10年監禁刑罰提出上訴",
-        "dek": "前社運人士星期四就高等法院上月因他承認串謀勾結外國勢力罪名判處的刑期提出上訴。"
-      }
-    },
-    {
-      "id": "2026-12-04-lee-ying-chi-arrest-restriction",
-      "published_at": "2026-12-04T16:26:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "national-security",
-        "court"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-lee-ying-chi-arrest-restriction.json",
-      "en": {
-        "headline": "National security police arrest woman over alleged breach of restriction order",
-        "dek": "Police detained a 58-year-old woman in Sham Shui Po on Thursday after she was found to have entered prohibited places twice, in breach of a court order issued following an earlier arrest."
-      },
-      "zh": {
-        "headline": "國安處拘捕女子 涉違反行動限制令",
-        "dek": "警方星期四在深水埗拘捕一名58歲女子，指她兩度進入行動限制令指明不得進入的地方，違反法庭命令。"
-      }
-    },
-    {
-      "id": "2026-12-04-abby-choi-murder-verdict-life-sentences",
-      "published_at": "2026-12-04T14:15:00+08:00",
-      "updated_at": "2026-12-04T14:16:00+08:00",
-      "category": "crime",
-      "tags": [
-        "crime",
-        "court",
-        "high-court",
-        "jury",
-        "abby-choi"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-abby-choi-murder-verdict-life-sentences.json",
-      "en": {
-        "headline": "High Court jury convicts three men of murdering Abby Choi and sentences them to life",
-        "dek": "Deputy Judge Brian Keith called the 2023 killing slaughter after the eight-member jury found Alex Kwong, Anthony Kwong and Kwong Kau guilty of murder."
-      },
-      "zh": {
-        "headline": "高等法院陪審團裁定三名男子謀殺蔡天鳳罪成 即時判處終身監禁",
-        "dek": "副法官祁彥輝形容2023年的殺害行為是屠殺，陪審團裁定鄺港傑、鄺港智及鄺球謀殺罪成。"
-      }
-    },
-    {
-      "id": "2026-12-04-cathay-pacific-harbin-flights",
-      "published_at": "2026-12-04T14:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "tourism",
-        "airport",
-        "transport",
-        "greater-bay-area"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-cathay-pacific-harbin-flights.json",
-      "en": {
-        "headline": "Cathay Pacific to launch four-times-weekly direct flights to Harbin from 8 January",
-        "dek": "The Airbus A321neo service will take the Cathay Group’s Chinese mainland network to 27 destinations, with the airline saying it will support trade and tourism links with northeastern China."
-      },
-      "zh": {
-        "headline": "國泰航空明年1月8日起開辦每周四班香港直飛哈爾濱航班",
-        "dek": "航線以空中巴士A321neo營運，集團中國內地航點將增至27個，國泰表示有助促進東北地區與世界的商貿及旅遊聯繫。"
-      }
-    },
-    {
-      "id": "2026-12-04-plastic-beverage-carton-prs-consultation",
-      "published_at": "2026-12-04T14:15:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "environment",
-        "legislation",
-        "legco",
-        "recycling",
-        "government"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-plastic-beverage-carton-prs-consultation.json",
-      "en": {
-        "headline": "Government consults on producer scheme for plastic bottles and cartons with 10-cent rebate",
-        "dek": "The Environment and Ecology Bureau has submitted proposals to LegCo for a scheme covering containers from 100 ml to 2 litres, with phased recovery targets from 2029 and full rollout in 2031."
-      },
-      "zh": {
-        "headline": "政府就膠樽及紙包飲品盒生產者責任計劃諮詢 建議每容器回贈不少於1角",
-        "dek": "環境及生態局向立法會提交文件，計劃涵蓋100毫升至2公升容器，2029年起分階段設定回收目標，2031年全面推行。"
-      }
-    },
-    {
-      "id": "2026-12-04-private-healthcare-price-transparency-regulation",
-      "published_at": "2026-12-04T14:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "legislation",
-        "lo-chung-mau",
-        "legco",
-        "hospital"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-private-healthcare-price-transparency-regulation.json",
-      "en": {
-        "headline": "Government gazettes rule requiring price transparency at private healthcare sites",
-        "dek": "The Private Healthcare Facilities (Price Transparency) Regulation requires licensed facilities to publish fee information, with private hospitals also providing patient-specific budget estimates from 2027."
-      },
-      "zh": {
-        "headline": "政府刊憲規定私營醫療機構須提高收費透明度",
-        "dek": "《私營醫療機構（收費透明度）規例》要求持牌機構公開價目資料，私家醫院亦須由2027年起向病人提供服務費用預算。"
       }
     }
   ]
