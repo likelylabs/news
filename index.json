@@ -1,8 +1,78 @@
 {
-  "generated_at": "2026-12-07T22:15:47+08:00",
+  "generated_at": "2026-12-08T00:04:26+08:00",
   "live_window_hours": 72,
-  "count": 74,
+  "count": 73,
   "articles": [
+    {
+      "id": "2026-12-08-contiocean-sfc-suspension",
+      "published_at": "2026-12-08T00:05:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "finance",
+        "sfc",
+        "ipo",
+        "stocks"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-contiocean-sfc-suspension.json",
+      "en": {
+        "headline": "SFC suspends ContiOcean shares over suspected IPO rigging",
+        "dek": "The regulator ordered a trading halt from 9am Monday, citing concerns that listing proceeds were channelled back to placees and that disclosures may be materially false or misleading."
+      },
+      "zh": {
+        "headline": "證監會指令停牌 ContiOcean 涉懷疑首次公開招股操縱",
+        "dek": "監管機構周一早上九時起暫停股份買賣，指集資所得可能回流予配售對象，且披露文件或含重大失實或誤導陳述。"
+      }
+    },
+    {
+      "id": "2026-12-08-dangan-islands-boat-collision",
+      "published_at": "2026-12-08T00:05:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "accident",
+        "marine",
+        "rescue",
+        "gfs"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-dangan-islands-boat-collision.json",
+      "en": {
+        "headline": "Flying Service airlifts four after Hong Kong-registered boat hits rocks near Dangan…",
+        "dek": "Four people with head or hand injuries were taken to Eastern Hospital after the pleasure vessel struck rocks outside Hong Kong waters on Monday evening."
+      },
+      "zh": {
+        "headline": "政府飛行服務隊直升機救起四人 本港註冊遊樂船擔桿列島附近觸礁",
+        "dek": "四人頭或手部受傷，由直升機送東區醫院，事發周一晚上南丫島以南約30公里非香港水域。"
+      }
+    },
+    {
+      "id": "2026-12-08-hsitp-land-tenders-awarded",
+      "published_at": "2026-12-08T00:05:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "technology",
+        "northern-metropolis",
+        "land",
+        "innovation",
+        "hsitp"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-hsitp-land-tenders-awarded.json",
+      "en": {
+        "headline": "Hong Kong-Shenzhen Innovation and Technology Park awards five parcels for over HK$1.2…",
+        "dek": "Winners including China Merchants, China Resources, Futu and a quantum technology firm will develop AI, life sciences, quantum and fintech projects under 50-year leases."
+      },
+      "zh": {
+        "headline": "河套創科園區批出五幅用地 總地價逾12億元",
+        "dek": "中標企業包括招商局、華潤、富途及量子科技公司，將發展人工智能、生命健康、量子計算及金融科技項目，批租期至2076年。"
+      }
+    },
     {
       "id": "2026-12-07-broadway-circuit-membership-data-breach",
       "published_at": "2026-12-07T22:15:00+08:00",
@@ -1571,93 +1641,6 @@
       "zh": {
         "headline": "天文台預計週末溫暖潮濕 市區最高約27度",
         "dek": "清勁偏東氣流影響廣東沿岸，本港大致多雲，初時有一兩陣雨，下午有陽光，晚上沿岸有薄霧。"
-      }
-    },
-    {
-      "id": "2026-12-04-ai-city-brain-task-force-meeting",
-      "published_at": "2026-12-04T22:30:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "ai",
-        "government",
-        "emergency"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-ai-city-brain-task-force-meeting.json",
-      "en": {
-        "headline": "Chief Secretary chairs first meeting of AI City Brain Task Force",
-        "dek": "Chan Kwok-ki instructed bureaux and departments to support data sharing and technical integration so the system can launch its extreme-weather interface before the 2027 typhoon season."
-      },
-      "zh": {
-        "headline": "陳國基主持AI城市大腦系統工作組首次會議",
-        "dek": "政務司長指示各政策局及部門全力支援數據共享和技術整合，目標在2027年風季前推出極端天氣情境的主要界面。"
-      }
-    },
-    {
-      "id": "2026-12-04-customs-airport-cannabis-seizure",
-      "published_at": "2026-12-04T22:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "airport",
-        "drugs",
-        "crime"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-customs-airport-cannabis-seizure.json",
-      "en": {
-        "headline": "Customs seize 15 kg of suspected cannabis from two airport passengers",
-        "dek": "A 39-year-old Mainland man and a 29-year-old South African man were arrested after officers found the drugs in their check-in baggage on consecutive days."
-      },
-      "zh": {
-        "headline": "海關機場檢獲約15公斤懷疑大麻花 兩名旅客被捕",
-        "dek": "一名39歲內地男子及一名29歲南非男子分別在12月3日及4日入境時，行李箱內被發現藏有懷疑大麻花，已被拘捕。"
-      }
-    },
-    {
-      "id": "2026-12-04-hkmu-data-breach-potential-670k",
-      "published_at": "2026-12-04T22:30:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "data-breach",
-        "privacy",
-        "hkmu"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-hkmu-data-breach-potential-670k.json",
-      "en": {
-        "headline": "Metropolitan University data breach may have affected about 670,000 people",
-        "dek": "The university said an unauthorised intrusion into its IT systems was discovered last month and the Privacy Commissioner has received two enquiries and two complaints."
-      },
-      "zh": {
-        "headline": "都會大學資料外泄事故潛在受影響人士約67萬",
-        "dek": "大學上月發現資訊系統遭未經授權入侵，私隱專員公署已接獲兩宗查詢及兩宗投訴，涉個人資料包括身分證及護照號碼。"
-      }
-    },
-    {
-      "id": "2026-12-04-immigration-illegal-worker-23-arrests",
-      "published_at": "2026-12-04T22:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "immigration",
-        "crime",
-        "illegal-workers"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-04/2026-12-04-immigration-illegal-worker-23-arrests.json",
-      "en": {
-        "headline": "Immigration officers arrest 23 in anti-illegal worker operations",
-        "dek": "Nineteen suspected illegal workers and four suspected employers were detained during territory-wide raids on restaurants, renovation flats and construction sites from 27 November to 3 December."
-      },
-      "zh": {
-        "headline": "入境處反非法勞工行動拘捕23人",
-        "dek": "11月27日至12月3日期間，入境處在全港多個目標地點進行行動，拘捕19名懷疑非法勞工及4名懷疑僱主。"
       }
     }
   ]
