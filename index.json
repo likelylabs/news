@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-08T02:03:16+08:00",
+  "generated_at": "2026-12-08T04:17:07+08:00",
   "live_window_hours": 72,
-  "count": 73,
+  "count": 69,
   "articles": [
+    {
+      "id": "2026-12-08-lifestyle-hkir-carnival-2026",
+      "published_at": "2026-12-08T04:17:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "lifestyle",
+        "horse-racing",
+        "sha-tin",
+        "hkir",
+        "carnival"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-lifestyle-hkir-carnival-2026.json",
+      "en": {
+        "headline": "Hong Kong International Races week builds toward Sha Tin carnival and Group 1 meeting",
+        "dek": "The Hong Kong Jockey Club stages a family carnival at Sha Tin on 12 December ahead of the LONGINES Hong Kong International Races the following day."
+      },
+      "zh": {
+        "headline": "香港國際賽事週展開 沙田嘉年華及一級賽週日登場",
+        "dek": "香港賽馬會12月12日在沙田舉行賽前嘉年華，翌日沙田舉行浪琴香港國際賽事四場一級賽。"
+      }
+    },
     {
       "id": "2026-12-08-bute-street-van-crash-death",
       "published_at": "2026-12-08T02:10:00+08:00",
@@ -1530,119 +1553,6 @@
       "zh": {
         "headline": "太古坊白色聖誕市集本週末繼續舉行至星期日",
         "dek": "免費活動在糖廠街及太古廣場設有61個零售及美食攤檔、週末兒童區及表演，收益支持慈善機構。"
-      }
-    },
-    {
-      "id": "2026-12-05-fehd-hawker-officers-interdiction",
-      "published_at": "2026-12-05T02:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "fehd",
-        "police",
-        "government",
-        "civil-service"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-fehd-hawker-officers-interdiction.json",
-      "en": {
-        "headline": "FEHD interdicts 13 hawker control officers and withholds half pay after fraud arrests",
-        "dek": "The department said the officers, arrested by police on suspicion of conspiracy to defraud, had used union leave for private matters on seven occasions between August and November."
-      },
-      "zh": {
-        "headline": "食環署即時停職13名小販管理人員並扣減半薪 涉串謀詐騙被捕",
-        "dek": "署方表示，該批人員被警方以涉嫌串謀詐騙拘捕，曾於8月至11月間七次以工會事務為由申請離職處理私人事務。"
-      }
-    },
-    {
-      "id": "2026-12-05-lifestyle-open-house-hong-kong",
-      "published_at": "2026-12-05T02:10:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "architecture",
-        "heritage",
-        "events",
-        "open-house"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-lifestyle-open-house-hong-kong.json",
-      "en": {
-        "headline": "Open House Hong Kong opens more than 80 sites this weekend including Haw Par Mansion",
-        "dek": "The third edition of the architecture festival runs until 13 December, with guided tours and self-guided visits across heritage buildings and urban spaces."
-      },
-      "zh": {
-        "headline": "打開香港建築節本週末開放逾80個場地 包括虎豹別墅",
-        "dek": "第三屆活動至12月13日結束，提供導賞團及自由參觀，涵蓋歷史建築及城市空間。"
-      }
-    },
-    {
-      "id": "2026-12-05-beverage-container-recycling",
-      "published_at": "2026-12-05T02:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "environment",
-        "recycling",
-        "government",
-        "legco"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-beverage-container-recycling.json",
-      "en": {
-        "headline": "Government proposes at least 10-cent rebate for returned drink bottles and cartons",
-        "dek": "The Environment and Ecology Bureau outlined a producer responsibility scheme covering plastic bottles and cartons, with preparations to start in 2028."
-      },
-      "zh": {
-        "headline": "政府建議回收飲品膠樽及紙包盒每件回贈不少於1毫",
-        "dek": "環境及生態局向立法會提交文件，建議推行生產者責任計劃，目標2028年進入準備期。"
-      }
-    },
-    {
-      "id": "2026-12-05-cathay-harbin-flights",
-      "published_at": "2026-12-05T02:05:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "aviation",
-        "cathay",
-        "travel"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-cathay-harbin-flights.json",
-      "en": {
-        "headline": "Cathay Pacific to launch non-stop flights to Harbin from January",
-        "dek": "The airline will operate four weekly services from 8 January 2027, expanding the group’s mainland network to 27 destinations."
-      },
-      "zh": {
-        "headline": "國泰航空明年1月開辦香港往返哈爾濱直航",
-        "dek": "航空公司將於2027年1月8日起每週四班，進一步將集團內地航點擴展至27個。"
-      }
-    },
-    {
-      "id": "2026-12-05-lifestyle-clockenflap-weekend",
-      "published_at": "2026-12-05T02:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "festival",
-        "music",
-        "central",
-        "concert"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-lifestyle-clockenflap-weekend.json",
-      "en": {
-        "headline": "Clockenflap music and arts festival continues at Central Harbourfront this weekend",
-        "dek": "The three-day event runs until Sunday with headliners including Hayley Williams on Saturday and Turnstile on Sunday, at the Central Harbourfront Event Space."
-      },
-      "zh": {
-        "headline": "Clockenflap音樂及藝術節本週末繼續在中環海濱舉行",
-        "dek": "三日活動至星期日結束，星期六由Hayley Williams壓軸，星期日由Turnstile壓軸，場地為中環海濱活動空間。"
       }
     }
   ]
