@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-08T22:15:08+08:00",
+  "generated_at": "2026-12-09T00:04:23+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 86,
   "articles": [
+    {
+      "id": "2026-12-09-customs-airport-7kg-cannabis",
+      "published_at": "2026-12-09T00:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "drugs",
+        "cannabis"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-customs-airport-7kg-cannabis.json",
+      "en": {
+        "headline": "Customs seize 7kg suspected cannabis buds at airport, arrest passenger",
+        "dek": "A 30-year-old mainland man arriving from Bangkok via Manila was found with the drugs in his check-in baggage and 156 duty-not-paid cigarettes."
+      },
+      "zh": {
+        "headline": "海關機場檢獲約7公斤懷疑大麻花 拘捕30歲內地男旅客",
+        "dek": "該男子由曼谷經馬尼拉抵港，寄艙行李內藏有毒品，隨身行李另有156支未完稅香煙。"
+      }
+    },
+    {
+      "id": "2026-12-09-lifestyle-east-kowloon-youth-theatre",
+      "published_at": "2026-12-09T00:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "theatre",
+        "east-kowloon",
+        "youth",
+        "performance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-lifestyle-east-kowloon-youth-theatre.json",
+      "en": {
+        "headline": "Youth theatre showcase stages student works at East Kowloon Cultural Centre",
+        "dek": "The one-night event on Wednesday features short performances in drama, musical, Cantonese opera, dance and music by students, with tickets at HK$138."
+      },
+      "zh": {
+        "headline": "東九文化中心青年劇場匯演 學生短作登台",
+        "dek": "星期三晚一場限定演出，涵蓋戲劇、音樂劇、粵劇、舞蹈及音樂，票價138元。"
+      }
+    },
     {
       "id": "2026-12-08-fairview-park-water-loss-report",
       "published_at": "2026-12-08T22:14:00+08:00",
