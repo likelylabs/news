@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-08-schsa-data-breach",
+  "published_at": "2026-12-08T20:25:00+08:00",
+  "category": "technology",
+  "tags": ["technology", "cybersecurity", "data-breach", "privacy", "elderly"],
+  "breaking": false,
+  "ai_generated": true,
+  "story_key": "schsa-one-link-care-data-breach",
+  "en": {
+    "headline": "Senior Home Safety Association reports data breach affecting about 40,000 users",
+    "dek": "The association said an unauthorised party used a stolen employee account to access names, addresses and phone numbers in its One-link Care system.",
+    "body": [
+      "The Senior Citizens Home Safety Association said it discovered a cybersecurity incident on Monday evening in which an unauthorised third party used a stolen employee account to access personal data in its One-link Care system.",
+      "Preliminary investigations showed the incident involved the personal data of about 40,000 One-link Care app account holders or service users, including names, gender, addresses, email addresses and phone numbers. The data did not include identity document numbers. The association said the incident may also have involved the personal data of about 1,000 of its contract employees.",
+      "The association said it had immediately restricted access to the system, begun close monitoring of access status and launched a comprehensive security assessment. It has reported the matter to the Office of the Privacy Commissioner for Personal Data and to the police, and said it would notify affected people as soon as possible.",
+      "The association urged service users and app account holders to remain alert for suspicious phone calls, emails, text messages or links, and not to disclose personal information to anyone claiming to represent the association."
+    ]
+  },
+  "zh": {
+    "headline": "長者安居協會公布網絡安全事件 涉約四萬名管家易用戶資料",
+    "dek": "協會指有第三方盜用員工賬戶存取一線通管家易系統，涉及姓名、地址及電話等資料，不涉身份證號碼。",
+    "body": [
+      "長者安居協會表示，昨晚發現一宗網絡安全事件，有未經授權的第三方盜用員工賬戶，存取「一線通管家易」系統內的個人資料。",
+      "初步調查顯示，事件涉及約四萬名「管家易」應用程式賬戶持有人或服務使用者的個人資料，包括姓名、性別、地址、電郵及電話號碼，但不涉及身份證明文件號碼。協會指事件或涉及約一千名合約員工的個人資料。",
+      "協會表示已即時限制系統存取權限、嚴密監控存取狀態，並進行全面安全評估，同時已通報私隱專員公署及向警方報案，並將盡快通知受影響人士。",
+      "協會呼籲所有服務使用者及應用程式賬戶持有人提高警覺，留意任何可疑來電、電郵、短訊或連結，切勿向第三方透露個人資料。"
+    ]
+  }
+}
