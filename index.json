@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-08T12:11:02+08:00",
+  "generated_at": "2026-12-08T12:14:07+08:00",
   "live_window_hours": 72,
-  "count": 74,
+  "count": 77,
   "articles": [
+    {
+      "id": "2026-12-08-broadway-circuit-data-breach",
+      "published_at": "2026-12-08T12:20:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "data-breach",
+        "cinema",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-broadway-circuit-data-breach.json",
+      "en": {
+        "headline": "Broadway Circuit says cyberattack exposed data of about 30,000 members",
+        "dek": "The cinema chain detected unauthorised access on Saturday and said no credit card details were involved as it does not store them."
+      },
+      "zh": {
+        "headline": "百老匯院線稱會員系統遭網絡攻擊 約3萬人資料外洩",
+        "dek": "院線周六偵測到未經授權存取，指不儲存信用卡資料，事件不涉財務資料。"
+      }
+    },
+    {
+      "id": "2026-12-08-causeway-bay-running-class-death",
+      "published_at": "2026-12-08T12:20:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "accident",
+        "causeway-bay",
+        "sports"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-causeway-bay-running-class-death.json",
+      "en": {
+        "headline": "65-year-old man dies after collapsing during Causeway Bay running class",
+        "dek": "The man, surnamed Lam, collapsed while resting after a warm-up jog on Monday evening and died in hospital."
+      },
+      "zh": {
+        "headline": "銅鑼灣跑步班65歲男子熱身後暈倒 送院不治",
+        "dek": "林姓男子周一晚在運動場熱身慢跑後休息期間突然向前倒下，送律敦治醫院後不治。"
+      }
+    },
+    {
+      "id": "2026-12-08-kuxin-microelectronics-ipo-debut",
+      "published_at": "2026-12-08T12:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "ipo",
+        "technology",
+        "semiconductors",
+        "stocks"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-kuxin-microelectronics-ipo-debut.json",
+      "en": {
+        "headline": "Hefei Kuxin Microelectronics shares more than double on Hong Kong debut",
+        "dek": "The drone video chip designer opened 99 percent above its offer price after raising about HK$450 million."
+      },
+      "zh": {
+        "headline": "合肥酷芯微電子港股首日掛牌 股價較招股價翻倍",
+        "dek": "無人機影片晶片設計商開報較招股價高99%，早段最多升逾一倍，招股集資約4.5億元。"
+      }
+    },
     {
       "id": "2026-12-08-anoc-general-assembly-opens",
       "published_at": "2026-12-08T12:10:00+08:00",
