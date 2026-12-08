@@ -1,18 +1,6 @@
 {
   "covered": [
     {
-      "key": "lifestyle-sushi-zanmai-tst-opening-nov24",
-      "id": "2026-11-25-lifestyle-sushi-zanmai-tst",
-      "first_seen": "2026-11-25T02:15:00+08:00",
-      "headline_en": "Sushi Zanmai opens first Hong Kong restaurant in Tsim Sha Tsui"
-    },
-    {
-      "key": "lifestyle-bar-camillo-rosewood-opening",
-      "id": "2026-11-25-lifestyle-bar-camillo-rosewood",
-      "first_seen": "2026-11-25T04:20:00+08:00",
-      "headline_en": "Bar Camillo opens at Rosewood Hong Kong with Bar Leone founders"
-    },
-    {
       "key": "customs-airport-cannabis-bust-nov24",
       "id": "2026-11-25-customs-airport-cannabis-bust",
       "first_seen": "2026-11-25T08:09:00+08:00",
@@ -2339,7 +2327,19 @@
       "id": "2026-12-09-mark-six-draw-results-dec8",
       "first_seen": "2026-12-09T02:05:00+08:00",
       "headline_en": "No first prize winner in Tuesday Mark Six as jackpot rolls to Thursday"
+    },
+    {
+      "key": "causeway-bay-hsbc-cheque-id-theft-dec8",
+      "id": "2026-12-09-causeway-bay-cheque-theft-arrest",
+      "first_seen": "2026-12-09T04:30:00+08:00",
+      "headline_en": "Police arrest woman over attempt to cash cheque with found identity card"
+    },
+    {
+      "key": "thunderstorm-warning-dec9-0400",
+      "id": "2026-12-09-thunderstorm-warning-dec9",
+      "first_seen": "2026-12-09T04:30:00+08:00",
+      "headline_en": "Observatory issues Thunderstorm Warning valid until 6am"
     }
   ],
-  "updated_at": "2026-12-09T02:03:50+08:00"
+  "updated_at": "2026-12-09T04:26:39+08:00"
 }

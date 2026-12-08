@@ -1,8 +1,51 @@
 {
-  "generated_at": "2026-12-09T02:03:50+08:00",
+  "generated_at": "2026-12-09T04:26:39+08:00",
   "live_window_hours": 72,
-  "count": 88,
+  "count": 86,
   "articles": [
+    {
+      "id": "2026-12-09-causeway-bay-cheque-theft-arrest",
+      "published_at": "2026-12-09T04:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "causeway-bay",
+        "theft"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-causeway-bay-cheque-theft-arrest.json",
+      "en": {
+        "headline": "Police arrest woman over attempt to cash cheque with found identity card",
+        "dek": "A 28-year-old Bangladeshi woman was arrested on Tuesday after bank staff at an HSBC branch in Causeway Bay alerted police."
+      },
+      "zh": {
+        "headline": "女子涉用拾獲身份證到銅鑼灣滙豐兌票被捕",
+        "dek": "28歲孟加拉裔女子周二被拘捕，警方指她早前在的士內拾獲身份證及支票。"
+      }
+    },
+    {
+      "id": "2026-12-09-thunderstorm-warning-dec9",
+      "published_at": "2026-12-09T04:30:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "thunderstorm",
+        "hko"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-thunderstorm-warning-dec9.json",
+      "en": {
+        "headline": "Observatory issues Thunderstorm Warning valid until 6am",
+        "dek": "The Hong Kong Observatory raised the warning at 4am on Wednesday, expecting a few thunderstorms over the territory."
+      },
+      "zh": {
+        "headline": "天文台上午4時發出雷暴警告 有效至上午6時",
+        "dek": "天文台預料香港有幾陣雷暴，呼籲市民採取預防措施。"
+      }
+    },
     {
       "id": "2026-12-09-lifestyle-longines-ijc-happy-valley",
       "published_at": "2026-12-09T02:05:00+08:00",
@@ -1890,95 +1933,6 @@
       "zh": {
         "headline": "太古坊白色聖誕市集今日最後一天",
         "dek": "太古地產主辦的四日市集在糖廠街及太古廣場進行，至晚上8時結束，周末設兒童區，免費入場。"
-      }
-    },
-    {
-      "id": "2026-12-06-central-kowloon-bypass-full-opening",
-      "published_at": "2026-12-06T04:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "route-6",
-        "kowloon",
-        "toll"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-central-kowloon-bypass-full-opening.json",
-      "en": {
-        "headline": "Central Kowloon Bypass fully opens at 7am completing Route 6",
-        "dek": "The Kowloon Bay section opens this morning with an $8 flat toll, cutting peak travel between Tseung Kwan O and Yau Ma Tei to about 12 minutes."
-      },
-      "zh": {
-        "headline": "中九龍繞道九龍灣段今早七時通車 六號幹線全線開通",
-        "dek": "九龍灣段今早通車，全日劃一收費八元，繁忙時段將軍澳往油麻地行車時間料可減至約十二分鐘。"
-      }
-    },
-    {
-      "id": "2026-12-06-chikungunya-local-case-tsing-yi",
-      "published_at": "2026-12-06T04:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "chikungunya",
-        "tsing-yi",
-        "mosquito"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-chikungunya-local-case-tsing-yi.json",
-      "en": {
-        "headline": "Centre for Health Protection records new local Chikungunya case linked to Tsing Yi trail",
-        "dek": "A 67-year-old woman from Kwai Tsing who hiked the Tsing Yi Nature Trails on 29 November is stable in hospital after testing positive."
-      },
-      "zh": {
-        "headline": "衞生防護中心錄得新一宗本地基孔肯雅熱個案 涉青衣自然徑行山",
-        "dek": "一名居於葵青區的六十七歲女子十一月二十九日在青衣自然徑行山後確診，目前情況穩定。"
-      }
-    },
-    {
-      "id": "2026-12-06-ma-on-shan-sun-yi-new-village-fire",
-      "published_at": "2026-12-06T02:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "ma-on-shan",
-        "fire",
-        "village",
-        "emergency"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-ma-on-shan-sun-yi-new-village-fire.json",
-      "en": {
-        "headline": "Firefighters put out village house blaze in Ma On Shan after explosion sound",
-        "dek": "Crews extinguished a fire at a village house in Sun Yi New Village in about 27 minutes on Saturday evening; no injuries were reported."
-      },
-      "zh": {
-        "headline": "馬鞍山信義新村村屋起火傳爆炸聲 消防約半小時救熄無人傷",
-        "dek": "警方晚上8時43分接報信義新村有村屋起火並傳出爆炸聲，消防派出煙帽隊及一條喉灌救，約27分鐘後將火撲熄。"
-      }
-    },
-    {
-      "id": "2026-12-06-yau-tsim-rental-scam-students-arrests",
-      "published_at": "2026-12-06T02:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "scam",
-        "police",
-        "yau-tsim",
-        "students"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-yau-tsim-rental-scam-students-arrests.json",
-      "en": {
-        "headline": "Police arrest two women in rental scam targeting mainland students",
-        "dek": "Yau Tsim officers arrested two women after an undercover operation into fake listings that cost at least 10 students HK$150,000; three suspects remain at large."
-      },
-      "zh": {
-        "headline": "警方拘捕兩名女子 涉針對港漂學生的假租盤詐騙案",
-        "dek": "油尖警區透過放蛇行動拘捕兩名女子，涉及至少八宗假租盤詐騙案，最少十名學生損失合15萬元，三名嫌疑人仍在逃。"
       }
     }
   ]
