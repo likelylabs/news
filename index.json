@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-08T14:48:42+08:00",
+  "generated_at": "2026-12-08T16:23:56+08:00",
   "live_window_hours": 72,
-  "count": 76,
+  "count": 79,
   "articles": [
+    {
+      "id": "2026-12-08-bus-fare-increases-approved",
+      "published_at": "2026-12-08T16:23:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "bus",
+        "fare",
+        "kmb",
+        "citybus"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-bus-fare-increases-approved.json",
+      "en": {
+        "headline": "Executive Council approves bus fare rises of 7.3 to 9 percent from January",
+        "dek": "KMB, Citybus and New Lantao Bus will raise fares on 3 January 2027 while Long Win's application is rejected; most commuting routes rise by HK$2 or less."
+      },
+      "zh": {
+        "headline": "行會批准九巴加7.3% 城巴加9% 嶼巴加8.5% 明年1月3日生效",
+        "dek": "龍運加價申請被否決；新票價下99.9%通勤路線每程加幅兩元或以下，逾九成加幅一元或以下。"
+      }
+    },
+    {
+      "id": "2026-12-08-chau-foundation-medical-scholarships",
+      "published_at": "2026-12-08T16:23:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "education",
+        "health",
+        "scholarships",
+        "hku",
+        "cuhk"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-chau-foundation-medical-scholarships.json",
+      "en": {
+        "headline": "H.S. Chau Foundation donates HK$150 million for women in graduate medical programmes",
+        "dek": "The need-based scholarships at HKU, CUHK and HKUST aim to support women returning to full-time study and address women's health needs."
+      },
+      "zh": {
+        "headline": "周凱旋基金會捐1.5億元 資助三間大學女醫科研究生",
+        "dek": "港大、中大及科大各獲5,000萬元設立以經濟需要為本的獎學金，支援持有學士學位的女性修讀醫科研究生課程。"
+      }
+    },
+    {
+      "id": "2026-12-08-tseung-kwan-o-bus-collision",
+      "published_at": "2026-12-08T16:23:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "accident",
+        "transport",
+        "tseung-kwan-o",
+        "kmb"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-tseung-kwan-o-bus-collision.json",
+      "en": {
+        "headline": "Ten injured in Tseung Kwan O Tunnel Road bus and van collision",
+        "dek": "A Kowloon Motor Bus and a light goods vehicle collided near the Po Lam direction around 2:30pm on Tuesday; the driver and nine passengers suffered minor injuries."
+      },
+      "zh": {
+        "headline": "將軍澳隧道公路九巴與輕型貨車相撞 10人輕傷",
+        "dek": "警方下午約2時半接報，巴士往寶林方向與輕型貨車相撞，車長及9名乘客受傷，全部屬輕傷。"
+      }
+    },
     {
       "id": "2026-12-08-customs-unsafe-folding-tables",
       "published_at": "2026-12-08T14:20:00+08:00",
