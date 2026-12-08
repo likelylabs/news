@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-08T20:23:36+08:00",
+  "generated_at": "2026-12-08T20:25:18+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 83,
   "articles": [
+    {
+      "id": "2026-12-08-doj-belarus-morocco-mous",
+      "published_at": "2026-12-08T20:45:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "justice",
+        "international",
+        "dispute-resolution",
+        "belt-and-road"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-doj-belarus-morocco-mous.json",
+      "en": {
+        "headline": "Justice Department signs dispute resolution MOUs with Belarus and Morocco",
+        "dek": "Secretary for Justice Paul Lam signed the agreements with counterparts from the two countries, the first such deals with European and African jurisdictions."
+      },
+      "zh": {
+        "headline": "律政司與白俄羅斯及摩洛哥簽爭議避免及解決合作備忘錄",
+        "dek": "律政司司長林定國分別與兩國司法部官員簽署，屬首次與歐洲及非洲司法管轄區簽訂同類文件，累計達11份。"
+      }
+    },
+    {
+      "id": "2026-12-08-jlpt-cheating-investigation",
+      "published_at": "2026-12-08T20:45:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "education",
+        "exam",
+        "cheating",
+        "japanese"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-jlpt-cheating-investigation.json",
+      "en": {
+        "headline": "Hong Kong JLPT organiser investigates alleged mass cheating with micro-earpieces",
+        "dek": "The Society of Japanese Language Education Hong Kong said irregularities were found at Sunday's test and an investigation is under way after reports of candidates using hidden devices."
+      },
+      "zh": {
+        "headline": "港日語能力試爆集體作弊疑雲 主辦方正調查微型耳機事件",
+        "dek": "香港日本語教育研究會確認周日考試發現違規情況，多個試場有考生疑佩戴微型耳機被帶走，正跟進調查。"
+      }
+    },
+    {
+      "id": "2026-12-08-rchd-incentives-permanent",
+      "published_at": "2026-12-08T20:45:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "health",
+        "disability",
+        "housing",
+        "welfare"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-rchd-incentives-permanent.json",
+      "en": {
+        "headline": "Government makes permanent enhanced incentives for disability care homes in private…",
+        "dek": "From 20 December, developers can obtain land premium exemptions and floor area concessions with no cap on the number of eligible homes per site."
+      },
+      "zh": {
+        "headline": "殘疾人士院舍鼓勵計劃優化措施12月20日起恆常化",
+        "dek": "私人發展項目提供院舍可獲地價豁免及樓面面積寬免，每幅用地院舍數目不設上限。"
+      }
+    },
     {
       "id": "2026-12-08-cathay-fuel-surcharge-cut",
       "published_at": "2026-12-08T20:25:00+08:00",
