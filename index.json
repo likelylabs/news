@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-08T16:23:56+08:00",
+  "generated_at": "2026-12-08T18:08:29+08:00",
   "live_window_hours": 72,
-  "count": 79,
+  "count": 80,
   "articles": [
+    {
+      "id": "2026-12-08-hang-seng-close-up-dec8",
+      "published_at": "2026-12-08T18:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "stocks",
+        "hang-seng",
+        "technology"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-hang-seng-close-up-dec8.json",
+      "en": {
+        "headline": "Hang Seng Index closes up 0.9 percent as tech shares lead gains",
+        "dek": "The index ended at 22552.78 points on Tuesday, extending gains for a second day, while the Tech Index rose 1.33 percent."
+      },
+      "zh": {
+        "headline": "恒生指數高收0.9% 科技股領漲",
+        "dek": "周二收報22552點，連升兩日；科技指數升1.33%。"
+      }
+    },
+    {
+      "id": "2026-12-08-hko-cold-front-special-tip",
+      "published_at": "2026-12-08T18:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "cold-front",
+        "hko",
+        "temperature"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-hko-cold-front-special-tip.json",
+      "en": {
+        "headline": "Observatory issues special tip as cold front to cross coast tomorrow",
+        "dek": "Showers expected to increase with possible thunderstorms on Wednesday as winds turn northeasterly and temperatures fall later."
+      },
+      "zh": {
+        "headline": "天文台發特別天氣提示 冷鋒明日橫過沿岸",
+        "dek": "預料周三驟雨逐漸增多，日間雨勢有時頗大及可能有雷暴，稍後氣溫顯著下降。"
+      }
+    },
+    {
+      "id": "2026-12-08-kwai-chung-worker-collapse-death",
+      "published_at": "2026-12-08T18:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "accident",
+        "kwai-chung",
+        "workplace"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-kwai-chung-worker-collapse-death.json",
+      "en": {
+        "headline": "52-year-old worker dies after collapsing at Kwai Chung construction site",
+        "dek": "The man was found unconscious by a colleague around midday on Tuesday and was certified dead at Princess Margaret Hospital."
+      },
+      "zh": {
+        "headline": "葵涌貨櫃碼頭南路地盤52歲男工暈倒送院不治",
+        "dek": "今日上午約11時52分工作期間突然暈倒，送瑪嘉烈醫院後證實死亡。"
+      }
+    },
     {
       "id": "2026-12-08-bus-fare-increases-approved",
       "published_at": "2026-12-08T16:23:00+08:00",
@@ -1733,51 +1799,6 @@
       "zh": {
         "headline": "58歲女業主放租墮網戀騙案 損失近200萬元加密貨幣",
         "dek": "警方警告放盤留電話可成騙徒入口，事主先被扮租客聯絡，發展網戀後再被誘投資虛擬貨幣，最終轉走近189萬元。"
-      }
-    },
-    {
-      "id": "2026-12-05-district-flag-day",
-      "published_at": "2026-12-05T16:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "charity",
-        "flag-day",
-        "fundraising"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-district-flag-day.json",
-      "en": {
-        "headline": "Three charities hold district flag sales across Hong Kong today",
-        "dek": "Helping Hand, People Service Centre and New Territories Women & Juveniles Welfare Association are collecting donations on Hong Kong Island, Kowloon and the New Territories until 12.30pm."
-      },
-      "zh": {
-        "headline": "三個慈善團體今日分區賣旗 港島九龍新界同時進行",
-        "dek": "伸手助人協會、民社服務中心及新界婦孺福利會分別在港島、九龍及新界賣旗籌款，至中午12時30分結束。"
-      }
-    },
-    {
-      "id": "2026-12-05-tsing-yi-watch-robbery-arrest",
-      "published_at": "2026-12-05T16:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "tsing-yi",
-        "robbery",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-tsing-yi-watch-robbery-arrest.json",
-      "en": {
-        "headline": "Police arrest 16-year-old in connection with Tsing Yi watch robbery",
-        "dek": "A 16-year-old was arrested early Saturday in Sham Shui Po after a 25-year-old man was robbed of a HK$200,000 watch and cash near Tsing Yi promenade on Friday evening."
-      },
-      "zh": {
-        "headline": "警方拘捕16歲少年 涉青衣海濱名錶劫案",
-        "dek": "一名16歲少年周六凌晨在深水埗被捕，涉嫌周五傍晚在青衣海濱附近公園劫走約20萬元名錶及現金。"
       }
     }
   ]
