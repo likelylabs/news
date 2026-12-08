@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-08T04:17:07+08:00",
+  "generated_at": "2026-12-08T08:05:39+08:00",
   "live_window_hours": 72,
-  "count": 69,
+  "count": 70,
   "articles": [
+    {
+      "id": "2026-12-08-hkbu-chan-ka-leung-president",
+      "published_at": "2026-12-08T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "education",
+        "hkbu",
+        "university",
+        "appointment"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-hkbu-chan-ka-leung-president.json",
+      "en": {
+        "headline": "Baptist University names Francis Chan Ka-leung as next president",
+        "dek": "The former CUHK medical dean will succeed Alexander Wai after the current president’s term ends in July 2027."
+      },
+      "zh": {
+        "headline": "浸大委任陳家亮為下任校長 接替衞炳江",
+        "dek": "前中大醫學院院長將於現任校長任期2027年7月底結束後履新，校方稍後公布就任日期。"
+      }
+    },
+    {
+      "id": "2026-12-08-lifestyle-lv-the-place-k11-opening",
+      "published_at": "2026-12-08T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "fashion",
+        "tsim-sha-tsui",
+        "opening",
+        "k11"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-lifestyle-lv-the-place-k11-opening.json",
+      "en": {
+        "headline": "Louis Vuitton to open The Place at K11 MUSEA on 12 December",
+        "dek": "The Tsim Sha Tsui space will combine a store, Visionary Journeys exhibition, café and chocolate shop on the waterfront."
+      },
+      "zh": {
+        "headline": "路易威登12月12日於K11 MUSEA開設The Place",
+        "dek": "尖沙咀海濱空間結合專門店、Visionary Journeys展覽、咖啡廳及朱古力店。"
+      }
+    },
+    {
+      "id": "2026-12-08-sheung-wan-teen-fall",
+      "published_at": "2026-12-08T08:05:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "accident",
+        "sheung-wan",
+        "hospital",
+        "teen"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-sheung-wan-teen-fall.json",
+      "en": {
+        "headline": "16-year-old conscious after fall onto Sheung Wan canopy",
+        "dek": "Police are investigating after a boy was rescued from a metal canopy behind Bonham Strand and taken to Queen Mary Hospital."
+      },
+      "zh": {
+        "headline": "上環16歲少年墮簷篷清醒送院 警方調查原因",
+        "dek": "少年凌晨跌在文咸東街後巷金屬簷篷，消防員用木梯救下，送瑪麗醫院治理。"
+      }
+    },
     {
       "id": "2026-12-08-lifestyle-hkir-carnival-2026",
       "published_at": "2026-12-08T04:17:00+08:00",
@@ -1508,51 +1575,6 @@
       "zh": {
         "headline": "警方西貢東壩卧底行動拘捕兩名超收車資的士司機",
         "dek": "西貢警區人員假扮乘客，拘捕44歲及66歲男司機，其中一人由東壩前往西貢市中心索取500元車資。"
-      }
-    },
-    {
-      "id": "2026-12-05-hkicpa-data-breach",
-      "published_at": "2026-12-05T04:35:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "data-breach",
-        "privacy",
-        "hkicpa"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-hkicpa-data-breach.json",
-      "en": {
-        "headline": "Hong Kong Institute of CPAs reports data breach affecting about 110,000 members",
-        "dek": "The professional body said hackers accessed names, identity numbers and contact details of current, former and student members, and it has notified police and the privacy commissioner."
-      },
-      "zh": {
-        "headline": "香港會計師公會遭黑客入侵 約11萬會員資料外洩",
-        "dek": "公會表示，黑客未經授權存取及盜取現任、前任及學生會員的姓名、身份證明文件號碼及聯絡資料，已向警方及私隱專員公署通報。"
-      }
-    },
-    {
-      "id": "2026-12-05-lifestyle-white-christmas-street-fair",
-      "published_at": "2026-12-05T04:35:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "taikoo-place",
-        "events",
-        "quarry-bay"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-lifestyle-white-christmas-street-fair.json",
-      "en": {
-        "headline": "White Christmas Street Fair continues at Taikoo Place until Sunday",
-        "dek": "The free event at Tong Chong Street and Taikoo Square features 61 retail and food booths, a weekend Kid Zone and performances, with proceeds supporting charities."
-      },
-      "zh": {
-        "headline": "太古坊白色聖誕市集本週末繼續舉行至星期日",
-        "dek": "免費活動在糖廠街及太古廣場設有61個零售及美食攤檔、週末兒童區及表演，收益支持慈善機構。"
       }
     }
   ]
