@@ -1,8 +1,100 @@
 {
-  "generated_at": "2026-12-08T18:08:29+08:00",
+  "generated_at": "2026-12-08T20:23:36+08:00",
   "live_window_hours": 72,
   "count": 80,
   "articles": [
+    {
+      "id": "2026-12-08-cathay-fuel-surcharge-cut",
+      "published_at": "2026-12-08T20:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "aviation",
+        "cathay",
+        "travel",
+        "fuel-surcharge"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-cathay-fuel-surcharge-cut.json",
+      "en": {
+        "headline": "Cathay Pacific to cut fuel surcharges by up to 30 percent from 16 December",
+        "dek": "Surcharges on flights to the Indian subcontinent and Kazakhstan will fall from HK$633 to HK$441 per sector, while long-haul routes drop about 12.6 percent."
+      },
+      "zh": {
+        "headline": "國泰航空12月16日起下調燃油附加費 最高減幅逾三成",
+        "dek": "往來南亞次大陸及哈薩克斯坦航線由633元減至441元，長途航線減幅約12.6%。"
+      }
+    },
+    {
+      "id": "2026-12-08-ia-mental-health-insurance",
+      "published_at": "2026-12-08T20:25:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "insurance",
+        "mental-health",
+        "regulation",
+        "ia"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-ia-mental-health-insurance.json",
+      "en": {
+        "headline": "Insurance Authority recommends products to encourage early mental health intervention",
+        "dek": "The regulator's report suggests insurers develop coverage focused on common conditions and outcomes rather than service counts alone."
+      },
+      "zh": {
+        "headline": "保監局建議以保險產品創新推動及早介入精神健康問題",
+        "dek": "研究報告提出開發注重預防及成效的產品，並提升承保準則透明度。"
+      }
+    },
+    {
+      "id": "2026-12-08-lifestyle-westk-christmas",
+      "published_at": "2026-12-08T20:25:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "west-kowloon",
+        "festival",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-lifestyle-westk-christmas.json",
+      "en": {
+        "headline": "West Kowloon opens Christmas Town with 12-metre tree and waterfront market",
+        "dek": "The AIA-sponsored programme at the Art Park runs until 3 January and includes more than 100 performances alongside a festive market."
+      },
+      "zh": {
+        "headline": "西九文化區聖誕小鎮開幕 12米聖誕樹及海濱市集登場",
+        "dek": "AIA呈獻西九聖誕2026至明年1月3日，包括逾百場表演及約30個攤位的市集。"
+      }
+    },
+    {
+      "id": "2026-12-08-schsa-data-breach",
+      "published_at": "2026-12-08T20:25:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "data-breach",
+        "privacy",
+        "elderly"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-schsa-data-breach.json",
+      "en": {
+        "headline": "Senior Home Safety Association reports data breach affecting about 40,000 users",
+        "dek": "The association said an unauthorised party used a stolen employee account to access names, addresses and phone numbers in its One-link Care system."
+      },
+      "zh": {
+        "headline": "長者安居協會公布網絡安全事件 涉約四萬名管家易用戶資料",
+        "dek": "協會指有第三方盜用員工賬戶存取一線通管家易系統，涉及姓名、地址及電話等資料，不涉身份證號碼。"
+      }
+    },
     {
       "id": "2026-12-08-hang-seng-close-up-dec8",
       "published_at": "2026-12-08T18:15:00+08:00",
@@ -1709,96 +1801,6 @@
       "zh": {
         "headline": "警方拘捕兩名女子 涉針對港漂學生的假租盤詐騙案",
         "dek": "油尖警區透過放蛇行動拘捕兩名女子，涉及至少八宗假租盤詐騙案，最少十名學生損失合15萬元，三名嫌疑人仍在逃。"
-      }
-    },
-    {
-      "id": "2026-12-05-cold-front-next-week",
-      "published_at": "2026-12-05T20:20:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "cold-front"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-cold-front-next-week.json",
-      "en": {
-        "headline": "Observatory expects cold front to cool Hong Kong to around 17 degrees next week",
-        "dek": "After a humid and warm spell, a cold front is forecast to reach southern China midweek, bringing cloud, rain and cooler weather in the latter part of the week."
-      },
-      "zh": {
-        "headline": "天文台預計冷鋒下周中抵華南 本港下周後半段轉涼",
-        "dek": "受潮濕偏南氣流影響，未來數日早晚有霧、日間炎熱；冷鋒預計下周中抵達，其後轉多雲有雨，氣溫逐步下降。"
-      }
-    },
-    {
-      "id": "2026-12-05-lifestyle-clockenflap-saturday",
-      "published_at": "2026-12-05T20:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "music",
-        "festival",
-        "central",
-        "clockenflap"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-lifestyle-clockenflap-saturday.json",
-      "en": {
-        "headline": "Clockenflap continues at Central Harbourfront with Hayley Williams headlining Saturday",
-        "dek": "The three-day music and arts festival runs until Sunday at the Central Harbourfront Event Space, with gates open from 1pm today and a full bill across multiple stages."
-      },
-      "zh": {
-        "headline": "Clockenflap中環海濱繼續舉行 周六由Hayley Williams壓軸",
-        "dek": "三日音樂藝術節至星期日在中環海濱活動空間舉行，今日下午1時開門，多個舞台有演出。"
-      }
-    },
-    {
-      "id": "2026-12-05-yuen-long-customs-drug-seizure",
-      "published_at": "2026-12-05T20:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "customs",
-        "yuen-long",
-        "drugs",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-yuen-long-customs-drug-seizure.json",
-      "en": {
-        "headline": "Customs seize HK$5 million in suspected drugs after Yuen Long village house raid",
-        "dek": "Officers found 1.7kg of crack cocaine in a thermal bag and another 4.5kg of cocaine plus manufacturing tools inside a secluded flat; a 27-year-old man faces two trafficking charges."
-      },
-      "zh": {
-        "headline": "海關搞元朗村屋製毒工場 檢約值500萬元懷疑毒品拘27歲內地男",
-        "dek": "關員在元朗截查一名男子，在其保溫袋內發現約1.7公斤霹靂可卡因，其後在附近村屋再檢獲約4.5公斤可卡因及製毒工具，男子被控兩項販運危險藥物罪。"
-      }
-    },
-    {
-      "id": "2026-12-05-fake-tenant-crypto-romance-scam",
-      "published_at": "2026-12-05T18:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "scam",
-        "police",
-        "crypto",
-        "romance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-05/2026-12-05-fake-tenant-crypto-romance-scam.json",
-      "en": {
-        "headline": "Woman loses nearly HK$2m in fake-tenant romance and crypto scam",
-        "dek": "Police warn that rental listings can open the door to romance investment fraud after a 58-year-old transferred cryptocurrency to a scammer posing as a tenant."
-      },
-      "zh": {
-        "headline": "58歲女業主放租墮網戀騙案 損失近200萬元加密貨幣",
-        "dek": "警方警告放盤留電話可成騙徒入口，事主先被扮租客聯絡，發展網戀後再被誘投資虛擬貨幣，最終轉走近189萬元。"
       }
     }
   ]
