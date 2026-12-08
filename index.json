@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-08T10:12:35+08:00",
+  "generated_at": "2026-12-08T10:13:15+08:00",
   "live_window_hours": 72,
-  "count": 67,
+  "count": 70,
   "articles": [
+    {
+      "id": "2026-12-08-lifestyle-animate-cafe-mong-kok",
+      "published_at": "2026-12-08T10:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "cafe",
+        "mong-kok",
+        "anime",
+        "opening"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-lifestyle-animate-cafe-mong-kok.json",
+      "en": {
+        "headline": "Animate Cafe opens in Mong Kok with Helluva Boss collaboration",
+        "dek": "The permanent cafe at T.O.P This is Our Place began operations on 3 December, integrating character drinks and a book corner with the existing store above."
+      },
+      "zh": {
+        "headline": "旺角animate cafe開幕 首推Helluva Boss聯乘",
+        "dek": "永久店於12月3日在T.O.P This is Our Place三樓開業，整合角色飲品及書籍區，與四樓原有店舖相連。"
+      }
+    },
+    {
+      "id": "2026-12-08-san-po-kong-bus-collision",
+      "published_at": "2026-12-08T10:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "accident",
+        "san-po-kong",
+        "kmb",
+        "transport"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-san-po-kong-bus-collision.json",
+      "en": {
+        "headline": "Thirty-three injured in San Po Kong double-decker bus collision",
+        "dek": "Two Kowloon Motor Bus vehicles collided near Choi Hung Road around noon on Monday; most of the injured passengers and both drivers suffered minor injuries."
+      },
+      "zh": {
+        "headline": "新蒲崗兩輚九巴相撞 33人受傷",
+        "dek": "周一中午約12時半，新蒲崗彩虹道近采頤花園兩輚雙層巴士相撞，警方指33人受傷，多數輕傷。"
+      }
+    },
+    {
+      "id": "2026-12-08-sau-mau-ping-crane-accident",
+      "published_at": "2026-12-08T10:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "accident",
+        "kwun-tong",
+        "transport",
+        "construction"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-sau-mau-ping-crane-accident.json",
+      "en": {
+        "headline": "Crane operator injured after vehicle plunges down Sau Mau Ping slope",
+        "dek": "A 43-year-old man was trapped briefly after his truck crane tipped over a roadside barrier and fell about 20 metres early Tuesday near a Kwun Tong construction site."
+      },
+      "zh": {
+        "headline": "秀茂坪吊臂車墮山坡 43歲司機輕傷送院",
+        "dek": "周二凌晨約4時半，一輚工程用吊臂車在秀茂坪道懷疑失控，衝破路障後墮下約20米山坡，司機一度被困後獲救。"
+      }
+    },
     {
       "id": "2026-12-08-hkbu-chan-ka-leung-president",
       "published_at": "2026-12-08T08:05:00+08:00",
