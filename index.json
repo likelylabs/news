@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-12-08T12:14:07+08:00",
+  "generated_at": "2026-12-08T14:14:39+08:00",
   "live_window_hours": 72,
-  "count": 77,
+  "count": 78,
   "articles": [
+    {
+      "id": "2026-12-08-customs-unsafe-folding-tables",
+      "published_at": "2026-12-08T14:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "customs",
+        "product-safety",
+        "consumer"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-08/2026-12-08-customs-unsafe-folding-tables.json",
+      "en": {
+        "headline": "Customs alerts public to four unsafe folding tables that failed stability tests",
+        "dek": "Officers seized 15 tables after Government Laboratory tests showed a tip-over risk and issued prohibition notices to retailers and a supplier."
+      },
+      "zh": {
+        "headline": "海關提醒四款摺梁未通過穩定性測試 有翻倒危險",
+        "dek": "海關檢取15張摺梁並發出禁制通知書，呼籲市民停用及商戶立即下架。"
+      }
+    },
     {
       "id": "2026-12-08-broadway-circuit-data-breach",
       "published_at": "2026-12-08T12:20:00+08:00",
