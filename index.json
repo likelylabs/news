@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-09T04:26:39+08:00",
+  "generated_at": "2026-12-09T08:05:45+08:00",
   "live_window_hours": 72,
-  "count": 86,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-09-dickson-poon-mmt-three-year-ban",
+      "published_at": "2026-12-09T08:05:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "sfc",
+        "insider-trading",
+        "market-misconduct"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-dickson-poon-mmt-three-year-ban.json",
+      "en": {
+        "headline": "Tribunal bans Sir Dickson Poon from listed company management for three years",
+        "dek": "The Market Misconduct Tribunal ordered the former Dickson Concepts chairman to disgorge about HK$3.48 million in profits and pay fines after insider dealing findings."
+      },
+      "zh": {
+        "headline": "市場失當行為審裁處禁潘迪生參與上市公司管理及證券交易三年",
+        "dek": "審裁處命令前迪生創建主席交出內幕交易利潤約348萬元連複利息，並就披露違反處以罰款。"
+      }
+    },
+    {
+      "id": "2026-12-09-lifestyle-wtt-finals-kai-tak",
+      "published_at": "2026-12-09T08:05:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "lifestyle",
+        "table-tennis",
+        "kai-tak",
+        "wtt",
+        "sport"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-lifestyle-wtt-finals-kai-tak.json",
+      "en": {
+        "headline": "WTT Finals open at Kai Tak Arena with top players in action from today",
+        "dek": "The season-ending table tennis event runs until Sunday, featuring 16 men’s and women’s singles players plus eight mixed doubles pairs, presented by Hang Seng Bank."
+      },
+      "zh": {
+        "headline": "WTT香港總決賽今起在啟德體藝館開打 世界頂尖球手雲集",
+        "dek": "由恒生銀行呈獻的賽季收官戰至周日，16名男女單打及8對混雙爭冠，本地黃鎮廷杜凱琴出戰混雙。"
+      }
+    },
+    {
+      "id": "2026-12-09-thunderstorm-warning-extended-heavy-rain",
+      "published_at": "2026-12-09T08:05:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "thunderstorm",
+        "hko",
+        "cold-front"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-thunderstorm-warning-extended-heavy-rain.json",
+      "en": {
+        "headline": "Observatory extends Thunderstorm Warning to 8:30am amid heavy rain risk",
+        "dek": "The Hong Kong Observatory said a cold front will cross the coast today, bringing showers that may be heavy at times and a drop in temperatures later."
+      },
+      "zh": {
+        "headline": "天文台將雷暴警告延長至上午8時8時30分 廣泛地區或大雨",
+        "dek": "天文台指廣東內陸冷鋒今日橫過沿岸，本港轉吹東北風，雨勢有時頗大及有幾陣雷暴，晚上市區最低約20度。"
+      }
+    },
     {
       "id": "2026-12-09-causeway-bay-cheque-theft-arrest",
       "published_at": "2026-12-09T04:30:00+08:00",
