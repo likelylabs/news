@@ -1,1 +1,28 @@
-PLACEHOLDER
+{
+  "id": "2026-12-09-airport-checkin-disruption",
+  "published_at": "2026-12-09T16:36:00+08:00",
+  "category": "transport",
+  "tags": ["airport", "cathay-pacific", "transport", "technology"],
+  "ai_generated": true,
+  "story_key": "airport-checkin-system-disruption-dec9",
+  "en": {
+    "headline": "Airport check-in systems recover after midday disruption hits several airlines",
+    "dek": "The Airport Authority said an external provider's failure forced manual processing from around noon, with operations returning to normal from 1:45pm.",
+    "body": [
+      "Hong Kong International Airport experienced a disruption to passenger check-in systems on Wednesday that forced ground staff at several airlines, including Cathay Pacific, to process travellers manually for more than an hour.",
+      "The Airport Authority said one of the international providers of airline passenger check-in systems suffered a failure from around noon. Affected carriers switched to manual procedures, which took longer, and the authority deployed additional staff and made announcements in the terminal to assist passengers.",
+      "The authority said operations gradually returned to normal from 1:45pm as the external provider restored the system. It advised travellers to check the latest flight information on airline websites, the authority's site or the My HKG app, as some flights might have been delayed.",
+      "The problem was confined to passenger check-in systems and did not affect core airport operations such as air traffic control or runway movements, according to the authority."
+    ]
+  },
+  "zh": {
+    "headline": "機場旅客登記系統中午一度故障 下午1時45分起陸續恢復",
+    "dek": "機管局指受供應商系統故障影響，包括國泰在內的部分航空公司改由人手辦理登記，系統已陸續恢復。",
+    "body": [
+      "香港國際機場周三中午一度出現旅客登記系統故障，包括國泰航空在內的部分航空公司須改由地勤人員人手辦理登記手續，旅客等候時間較長。",
+      "機場管理局表示，事件源於其中一個航空公司旅客登記系統供應商的系統故障，由中午左右開始影響部分航空公司的登記服務。機管局已派員協助旅客，並在客運大樓作出廣播。",
+      "機管局指，系統自下午1時45分起陸續恢復運作。由於部分航班可能延誤，呼籲旅客透過航空公司網站、機管局網頁或My HKG手機應用程式查閱最新航班資訊。",
+      "機管局強調，故障僅影響旅客登記系統，並未波及空中交通管制或跑道運作等核心機場運作。"
+    ]
+  }
+}
