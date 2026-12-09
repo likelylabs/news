@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-09T16:36:56+08:00",
+  "generated_at": "2026-12-09T16:37:30+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 86,
   "articles": [
+    {
+      "id": "2026-12-09-airport-checkin-disruption",
+      "published_at": "2026-12-09T16:36:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "airport",
+        "cathay-pacific",
+        "transport",
+        "technology"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-airport-checkin-disruption.json",
+      "en": {
+        "headline": "Airport check-in systems recover after midday disruption hits several airlines",
+        "dek": "The Airport Authority said an external provider's failure forced manual processing from around noon, with operations returning to normal from 1:45pm."
+      },
+      "zh": {
+        "headline": "機場旅客登記系統中午一度故障 下午1時45分起陸續恢復",
+        "dek": "機管局指受供應商系統故障影響，包括國泰在內的部分航空公司改由人手辦理登記，系統已陸續恢復。"
+      }
+    },
+    {
+      "id": "2026-12-09-student-happiness-index",
+      "published_at": "2026-12-09T16:36:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "education",
+        "students",
+        "survey",
+        "lingnan-university"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-student-happiness-index.json",
+      "en": {
+        "headline": "Student happiness index rises to recent high as academic pressure increases",
+        "dek": "A survey by three universities found the happiness index at 6.98 and life-value index at 7.14, while Primary 4 academic pressure rose 11 percent."
+      },
+      "zh": {
+        "headline": "學童快樂指數升至近年新高 小四至中三學業壓力增加",
+        "dek": "嶺大、中大及港大調查指快樂指數升至6.98、生命價值指數達7.14，小四學業壓力急升11%。"
+      }
+    },
     {
       "id": "2026-12-09-lifestyle-animate-cafe-helluva-boss",
       "published_at": "2026-12-09T14:15:00+08:00",
