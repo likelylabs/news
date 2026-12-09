@@ -1,8 +1,72 @@
 {
-  "generated_at": "2026-12-09T20:25:29+08:00",
+  "generated_at": "2026-12-09T20:26:15+08:00",
   "live_window_hours": 72,
-  "count": 85,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-09-cm-hospital-24-hour-inpatient",
+      "published_at": "2026-12-09T20:24:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "hospital",
+        "chinese-medicine",
+        "tseung-kwan-o"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-cm-hospital-24-hour-inpatient.json",
+      "en": {
+        "headline": "Chinese Medicine Hospital to start 24-hour inpatient care from Friday",
+        "dek": "The Tseung Kwan O facility will open 32 beds initially, with subsidised stays at HK$980 a day, as outpatient visits already exceed 140,000."
+      },
+      "zh": {
+        "headline": "中醫醫院周五起提供24小時住院服務 首階段32張病床",
+        "dek": "將軍澳醫院先開放32張病床，資助住院每日980元，開院近一年門診已逾14萬人次。"
+      }
+    },
+    {
+      "id": "2026-12-09-hko-winter-cold-days-forecast",
+      "published_at": "2026-12-09T20:24:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "cold-front"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-hko-winter-cold-days-forecast.json",
+      "en": {
+        "headline": "Observatory expects 6 to 14 cold days this winter, normal to below average",
+        "dek": "A cold front crossing the coast today will bring cooler weather, with urban minima around 16°C on Thursday and Friday."
+      },
+      "zh": {
+        "headline": "天文台料今冬寒冷日數6至14天 屬正常至偏少",
+        "dek": "冷鋒今日橫過沿岸，周四周五市區最低約16度，新界相當清涼，風寒效應較明顯。"
+      }
+    },
+    {
+      "id": "2026-12-09-hung-shui-kiu-industry-park-interest",
+      "published_at": "2026-12-09T20:24:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "northern-metropolis",
+        "industry"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-hung-shui-kiu-industry-park-interest.json",
+      "en": {
+        "headline": "Double-digit number of firms show interest in Hung Shui Kiu Industry Park",
+        "dek": "The park company expects to announce the first batch of tenants in the first half of next year, with admission rules also due then."
+      },
+      "zh": {
+        "headline": "洪水橋產業園有雙位數企業表示興趣 料明年上半年公布首批租戶",
+        "dek": "產業園公司主席林健鋒指，有意企業涵蓋商品、檢測認證、藥品研發製造及食品加工等行業。"
+      }
+    },
     {
       "id": "2026-12-09-hang-seng-closes-down",
       "published_at": "2026-12-09T18:15:00+08:00",
