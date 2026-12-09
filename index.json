@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-12-10T02:04:53+08:00",
+  "generated_at": "2026-12-10T04:21:11+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-10-customs-airport-endangered-turtles",
+      "published_at": "2026-12-10T04:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "customs",
+        "airport",
+        "endangered-species"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-customs-airport-endangered-turtles.json",
+      "en": {
+        "headline": "Customs seize 20 live endangered turtles in US parcel at airport",
+        "dek": "Officers found the turtles, valued at about HK$26,000, in a parcel declared as clothing and handed the case to the Agriculture, Fisheries and Conservation Department."
+      },
+      "zh": {
+        "headline": "海關機場檢獲20隻懷疑瀕危活龜 市值約2.6萬元",
+        "dek": "關員在由美國寄港、報稱為衣服的包裹中發現該批活龜，案件已轉交漁農自然護理署跟進。"
+      }
+    },
+    {
+      "id": "2026-12-10-electricity-subsidy-extension-2028",
+      "published_at": "2026-12-10T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "electricity",
+        "subsidy",
+        "government",
+        "households"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-electricity-subsidy-extension-2028.json",
+      "en": {
+        "headline": "Government extends unused electricity subsidy balances to end of 2028",
+        "dek": "Unused balances under two subsidy schemes will carry forward until 31 December 2028 as many households have yet to exhaust the relief."
+      },
+      "zh": {
+        "headline": "政府延長未用電費補貼結餘有效期至2028年底",
+        "dek": "兩項電費補貼計劃的未用結餘將延至2028年12月31日，因不少住戶尚未用完相關款項。"
+      }
+    },
+    {
+      "id": "2026-12-10-lifestyle-stage-igc-flavour-on-stage",
+      "published_at": "2026-12-10T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "west-kowloon",
+        "opening",
+        "food",
+        "shopping"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-lifestyle-stage-igc-flavour-on-stage.json",
+      "en": {
+        "headline": "Stage IGC to open Flavour On Stage dining area on 18 December",
+        "dek": "The ground floor of the new West Kowloon landmark near the high-speed rail station will open first with nearly 40 tenants, including eight first stores in Kowloon."
+      },
+      "zh": {
+        "headline": "西九Stage IGC「饙舞台」12月18日試業",
+        "dek": "鄰近高鐵站的大型地標將率先開放地下樓層，近40商戶進駐，包括8間九龍首店。"
+      }
+    },
+    {
+      "id": "2026-12-10-pat-heung-cannabis-farm-raid",
+      "published_at": "2026-12-10T04:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "drugs",
+        "police",
+        "yuen-long",
+        "pat-heung"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-pat-heung-cannabis-farm-raid.json",
+      "en": {
+        "headline": "Police bust year's largest cannabis farm in Pat Heung, arrest two",
+        "dek": "Officers found nearly 2,000 plants in a 5,000 sq ft structure estimated to yield cannabis worth about HK$57 million a year."
+      },
+      "zh": {
+        "headline": "警方搗破八鄉本年度最大宗大麻種植場 拘捕兩人",
+        "dek": "人員在約5000平方呎鐵皮屋檢獲近2000棵大麻植物，估計每年可產出市值約5700萬元大麻成品。"
+      }
+    },
     {
       "id": "2026-12-10-kai-tak-runway1331-necklace-theft",
       "published_at": "2026-12-10T02:05:00+08:00",
@@ -1904,119 +1994,6 @@
       "zh": {
         "headline": "天文台預測大雪節氣日間炎熱 市區最高約28度",
         "dek": "今日是二十四節氣大雪，沿岸有霧，市區最高氣溫約28度，周三起轉東北風氣溫下降，暫無警告。"
-      }
-    },
-    {
-      "id": "2026-12-07-lifestyle-westk-christmas",
-      "published_at": "2026-12-07T04:17:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "west-kowloon",
-        "market",
-        "culture"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-lifestyle-westk-christmas.json",
-      "en": {
-        "headline": "West Kowloon Art Park hosts 12-metre Christmas tree and market until early January",
-        "dek": "The free WestK Christmas programme runs on the Harbourside lawns from 4 December to 3 January with light installations, stalls and performances."
-      },
-      "zh": {
-        "headline": "西九文化區藝術公園豎立12米聖誕樹 市集活動至1月3日",
-        "dek": "西九聖誕活動於海濱草坪舉行，由12月4日至1月3日免費開放，設有燈飾裝置、攤檔及表演。"
-      }
-    },
-    {
-      "id": "2026-12-07-lifestyle-tai-kwun-christmas",
-      "published_at": "2026-12-07T02:20:00+08:00",
-      "updated_at": "2026-12-07T02:30:00+08:00",
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "tai-kwun",
-        "central",
-        "culture"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-lifestyle-tai-kwun-christmas.json",
-      "en": {
-        "headline": "Tai Kwun’s 12-metre Christmas tree lights Central until early January",
-        "dek": "The Hong Kong Jockey Club and Tai Kwun run free festive events with circus acts and stained-glass style decorations from 1 December to 3 January."
-      },
-      "zh": {
-        "headline": "大館12米聖誕樹亮燈 節慶活動至1月3日",
-        "dek": "馬會與大館合辦「小心意．大眾樂2026」，檢閱廣場豎立12米聖誕樹，並有免費馬戲及彩繪玻璃裝飾，展期至1月3日。"
-      }
-    },
-    {
-      "id": "2026-12-07-baptist-hospital-data-breach",
-      "published_at": "2026-12-07T02:10:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "privacy",
-        "data-breach",
-        "baptist-hospital"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-baptist-hospital-data-breach.json",
-      "en": {
-        "headline": "Department of Health probes Baptist Hospital website data access",
-        "dek": "The hospital reported unauthorised access in November to personal details of about 102 patients and staff; it must submit a full report within four weeks."
-      },
-      "zh": {
-        "headline": "衞生署跟進浸會醫院網站個人資料遭未經授權存取",
-        "dek": "醫院上月通報網站個人資料外洩，涉約102名病人及員工；衞生署要求四星期內提交詳細報告。"
-      }
-    },
-    {
-      "id": "2026-12-07-customs-airport-drug-seizures",
-      "published_at": "2026-12-07T02:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "customs",
-        "airport",
-        "drugs"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-customs-airport-drug-seizures.json",
-      "en": {
-        "headline": "Customs seize drugs worth about HK$6 million in four airport cases",
-        "dek": "Officers arrested four male passengers over two days and recovered about 20 kilograms of suspected cannabis buds and 3.6 kilograms of suspected methamphetamine."
-      },
-      "zh": {
-        "headline": "海關機場兩日破四宗販毒案 檢約六百萬元毒品",
-        "dek": "海關拘捕四名男旅客，起回約20公斤懷疑大麻花及3.6公斤懷疑冰毒。"
-      }
-    },
-    {
-      "id": "2026-12-07-lifestyle-palace-museum-silk-roads",
-      "published_at": "2026-12-07T02:10:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "exhibition",
-        "palace-museum",
-        "west-kowloon",
-        "culture"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-lifestyle-palace-museum-silk-roads.json",
-      "en": {
-        "headline": "Palace Museum opens Silk Roads Buddhist art exhibition on 11 December",
-        "dek": "The special show at the Hong Kong Palace Museum brings together nearly 150 works tracing cultural exchange from Afghanistan to Japan."
-      },
-      "zh": {
-        "headline": "故宮文化博物館12月11日開設絲路佛教藝術特展",
-        "dek": "展覽展出近150件展品，追溯佛教藝術由阿富汗至日本的交流軌跡。"
       }
     }
   ]
