@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-09T22:12:23+08:00",
+  "generated_at": "2026-12-10T00:04:47+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 87,
   "articles": [
+    {
+      "id": "2026-12-09-lifestyle-hk-international-races-week",
+      "published_at": "2026-12-09T23:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "racing",
+        "happy-valley",
+        "events",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-lifestyle-hk-international-races-week.json",
+      "en": {
+        "headline": "Hong Kong International Races week opens with jockeys championship at Happy Valley",
+        "dek": "The Longines International Jockeys' Championship runs tonight, followed by exhibitions at Tai Kwun and the main races at Sha Tin on Sunday."
+      },
+      "zh": {
+        "headline": "香港國際賽事週展開 跑馬地舉行國際騎師錦標賽",
+        "dek": "浪琴國際騎師錦標賽周三在跑馬地馬場舉行，大館同步有展覽，周日沙田主賽日登場。"
+      }
+    },
+    {
+      "id": "2026-12-09-turnitin-data-breach",
+      "published_at": "2026-12-09T23:05:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "data-breach",
+        "education",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-turnitin-data-breach.json",
+      "en": {
+        "headline": "Turnitin breach affects at least 16,000 users at five Hong Kong institutions",
+        "dek": "The privacy commissioner has launched checks after institutions reported the plagiarism tool's systems were accessed without authorisation."
+      },
+      "zh": {
+        "headline": "抄襲檢測平台Turnitin外洩 本港五院校逾1.6萬人受影響",
+        "dek": "私隱專員公署已展開合規檢查，涉事院校包括城大及高等教育科技學院等，外洩資料主要為姓名及電郵。"
+      }
+    },
     {
       "id": "2026-12-09-to-kwa-wan-water-main-burst",
       "published_at": "2026-12-09T22:15:00+08:00",
@@ -1905,95 +1950,6 @@
       "zh": {
         "headline": "故宮文化博物館12月11日開設絲路佛教藝術特展",
         "dek": "展覽展出近150件展品，追溯佛教藝術由阿富汗至日本的交流軌跡。"
-      }
-    },
-    {
-      "id": "2026-12-06-hong-kong-squash-open-finals",
-      "published_at": "2026-12-06T22:35:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "sport",
-        "squash",
-        "hong-kong-open"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-hong-kong-squash-open-finals.json",
-      "en": {
-        "headline": "El Sherbini and Asal win Hong Kong Squash Open titles",
-        "dek": "Nour El Sherbini came from two games down to claim the women's title, while Mostafa Asal took the men's final in straight games."
-      },
-      "zh": {
-        "headline": "埃爾謝爾比尼與阿薩爾奪香港壁球公開賽冠軍",
-        "dek": "女子方面，諾爾·埃爾謝爾比尼從落後兩盤追回勝利；男子方面，莫斯塔法·阿薩爾以三比零奪冠。"
-      }
-    },
-    {
-      "id": "2026-12-06-hung-hom-rolex-robbery-further-arrests",
-      "published_at": "2026-12-06T22:35:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "robbery",
-        "hung-hom",
-        "police",
-        "watches"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-hung-hom-rolex-robbery-further-arrests.json",
-      "en": {
-        "headline": "Police arrest six more men in Hung Hom Rolex robbery probe",
-        "dek": "Investigators have now detained 13 suspects and recovered 17 of the 221 stolen luxury watches valued at about HK$12 million."
-      },
-      "zh": {
-        "headline": "紅礫勞力士劫案再捕六男 累計十三人落網起回十七隻名錶",
-        "dek": "警方稱經進一步調查，至今共拘捕十三名男子，起回其中十七隻被盜勞力士手錶，涉值約一千二百萬元。"
-      }
-    },
-    {
-      "id": "2026-12-06-hksar-gov-rejects-us-human-rights-statement",
-      "published_at": "2026-12-06T22:20:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "national-security",
-        "human-rights",
-        "united-states"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-hksar-gov-rejects-us-human-rights-statement.json",
-      "en": {
-        "headline": "HKSAR Government rejects joint statement on China's human rights situation",
-        "dek": "The government said a statement by the United States and other countries was untrue and biased, and called on them to stop interfering in Hong Kong affairs."
-      },
-      "zh": {
-        "headline": "特區政府強烈不滿堅決反對美等國發表所謂中國人權狀況聯合聲明",
-        "dek": "政府指有關聲明以失實偏頗言論污衧抹黑香港維護國家安全及保障人權的情況，敦促有關國家停止干涉香港事務。"
-      }
-    },
-    {
-      "id": "2026-12-06-paul-chan-to-visit-xian-chongqing-chengdu",
-      "published_at": "2026-12-06T22:20:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "finance",
-        "mainland",
-        "innovation",
-        "paul-chan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-paul-chan-to-visit-xian-chongqing-chengdu.json",
-      "en": {
-        "headline": "Financial Secretary to lead delegation to Xi'an, Chongqing and Chengdu",
-        "dek": "Paul Chan will depart tomorrow with more than 20 representatives to promote Hong Kong as a platform for mainland enterprises expanding overseas and deepen innovation exchanges."
-      },
-      "zh": {
-        "headline": "財政司司長率團訪西安重慶成都 推廣香港作內地企業出海平台",
-        "dek": "陳茂波明日起程，率領超過20名公營機構、創科園區及專業團體代表，深化三地創科交流及產業合作。"
       }
     }
   ]
