@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-10T00:04:47+08:00",
+  "generated_at": "2026-12-10T02:04:53+08:00",
   "live_window_hours": 72,
-  "count": 87,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-10-kai-tak-runway1331-necklace-theft",
+      "published_at": "2026-12-10T02:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "crime",
+        "kai-tak",
+        "theft",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-kai-tak-runway1331-necklace-theft.json",
+      "en": {
+        "headline": "Police investigate reported theft of diamond necklace at Kai Tak youth hostel",
+        "dek": "A 39-year-old guest told officers the necklace, valued at about HK$400,000, went missing from Runway 1331 after 5pm on Wednesday."
+      },
+      "zh": {
+        "headline": "啟德啟航1331青年旅舍報失約40萬元鑽石頸鍊 警方正調查",
+        "dek": "一名39歲女住客周三下午5時後向警方報稱，價值約40萬元的鑽石頸鍊在旅舍內失蹤，案件列作盜竊。"
+      }
+    },
+    {
+      "id": "2026-12-10-lifestyle-lv-visionary-journeys-k11-musea",
+      "published_at": "2026-12-10T02:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "tsim-sha-tsui",
+        "opening",
+        "fashion",
+        "k11-musea"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-lifestyle-lv-visionary-journeys-k11-musea.json",
+      "en": {
+        "headline": "Louis Vuitton opens large Visionary Journeys space at K11 MUSEA",
+        "dek": "The approximately 40,000 sq ft space in Tsim Sha Tsui includes an exhibition, a café and a chocolate shop, with an opening event today."
+      },
+      "zh": {
+        "headline": "路易威登K11 MUSEA「Visionary Journeys」空間今日開幕",
+        "dek": "尖沙咀約4萬平方呎空間設有展覽、咖啡店及朱古力專門店，今日舉行開幕活動。"
+      }
+    },
+    {
+      "id": "2026-12-10-nt-red-minibus-fare-rise-applications",
+      "published_at": "2026-12-10T02:05:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "minibus",
+        "new-territories",
+        "fares"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-nt-red-minibus-fare-rise-applications.json",
+      "en": {
+        "headline": "Red minibus operators seek 50-cent to $1 fare rises on five New Territories routes",
+        "dek": "The Public Light Bus Owner and Driver Association applied for the increases on Wednesday, citing sharp rises in fuel costs over the past year."
+      },
+      "zh": {
+        "headline": "新界五條紅色小巴路線申請加價5毫至1元 業界指油價急升",
+        "dek": "公共小巴車主司機協會周三向政府提交申請，石籃往荃灣路線加價約15.4%，其他路線加幅約4%至較少。"
+      }
+    },
     {
       "id": "2026-12-09-lifestyle-hk-international-races-week",
       "published_at": "2026-12-09T23:05:00+08:00",
