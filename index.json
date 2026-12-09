@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T18:09:35+08:00",
+  "generated_at": "2026-12-09T18:10:04+08:00",
   "live_window_hours": 72,
-  "count": 88,
+  "count": 87,
   "articles": [
     {
       "id": "2026-12-09-hang-seng-closes-down",
       "published_at": "2026-12-09T18:15:00+08:00",
-      "updated_at": null,
+      "updated_at": "2026-12-09T18:20:00+08:00",
       "category": "business",
       "tags": [
         "hang-seng",
@@ -1953,27 +1953,6 @@
       "zh": {
         "headline": "新田錦繡花園迴旋處綠Van剷落草叢 約十餘人受傷",
         "dek": "一輛綠色專線小巴星期日傍晚在新田迴旋處疑與私家車相撞後衝出路面，最少11人送院，大部分屬輕傷。"
-      }
-    },
-    {
-      "id": "2026-12-06-standard-chartered-online-suspension",
-      "published_at": "2026-12-06T18:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "banking",
-        "cybersecurity",
-        "standard-chartered"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-standard-chartered-online-suspension.json",
-      "en": {
-        "headline": "Standard Chartered suspends Hong Kong online banking for security upgrades",
-        "dek": "The bank said online services remain temporarily unavailable while it implements additional measures, with the mobile app restored and other channels open."
-      },
-      "zh": {
-        "headline": "渣打暫停香港網上銀行服務 實施額外保安措施",
-        "dek": "銀行表示網上服務暫時未能使用，正實施額外防護措施，手機應用程式已恢復，其他渠道照常。"
       }
     }
   ]
