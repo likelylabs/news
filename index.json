@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-09T12:09:44+08:00",
+  "generated_at": "2026-12-09T12:10:21+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-09-amber-rainstorm-first-dec-thunderstorm",
+      "published_at": "2026-12-09T12:10:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "rainstorm",
+        "thunderstorm",
+        "hko"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-amber-rainstorm-first-dec-thunderstorm.json",
+      "en": {
+        "headline": "Amber Rainstorm cancelled after first December thunderstorm since 1947",
+        "dek": "The Observatory issued the Amber Rainstorm Warning at 7:50am, the first in December since 1998, as headquarters logged its first December thunderstorm since records began."
+      },
+      "zh": {
+        "headline": "黃色暴雨警告取消 天文台總部錄得1947年以來12月首次雷暴",
+        "dek": "天文台上午7時50分發出黃色暴雨警告，為1998年系統設立以來12月首次；總部同日錄得12月雷暴，為有完整紀錄以來首次。"
+      }
+    },
+    {
+      "id": "2026-12-09-lifestyle-ralph-lauren-holiday-ocean-terminal",
+      "published_at": "2026-12-09T12:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "harbour-city",
+        "tsim-sha-tsui"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-lifestyle-ralph-lauren-holiday-ocean-terminal.json",
+      "en": {
+        "headline": "Ralph Lauren Holiday Experience opens at Ocean Terminal Deck in Harbour City",
+        "dek": "The 6,000 sq ft lakeside-themed space includes Ralph's Coffee, a Giving Tree for personalised ornaments supporting the Hong Kong Cancer Fund, and runs until 20 December."
+      },
+      "zh": {
+        "headline": "海港城海洋中心甲板推出Ralph Lauren假日體驗",
+        "dek": "6000平方呎湖畔主題空間設有Ralph's Coffee、為香港癌症基金會籌款的許願樹，開放至12月20日。"
+      }
+    },
+    {
+      "id": "2026-12-09-morse-park-pool-woman-drowning",
+      "published_at": "2026-12-09T12:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "health",
+        "wong-tai-sin",
+        "swimming"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-morse-park-pool-woman-drowning.json",
+      "en": {
+        "headline": "Woman in her 50s found unconscious after incident at Morse Park swimming pool",
+        "dek": "Pool staff reported the case at about 7am on Wednesday; the swimmer was sent to Kwong Wah Hospital for treatment."
+      },
+      "zh": {
+        "headline": "黃大仙摩士公園泳池50餘歲女泳客昏迷送院",
+        "dek": "泳池職員約上午7時報案；女事主被救起後昏迷，送往廣華醫院搶救。"
+      }
+    },
+    {
+      "id": "2026-12-09-sheung-shui-ping-che-pedestrian-hit",
+      "published_at": "2026-12-09T12:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "traffic",
+        "sheung-shui",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-sheung-shui-ping-che-pedestrian-hit.json",
+      "en": {
+        "headline": "Police arrest 82-year-old driver after car hits 78-year-old man in Sheung Shui",
+        "dek": "The pedestrian suffered a head injury but remained conscious and was taken to North District Hospital; the driver is suspected of dangerous driving causing serious bodily harm."
+      },
+      "zh": {
+        "headline": "上水坪輋路私家車撞倒78歲途人 82歲司機涉危駕被捕",
+        "dek": "途人頭部受傷但仍清醒，送往北區醫院；警方以涉嫌危險駕駛引致他人身體受嚴重傷害拘捕司機。"
+      }
+    },
     {
       "id": "2026-12-09-dickson-poon-mmt-three-year-ban",
       "published_at": "2026-12-09T08:05:00+08:00",
