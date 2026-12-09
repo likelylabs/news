@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T22:10:41+08:00",
+  "generated_at": "2026-12-09T22:11:06+08:00",
   "live_window_hours": 72,
-  "count": 88,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-09-to-kwa-wan-water-main-burst",
+      "published_at": "2026-12-09T22:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "to-kwa-wan",
+        "water-supplies",
+        "flooding"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-to-kwa-wan-water-main-burst.json",
+      "en": {
+        "headline": "Burst water main floods Chatham Road North in To Kwa Wan",
+        "dek": "A 300mm fresh-water pipe ruptured near Kiang Hsi Street around 5pm, submerging roads in muddy water and closing Kowloon City-bound lanes during the evening rush."
+      },
+      "zh": {
+        "headline": "土瓜灣漆咸道北水管爆裂 往九龍城方向全線封閉",
+        "dek": "傍晚約5時一條直徑300毫米食水供水管在江西街附近爆裂，黃泥水湧上街道，水深一度及膝，九巴多條路線改道。"
+      }
+    },
     {
       "id": "2026-12-09-cm-hospital-24-hour-inpatient",
       "published_at": "2026-12-09T20:24:00+08:00",
