@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T14:14:06+08:00",
+  "generated_at": "2026-12-09T16:36:56+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 84,
   "articles": [
     {
       "id": "2026-12-09-lifestyle-animate-cafe-helluva-boss",
@@ -1886,116 +1886,6 @@
       "zh": {
         "headline": "渣打暫停香港網上銀行服務 實施額外保安措施",
         "dek": "銀行表示網上服務暫時未能使用，正實施額外防護措施，手機應用程式已恢復，其他渠道照常。"
-      }
-    },
-    {
-      "id": "2026-12-06-hko-december-min-temp-record",
-      "published_at": "2026-12-06T16:25:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "temperature",
-        "record"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-hko-december-min-temp-record.json",
-      "en": {
-        "headline": "Observatory records highest December minimum temperature of 24.4 degrees",
-        "dek": "A humid southerly airstream brought the warmest December morning on record at the Observatory headquarters, with hot daytime conditions continuing."
-      },
-      "zh": {
-        "headline": "天文台錄得12月最高最低氣溫24.4度 創紀錄",
-        "dek": "受潮濕偏南氣流影響，天文台總部今早錄得有紀錄以來12月最高的最低氣溫，日間仍然炎熱。"
-      }
-    },
-    {
-      "id": "2026-12-06-hsbc-uk-atm-withdrawals",
-      "published_at": "2026-12-06T16:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "banking",
-        "scam",
-        "hsbc"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-hsbc-uk-atm-withdrawals.json",
-      "en": {
-        "headline": "Two HSBC clients report unauthorised ATM withdrawals in Britain",
-        "dek": "The bank has frozen the cards and police have been alerted after the clients lost about £2,450 and £1,500 respectively while they were in Hong Kong."
-      },
-      "zh": {
-        "headline": "兩名滙豐客戶稱在英國遭未經授權提款",
-        "dek": "事主身在香港期間戶口被分批提走約2450及1500英鎊，銀行已凍結提款卡，警方已接報。"
-      }
-    },
-    {
-      "id": "2026-12-06-manulife-data-breach",
-      "published_at": "2026-12-06T16:25:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "cyber",
-        "insurance",
-        "data-breach"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-manulife-data-breach.json",
-      "en": {
-        "headline": "Manulife reports unauthorised access to internal app affecting client records",
-        "dek": "The insurer said an internal application not used by customers directly suffered a breach on 3 December, with no passwords compromised and core services unaffected."
-      },
-      "zh": {
-        "headline": "宏利公布內部應用程式遭未經授權存取 部分客戶資料受影響",
-        "dek": "保險公司指一個非供客戶直接使用的內部應用程式於12月3日遭入侵，不涉及密碼，核心服務未受影響。"
-      }
-    },
-    {
-      "id": "2026-12-06-wilson-trail-hiker-death",
-      "published_at": "2026-12-06T16:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "hiking",
-        "emergency",
-        "wilson-trail"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-wilson-trail-hiker-death.json",
-      "en": {
-        "headline": "Man dies after collapsing on Wilson Trail near Twin Hills",
-        "dek": "A man in his sixties fell ill while hiking with friends on Sunday morning, was airlifted to Eastern Hospital and later pronounced dead."
-      },
-      "zh": {
-        "headline": "六旬男子在衛奕信徑近孖崗山行山暈倒不治",
-        "dek": "事主星期日早上與友人行山時不適昏迷，由直升機送往東區醫院後證實不治。"
-      }
-    },
-    {
-      "id": "2026-12-06-workweek-weather-outlook-dec7-11",
-      "published_at": "2026-12-06T14:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "cold-front",
-        "workweek"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-06/2026-12-06-workweek-weather-outlook-dec7-11.json",
-      "en": {
-        "headline": "Observatory expects cooler weather later in the coming work week",
-        "dek": "A cold front is forecast to reach southern China on Wednesday, bringing cloud, rain and a drop in temperatures by the end of the week."
-      },
-      "zh": {
-        "headline": "天文台預計下周中冷鋒抵華南 工作週後半段轉涼",
-        "dek": "天文台預計冷鋒周三抵達華南，其後受東北季候風及雨帶影響，本港天氣轉多雲有雨，氣溫逐步下降。"
       }
     }
   ]
