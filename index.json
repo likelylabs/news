@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-09T16:37:30+08:00",
+  "generated_at": "2026-12-09T18:09:35+08:00",
   "live_window_hours": 72,
-  "count": 86,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-09-hang-seng-closes-down",
+      "published_at": "2026-12-09T18:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "business",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-hang-seng-closes-down.json",
+      "en": {
+        "headline": "Hang Seng Index closes down 109 points as property stocks weigh",
+        "dek": "The benchmark ended at 22,443 after a day of losses, with China Resources Land falling sharply on a rights issue plan."
+      },
+      "zh": {
+        "headline": "恒生指數收市跌109點 地產股受壓",
+        "dek": "大市全日跌幅一度擴大至近260點，收報22443點；華潤置地因供股計劃股價大跌近9%。"
+      }
+    },
+    {
+      "id": "2026-12-09-mof-rmb-bonds-hk",
+      "published_at": "2026-12-09T18:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "finance",
+        "bonds",
+        "rmb",
+        "treasury"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-09/2026-12-09-mof-rmb-bonds-hk.json",
+      "en": {
+        "headline": "Ministry of Finance issues 9 billion yuan of RMB treasury bonds in Hong Kong",
+        "dek": "The sixth and final tranche for 2026 drew subscription of about 3.6 times, with yields ranging from 1.18 to 1.83 percent across four tenors."
+      },
+      "zh": {
+        "headline": "財政部在港發行90億元人民幣國債 認購約3.6倍",
+        "dek": "今年最後一期，分2年、3年、5年及15年期，利率介乎1.18厘至1.83厘，完成全年840億元發行計劃。"
+      }
+    },
     {
       "id": "2026-12-09-airport-checkin-disruption",
       "published_at": "2026-12-09T16:36:00+08:00",
