@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-10T08:06:42+08:00",
+  "generated_at": "2026-12-10T10:12:58+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-10-hkma-base-rate-adjustment",
+      "published_at": "2026-12-10T10:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hkma",
+        "interest-rates",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-hkma-base-rate-adjustment.json",
+      "en": {
+        "headline": "Hong Kong Monetary Authority sets base rate at 4.5 percent",
+        "dek": "The authority adjusted the rate with immediate effect after the US Federal Reserve raised its target range, following the pre-set formula."
+      },
+      "zh": {
+        "headline": "金管局將基本利率定於4.5厘",
+        "dek": "金管局今日宣布根據預設公式即時調整基本利率至4.5厘，跟進美國聯儲局上調目標區間。"
+      }
+    },
+    {
+      "id": "2026-12-10-medical-registration-amendment-passed",
+      "published_at": "2026-12-10T10:20:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "legco",
+        "medical-council",
+        "health"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-medical-registration-amendment-passed.json",
+      "en": {
+        "headline": "Legislative Council passes Medical Registration Amendment Bill",
+        "dek": "The bill reforms the Medical Council composition by raising non-doctor members to 31 percent and streamlines complaint handling procedures."
+      },
+      "zh": {
+        "headline": "立法會通過《2026年醫生註冊（修訂）條例草案》",
+        "dek": "修例改革醫委會組成，業外委員比例升至31%，並優化申訴處理程序，預期縮短個案處理時間。"
+      }
+    },
+    {
+      "id": "2026-12-10-mong-kok-nightclub-death",
+      "published_at": "2026-12-10T10:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "mong-kok",
+        "police",
+        "death"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-mong-kok-nightclub-death.json",
+      "en": {
+        "headline": "50-year-old man dies after collapsing at Mong Kok nightclub",
+        "dek": "Paramedics found the man unconscious at a Nathan Road venue late Wednesday and took him to Kwong Wah Hospital, where he was certified dead."
+      },
+      "zh": {
+        "headline": "50歲男子旺角夜總會暈倒送院不治",
+        "dek": "救護員周三晚約11時52分到彌敦道場地發現事主昏迷，送廣華醫院後證實死亡。"
+      }
+    },
     {
       "id": "2026-12-10-hko-temperature-drop",
       "published_at": "2026-12-10T08:05:00+08:00",
