@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-10T04:21:55+08:00",
+  "generated_at": "2026-12-10T08:06:42+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-10-hko-temperature-drop",
+      "published_at": "2026-12-10T08:05:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "cold-front"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-hko-temperature-drop.json",
+      "en": {
+        "headline": "Temperatures fall 6 to 8 degrees across Hong Kong this morning",
+        "dek": "The Observatory said the northeast monsoon after yesterday's cold front has brought appreciably cooler weather, with urban highs around 21°C today."
+      },
+      "zh": {
+        "headline": "今早各區氣溫普遍較昨日低六至八度",
+        "dek": "天文台指東北季候風影響下天氣顯著轉涼，今日日間最高氣溫約21度，晚上雨勢較為頻密。"
+      }
+    },
+    {
+      "id": "2026-12-10-kowloon-city-taxi-newspaper-crash",
+      "published_at": "2026-12-10T08:05:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "kowloon-city",
+        "crash",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-kowloon-city-taxi-newspaper-crash.json",
+      "en": {
+        "headline": "Taxi collides with newspaper delivery car in Kowloon City, two injured",
+        "dek": "The crash at about 3.29am on Prince Edward Road West sent newspapers across the road; police have not ruled out that a driver misread the traffic signals."
+      },
+      "zh": {
+        "headline": "九龍城的士與運報紙私家車相撞 兩人受傷送院",
+        "dek": "凌晨約3時29分在太子道西與聯合道路口發生碰撞，報紙散落路面，警方不排除有人睇錯燈號。"
+      }
+    },
+    {
+      "id": "2026-12-10-lifestyle-hk-ballet-nutcracker",
+      "published_at": "2026-12-10T08:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "ballet",
+        "hong-kong-cultural-centre",
+        "christmas",
+        "opening"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-lifestyle-hk-ballet-nutcracker.json",
+      "en": {
+        "headline": "Hong Kong Ballet opens sixth season of The Nutcracker tomorrow",
+        "dek": "The production set in early 20th-century Hong Kong runs at the Cultural Centre Grand Theatre from 11 to 27 December, with guest principal Julian MacKay in selected shows."
+      },
+      "zh": {
+        "headline": "港芭《胡桃夾子》明日開演 連續第六年公演",
+        "dek": "以二十世紀初香港為背景的製作於文化中心大劇院上演至27日，客席首席Julian MacKay將於部分場次演出。"
+      }
+    },
+    {
+      "id": "2026-12-10-mei-foo-elderly-man-fall-death",
+      "published_at": "2026-12-10T08:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "mei-foo",
+        "police",
+        "death"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-mei-foo-elderly-man-fall-death.json",
+      "en": {
+        "headline": "73-year-old man dies after falling from Mei Foo flat",
+        "dek": "Police found the man on Broadway shortly after 8pm on Wednesday and certified him dead at the scene; no suicide note was found."
+      },
+      "zh": {
+        "headline": "美孚73歲男子墮樓身亡 警方正調查",
+        "dek": "保安員周三晚上8時後在百老匯發現男子，到場證實死亡，現場沒有發現遺書。"
+      }
+    },
     {
       "id": "2026-12-10-customs-airport-endangered-turtles",
       "published_at": "2026-12-10T04:20:00+08:00",
@@ -1949,51 +2037,6 @@
       "zh": {
         "headline": "科大教授指天韻相機影像達預期 已解決黑屏及光譜偏差問題",
         "dek": "項目負責人蘇慧稱儀器運行良好、影像清晰，能以環境濃度0.5%至1%精準定位排放源，並可偵測煤氣管道泄漏。"
-      }
-    },
-    {
-      "id": "2026-12-07-central-kowloon-bypass-first-workday",
-      "published_at": "2026-12-07T08:05:00+08:00",
-      "updated_at": "2026-12-07T08:10:00+08:00",
-      "category": "transport",
-      "tags": [
-        "transport",
-        "bypass",
-        "route-6",
-        "buses",
-        "kowloon"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-central-kowloon-bypass-first-workday.json",
-      "en": {
-        "headline": "Central Kowloon Bypass sees first working day after Route 6 completion",
-        "dek": "Citybus 795 and KMB 290E divert via the new Kowloon Bay section today as the Transport Department monitors peak traffic."
-      },
-      "zh": {
-        "headline": "中九龍繞道迎來首個工作日 六號幹線全線貫通後巴士改道",
-        "dek": "城巴795及九巴290E今日首班車起改經九龍灣段，運輸署以最高級別監察繁忙時段交通。"
-      }
-    },
-    {
-      "id": "2026-12-07-hko-major-snow-hot-forecast",
-      "published_at": "2026-12-07T08:05:00+08:00",
-      "updated_at": "2026-12-07T08:10:00+08:00",
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "temperature",
-        "major-snow"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-hko-major-snow-hot-forecast.json",
-      "en": {
-        "headline": "Observatory forecasts hot day on Major Snow with coastal fog",
-        "dek": "Urban temperatures may reach about 28 degrees today on the solar term, with a cold front expected midweek and no warnings in force."
-      },
-      "zh": {
-        "headline": "天文台預測大雪節氣日間炎熱 市區最高約28度",
-        "dek": "今日是二十四節氣大雪，沿岸有霧，市區最高氣溫約28度，周三起轉東北風氣溫下降，暫無警告。"
       }
     }
   ]
