@@ -1,8 +1,72 @@
 {
-  "generated_at": "2026-12-10T18:09:19+08:00",
+  "generated_at": "2026-12-10T20:23:06+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 97,
   "articles": [
+    {
+      "id": "2026-12-10-hko-friday-forecast-cool-wet",
+      "published_at": "2026-12-10T20:25:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "thunderstorm"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-hko-friday-forecast-cool-wet.json",
+      "en": {
+        "headline": "Observatory forecasts cool rainy Friday with possible thunderstorms",
+        "dek": "Urban temperatures are expected to range from 16 to 20 degrees on Friday, with rain heavier at times and a chance of isolated thunderstorms under the northeast monsoon."
+      },
+      "zh": {
+        "headline": "天文台料周五清涼有雨 初時雨勢較大或有雷暴",
+        "dek": "天文台預測周五市區氣溫介乎16至20度，多雲有雨，初時雨勢有時較大，局部地區可能有雷暴。"
+      }
+    },
+    {
+      "id": "2026-12-10-kwun-tong-vice-ring-arrests",
+      "published_at": "2026-12-10T20:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "kwun-tong"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-kwun-tong-vice-ring-arrests.json",
+      "en": {
+        "headline": "Police arrest 26 in Kwun Tong operation targeting cross-border vice ring",
+        "dek": "Officers raided premises over two days and dismantled a triad-linked syndicate, seizing cash, condoms and a Maserati suspected of ferrying mainland women."
+      },
+      "zh": {
+        "headline": "警觀塘行動拘26人 搗破跨境賣淫集團",
+        "dek": "觀塘警區周二至周三展開行動，拘捕26人，包括一名13歲女童，並扣留一輛懷疑接載內地女子的瑪莎拉蒂。"
+      }
+    },
+    {
+      "id": "2026-12-10-sheung-wan-ketamine-seizure",
+      "published_at": "2026-12-10T20:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "drugs",
+        "sheung-wan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-sheung-wan-ketamine-seizure.json",
+      "en": {
+        "headline": "Police seize 43.5kg of suspected ketamine in Sheung Wan, arrest man",
+        "dek": "Officers stopped a 47-year-old man carrying a carton containing about 10kg of the drug and later found another 33.5kg at a storage flat in a tong lau."
+      },
+      "zh": {
+        "headline": "警上環搗唐樓毒品倉 檢約43.5公斤氯胺酮拘47歲男",
+        "dek": "警方周三在上環截查一名男子，在其紙皮箱內檢獲約10公斤懷疑氯胺酮，並在住所再檢獲約33.5公斤，市值逾1800萬元。"
+      }
+    },
     {
       "id": "2026-12-10-cfa-47-subversion-appeals-reserved",
       "published_at": "2026-12-10T18:10:00+08:00",
