@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-11T02:05:49+08:00",
+  "generated_at": "2026-12-11T04:17:01+08:00",
   "live_window_hours": 72,
   "count": 97,
   "articles": [
+    {
+      "id": "2026-12-11-customs-airport-drug-seizures",
+      "published_at": "2026-12-11T04:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "customs",
+        "airport",
+        "drugs"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-customs-airport-drug-seizures.json",
+      "en": {
+        "headline": "Customs seizes cannabis and cocaine from two passengers at airport",
+        "dek": "Officers arrested a 28-year-old man and a 67-year-old woman on Thursday after finding about 3.3 kilograms of suspected cannabis buds and 500 grams of suspected cocaine."
+      },
+      "zh": {
+        "headline": "海關機場檢獲大麻花及可卡因 兩名入境旅客被捕",
+        "dek": "海關周四在香港國際機場破獲兩宗毒品案，檢獲約3.3公斤懷疑大麻花及500克懷疑可卡因，拘捕一名28歲男子及一名67歲女子。"
+      }
+    },
+    {
+      "id": "2026-12-11-lifestyle-tai-kwun-kids-day",
+      "published_at": "2026-12-11T04:25:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "tai-kwun",
+        "exhibition",
+        "family"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-lifestyle-tai-kwun-kids-day.json",
+      "en": {
+        "headline": "Tai Kwun holds Kids Day for Anne Imhof exhibition on Friday",
+        "dek": "The free family programme at JC Contemporary runs from 4:30 p.m. to 7 p.m. on 11 December for holders of same-day exhibition tickets."
+      },
+      "zh": {
+        "headline": "大館周五舉行「安妮·伊姆霍夫：天鵝社」宜童日",
+        "dek": "賽馬會藝方於12月11日下午4時30分至7時舉辦家庭活動，持當日展覽門票可免費參加。"
+      }
+    },
+    {
+      "id": "2026-12-11-mong-kok-atm-theft",
+      "published_at": "2026-12-11T04:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "mong-kok",
+        "theft"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-mong-kok-atm-theft.json",
+      "en": {
+        "headline": "Police search for man after HK$8,000 taken at Mong Kok MTR ATM",
+        "dek": "A 62-year-old woman was withdrawing cash at a Hang Seng Bank machine inside Mong Kok MTR station on Thursday evening when a man took the money and fled."
+      },
+      "zh": {
+        "headline": "旺角港鐵站ATM提款後8000元被取走 警緝黑衣男",
+        "dek": "一名62歲女子周四傍晚在港鐵旺角站恒生銀行櫃員機提款時，款項遭一名男子取走後逃走，警方正追緝。"
+      }
+    },
     {
       "id": "2026-12-11-icac-had-inspector-bribes",
       "published_at": "2026-12-11T02:04:00+08:00",
@@ -2093,74 +2160,6 @@
       "zh": {
         "headline": "上環16歲少年墮簷篷清醒送院 警方調查原因",
         "dek": "少年凌晨跌在文咸東街後巷金屬簷篷，消防員用木梯救下，送瑪麗醫院治理。"
-      }
-    },
-    {
-      "id": "2026-12-08-lifestyle-hkir-carnival-2026",
-      "published_at": "2026-12-08T04:17:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "lifestyle",
-        "horse-racing",
-        "sha-tin",
-        "hkir",
-        "carnival"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-lifestyle-hkir-carnival-2026.json",
-      "en": {
-        "headline": "Hong Kong International Races week builds toward Sha Tin carnival and Group 1 meeting",
-        "dek": "The Hong Kong Jockey Club stages a family carnival at Sha Tin on 12 December ahead of the LONGINES Hong Kong International Races the following day."
-      },
-      "zh": {
-        "headline": "香港國際賽事週展開 沙田嘉年華及一級賽週日登場",
-        "dek": "香港賽馬會12月12日在沙田舉行賽前嘉年華，翌日沙田舉行浪琴香港國際賽事四場一級賽。"
-      }
-    },
-    {
-      "id": "2026-12-08-bute-street-van-crash-death",
-      "published_at": "2026-12-08T02:10:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "accident",
-        "prince-edward",
-        "transport",
-        "death"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-bute-street-van-crash-death.json",
-      "en": {
-        "headline": "Elderly man dies days after Bute Street van crash in Prince Edward",
-        "dek": "An 80-year-old man surnamed Chan died in hospital more than three days after being struck by a van near Shanghai Street."
-      },
-      "zh": {
-        "headline": "太子弼街客貨車撞倒老翁 事主三天後不治",
-        "dek": "80歲陳姓男子在上海街附近被客貨車撞倒，頭部重傷送院，周一凌晨不治。"
-      }
-    },
-    {
-      "id": "2026-12-08-lifestyle-brands-products-expo-60th",
-      "published_at": "2026-12-08T02:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "expo",
-        "victoria-park",
-        "shopping",
-        "causeway-bay"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-lifestyle-brands-products-expo-60th.json",
-      "en": {
-        "headline": "60th Hong Kong Brands and Products Expo opens at Victoria Park on 12 December",
-        "dek": "The diamond-jubilee edition runs to 4 January with over 900 booths across 11 zones, organised by the Chinese Manufacturers’ Association."
-      },
-      "zh": {
-        "headline": "第60屆工展會12月12日維園開鑼 鑽禧設逾900攤位",
-        "dek": "由香港中華廠商聯合會主辦，展期至1月4日，11個主題展區涵蓋美食、雜貨及生活用品。"
       }
     }
   ]
