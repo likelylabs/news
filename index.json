@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-10T16:56:39+08:00",
+  "generated_at": "2026-12-10T18:09:19+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-10-cfa-47-subversion-appeals-reserved",
+      "published_at": "2026-12-10T18:10:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "court",
+        "cfa",
+        "national-security"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-cfa-47-subversion-appeals-reserved.json",
+      "en": {
+        "headline": "Top court reserves judgment on leave to appeal in 47 subversion case",
+        "dek": "The Court of Final Appeal heard arguments from 11 defendants and indicated four of five certified legal issues are arguable, postponing its decision."
+      },
+      "zh": {
+        "headline": "終院就四十七人案十一名被告上訴許可申請押後裁決",
+        "dek": "終審法院上訴委員會今早聽取陈詞後押後裁決，指上訴庭證明書中四項法律議題具爭議性。"
+      }
+    },
+    {
+      "id": "2026-12-10-customs-tuen-mun-cigarette-smuggling",
+      "published_at": "2026-12-10T18:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "customs",
+        "smuggling",
+        "tuen-mun"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-customs-tuen-mun-cigarette-smuggling.json",
+      "en": {
+        "headline": "Customs seizes HK$4.1 million in suspected illicit cigarettes in Tuen Mun",
+        "dek": "Officers acting with mainland authorities intercepted a speedboat operation at a seafood pier early Thursday and recovered about 910,000 sticks after suspects fled."
+      },
+      "zh": {
+        "headline": "海關聯同內地執法部門屯門檢獲約410萬元私煙",
+        "dek": "關員今晨在屯門海鮮坊碼頭發現快艇轉運紙箱至貨車，疑犯乘快艇逃走，檢獲約91萬支懷疑私煙。"
+      }
+    },
+    {
+      "id": "2026-12-10-hang-seng-close-dec10",
+      "published_at": "2026-12-10T18:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hang-seng",
+        "stocks",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-hang-seng-close-dec10.json",
+      "en": {
+        "headline": "Hang Seng Index closes 18 points lower at 22424",
+        "dek": "The benchmark ended a narrow session down 0.08 percent at 22,424 after opening lower and trading in a range, with turnover near HK$182 billion."
+      },
+      "zh": {
+        "headline": "恒生指數收市跌18點報22424點",
+        "dek": "恒指今日窄幅波動，最低見約22309點，最高見約22550點，收市報22424點，跌18點，成交約1817億元。"
+      }
+    },
     {
       "id": "2026-12-10-cathay-aria-studio-unveiled",
       "published_at": "2026-12-10T16:30:00+08:00",
@@ -2035,50 +2101,6 @@
       "zh": {
         "headline": "區域法院判男警獲賠逾66萬元 涉 2020年七一刺傷案",
         "dek": "法庭下令前工程師向警員雷俊傑支付賠償，事緣 2020年7月1日銅鑼灣集會期間肩部被刺。"
-      }
-    },
-    {
-      "id": "2026-12-07-hang-seng-close-up",
-      "published_at": "2026-12-07T18:08:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "hang-seng",
-        "stocks",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-hang-seng-close-up.json",
-      "en": {
-        "headline": "Hang Seng closes up 79 points at 22352",
-        "dek": "The index rose 0.36 percent on turnover of about HK$197 billion as tech shares advanced, reversing morning losses."
-      },
-      "zh": {
-        "headline": "恒指收市升79點報22352 科指升近1%",
-        "dek": "指數下午走強，收市升0.36%，主板成交約1973億元，科技股造好，金融股則受壓。"
-      }
-    },
-    {
-      "id": "2026-12-07-hko-december-min-record",
-      "published_at": "2026-12-07T18:08:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "temperature",
-        "record"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-hko-december-min-record.json",
-      "en": {
-        "headline": "Observatory records highest December minimum of 25.5 degrees",
-        "dek": "The reading at 11:30am on Major Snow day sets a new monthly record under humid southerly flow, with cooler weather expected from Wednesday."
-      },
-      "zh": {
-        "headline": "天文台錄得25.5度 創12月最低溫最高紀錄",
-        "dek": "大雪節氣上午11時30分錄得最低氣溫25.5度，為有紀錄以來12月最高，周三起氣溫顯著下降。"
       }
     }
   ]
