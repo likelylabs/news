@@ -1,8 +1,97 @@
 {
-  "generated_at": "2026-12-11T00:04:20+08:00",
+  "generated_at": "2026-12-11T02:05:49+08:00",
   "live_window_hours": 72,
-  "count": 96,
+  "count": 97,
   "articles": [
+    {
+      "id": "2026-12-11-icac-had-inspector-bribes",
+      "published_at": "2026-12-11T02:04:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "icac",
+        "home-affairs",
+        "bribery"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-icac-had-inspector-bribes.json",
+      "en": {
+        "headline": "ICAC charges Home Affairs inspector and five others over HK$770,000 bribes and loans",
+        "dek": "The Independent Commission Against Corruption charged an Islands District engineering inspector and contractors over alleged advantages linked to small-scale works contracts."
+      },
+      "zh": {
+        "headline": "廉政公署起訴民政署工程督察等六人涉收受約77萬元賄款及借貸",
+        "dek": "廉署指控離島區工程督察及三間核准承建商東主與職員，涉嫌就小型工程合約收受利益。"
+      }
+    },
+    {
+      "id": "2026-12-11-jc-volunteer-breach",
+      "published_at": "2026-12-11T02:04:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "data-breach",
+        "privacy",
+        "jockey-club"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-jc-volunteer-breach.json",
+      "en": {
+        "headline": "Jockey Club volunteer platform operator reports possible breach affecting over 38,000…",
+        "dek": "Social Career Limited notified the privacy commissioner that abnormal network activity may have exposed personal data of about 38,646 volunteers on the JC Volunteer Together platform."
+      },
+      "zh": {
+        "headline": "賽馬會義工平台營運商通報逾3.8萬名義工資料或外洩",
+        "dek": "社職有限公司向私隱專員公署通報，JC Volunteer Together平台伺服器出現異常活動，約38,646名義工個人資料可能受影響。"
+      }
+    },
+    {
+      "id": "2026-12-11-lifestyle-hk-ballet-nutcracker",
+      "published_at": "2026-12-11T02:04:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "ballet",
+        "hong-kong-cultural-centre",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-lifestyle-hk-ballet-nutcracker.json",
+      "en": {
+        "headline": "Hong Kong Ballet opens sixth season of The Nutcracker: A Hong Kong Adventure",
+        "dek": "The production, set in early 20th-century Hong Kong, begins its run from 11 to 27 December at the Hong Kong Cultural Centre Grand Theatre."
+      },
+      "zh": {
+        "headline": "香港芭蕾舞團《胡桃夾子：香港聖誕之旅》第六季今晚開演",
+        "dek": "作品以二十世紀初香港為背景，由今日起至12月27日在香港文化中心大劇院上演。"
+      }
+    },
+    {
+      "id": "2026-12-11-sai-ying-pun-fire",
+      "published_at": "2026-12-11T02:04:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "fire",
+        "sai-ying-pun",
+        "fire-services"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-sai-ying-pun-fire.json",
+      "en": {
+        "headline": "Firefighters extinguish flat blaze at Sai Ying Pun’s Connaught Garden, 60 evacuated",
+        "dek": "A fire broke out on an upper floor of Block 3 at Connaught Garden on Connaught Road West at about 10:24 p.m. on Thursday and was put out within minutes."
+      },
+      "zh": {
+        "headline": "西營盤干諾道西住宅火警迅速撲滅 約60人疏散",
+        "dek": "周四晚上約10時24分，西營盤干諾花園3座高層單位發生火警，消防到場後數分鐘內將火勢撲滅。"
+      }
+    },
     {
       "id": "2026-12-11-nipah-airport-screening",
       "published_at": "2026-12-11T00:10:00+08:00",
@@ -2072,76 +2161,6 @@
       "zh": {
         "headline": "第60屆工展會12月12日維園開鑼 鑽禧設逾900攤位",
         "dek": "由香港中華廠商聯合會主辦，展期至1月4日，11個主題展區涵蓋美食、雜貨及生活用品。"
-      }
-    },
-    {
-      "id": "2026-12-08-contiocean-sfc-suspension",
-      "published_at": "2026-12-08T00:05:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "finance",
-        "sfc",
-        "ipo",
-        "stocks"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-contiocean-sfc-suspension.json",
-      "en": {
-        "headline": "SFC suspends ContiOcean shares over suspected IPO rigging",
-        "dek": "The regulator ordered a trading halt from 9am Monday, citing concerns that listing proceeds were channelled back to placees and that disclosures may be materially false or misleading."
-      },
-      "zh": {
-        "headline": "證監會指令停牌 ContiOcean 涉懷疑首次公開招股操縱",
-        "dek": "監管機構周一早上九時起暫停股份買賣，指集資所得可能回流予配售對象，且披露文件或含重大失實或誤導陳述。"
-      }
-    },
-    {
-      "id": "2026-12-08-dangan-islands-boat-collision",
-      "published_at": "2026-12-08T00:05:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "accident",
-        "marine",
-        "rescue",
-        "gfs"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-dangan-islands-boat-collision.json",
-      "en": {
-        "headline": "Flying Service airlifts four after Hong Kong-registered boat hits rocks near Dangan…",
-        "dek": "Four people with head or hand injuries were taken to Eastern Hospital after the pleasure vessel struck rocks outside Hong Kong waters on Monday evening."
-      },
-      "zh": {
-        "headline": "政府飛行服務隊直升機救起四人 本港註冊遊樂船擔桿列島附近觸礁",
-        "dek": "四人頭或手部受傷，由直升機送東區醫院，事發周一晚上南丫島以南約30公里非香港水域。"
-      }
-    },
-    {
-      "id": "2026-12-08-hsitp-land-tenders-awarded",
-      "published_at": "2026-12-08T00:05:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "technology",
-        "northern-metropolis",
-        "land",
-        "innovation",
-        "hsitp"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-hsitp-land-tenders-awarded.json",
-      "en": {
-        "headline": "Hong Kong-Shenzhen Innovation and Technology Park awards five parcels for over HK$1.2…",
-        "dek": "Winners including China Merchants, China Resources, Futu and a quantum technology firm will develop AI, life sciences, quantum and fintech projects under 50-year leases."
-      },
-      "zh": {
-        "headline": "河套創科園區批出五幅用地 總地價逾12億元",
-        "dek": "中標企業包括招商局、華潤、富途及量子科技公司，將發展人工智能、生命健康、量子計算及金融科技項目，批租期至2076年。"
       }
     }
   ]
