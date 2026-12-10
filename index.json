@@ -1,8 +1,51 @@
 {
-  "generated_at": "2026-12-10T22:14:03+08:00",
+  "generated_at": "2026-12-11T00:04:20+08:00",
   "live_window_hours": 72,
   "count": 96,
   "articles": [
+    {
+      "id": "2026-12-11-nipah-airport-screening",
+      "published_at": "2026-12-11T00:10:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "chp",
+        "nipah",
+        "airport"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-nipah-airport-screening.json",
+      "en": {
+        "headline": "Health authorities step up airport screening for Nipah travellers from India",
+        "dek": "The Centre for Health Protection said it has enhanced checks on symptomatic arrivals from Telangana after six cases and five deaths were reported there, with importation risk assessed as low and no cases in Hong Kong."
+      },
+      "zh": {
+        "headline": "衞生防護中心加強篩查印度特倫甘納邦抵港旅客",
+        "dek": "衞生防護中心表示，因應印度特倫甘納邦錄得六宗尼帕病毒個案、五人死亡，已加強對來自當地並出現疑似徵狀的入境旅客健康篩查，本港暫無個案，傳入風險評估為低。"
+      }
+    },
+    {
+      "id": "2026-12-11-thunderstorm-warning-dec10",
+      "published_at": "2026-12-11T00:10:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "thunderstorm"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-thunderstorm-warning-dec10.json",
+      "en": {
+        "headline": "Observatory issues Thunderstorm Warning valid until early Friday",
+        "dek": "The Hong Kong Observatory issued a Thunderstorm Warning at 11:30 p.m. on Thursday, valid until 12:30 a.m. on Friday, expecting isolated thunderstorms over the territory."
+      },
+      "zh": {
+        "headline": "天文台發出雷暴警告 有效至周五凌晨",
+        "dek": "天文台周四晚上11時30分發出雷暴警告，有效至周五上午12時30分，預料本港有局部地區雷暴。"
+      }
+    },
     {
       "id": "2026-12-10-prince-of-wales-measles-case",
       "published_at": "2026-12-10T22:12:00+08:00",
@@ -2099,50 +2142,6 @@
       "zh": {
         "headline": "河套創科園區批出五幅用地 總地價逾12億元",
         "dek": "中標企業包括招商局、華潤、富途及量子科技公司，將發展人工智能、生命健康、量子計算及金融科技項目，批租期至2076年。"
-      }
-    },
-    {
-      "id": "2026-12-07-broadway-circuit-membership-data-breach",
-      "published_at": "2026-12-07T22:15:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "data-breach",
-        "broadway"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-broadway-circuit-membership-data-breach.json",
-      "en": {
-        "headline": "Broadway Circuit says cyberattack may have affected 30000 members’ data",
-        "dek": "The cinema chain detected the membership system breach on 5 December and has reset passwords; police and the privacy commissioner were notified."
-      },
-      "zh": {
-        "headline": "百老匯院線稱會員系統遭網攻 約3萬人資料或受影響",
-        "dek": "院線12月5日偵測到事件，已重設受影響會員密碼，並已知會警方及私隱專員公署。"
-      }
-    },
-    {
-      "id": "2026-12-07-hong-kong-belarus-mla-agreement",
-      "published_at": "2026-12-07T22:15:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "security",
-        "belarus",
-        "legal"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-hong-kong-belarus-mla-agreement.json",
-      "en": {
-        "headline": "Hong Kong and Belarus sign criminal mutual legal assistance agreement",
-        "dek": "Acting Security Secretary Michael Cheuk and Belarus’s deputy justice minister signed the bilateral pact on Monday, covering evidence-taking and asset confiscation."
-      },
-      "zh": {
-        "headline": "香港與白俄羅斯簽署刑事事宜相互法律協助協定",
-        "dek": "署理保安局局長卓孝業與白俄羅斯司法部副部長周一簽署雙邊協定，涵蓋取證及沒收犯罪得益。"
       }
     }
   ]
