@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-10T10:12:58+08:00",
+  "generated_at": "2026-12-10T10:15:03+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-10-lifestyle-hkbpe-60th",
+      "published_at": "2026-12-10T11:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "causeway-bay",
+        "victoria-park",
+        "expo",
+        "opening"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-lifestyle-hkbpe-60th.json",
+      "en": {
+        "headline": "60th Hong Kong Brands and Products Expo opens Saturday at Victoria Park",
+        "dek": "The Chinese Manufacturers' Association hosts more than 900 booths across 11 zones from 12 December to 4 January, with early-bird tickets at HK$8 until Friday."
+      },
+      "zh": {
+        "headline": "第60屆工展會周六維園開鑼 逾900攤位",
+        "dek": "香港中華廠商聯合會主辦，12月12日至明年1月4日舉行，早鳥門票11日前網上購8元。"
+      }
+    },
+    {
+      "id": "2026-12-10-ocean-park-deficit-widens",
+      "published_at": "2026-12-10T11:05:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "ocean-park",
+        "tourism",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-ocean-park-deficit-widens.json",
+      "en": {
+        "headline": "Ocean Park deficit widens to HK$385 million as attendance falls",
+        "dek": "Revenue dropped 7.6 percent to HK$1.19 billion in 2025-26 while combined attendance at the park and Water World fell to 3.35 million."
+      },
+      "zh": {
+        "headline": "海洋公園虧損擴大至3.85億元 入場人次下跌",
+        "dek": "2025至26年度總收入跌7.6%至11.9億元，公園及水上樂園合計入場人次減至335萬。"
+      }
+    },
     {
       "id": "2026-12-10-hkma-base-rate-adjustment",
       "published_at": "2026-12-10T10:20:00+08:00",
@@ -2033,76 +2078,6 @@
       "zh": {
         "headline": "渣打恢復香港手機銀行服務 網上銀行仍測試保安措施",
         "dek": "銀行表示手機應用程式已回復正常運作，正測試網上銀行的額外安全措施，自助銀行及分行服務未受影響。"
-      }
-    },
-    {
-      "id": "2026-12-07-hong-kong-gold-exchange-associate-members",
-      "published_at": "2026-12-07T10:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "gold",
-        "finance",
-        "commodity",
-        "hong-kong"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-hong-kong-gold-exchange-associate-members.json",
-      "en": {
-        "headline": "Hong Kong Gold Exchange to open associate membership to mainland and overseas firms",
-        "dek": "Chairman Haywood Cheung said shareholder seats stay capped at 172 while an unlimited associate tier opens by April 2027 under set capital and trading thresholds."
-      },
-      "zh": {
-        "headline": "香港金銀業貿易場明年4月起開放內地及海外企業附屬會員",
-        "dek": "主席張德熙稱股東席位維持172個上限，附屬會員不持股份但達門檻後可參選董事會，制度不設名額上限。"
-      }
-    },
-    {
-      "id": "2026-12-07-lifestyle-letterpress-international-2026",
-      "published_at": "2026-12-07T10:15:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "exhibition",
-        "pmq",
-        "central",
-        "culture",
-        "print"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-lifestyle-letterpress-international-2026.json",
-      "en": {
-        "headline": "Letterpress International returns to PMQ with market from 11 to 13 December",
-        "dek": "Print Art Contemporary organises the three-day market of 20 studios at the Central courtyard, with an ongoing free exhibition of international works until 10 January."
-      },
-      "zh": {
-        "headline": "國際活版節12月11至13日在元創方舉行市集",
-        "dek": "當代印藝主辦，地面廣場匯聚全球20間活版工作室，預售票20元正價30元；同期作品展免費開放至明年1月10日。"
-      }
-    },
-    {
-      "id": "2026-12-07-tianyun-camera-performance-update",
-      "published_at": "2026-12-07T10:15:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "hkust",
-        "aerospace",
-        "climate",
-        "science"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-tianyun-camera-performance-update.json",
-      "en": {
-        "headline": "HKUST scientist says Tianyun Camera meets expectations after resolving imaging issues",
-        "dek": "Project lead Su Hui said the greenhouse gas detector on Tiangong produced clear images and can locate emission sources to within 0.5 to 1 per cent of ambient levels."
-      },
-      "zh": {
-        "headline": "科大教授指天韻相機影像達預期 已解決黑屏及光譜偏差問題",
-        "dek": "項目負責人蘇慧稱儀器運行良好、影像清晰，能以環境濃度0.5%至1%精準定位排放源，並可偵測煤氣管道泄漏。"
       }
     }
   ]
