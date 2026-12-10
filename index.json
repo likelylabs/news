@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T14:14:35+08:00",
+  "generated_at": "2026-12-10T14:15:09+08:00",
   "live_window_hours": 72,
-  "count": 96,
+  "count": 93,
   "articles": [
     {
       "id": "2026-12-10-banks-prime-rate-rise",
@@ -29,7 +29,7 @@
     {
       "id": "2026-12-10-icac-guotai-junan-laundering-charges",
       "published_at": "2026-12-10T14:15:00+08:00",
-      "updated_at": null,
+      "updated_at": "2026-12-10T14:25:00+08:00",
       "category": "crime",
       "tags": [
         "crime",
@@ -2081,73 +2081,6 @@
       "zh": {
         "headline": "新蒲崗兩輛九巴相撞 33人輕傷",
         "dek": "警方表示，彩虹道近韻園約下午12時半發生九巴相撞，12男21女受輕傷。"
-      }
-    },
-    {
-      "id": "2026-12-07-francis-chan-hkbu-president",
-      "published_at": "2026-12-07T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "education",
-        "hkbu",
-        "university",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-francis-chan-hkbu-president.json",
-      "en": {
-        "headline": "Former CUHK medical dean Francis Chan named sole candidate for HKBU president",
-        "dek": "Chan met staff and alumni on Monday and called for selective ambition rather than expansion to match larger local universities."
-      },
-      "zh": {
-        "headline": "前中大醫學院院長陳家亮成浸大校長唯一候選人",
-        "dek": "陳家亮周一與教職員及校友會面，強調選擇性雄心，而非盲目擴張模仿大型院校。"
-      }
-    },
-    {
-      "id": "2026-12-07-hang-seng-midday-lower",
-      "published_at": "2026-12-07T14:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "hang-seng",
-        "stocks",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-hang-seng-midday-lower.json",
-      "en": {
-        "headline": "Hang Seng closes midday down 5 points at 22266",
-        "dek": "The index reversed early gains to finish the morning session lower on turnover of about HK$99 billion, while the expanded Tech Index rose 0.5 percent."
-      },
-      "zh": {
-        "headline": "恒指半日收市跌5點報22266 科指升0.5%",
-        "dek": "指數早段升逾130點後回落，半日主板成交額約992億元，擴容後的科技指數升17點。"
-      }
-    },
-    {
-      "id": "2026-12-07-po-pin-chau-reservation-ban",
-      "published_at": "2026-12-07T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "sai-kung",
-        "geopark",
-        "reservation",
-        "hiking",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-po-pin-chau-reservation-ban.json",
-      "en": {
-        "headline": "Authorities to ban Po Pin Chau no-shows for six months from Christmas",
-        "dek": "The Agriculture, Fisheries and Conservation Department said visitors who miss slots at the Sai Kung site face a booking ban, with a paid system under HK$100 planned by mid-2027."
-      },
-      "zh": {
-        "headline": "破邊洲爽約者聖誕起禁預訂半年 漁護署擬明年中推付費制度",
-        "dek": "漁農自然護理署表示，西貢破邊洲預約時段爽約者將被禁預訂半年，並計劃2027年中完成立法引入少於100元的付費預約。"
       }
     }
   ]
