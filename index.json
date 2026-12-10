@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-10T20:23:06+08:00",
+  "generated_at": "2026-12-10T22:14:03+08:00",
   "live_window_hours": 72,
-  "count": 97,
+  "count": 96,
   "articles": [
+    {
+      "id": "2026-12-10-prince-of-wales-measles-case",
+      "published_at": "2026-12-10T22:12:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "measles",
+        "prince-of-wales-hospital",
+        "chp"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-prince-of-wales-measles-case.json",
+      "en": {
+        "headline": "Prince of Wales Hospital ward assistant confirmed with measles, 90 contacts identified",
+        "dek": "A 53-year-old female ward assistant has recovered after testing positive for measles, the 10th case this year, with close contacts under medical surveillance and no symptoms reported so far."
+      },
+      "zh": {
+        "headline": "威爾斯親王醫院病房服務員確診麻疹 90名密切接觸者受監察",
+        "dek": "一名53歲女病房服務員確診麻疹並已康復，屬本港今年第十宗個案，密切接觸者暫無病徵，正接受醫學監察。"
+      }
+    },
+    {
+      "id": "2026-12-10-tsim-sha-tsui-beauty-salon-raid",
+      "published_at": "2026-12-10T22:12:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "department-of-health",
+        "tsim-sha-tsui",
+        "unregistered-drugs"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-tsim-sha-tsui-beauty-salon-raid.json",
+      "en": {
+        "headline": "Health Department raids Tsim Sha Tsui beauty salon, seizes over 200 unregistered…",
+        "dek": "Officers searched a salon on Granville Road and recovered more than 200 bottles of suspected unregistered pharmaceutical products or Part 1 poisons, including placental extracts, with investigation ongoing."
+      },
+      "zh": {
+        "headline": "衛生署突擊搜查尖沙咀美容院 檢獲逾200支未經註冊針劑",
+        "dek": "署方在加連威老道一間美容院檢獲超過200支懷疑未經註冊藥劑製品或第1部毒藥，包括人胎精華，案件仍在調查，不排除有人被捕。"
+      }
+    },
     {
       "id": "2026-12-10-hko-friday-forecast-cool-wet",
       "published_at": "2026-12-10T20:25:00+08:00",
@@ -2099,72 +2143,6 @@
       "zh": {
         "headline": "香港與白俄羅斯簽署刑事事宜相互法律協助協定",
         "dek": "署理保安局局長卓孝業與白俄羅斯司法部副部長周一簽署雙邊協定，涵蓋取證及沒收犯罪得益。"
-      }
-    },
-    {
-      "id": "2026-12-07-hsbc-uk-atm-withdrawals-probe",
-      "published_at": "2026-12-07T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "banking",
-        "hsbc",
-        "fraud"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-hsbc-uk-atm-withdrawals-probe.json",
-      "en": {
-        "headline": "Police probe 11 reports of unauthorised HSBC ATM withdrawals in Britain",
-        "dek": "Officers have received at least 11 complaints from local customers about overseas cash withdrawals while they remained in Hong Kong."
-      },
-      "zh": {
-        "headline": "警方接獲 11宗滙豐英國櫃員機未經授權提款報案",
-        "dek": "警方表示已接獲至少 11宗本地客戶投訴，指人在香港期間戶口在英國遭提款。"
-      }
-    },
-    {
-      "id": "2026-12-07-john-lee-meets-luxembourg-dpm",
-      "published_at": "2026-12-07T20:25:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "diplomacy",
-        "luxembourg",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-john-lee-meets-luxembourg-dpm.json",
-      "en": {
-        "headline": "Lee meets Luxembourg deputy prime minister on wealth and green finance",
-        "dek": "Chief Executive John Lee welcomed Xavier Bettel and called for deeper co-operation in wealth management, green finance and digital assets."
-      },
-      "zh": {
-        "headline": "李家超會晤盧森堡副首相 冀深化財富管理及綠色金融合作",
-        "dek": "行政長官李家超歡迎貝泰爾訪港，呼籲雙方在財富管理、綠色金融及數碼資產領域加強合作。"
-      }
-    },
-    {
-      "id": "2026-12-07-police-officer-2020-stabbing-damages",
-      "published_at": "2026-12-07T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "court",
-        "police",
-        "protest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-07/2026-12-07-police-officer-2020-stabbing-damages.json",
-      "en": {
-        "headline": "District Court awards police officer HK$664508 over 2020 stabbing",
-        "dek": "The court ordered a former engineer to pay Constable Lui Chun-kit after a shoulder stabbing during a Causeway Bay rally on 1 July 2020."
-      },
-      "zh": {
-        "headline": "區域法院判男警獲賠逾66萬元 涉 2020年七一刺傷案",
-        "dek": "法庭下令前工程師向警員雷俊傑支付賠償，事緣 2020年7月1日銅鑼灣集會期間肩部被刺。"
       }
     }
   ]
