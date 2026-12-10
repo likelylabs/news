@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-10T10:15:03+08:00",
+  "generated_at": "2026-12-10T12:09:56+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-10-hkgcc-economic-forecast",
+      "published_at": "2026-12-10T12:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "economy",
+        "hkgcc",
+        "gdp",
+        "survey"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-hkgcc-economic-forecast.json",
+      "en": {
+        "headline": "Chamber of Commerce forecasts 3 percent growth next year",
+        "dek": "The Hong Kong General Chamber of Commerce expects 4.9 percent growth this year on strong exports and projects 3 percent in 2027, with inflation at 1.9 percent."
+      },
+      "zh": {
+        "headline": "總商會料明年本港經濟增長3%",
+        "dek": "香港總商會預計今年經濟增長4.9%，受惠商品出口表現理想，明年增速3%，通脹維持1.9%，失業率輕微回落。"
+      }
+    },
     {
       "id": "2026-12-10-lifestyle-hkbpe-60th",
       "published_at": "2026-12-10T11:05:00+08:00",
