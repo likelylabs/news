@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-10T14:15:09+08:00",
+  "generated_at": "2026-12-10T16:25:08+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 96,
   "articles": [
+    {
+      "id": "2026-12-10-cathay-aria-studio-unveiled",
+      "published_at": "2026-12-10T16:30:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "cathay-pacific",
+        "aviation",
+        "business",
+        "travel"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-cathay-aria-studio-unveiled.json",
+      "en": {
+        "headline": "Cathay Pacific unveils lie-flat Aria Studio seats for regional A330 flights",
+        "dek": "The airline said the first retrofitted Airbus A330 with the new seats will enter service in January 2027, with the full fleet completed by the end of 2028."
+      },
+      "zh": {
+        "headline": "國泰推出區域航線全新平躺商務艙爾逸Aria Studio",
+        "dek": "航空公司表示首架改裝的空中巴士A330將於明年一月投入服務，全部機隊將於2028年底前完成更換。"
+      }
+    },
+    {
+      "id": "2026-12-10-hkja-press-freedom-index",
+      "published_at": "2026-12-10T16:30:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "hkja",
+        "press-freedom",
+        "survey",
+        "media"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-hkja-press-freedom-index.json",
+      "en": {
+        "headline": "Journalists association survey records new low in public press-freedom score",
+        "dek": "The Hong Kong Journalists Association said the public score fell to 40.2 out of 100, while journalists rated conditions at 28.1."
+      },
+      "zh": {
+        "headline": "記協新聞自由指數公眾評分創新低",
+        "dek": "香港記者協會表示公眾評分為40.2分，新聞工作者評分為28.1分，均以100分為滿分。"
+      }
+    },
+    {
+      "id": "2026-12-10-hktdc-export-outlook-2027",
+      "published_at": "2026-12-10T16:30:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "exports",
+        "hktdc",
+        "economy",
+        "ai"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-10/2026-12-10-hktdc-export-outlook-2027.json",
+      "en": {
+        "headline": "Trade Development Council forecasts about 10 percent export growth in 2027",
+        "dek": "The council said artificial-intelligence-related demand should continue to support Hong Kong’s merchandise exports next year after a strong 2026 performance."
+      },
+      "zh": {
+        "headline": "貿發局料明年本港出口增長約一成",
+        "dek": "局方指人工智能相關需求將繼續支持香港商品出口，在2026年強勁表現後明年維持增長。"
+      }
+    },
     {
       "id": "2026-12-10-banks-prime-rate-rise",
       "published_at": "2026-12-10T14:15:00+08:00",
