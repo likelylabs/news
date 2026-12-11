@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-11T08:04:55+08:00",
+  "generated_at": "2026-12-11T10:12:42+08:00",
   "live_window_hours": 72,
   "count": 100,
   "articles": [
+    {
+      "id": "2026-12-11-heavy-rain-forecast",
+      "published_at": "2026-12-11T10:10:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "rain",
+        "thunderstorm"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-heavy-rain-forecast.json",
+      "en": {
+        "headline": "Observatory warns of widespread heavy rain over Hong Kong in coming hours",
+        "dek": "The Hong Kong Observatory said at 8:45 a.m. that heavy rain may affect wide areas in a couple of hours, with some districts recording 14 to 24 millimetres in the previous hour."
+      },
+      "zh": {
+        "headline": "天文台指未來一兩小時本港廣泛地區可能受大雨影響",
+        "dek": "天文台上午8時45分發出提示，部分地區過去一小時錄得14至24毫米雨量，市民應提高警覺。"
+      }
+    },
+    {
+      "id": "2026-12-11-lifestyle-letterpress-international-pmq",
+      "published_at": "2026-12-11T10:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "pmq",
+        "exhibition",
+        "central",
+        "print"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-lifestyle-letterpress-international-pmq.json",
+      "en": {
+        "headline": "Letterpress International returns to PMQ with market and exhibition from today",
+        "dek": "The three-day event organised by Print Art Contemporary runs from 1 p.m. to 7 p.m. at PMQ’s ground-floor courtyard and marketplace, featuring 20 letterpress studios and an international exhibition."
+      },
+      "zh": {
+        "headline": "國際活版節今日起在元創方舉行 設市集及展覽",
+        "dek": "由當代印藝主辦的活動由今日至周日在中環元創方地面廣場及市集舉行，匯聚20間活版工作室及國際作品展。"
+      }
+    },
+    {
+      "id": "2026-12-11-mei-foo-lpg-explosion",
+      "published_at": "2026-12-11T10:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "fire",
+        "mei-foo",
+        "police",
+        "fire-services"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-mei-foo-lpg-explosion.json",
+      "en": {
+        "headline": "Two injured after suspected LPG explosion at Mei Foo Sun Chuen flat",
+        "dek": "Fire services said a man and a woman were taken to hospital after a blast in a Phase 2 unit early Friday, with about 30 residents evacuated and the fire extinguished by 6:20 a.m."
+      },
+      "zh": {
+        "headline": "美孚新邨二期單位疑石油氣爆炸 兩人受傷送院",
+        "dek": "消防指周五清晨一男一女受傷送瑪嘉烈醫院，約30名住戶疏散，火勢於上午6時20分左右撲滅。"
+      }
+    },
     {
       "id": "2026-12-11-cuhk-library-server-attack",
       "published_at": "2026-12-11T08:05:00+08:00",
@@ -2160,73 +2229,6 @@
       "zh": {
         "headline": "秀茂坪吊臂車墮山坡 43歲司機輕傷送院",
         "dek": "周二凌晨約4時半，一輚工程用吊臂車在秀茂坪道懷疑失控，衝破路障後墮下約20米山坡，司機一度被困後獲救。"
-      }
-    },
-    {
-      "id": "2026-12-08-hkbu-chan-ka-leung-president",
-      "published_at": "2026-12-08T08:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "education",
-        "hkbu",
-        "university",
-        "appointment"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-hkbu-chan-ka-leung-president.json",
-      "en": {
-        "headline": "Baptist University names Francis Chan Ka-leung as next president",
-        "dek": "The former CUHK medical dean will succeed Alexander Wai after the current president’s term ends in July 2027."
-      },
-      "zh": {
-        "headline": "浸大委任陳家亮為下任校長 接替衞炳江",
-        "dek": "前中大醫學院院長將於現任校長任期2027年7月底結束後履新，校方稍後公布就任日期。"
-      }
-    },
-    {
-      "id": "2026-12-08-lifestyle-lv-the-place-k11-opening",
-      "published_at": "2026-12-08T08:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "fashion",
-        "tsim-sha-tsui",
-        "opening",
-        "k11"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-lifestyle-lv-the-place-k11-opening.json",
-      "en": {
-        "headline": "Louis Vuitton to open The Place at K11 MUSEA on 12 December",
-        "dek": "The Tsim Sha Tsui space will combine a store, Visionary Journeys exhibition, café and chocolate shop on the waterfront."
-      },
-      "zh": {
-        "headline": "路易威登12月12日於K11 MUSEA開設The Place",
-        "dek": "尖沙咀海濱空間結合專門店、Visionary Journeys展覽、咖啡廳及朱古力店。"
-      }
-    },
-    {
-      "id": "2026-12-08-sheung-wan-teen-fall",
-      "published_at": "2026-12-08T08:05:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "accident",
-        "sheung-wan",
-        "hospital",
-        "teen"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-sheung-wan-teen-fall.json",
-      "en": {
-        "headline": "16-year-old conscious after fall onto Sheung Wan canopy",
-        "dek": "Police are investigating after a boy was rescued from a metal canopy behind Bonham Strand and taken to Queen Mary Hospital."
-      },
-      "zh": {
-        "headline": "上環16歲少年墮簷篷清醒送院 警方調查原因",
-        "dek": "少年凌晨跌在文咸東街後巷金屬簷篷，消防員用木梯救下，送瑪麗醫院治理。"
       }
     }
   ]
