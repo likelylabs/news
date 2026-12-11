@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T00:05:28+08:00",
+  "generated_at": "2026-12-12T00:08:12+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 92,
   "articles": [
     {
       "id": "2026-12-12-icac-tung-chung-west-arrests",
@@ -70,6 +70,50 @@
       "zh": {
         "headline": "位元堂會員資料庫遭未經授權存取 私隱公署指或影響逾42萬人",
         "dek": "公司表示外部人士存取了會員姓名及聯絡資料等個人資料，私隱專員公署初步資料顯示可能影響427019人。"
+      }
+    },
+    {
+      "id": "2026-12-12-digital-transformation-scheme-2-0",
+      "published_at": "2026-12-12T00:08:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "sme",
+        "digital"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-digital-transformation-scheme-2-0.json",
+      "en": {
+        "headline": "Government advances enhanced digital support scheme for SMEs across all industries",
+        "dek": "The early launch of the second phase expands funding to at least 10,000 small and medium enterprises for ready-made AI and cybersecurity tools, with a cap of HK$25,000 each."
+      },
+      "zh": {
+        "headline": "政府提前推出優化數碼轉型支援計劃 擴至全行業中小企",
+        "dek": "先導計劃2.0資助範圍擴至所有行業合資格中小企，每家上限2.5萬元，預計惠及至少1萬家，用於現成AI及網絡安全方案。"
+      }
+    },
+    {
+      "id": "2026-12-12-water-network-upgrade-proposal",
+      "published_at": "2026-12-12T00:08:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "development",
+        "water",
+        "infrastructure",
+        "legco"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-water-network-upgrade-proposal.json",
+      "en": {
+        "headline": "Development Bureau proposes HK$54.7 billion water network upgrade over 10 years",
+        "dek": "The plan covers replacement or repair of about 570 kilometres of high-risk mains, with a five-year target to cut pipe bursts and serious leaks by up to 30 percent."
+      },
+      "zh": {
+        "headline": "發展局建議十年動用547億元提升供水網絡",
+        "dek": "計劃涵蓋更換或修復約570公里高風險水管，五年目標將爆裂及嚴重滲漏個案減少最多三成。"
       }
     },
     {
