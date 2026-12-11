@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-12T00:04:15+08:00",
+  "generated_at": "2026-12-12T00:05:28+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-12-icac-tung-chung-west-arrests",
+      "published_at": "2026-12-12T00:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "icac",
+        "mtr",
+        "tung-chung",
+        "construction"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-icac-tung-chung-west-arrests.json",
+      "en": {
+        "headline": "ICAC arrests 14 over defective pillars at Tung Chung West MTR station",
+        "dek": "The anti-corruption body said 24 of 32 platform-level concrete pillars had gaps and some were filled with substandard materials, with staff accused of using false documents."
+      },
+      "zh": {
+        "headline": "廉署「鐵壁」行動拘14人 涉東涌西站支柱施工缺陷",
+        "dek": "廉署指月台層32條石屁支柱中有24條出現空隙，部分以不合規格物料填補，涉事人員涉嫌使用虛假文件。"
+      }
+    },
+    {
+      "id": "2026-12-12-lifestyle-brands-products-expo-opens",
+      "published_at": "2026-12-12T00:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "expo",
+        "victoria-park",
+        "shopping",
+        "causeway-bay"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-lifestyle-brands-products-expo-opens.json",
+      "en": {
+        "headline": "60th Hong Kong Brands and Products Expo opens today at Victoria Park",
+        "dek": "The Chinese Manufacturers’ Association event runs for 24 days with more than 900 booths across 11 zones, and free entry after 7pm on most nights."
+      },
+      "zh": {
+        "headline": "第60屆工展會今日維園開鑰 設逾900個攤位",
+        "dek": "由香港中華廠商聯合會主辦，一連24天，大部分晚上7時後免費入場。"
+      }
+    },
+    {
+      "id": "2026-12-12-wai-yuen-tong-data-breach",
+      "published_at": "2026-12-12T00:10:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "data-breach",
+        "privacy",
+        "wai-yuen-tong"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-wai-yuen-tong-data-breach.json",
+      "en": {
+        "headline": "Wai Yuen Tong reports unauthorised access to membership database",
+        "dek": "The company said an external party accessed personal details of members including names and contact information, with the Privacy Commissioner indicating more than 427,000 people may be affected."
+      },
+      "zh": {
+        "headline": "位元堂會員資料庫遭未經授權存取 私隱公署指或影響逾42萬人",
+        "dek": "公司表示外部人士存取了會員姓名及聯絡資料等個人資料，私隱專員公署初步資料顯示可能影響427019人。"
+      }
+    },
     {
       "id": "2026-12-11-customs-joint-smuggling-seizure",
       "published_at": "2026-12-11T22:09:00+08:00",
@@ -1936,51 +2005,6 @@
       "zh": {
         "headline": "周二六合彩頭獎無人中 周四頭獎估計1900萬",
         "dek": "賽馬會公布第26/129期攪珠號碼為5、8、11、34、35、43，特別號碼21，頭獎落空，下期估計頭獎1900萬元。"
-      }
-    },
-    {
-      "id": "2026-12-09-customs-airport-7kg-cannabis",
-      "published_at": "2026-12-09T00:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "airport",
-        "drugs",
-        "cannabis"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-customs-airport-7kg-cannabis.json",
-      "en": {
-        "headline": "Customs seize 7kg suspected cannabis buds at airport, arrest passenger",
-        "dek": "A 30-year-old mainland man arriving from Bangkok via Manila was found with the drugs in his check-in baggage and 156 duty-not-paid cigarettes."
-      },
-      "zh": {
-        "headline": "海關機場檢獲約7公斤懷疑大麻花 拘捕30歲內地男旅客",
-        "dek": "該男子由曼谷經馬尼拉抵港，寄艙行李內藏有毒品，隨身行李另有156支未完稅香煙。"
-      }
-    },
-    {
-      "id": "2026-12-09-lifestyle-east-kowloon-youth-theatre",
-      "published_at": "2026-12-09T00:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "theatre",
-        "east-kowloon",
-        "youth",
-        "performance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-lifestyle-east-kowloon-youth-theatre.json",
-      "en": {
-        "headline": "Youth theatre showcase stages student works at East Kowloon Cultural Centre",
-        "dek": "The one-night event on Wednesday features short performances in drama, musical, Cantonese opera, dance and music by students, with tickets at HK$138."
-      },
-      "zh": {
-        "headline": "東九文化中心青年劇場匯演 學生短作登台",
-        "dek": "星期三晚一場限定演出，涵蓋戲劇、音樂劇、粵劇、舞蹈及音樂，票價138元。"
       }
     }
   ]
