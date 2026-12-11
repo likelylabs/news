@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-11-cuhk-library-server-attack",
+  "published_at": "2026-12-11T08:05:00+08:00",
+  "category": "technology",
+  "tags": ["technology", "data-breach", "cuhk", "privacy"],
+  "ai_generated": true,
+  "story_key": "cuhk-library-web-server-cyber-incident",
+  "en": {
+    "headline": "CUHK library web server compromised, about 107000 applicants possibly affected",
+    "dek": "The university said it found no evidence of personal data leakage after a server was attacked on 24 November and notified the privacy commissioner on 1 December.",
+    "body": [
+      "The Chinese University of Hong Kong library discovered on 24 November that one of its web servers had been attacked and malicious code injected, according to an internal email and the university’s account.",
+      "The university isolated the server and began an investigation. It said the server stored about 125000 user photos that did not contain identifiable personal information. According to the current investigation, there is no evidence that personal data was leaked. The online library card application system has been suspended.",
+      "The Office of the Privacy Commissioner for Personal Data said it received the university’s notification on 1 December. Preliminary information indicated that about 107000 library card applicants could be affected, with possible impact on photographs. The office is following up according to its procedures.",
+      "The university said it would rebuild the affected system and strengthen security measures. It apologised for any concern or inconvenience caused."
+    ]
+  },
+  "zh": {
+    "headline": "中大圖書館網頁伺服器遭攻擊 約10.7萬申請人或受影響",
+    "dek": "校方指11月24日發現攻擊，已將伺服器隔離，現階段未發現個人資料外洩，12月1日向私隱專員公署通報。",
+    "body": [
+      "香港中文大學圖書館於11月24日發現一台由館方管理的網頁伺服器遭受網絡攻擊，並被植入惡意程式碼。校方已將受影響伺服器隔離並展開調查。",
+      "大學表示，涉事伺服器儲存約12.5萬張用戶照片，但照片並不附有可識別個人身份的資料。根據目前調查結果，未發現有個人資料因事件外洩。網上圖書證申請系統已暫停服務。",
+      "個人資料私隱專員公署表示，12月1日接獲中大通報。初步資料顯示，約10.7萬名圖書證申請人或受影響，受影響資料可能包括照片。公署正按機制跟進。",
+      "中大指將重建受影響系統並加強保安措施，就事件引起的疑慮或不便致歉。"
+    ]
+  }
+}
