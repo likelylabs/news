@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-11T04:17:01+08:00",
+  "generated_at": "2026-12-11T08:04:55+08:00",
   "live_window_hours": 72,
-  "count": 97,
+  "count": 100,
   "articles": [
+    {
+      "id": "2026-12-11-cuhk-library-server-attack",
+      "published_at": "2026-12-11T08:05:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "data-breach",
+        "cuhk",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-cuhk-library-server-attack.json",
+      "en": {
+        "headline": "CUHK library web server compromised, about 107000 applicants possibly affected",
+        "dek": "The university said it found no evidence of personal data leakage after a server was attacked on 24 November and notified the privacy commissioner on 1 December."
+      },
+      "zh": {
+        "headline": "中大圖書館網頁伺服器遭攻擊 約10.7萬申請人或受影響",
+        "dek": "校方指11月24日發現攻擊，已將伺服器隔離，現階段未發現個人資料外洩，12月1日向私隱專員公署通報。"
+      }
+    },
+    {
+      "id": "2026-12-11-lifestyle-hk-brands-products-expo-60th",
+      "published_at": "2026-12-11T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "expo",
+        "victoria-park",
+        "shopping",
+        "causeway-bay"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-lifestyle-hk-brands-products-expo-60th.json",
+      "en": {
+        "headline": "60th Hong Kong Brands and Products Expo opens Saturday at Victoria Park",
+        "dek": "The 24-day event organised by the Chinese Manufacturers’ Association runs from 12 December to 4 January with more than 900 booths across 11 zones."
+      },
+      "zh": {
+        "headline": "第60屆工展會周六維園開鑼 為期24天",
+        "dek": "香港中華廠商聯合會主辦的工展會由12月12日至明年1月4日在銅鑼灣維多利亞公園舉行，設逾900個攤位。"
+      }
+    },
+    {
+      "id": "2026-12-11-sports-dispute-resolution-pilot",
+      "published_at": "2026-12-11T08:05:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "sport",
+        "justice",
+        "kai-tak",
+        "pilot"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-sports-dispute-resolution-pilot.json",
+      "en": {
+        "headline": "Sports dispute resolution pilot programme launched at Kai Tak",
+        "dek": "The Department of Justice launched the two-year pilot today, with applications to open in the first quarter of 2026 and funding available for eligible cases."
+      },
+      "zh": {
+        "headline": "體育爭議解決先導計劃在啟德主場館啟動",
+        "dek": "律政司周五舉行啟動禮，計劃為期兩年，明年第一季初接受申請，合資格個案可獲政府資助。"
+      }
+    },
     {
       "id": "2026-12-11-customs-airport-drug-seizures",
       "published_at": "2026-12-11T04:25:00+08:00",
