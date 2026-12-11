@@ -1,12 +1,6 @@
 {
   "covered": [
     {
-      "key": "smartplay-data-breach-90000-nov27",
-      "id": "2026-11-27-smartplay-data-breach-90000",
-      "first_seen": "2026-11-27T20:25:00+08:00",
-      "headline_en": "SmartPLAY booking system breach may affect 90000 users"
-    },
-    {
       "key": "fu-shin-estate-robbery-arrest-nov27",
       "id": "2026-11-27-fu-shin-estate-robbery-arrest",
       "first_seen": "2026-11-27T22:15:00+08:00",
@@ -2357,7 +2351,19 @@
       "id": "2026-12-11-prince-of-wales-measles-case",
       "first_seen": "2026-12-11T20:25:00+08:00",
       "headline_en": "Prince of Wales Hospital ward attendant tests positive for measles"
+    },
+    {
+      "key": "customs-joint-smuggling-seizure-dec11",
+      "id": "2026-12-11-customs-joint-smuggling-seizure",
+      "first_seen": "2026-12-11T22:09:00+08:00",
+      "headline_en": "Customs seize 2.93 million illicit cigarettes and fuel in joint operation"
+    },
+    {
+      "key": "police-atm-uk-withdrawals-arrest-dec11",
+      "id": "2026-12-11-police-atm-uk-withdrawals-arrest",
+      "first_seen": "2026-12-11T22:09:00+08:00",
+      "headline_en": "Police arrest man over 15 unauthorised UK ATM withdrawals from Hong Kong accounts"
     }
   ],
-  "updated_at": "2026-12-11T20:24:17+08:00"
+  "updated_at": "2026-12-11T22:09:40+08:00"
 }

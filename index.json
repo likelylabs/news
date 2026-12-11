@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-11T20:24:17+08:00",
+  "generated_at": "2026-12-11T22:09:40+08:00",
   "live_window_hours": 72,
-  "count": 95,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-11-customs-joint-smuggling-seizure",
+      "published_at": "2026-12-11T22:09:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "customs",
+        "smuggling",
+        "cigarettes",
+        "tuen-mun"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-customs-joint-smuggling-seizure.json",
+      "en": {
+        "headline": "Customs seize 2.93 million illicit cigarettes and fuel in joint operation",
+        "dek": "Hong Kong Customs working with mainland agencies seized about HK$13 million worth of illicit cigarettes and duty-not-paid fuel off Tuen Mun and Lung Kwu Chau, arresting two men."
+      },
+      "zh": {
+        "headline": "海關聯同內地執法部門檢獲293萬支私煙及未完稅燃料",
+        "dek": "香港海關與內地海關及廣東公安合作，在屯門及龍鼓洲一帶水域檢獲市值約1300萬元私煙及未完稅汽油，拘捕兩名內地男子。"
+      }
+    },
+    {
+      "id": "2026-12-11-police-atm-uk-withdrawals-arrest",
+      "published_at": "2026-12-11T22:09:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "atm",
+        "fraud",
+        "hsbc"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-police-atm-uk-withdrawals-arrest.json",
+      "en": {
+        "headline": "Police arrest man over 15 unauthorised UK ATM withdrawals from Hong Kong accounts",
+        "dek": "A 42-year-old foreign man was arrested in connection with unauthorised withdrawals totalling more than HK$240,000, which police linked to an earlier ATM skimming case."
+      },
+      "zh": {
+        "headline": "警方拘捕一名男子涉15宗英國ATM未授權提款",
+        "dek": "一名42歲外籍男子被拘捕，涉及從香港銀行戶口在英國ATM未授權提取超過24萬港元，警方相信與較早前ATM盜錄器案有關。"
+      }
+    },
     {
       "id": "2026-12-11-hk-banks-prime-rate-increase",
       "published_at": "2026-12-11T20:25:00+08:00",
@@ -1958,166 +2004,6 @@
       "zh": {
         "headline": "專家小組指錦繡花園水管老化致每日流失約3900立方米食水",
         "dek": "水務署公布獨立調查報告排除盜水可能，建議分階段更換超過40年的水管，並將向業主發出維修通知書。"
-      }
-    },
-    {
-      "id": "2026-12-08-doj-belarus-morocco-mous",
-      "published_at": "2026-12-08T20:45:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "justice",
-        "international",
-        "dispute-resolution",
-        "belt-and-road"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-doj-belarus-morocco-mous.json",
-      "en": {
-        "headline": "Justice Department signs dispute resolution MOUs with Belarus and Morocco",
-        "dek": "Secretary for Justice Paul Lam signed the agreements with counterparts from the two countries, the first such deals with European and African jurisdictions."
-      },
-      "zh": {
-        "headline": "律政司與白俄羅斯及摩洛哥簽爭議避免及解決合作備忘錄",
-        "dek": "律政司司長林定國分別與兩國司法部官員簽署，屬首次與歐洲及非洲司法管轄區簽訂同類文件，累計達11份。"
-      }
-    },
-    {
-      "id": "2026-12-08-jlpt-cheating-investigation",
-      "published_at": "2026-12-08T20:45:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "education",
-        "exam",
-        "cheating",
-        "japanese"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-jlpt-cheating-investigation.json",
-      "en": {
-        "headline": "Hong Kong JLPT organiser investigates alleged mass cheating with micro-earpieces",
-        "dek": "The Society of Japanese Language Education Hong Kong said irregularities were found at Sunday's test and an investigation is under way after reports of candidates using hidden devices."
-      },
-      "zh": {
-        "headline": "港日語能力試爆集體作弊疑雲 主辦方正調查微型耳機事件",
-        "dek": "香港日本語教育研究會確認周日考試發現違規情況，多個試場有考生疑佩戴微型耳機被帶走，正跟進調查。"
-      }
-    },
-    {
-      "id": "2026-12-08-rchd-incentives-permanent",
-      "published_at": "2026-12-08T20:45:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "health",
-        "disability",
-        "housing",
-        "welfare"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-rchd-incentives-permanent.json",
-      "en": {
-        "headline": "Government makes permanent enhanced incentives for disability care homes in private…",
-        "dek": "From 20 December, developers can obtain land premium exemptions and floor area concessions with no cap on the number of eligible homes per site."
-      },
-      "zh": {
-        "headline": "殘疾人士院舍鼓勵計劃優化措施12月20日起恆常化",
-        "dek": "私人發展項目提供院舍可獲地價豁免及樓面面積寬免，每幅用地院舍數目不設上限。"
-      }
-    },
-    {
-      "id": "2026-12-08-cathay-fuel-surcharge-cut",
-      "published_at": "2026-12-08T20:25:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "aviation",
-        "cathay",
-        "travel",
-        "fuel-surcharge"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-cathay-fuel-surcharge-cut.json",
-      "en": {
-        "headline": "Cathay Pacific to cut fuel surcharges by up to 30 percent from 16 December",
-        "dek": "Surcharges on flights to the Indian subcontinent and Kazakhstan will fall from HK$633 to HK$441 per sector, while long-haul routes drop about 12.6 percent."
-      },
-      "zh": {
-        "headline": "國泰航空12月16日起下調燃油附加費 最高減幅逾三成",
-        "dek": "往來南亞次大陸及哈薩克斯坦航線由633元減至441元，長途航線減幅約12.6%。"
-      }
-    },
-    {
-      "id": "2026-12-08-ia-mental-health-insurance",
-      "published_at": "2026-12-08T20:25:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "insurance",
-        "mental-health",
-        "regulation",
-        "ia"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-ia-mental-health-insurance.json",
-      "en": {
-        "headline": "Insurance Authority recommends products to encourage early mental health intervention",
-        "dek": "The regulator's report suggests insurers develop coverage focused on common conditions and outcomes rather than service counts alone."
-      },
-      "zh": {
-        "headline": "保監局建議以保險產品創新推動及早介入精神健康問題",
-        "dek": "研究報告提出開發注重預防及成效的產品，並提升承保準則透明度。"
-      }
-    },
-    {
-      "id": "2026-12-08-lifestyle-westk-christmas",
-      "published_at": "2026-12-08T20:25:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "west-kowloon",
-        "festival",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-lifestyle-westk-christmas.json",
-      "en": {
-        "headline": "West Kowloon opens Christmas Town with 12-metre tree and waterfront market",
-        "dek": "The AIA-sponsored programme at the Art Park runs until 3 January and includes more than 100 performances alongside a festive market."
-      },
-      "zh": {
-        "headline": "西九文化區聖誕小鎮開幕 12米聖誕樹及海濱市集登場",
-        "dek": "AIA呈獻西九聖誕2026至明年1月3日，包括逾百場表演及約30個攤位的市集。"
-      }
-    },
-    {
-      "id": "2026-12-08-schsa-data-breach",
-      "published_at": "2026-12-08T20:25:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "data-breach",
-        "privacy",
-        "elderly"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-schsa-data-breach.json",
-      "en": {
-        "headline": "Senior Home Safety Association reports data breach affecting about 40,000 users",
-        "dek": "The association said an unauthorised party used a stolen employee account to access names, addresses and phone numbers in its One-link Care system."
-      },
-      "zh": {
-        "headline": "長者安居協會公布網絡安全事件 涉約四萬名管家易用戶資料",
-        "dek": "協會指有第三方盜用員工賬戶存取一線通管家易系統，涉及姓名、地址及電話等資料，不涉身份證號碼。"
       }
     }
   ]
