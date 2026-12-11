@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-12T04:18:11+08:00",
+  "generated_at": "2026-12-12T04:18:41+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-12-lifestyle-nutcracker-ballet-cultural-centre",
+      "published_at": "2026-12-12T04:22:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "ballet",
+        "tsim-sha-tsui",
+        "christmas",
+        "cultural-centre"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-lifestyle-nutcracker-ballet-cultural-centre.json",
+      "en": {
+        "headline": "Hong Kong Ballet stages localised Nutcracker at Cultural Centre through late December",
+        "dek": "The production set in early 20th-century Hong Kong includes elements such as the Star Ferry and bun scrambling, with performances continuing today at the Grand Theatre."
+      },
+      "zh": {
+        "headline": "港芭《胡桃夾子》文化中心上演至月底 融入天星小輪等本土元素",
+        "dek": "舞團指版本展現二十世紀初香港面貌，今日文化中心大劇院有下午及晚上兩場演出。"
+      }
+    },
+    {
+      "id": "2026-12-12-cecc-report-response",
+      "published_at": "2026-12-12T04:20:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "national-security",
+        "legco",
+        "us"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-cecc-report-response.json",
+      "en": {
+        "headline": "Government and LegCo reject US commission report on national security cases",
+        "dek": "Officials said the CECC report contained untrue remarks on Hong Kong national security efforts and urged the United States to stop interfering in internal affairs."
+      },
+      "zh": {
+        "headline": "特區政府及立法會強烈反對美國委員會報告涉國安個案言論",
+        "dek": "政府發言人指報告含不實言論，敦促美方立即停止干涉屬中國內政的香港事務。立法會同日發表聲明支持。"
+      }
+    },
     {
       "id": "2026-12-12-lifestyle-lv-visionary-journeys-k11",
       "published_at": "2026-12-12T02:05:00+08:00",
