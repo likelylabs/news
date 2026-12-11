@@ -1,1 +1,30 @@
-PLACEHOLDER
+{
+  "id": "2026-12-12-wai-yuen-tong-data-breach",
+  "published_at": "2026-12-12T00:10:00+08:00",
+  "category": "technology",
+  "tags": ["technology", "cybersecurity", "data-breach", "privacy", "wai-yuen-tong"],
+  "ai_generated": true,
+  "story_key": "wai-yuen-tong-membership-data-breach",
+  "en": {
+    "headline": "Wai Yuen Tong reports unauthorised access to membership database",
+    "dek": "The company said an external party accessed personal details of members including names and contact information, with the Privacy Commissioner indicating more than 427,000 people may be affected.",
+    "body": [
+      "Wai Yuen Tong Medicine Holdings said on Friday that a subsidiary had identified unauthorised access by an external party to information in its membership database.",
+      "The company said the incident was discovered on Wednesday through an internal security review. The database held details of members of the Wai Yuen Tong membership programme, including names, gender, age, telephone numbers, email addresses and addresses.",
+      "The company said patient health records, credit card details and payment information were not involved. It reported the case to police and the Office of the Privacy Commissioner for Personal Data, and is assessing whether to notify potentially affected members.",
+      "The Privacy Commissioner said the office received a report on Friday and that preliminary information suggested the incident might affect 427,019 people, with possible data including names, dates of birth, addresses, email addresses, telephone numbers and age groups. The commissioner indicated the case might involve a middleware vulnerability.",
+      "The company said it had initiated its internal incident response, strengthened information security controls, and would engage external cybersecurity experts to investigate. It said the incident had not caused any material disruption to business operations."
+    ]
+  },
+  "zh": {
+    "headline": "位元堂會員資料庫遭未經授權存取 私隱公署指或影響逾42萬人",
+    "dek": "公司表示外部人士存取了會員姓名及聯絡資料等個人資料，私隱專員公署初步資料顯示可能影響427019人。",
+    "body": [
+      "位元堂藥業控股周五表示，旗下附屬公司發現外部人士未經授權存取其會員資料庫內的資料。",
+      "公司指事件是周三透過內部資訊安全檢查發現。資料庫載有位元堂會員計劃會員的個人資料，包括姓名、性別、年齡、電話號碼、電郵地址及地址。",
+      "公司表示事件不涉及病人醫療紀錄、信用卡資料或付款資料。公司已向警方及個人資料私隱專員公署通報，並正評估是否需要通知可能受影響的會員。",
+      "私隱專員公署表示周五接獲通報，初步資料顯示事件可能影響427019人，受影響資料可能包括姓名、出生日期、地址、電郵地址、電話號碼及年齡組別。公署指事件可能涉及中介軟體漏洞。",
+      "公司表示已啟動內部事故應變程序，加強資訊安全監控，並將委聘外部網絡安全專家調查。公司指事件目前未對業務營運造成重大中斷。"
+    ]
+  }
+}
