@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-11T16:25:47+08:00",
+  "generated_at": "2026-12-11T18:10:46+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 95,
   "articles": [
+    {
+      "id": "2026-12-11-hang-seng-closes-down",
+      "published_at": "2026-12-11T18:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hang-seng",
+        "stocks",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-hang-seng-closes-down.json",
+      "en": {
+        "headline": "Hang Seng Index closes 0.88 percent lower at 22227",
+        "dek": "The index fell 197 points to 22227.41 at the close after touching a year low of 21892 earlier, with financial stocks under pressure and turnover of HK$214.3 billion."
+      },
+      "zh": {
+        "headline": "恒生指數收市跌197點報22227 金融股受壓",
+        "dek": "指數全日收報22227.41點，跌197點或0.88%，早段曾低見21892點創年內新低，成交額2143億元。"
+      }
+    },
+    {
+      "id": "2026-12-11-san-tin-tech-city-land-resumption-progress",
+      "published_at": "2026-12-11T18:10:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "northern-metropolis",
+        "san-tin",
+        "development",
+        "land"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-san-tin-tech-city-land-resumption-progress.json",
+      "en": {
+        "headline": "Development Bureau says San Tin Technopole land resumption progressing well",
+        "dek": "Officials told the Finance Committee that about 90 percent of affected households in the first phase second stage have been confirmed for rehousing or compensation eligibility."
+      },
+      "zh": {
+        "headline": "發展局指新田科技城首期次階段收地進度良好",
+        "dek": "何珮玲向財委會表示，約206個受影響住戶已全部聯絡，約九成已確定上樓或賠償資格。"
+      }
+    },
+    {
+      "id": "2026-12-11-senior-civil-service-appointments",
+      "published_at": "2026-12-11T18:10:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "government",
+        "civil-service",
+        "development"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-senior-civil-service-appointments.json",
+      "en": {
+        "headline": "Highways chief Yau Kwok-ting to become Development Bureau permanent secretary",
+        "dek": "The government said Yau will take up the post from December 29, while intellectual property deputy director Tsang Chi-sum will become director from December 16."
+      },
+      "zh": {
+        "headline": "路政署長邱國鼎將出任發展局常任秘書長 曾志深升任知識產權署長",
+        "dek": "政府宣布邱國鼎於12月29日起接任發展局常任秘書長（工務），曾志深則於12月16日起出任知識產權署長。"
+      }
+    },
     {
       "id": "2026-12-11-afcd-dogs-capture-update",
       "published_at": "2026-12-11T16:25:00+08:00",
