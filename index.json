@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-11T12:13:09+08:00",
+  "generated_at": "2026-12-11T14:15:31+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-11-hang-seng-midday-drop",
+      "published_at": "2026-12-11T14:11:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hang-seng",
+        "stocks",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-hang-seng-midday-drop.json",
+      "en": {
+        "headline": "Hang Seng Index drops more than 1 percent at midday to 22190",
+        "dek": "The index fell 234 points to 22190 at the midday close after touching an intraday low of 21892, with financial and property stocks under pressure."
+      },
+      "zh": {
+        "headline": "恒生指數半日跌234點報22190 金融及地產股受壓",
+        "dek": "指數中午收市報22190點，跌234點或逾1%，早段曾低見21892點，重磅金融股及本地地產股下挫。"
+      }
+    },
+    {
+      "id": "2026-12-11-swd-fake-account-wang-fuk",
+      "published_at": "2026-12-11T14:11:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "scam",
+        "swd",
+        "wang-fuk-court",
+        "taipo"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-swd-fake-account-wang-fuk.json",
+      "en": {
+        "headline": "Social Welfare Department warns of fake account targeting Wang Fuk Court residents",
+        "dek": "The department said a fraudulent messaging account using its logo was attempting to steal personal and bank details from Tai Po residents and has referred the case to police."
+      },
+      "zh": {
+        "headline": "社署警告偽冒帳戶圖騙宏福苑居民個人及銀行資料",
+        "dek": "社會福利署指有通訊應用程式帳戶盜用部門標誌、訖稱為署方職員，企圖誘騙大埔宏福苑居民提供資料，事件已交警方跟進。"
+      }
+    },
     {
       "id": "2026-12-11-icac-tung-chung-west-arrests",
       "published_at": "2026-12-11T12:12:00+08:00",
@@ -2004,74 +2049,6 @@
       "zh": {
         "headline": "海關提醒四款摺枱未通過穩定性測試 有翻倒危險",
         "dek": "海關檢取15張摺枱並發出禁制通知書，呼籲市民停用及商戶立即下架。"
-      }
-    },
-    {
-      "id": "2026-12-08-broadway-circuit-data-breach",
-      "published_at": "2026-12-08T12:20:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "data-breach",
-        "cinema",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-broadway-circuit-data-breach.json",
-      "en": {
-        "headline": "Broadway Circuit says cyberattack exposed data of about 30,000 members",
-        "dek": "The cinema chain detected unauthorised access on Saturday and said no credit card details were involved as it does not store them."
-      },
-      "zh": {
-        "headline": "百老匯院線稱會員系統遭網絡攻擊 約3萬人資料外洩",
-        "dek": "院線周六偵測到未經授權存取，指不儲存信用卡資料，事件不涉財務資料。"
-      }
-    },
-    {
-      "id": "2026-12-08-causeway-bay-running-class-death",
-      "published_at": "2026-12-08T12:20:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "accident",
-        "causeway-bay",
-        "sports"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-causeway-bay-running-class-death.json",
-      "en": {
-        "headline": "65-year-old man dies after collapsing during Causeway Bay running class",
-        "dek": "The man, surnamed Lam, collapsed while resting after a warm-up jog on Monday evening and died in hospital."
-      },
-      "zh": {
-        "headline": "銅鑼灣跑步班65歲男子熱身後暈倒 送院不治",
-        "dek": "林姓男子周一晚在運動場熱身慢跑後休息期間突然向前倒下，送律敦治醫院後不治。"
-      }
-    },
-    {
-      "id": "2026-12-08-kuxin-microelectronics-ipo-debut",
-      "published_at": "2026-12-08T12:20:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "ipo",
-        "technology",
-        "semiconductors",
-        "stocks"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-kuxin-microelectronics-ipo-debut.json",
-      "en": {
-        "headline": "Hefei Kuxin Microelectronics shares more than double on Hong Kong debut",
-        "dek": "The drone video chip designer opened 99 percent above its offer price after raising about HK$450 million."
-      },
-      "zh": {
-        "headline": "合肥酷芯微電子港股首日掛牌 股價較招股價翻倍",
-        "dek": "無人機影片晶片設計商開報較招股價高99%，早段最多升逾一倍，招股集資約4.5億元。"
       }
     }
   ]
