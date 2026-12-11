@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-11T10:12:42+08:00",
+  "generated_at": "2026-12-11T12:13:09+08:00",
   "live_window_hours": 72,
-  "count": 100,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-11-icac-tung-chung-west-arrests",
+      "published_at": "2026-12-11T12:12:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "icac",
+        "mtr",
+        "tung-chung",
+        "construction"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-icac-tung-chung-west-arrests.json",
+      "en": {
+        "headline": "ICAC arrests 14 contractor staff over defective pillars at Tung Chung West station",
+        "dek": "The Independent Commission Against Corruption said it arrested 14 employees of the main contractor, including supervisors, in an operation over alleged false documents and unauthorised repairs at the MTR station site."
+      },
+      "zh": {
+        "headline": "廉署「鐵壁」行動拘東涌西站總承建商14人 涉隱瞞支柱施工缺陷",
+        "dek": "廉政公署指本周拘捕總承建商14名員工，包括項目監督及前線人員，涉嫌使用虛假文件及進行未經授權修補，隱瞞月台支柱缺陷。"
+      }
+    },
+    {
+      "id": "2026-12-11-lifestyle-tai-kwun-circus-plays-2026",
+      "published_at": "2026-12-11T12:12:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "tai-kwun",
+        "circus",
+        "central",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-lifestyle-tai-kwun-circus-plays-2026.json",
+      "en": {
+        "headline": "Tai Kwun opens ninth edition of Circus Plays with free outdoor shows from today",
+        "dek": "The contemporary circus and outdoor arts festival runs site-wide at Tai Kwun until 1 January, with most performances free and some requiring advance registration or tickets."
+      },
+      "zh": {
+        "headline": "大館第九屆「玩轉大館馬戲季」今日開幕 多數戶外表演免費",
+        "dek": "當代馬戲及戶外藝術節由今日起至明年1月1日在中環大館全場舉行，大部分節目免費，部分需預先登記或購票。"
+      }
+    },
+    {
+      "id": "2026-12-11-weekend-weather-outlook-dec12-13",
+      "published_at": "2026-12-11T12:12:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "weekend",
+        "forecast"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-weekend-weather-outlook-dec12-13.json",
+      "en": {
+        "headline": "Observatory forecasts cloudy Saturday with rain patches, brighter Sunday afternoon",
+        "dek": "The Hong Kong Observatory said Saturday will be mainly cloudy with a few rain patches and winds of force 5 to 7, while Sunday sees temperatures rising to 24 degrees with bright periods later."
+      },
+      "zh": {
+        "headline": "天文台預測周六大致多雲有幾陣雨 周日下午部分時間天色明朗",
+        "dek": "天文台九天天氣預報指周六吹東至東北風5至7級，大致多雲有幾陣雨，周日氣溫回升至24度，下午有明朗時段。"
+      }
+    },
     {
       "id": "2026-12-11-heavy-rain-forecast",
       "published_at": "2026-12-11T10:10:00+08:00",
@@ -2003,232 +2072,6 @@
       "zh": {
         "headline": "合肥酷芯微電子港股首日掛牌 股價較招股價翻倍",
         "dek": "無人機影片晶片設計商開報較招股價高99%，早段最多升逾一倍，招股集資約4.5億元。"
-      }
-    },
-    {
-      "id": "2026-12-08-anoc-general-assembly-opens",
-      "published_at": "2026-12-08T12:10:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "sport",
-        "olympics",
-        "anoc",
-        "asiaworld-expo",
-        "conference"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-anoc-general-assembly-opens.json",
-      "en": {
-        "headline": "ANOC General Assembly opens in Hong Kong as Chan calls it historic moment",
-        "dek": "Chief Secretary Chan Kwok-ki addressed representatives from 205 National Olympic Committees at AsiaWorld-Expo on Tuesday."
-      },
-      "zh": {
-        "headline": "國家及地區奧委會協會全體代表大會在港開幕 陳國基稱歷史時刻",
-        "dek": "政務司司長陳國基周二在亞洲國際博覽館向205個國家及地區奧委會代表致辭。"
-      }
-    },
-    {
-      "id": "2026-12-08-economic-growth-forecast-raised-4-8",
-      "published_at": "2026-12-08T12:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "economy",
-        "gdp",
-        "tourism",
-        "property"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-economic-growth-forecast-raised-4-8.json",
-      "en": {
-        "headline": "Acting Financial Secretary says growth forecast raised to 4.8 percent for second time",
-        "dek": "Wong Wai-lun said the upgrade reflected stronger-than-expected performance, with visitor arrivals already topping last year’s total."
-      },
-      "zh": {
-        "headline": "署理財政司司長稱全年增長預測再上調至4.8% 步伐超出預期",
-        "dek": "黃偉続指同一年兩度上調相當少見，訪港旅客截至11月底已超越去年全年。"
-      }
-    },
-    {
-      "id": "2026-12-08-iomed-forum-opens-51-signatories",
-      "published_at": "2026-12-08T12:10:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "mediation",
-        "iomed",
-        "international",
-        "forum"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-iomed-forum-opens-51-signatories.json",
-      "en": {
-        "headline": "International Organization for Mediation forum opens as signatories reach 51",
-        "dek": "Secretary-General Teresa Cheng said the organisation now has 21 contracting parties, reflecting growing trust in its work."
-      },
-      "zh": {
-        "headline": "國際調解院論壇開幕 鄭若驊稱簽署國和加入國增至51個",
-        "dek": "秘書長指截至今日有21個締約國，印證各方對調解工作的信任。"
-      }
-    },
-    {
-      "id": "2026-12-08-standard-chartered-online-banking-restored",
-      "published_at": "2026-12-08T12:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "banking",
-        "cybersecurity",
-        "standard-chartered"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-standard-chartered-online-banking-restored.json",
-      "en": {
-        "headline": "Standard Chartered says Hong Kong online banking services fully restored",
-        "dek": "The bank said digital services in Hong Kong had returned to normal after it added precautionary security measures across markets."
-      },
-      "zh": {
-        "headline": "渣打香港稱網上銀行服務已恢復正常運作",
-        "dek": "銀行指隨著全球逐步完成額外預防性安全措施，香港數碼銀行服務已全面回復正常。"
-      }
-    },
-    {
-      "id": "2026-12-08-hung-hom-rolex-heist-charges",
-      "published_at": "2026-12-08T10:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "robbery",
-        "hung-hom",
-        "police",
-        "court"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-hung-hom-rolex-heist-charges.json",
-      "en": {
-        "headline": "Police provisionally charge three men over Hung Hom Rolex heist",
-        "dek": "Three suspects aged 16 to 47 face conspiracy to rob charges after officers recovered 17 watches from the December 1 theft of 221 Rolexes."
-      },
-      "zh": {
-        "headline": "紅碣勞力士劫案三男暫控串謀行劫 今早提堂",
-        "dek": "警方指13名被捕者中3人被暫控串謀行劫，其中47歲男子另控協助罪犯，案件周二上午九龍城裁判法院提堂。"
-      }
-    },
-    {
-      "id": "2026-12-08-lifestyle-victorinox-tai-hang-popup",
-      "published_at": "2026-12-08T10:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "pop-up",
-        "tai-hang",
-        "design",
-        "exhibition"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-lifestyle-victorinox-tai-hang-popup.json",
-      "en": {
-        "headline": "Victorinox opens Tai Hang pop-up exploring Swiss craftsmanship until mid-December",
-        "dek": "The two-space experience hub on Shepherd Street features a giant knife installation, short films and workshops running to 14 December."
-      },
-      "zh": {
-        "headline": "維氏瑞士軍刀大坑期間限定體驗館至12月14日",
-        "dek": "牧羊街兩間相鄰空間展出巨型刀款裝置、本地創作者短片及工作坊，即日起至本月中。"
-      }
-    },
-    {
-      "id": "2026-12-08-rural-ordinary-election-nominations",
-      "published_at": "2026-12-08T10:25:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "election",
-        "rural",
-        "nominations",
-        "new-territories"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-rural-ordinary-election-nominations.json",
-      "en": {
-        "headline": "Returning officers receive 1597 nominations for 2027 rural election",
-        "dek": "Nomination period closed at 5pm Monday with 899 for indigenous representatives, 642 for resident representatives and 56 for kaifong seats."
-      },
-      "zh": {
-        "headline": "鄉郊一般選舉提名結束 接獲1597份表格",
-        "dek": "選舉主任周一下午五時截收提名，原居民代表899份、居民代表642份、街坊代表56份。"
-      }
-    },
-    {
-      "id": "2026-12-08-lifestyle-animate-cafe-mong-kok",
-      "published_at": "2026-12-08T10:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "cafe",
-        "mong-kok",
-        "anime",
-        "opening"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-lifestyle-animate-cafe-mong-kok.json",
-      "en": {
-        "headline": "Animate Cafe opens in Mong Kok with Helluva Boss collaboration",
-        "dek": "The permanent cafe at T.O.P This is Our Place began operations on 3 December, integrating character drinks and a book corner with the existing store above."
-      },
-      "zh": {
-        "headline": "旺角animate cafe開幕 首推Helluva Boss聯乘",
-        "dek": "永久店於12月3日在T.O.P This is Our Place三樓開業，整合角色飲品及書籍區，與四樓原有店舖相連。"
-      }
-    },
-    {
-      "id": "2026-12-08-san-po-kong-bus-collision",
-      "published_at": "2026-12-08T10:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "accident",
-        "san-po-kong",
-        "kmb",
-        "transport"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-san-po-kong-bus-collision.json",
-      "en": {
-        "headline": "Thirty-three injured in San Po Kong double-decker bus collision",
-        "dek": "Two Kowloon Motor Bus vehicles collided near Choi Hung Road around noon on Monday; most of the injured passengers and both drivers suffered minor injuries."
-      },
-      "zh": {
-        "headline": "新蒲崗兩輚九巴相撞 33人受傷",
-        "dek": "周一中午約12時半，新蒲崗彩虹道近采頤花園兩輚雙層巴士相撞，警方指33人受傷，多數輕傷。"
-      }
-    },
-    {
-      "id": "2026-12-08-sau-mau-ping-crane-accident",
-      "published_at": "2026-12-08T10:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "accident",
-        "kwun-tong",
-        "transport",
-        "construction"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-08/2026-12-08-sau-mau-ping-crane-accident.json",
-      "en": {
-        "headline": "Crane operator injured after vehicle plunges down Sau Mau Ping slope",
-        "dek": "A 43-year-old man was trapped briefly after his truck crane tipped over a roadside barrier and fell about 20 metres early Tuesday near a Kwun Tong construction site."
-      },
-      "zh": {
-        "headline": "秀茂坪吊臂車墮山坡 43歲司機輕傷送院",
-        "dek": "周二凌晨約4時半，一輚工程用吊臂車在秀茂坪道懷疑失控，衝破路障後墮下約20米山坡，司機一度被困後獲救。"
       }
     }
   ]
