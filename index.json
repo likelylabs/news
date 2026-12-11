@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-11T18:28:16+08:00",
+  "generated_at": "2026-12-11T20:24:17+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 95,
   "articles": [
+    {
+      "id": "2026-12-11-hk-banks-prime-rate-increase",
+      "published_at": "2026-12-11T20:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "banking",
+        "interest-rates",
+        "hkma",
+        "mortgage"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-hk-banks-prime-rate-increase.json",
+      "en": {
+        "headline": "Major banks raise prime rates 0.125 percent after HKMA base rate hike",
+        "dek": "HSBC and Hang Seng lift rates to 5.125 percent from Friday, with BOC Hong Kong, Standard Chartered and others following on Monday, the first increase since 2023."
+      },
+      "zh": {
+        "headline": "主要銀行上調最優惠利率0.125厘 金管局加息後首度跟進",
+        "dek": "滙豐及恒生周五起調升至5.125厘，中銀香港、渣打等周一跟進，屬2023年7月以來首次加息。"
+      }
+    },
+    {
+      "id": "2026-12-11-mong-kok-unregistered-drugs-seizure",
+      "published_at": "2026-12-11T20:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "health",
+        "drugs",
+        "mong-kok",
+        "department-of-health"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-mong-kok-unregistered-drugs-seizure.json",
+      "en": {
+        "headline": "Department of Health seizes 250 unregistered injections at Mong Kok clinic",
+        "dek": "A 61-year-old woman was arrested after officers found suspected unregistered pharmaceutical products including weight-loss jabs that were not stored under cold-chain conditions."
+      },
+      "zh": {
+        "headline": "衞生署旺角診所檢逾250支未經註冊針劑 61歲女子被捕",
+        "dek": "行動中檢獲包括減肥針等懷疑未經註冊藥劑製品，部分未按冷鏈要求儲存，女子涉嫌非法管有。"
+      }
+    },
+    {
+      "id": "2026-12-11-prince-of-wales-measles-case",
+      "published_at": "2026-12-11T20:25:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "measles",
+        "prince-of-wales",
+        "chp",
+        "hospital"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-11/2026-12-11-prince-of-wales-measles-case.json",
+      "en": {
+        "headline": "Prince of Wales Hospital ward attendant tests positive for measles",
+        "dek": "The Centre for Health Protection said a 53-year-old woman is the city’s 10th measles case this year, with 90 close contacts under surveillance and three healthcare workers advised to pause clinical work."
+      },
+      "zh": {
+        "headline": "威爾斯親王醫院病房服務員確診麻疹 90人列密切接觸者",
+        "dek": "衞生防護中心指53歲女病人為本年第十宗麻疹個案，三名醫護因免疫力不詳獲建議暫停臨床工作。"
+      }
+    },
     {
       "id": "2026-12-11-hang-seng-closes-down",
       "published_at": "2026-12-11T18:10:00+08:00",
