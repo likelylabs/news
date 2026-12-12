@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-12T22:10:20+08:00",
+  "generated_at": "2026-12-13T00:03:37+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-13-lifestyle-amazing-toy-show-final-day",
+      "published_at": "2026-12-13T00:03:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "toys",
+        "exhibition",
+        "wan-chai",
+        "hkcec"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-lifestyle-amazing-toy-show-final-day.json",
+      "en": {
+        "headline": "Amazing Toy Show holds final day at Convention Centre",
+        "dek": "The three-day event at Hong Kong Convention and Exhibition Centre Hall 3DE in Wan Chai closes today, featuring designer toys, trading cards and model cars from noon to 8pm."
+      },
+      "zh": {
+        "headline": "Amazing Toy Show 會展最後一日舉行",
+        "dek": "一連三日的潮流玩具展今日於灣仔香港會議展覽中心展覽廳3DE作最後一天，中午12時至晚上8時開放，展出設計師玩具、收藏卡及模型車。"
+      }
+    },
+    {
+      "id": "2026-12-13-strong-monsoon-signal-issued",
+      "published_at": "2026-12-13T00:03:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "monsoon",
+        "hko",
+        "wind"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-strong-monsoon-signal-issued.json",
+      "en": {
+        "headline": "Observatory issues Strong Monsoon Signal for easterly winds",
+        "dek": "The Hong Kong Observatory issued the signal at 22:15 on Saturday, warning of strong easterly winds exceeding 40 km/h with gusts that may reach gale force and rough seas offshore."
+      },
+      "zh": {
+        "headline": "天文台發出強烈季候風信號 預期偏東強風",
+        "dek": "天文台周六晚上10時15分發出強烈季候風信號，預期偏東風平均風速超過每小時40公里，陣風間中可達烈風程度，離岸海域風浪較大。"
+      }
+    },
     {
       "id": "2026-12-12-axa-hong-kong-macau-data-breach",
       "published_at": "2026-12-12T22:10:00+08:00",
@@ -2026,73 +2071,6 @@
       "zh": {
         "headline": "新界五條紅色小巴路線申請加價5毫至1元 業界指油價急升",
         "dek": "公共小巴車主司機協會周三向政府提交申請，石籃往荃灣路線加價約15.4%，其他路線加幅約4%至較少。"
-      }
-    },
-    {
-      "id": "2026-12-09-lifestyle-hk-international-races-week",
-      "published_at": "2026-12-09T23:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "racing",
-        "happy-valley",
-        "events",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-lifestyle-hk-international-races-week.json",
-      "en": {
-        "headline": "Hong Kong International Races week opens with jockeys championship at Happy Valley",
-        "dek": "The Longines International Jockeys' Championship runs tonight, followed by exhibitions at Tai Kwun and the main races at Sha Tin on Sunday."
-      },
-      "zh": {
-        "headline": "香港國際賽事週展開 跑馬地舉行國際騎師錦標賽",
-        "dek": "浪琴國際騎師錦標賽周三在跑馬地馬場舉行，大館同步有展覽，周日沙田主賽日登場。"
-      }
-    },
-    {
-      "id": "2026-12-09-turnitin-data-breach",
-      "published_at": "2026-12-09T23:05:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "data-breach",
-        "education",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-turnitin-data-breach.json",
-      "en": {
-        "headline": "Turnitin breach affects at least 16,000 users at five Hong Kong institutions",
-        "dek": "The privacy commissioner has launched checks after institutions reported the plagiarism tool's systems were accessed without authorisation."
-      },
-      "zh": {
-        "headline": "抄襲檢測平台Turnitin外洩 本港五院校逾1.6萬人受影響",
-        "dek": "私隱專員公署已展開合規檢查，涉事院校包括城大及高等教育科技學院等，外洩資料主要為姓名及電郵。"
-      }
-    },
-    {
-      "id": "2026-12-09-to-kwa-wan-water-main-burst",
-      "published_at": "2026-12-09T22:15:00+08:00",
-      "updated_at": "2026-12-09T22:30:00+08:00",
-      "category": "transport",
-      "tags": [
-        "transport",
-        "to-kwa-wan",
-        "water-supplies",
-        "flooding"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-to-kwa-wan-water-main-burst.json",
-      "en": {
-        "headline": "Burst water main floods Chatham Road North in To Kwa Wan",
-        "dek": "A 300mm fresh-water pipe ruptured near Kiang Hsi Street around 5pm, submerging roads in muddy water and closing Kowloon City-bound lanes during the evening rush."
-      },
-      "zh": {
-        "headline": "土瓜灣漆咸道北水管爆裂 往九龍城方向全線封閉",
-        "dek": "傍晚約5時一條直徑300毫米食水供水管在江西街附近爆裂，黃泥水湧上街道，水深一度及膝，九巴多條路線改道。"
       }
     }
   ]
