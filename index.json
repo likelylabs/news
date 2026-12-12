@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-12T20:22:03+08:00",
+  "generated_at": "2026-12-12T22:09:52+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-12-axa-hong-kong-macau-data-breach",
+      "published_at": "2026-12-12T22:10:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "data-breach",
+        "privacy",
+        "insurance",
+        "axa",
+        "cybersecurity"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-axa-hong-kong-macau-data-breach.json",
+      "en": {
+        "headline": "AXA reports unauthorised access to some Hong Kong and Macau client data",
+        "dek": "The insurer said it identified the incident on 8 December involving a non-customer-facing system and has notified affected individuals while services continue normally."
+      },
+      "zh": {
+        "headline": "安盛保險港澳客戶及理財顧問部分個人資料遭未授權存取",
+        "dek": "安盛表示於12月8日發現非客戶直接使用系統的資訊安全事故，已採取措施控制情況並通報監管機構，客戶服務運作正常。"
+      }
+    },
+    {
+      "id": "2026-12-12-prince-philip-dental-hospital-data-breach",
+      "published_at": "2026-12-12T22:10:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "data-breach",
+        "privacy",
+        "hospital",
+        "cybersecurity",
+        "dental"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-prince-philip-dental-hospital-data-breach.json",
+      "en": {
+        "headline": "Prince Philip Dental Hospital booking system breached, affecting about 32,000 people",
+        "dek": "The Privacy Commissioner said unauthorised access on 8 December exposed personal data of over 21,000 patients and more than 10,000 emergency contacts, with no clinical records involved."
+      },
+      "zh": {
+        "headline": "菲臂牙科醫院網上預約系統遭未授權存取 或影響約3.2萬人",
+        "dek": "個人資料私隱專員公署表示，12月8日系統遭未經授權存取，涉及逾2.1萬名病人及逾1萬名緊急聯絡人個人資料，不涉及病歷。"
+      }
+    },
     {
       "id": "2026-12-12-customs-airport-cannabis-seizure",
       "published_at": "2026-12-12T20:30:00+08:00",
@@ -2047,70 +2093,6 @@
       "zh": {
         "headline": "土瓜灣漆咸道北水管爆裂 往九龍城方向全線封閉",
         "dek": "傍晚約5時一條直徑300毫米食水供水管在江西街附近爆裂，黃泥水湧上街道，水深一度及膝，九巴多條路線改道。"
-      }
-    },
-    {
-      "id": "2026-12-09-cm-hospital-24-hour-inpatient",
-      "published_at": "2026-12-09T20:24:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "hospital",
-        "chinese-medicine",
-        "tseung-kwan-o"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-cm-hospital-24-hour-inpatient.json",
-      "en": {
-        "headline": "Chinese Medicine Hospital to start 24-hour inpatient care from Friday",
-        "dek": "The Tseung Kwan O facility will open 32 beds initially, with subsidised stays at HK$980 a day, as outpatient visits already exceed 140,000."
-      },
-      "zh": {
-        "headline": "中醫醫院周五起提供24小時住院服務 首階段32張病床",
-        "dek": "將軍澳醫院先開放32張病床，資助住院每日980元，開院近一年門診已逾14萬人次。"
-      }
-    },
-    {
-      "id": "2026-12-09-hko-winter-cold-days-forecast",
-      "published_at": "2026-12-09T20:24:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "cold-front"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-hko-winter-cold-days-forecast.json",
-      "en": {
-        "headline": "Observatory expects 6 to 14 cold days this winter, normal to below average",
-        "dek": "A cold front crossing the coast today will bring cooler weather, with urban minima around 16°C on Thursday and Friday."
-      },
-      "zh": {
-        "headline": "天文台料今冬寒冷日數6至14天 屬正常至偏少",
-        "dek": "冷鋒今日橫過沿岸，周四周五市區最低約16度，新界相當清涼，風寒效應較明顯。"
-      }
-    },
-    {
-      "id": "2026-12-09-hung-shui-kiu-industry-park-interest",
-      "published_at": "2026-12-09T20:24:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "northern-metropolis",
-        "industry"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-hung-shui-kiu-industry-park-interest.json",
-      "en": {
-        "headline": "Double-digit number of firms show interest in Hung Shui Kiu Industry Park",
-        "dek": "The park company expects to announce the first batch of tenants in the first half of next year, with admission rules also due then."
-      },
-      "zh": {
-        "headline": "洪水橋產業園有雙位數企業表示興趣 料明年上半年公布首批租戶",
-        "dek": "產業園公司主席林健鋒指，有意企業涵蓋商品、檢測認證、藥品研發製造及食品加工等行業。"
       }
     }
   ]
