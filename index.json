@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-12T08:08:17+08:00",
+  "generated_at": "2026-12-12T10:12:55+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 95,
   "articles": [
+    {
+      "id": "2026-12-12-btri-construction-standards-savings",
+      "published_at": "2026-12-12T10:12:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "construction",
+        "infrastructure",
+        "cost-savings",
+        "standards",
+        "btri"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-btri-construction-standards-savings.json",
+      "en": {
+        "headline": "Building research institute says updated standards save HK$3.5 billion a year",
+        "dek": "BTRi chairman Hon Chi-keung said the government-backed body has cut costs through research, revised engineering designs and product accreditation without compromising safety."
+      },
+      "zh": {
+        "headline": "建築科技研究院指更新標準每年節省約35億元",
+        "dek": "主席韓志強表示，政府支持的機構透過研究、修訂工程設計及產品認證達到節省，並未影響安全。"
+      }
+    },
+    {
+      "id": "2026-12-12-cuhk-3d-print-robot-hip-replacement",
+      "published_at": "2026-12-12T10:12:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "cuhk",
+        "orthopaedics",
+        "3d-printing",
+        "robotics"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-cuhk-3d-print-robot-hip-replacement.json",
+      "en": {
+        "headline": "CUHK pioneers 3D-printed custom hips with robot guidance for complex cases",
+        "dek": "The medical faculty team has used the approach on more than 10 patients, aiming for better fit and longer-lasting implants in primary and revision surgeries."
+      },
+      "zh": {
+        "headline": "中大首創3D打印配機械人輔助全髖關節置換方案",
+        "dek": "團隊已為逾10名患者採用，針對複雜初次或翻修個案，以度身鈦合金髖臼提升精準度及耐用度。"
+      }
+    },
     {
       "id": "2026-12-12-apec-finance-ministers-meeting-hong-kong",
       "published_at": "2026-12-12T08:10:00+08:00",
