@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-12-pricerite-data-breach",
+  "published_at": "2026-12-12T18:10:00+08:00",
+  "category": "technology",
+  "tags": ["data-breach", "privacy", "pricerite", "cybersecurity", "retail"],
+  "breaking": false,
+  "ai_generated": true,
+  "story_key": "pricerite-member-data-breach-nov9",
+  "en": {
+    "headline": "Privacy watchdog receives Pricerite report of suspected hack affecting 1.34 million members",
+    "dek": "The retailer told the Privacy Commissioner that member names, emails and numbers may have been accessed after a November 9 intrusion; 18 people could also have phone and address data exposed.",
+    "body": [
+      "The Office of the Privacy Commissioner for Personal Data said it received a report from Pricerite Group Limited on 18 November about a suspected hacker intrusion discovered on 9 November. Member account data was altered without authorisation.",
+      "Preliminary information indicated the incident could have affected the personal data of about 1.34 million members. Names, email addresses and membership numbers may have been taken, while 18 members could also have had telephone numbers and addresses compromised.",
+      "The company has notified all affected individuals and taken remedial steps, including stopping all API services and closing the related platform. Additional security measures were put in place, and some accounts may have been temporarily locked or required password resets after suspicious activity was detected.",
+      "A member received an email from the company on 20 November stating that a supplier-provided platform was suspected of having been hacked, allowing unauthorised access to some data. Separately, Pricerite Home Limited also reported a data leakage incident on 9 November; the number of people affected is still being determined, and the data involved may include names, phone numbers, addresses, shopping dates, purchase details and amounts. The company has hired a third-party cybersecurity firm for a full system scan and investigation."
+    ]
+  },
+  "zh": {
+    "headline": "私隱公署接獲實惠通報疑遭黑客入侵 初步涉約134萬會員資料",
+    "dek": "實惠於11月9日發現懷疑入侵，會員姓名、電郵及編號可能外洩，另有18人電話及地址或受影響；公司已通知受影響人士並停止相關服務。",
+    "body": [
+      "個人資料私隱專員公署表示，11月18日接獲實惠集團有限公司通報，指公司於11月9日發現懷疑遭黑客入侵，會員帳戶資料在未授權下被更改。",
+      "初步資料顯示，事故可能影響接近134萬名會員的個人資料，當中姓名、電郵地址及會員編號可能受影響，另有18名會員的電話號碼及地址亦可能外洩。",
+      "實惠已通知所有受影響人士，並採取補救措施，包括停止所有API服務及關閉相關平台。公司亦加強保安措施，部分帳戶可能因偵測到可疑活動而暫時鎖定或要求重設密碼。",
+      "有會員於11月20日收到公司電郵，指供應商提供的平台懷疑遭黑客入侵，導致系統曾遭未經授權人士存取部分資料。另外，Pricerite Home Limited亦於11月9日就資料外洩事故通報公署，受影響人數仍有待確定，涉及資料可能包括姓名、電話、地址、購物日期、購買詳情及金額。公司已聘請第三方網絡安全公司進行全面掃描及調查。"
+    ]
+  }
+}
