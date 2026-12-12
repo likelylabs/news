@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-12T04:18:41+08:00",
+  "generated_at": "2026-12-12T08:05:36+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-12-hk-baseball-east-asia-cup-finals",
+      "published_at": "2026-12-12T08:05:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "sport",
+        "baseball",
+        "east-asia-cup",
+        "hong-kong",
+        "philippines"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-hk-baseball-east-asia-cup-finals.json",
+      "en": {
+        "headline": "Hong Kong baseball team reaches East Asia Cup final after 6-4 win over Singapore",
+        "dek": "The side remains unbeaten after four games and will face the Philippines in the championship match, with a preview game scheduled for this evening in Manila."
+      },
+      "zh": {
+        "headline": "香港棒球隊以6比4擊敗新加坡 晉級東亞杯決賽",
+        "dek": "港隊四戰全勝保持不敗，將於決賽對陣菲律賓，今晚馬尼拉先有預賽對壘。"
+      }
+    },
+    {
+      "id": "2026-12-12-lifestyle-yanchai-flag-day",
+      "published_at": "2026-12-12T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "charity",
+        "flag-day",
+        "yanchai",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-lifestyle-yanchai-flag-day.json",
+      "en": {
+        "headline": "Yan Chai Hospital holds territory-wide flag day today for social services fund",
+        "dek": "Volunteers are selling flags from 7am to 12:30pm across Hong Kong, with proceeds supporting the hospital’s elderly, rehabilitation, youth and other community programmes."
+      },
+      "zh": {
+        "headline": "仁濟醫院今日全港賣旗 籌款支持社會服務基金",
+        "dek": "義工由上午7時至中午12時30分在全港各區賣旗，所得款項撥入仁濟社會服務基金，支援安老、復康及青少年等服務。"
+      }
+    },
+    {
+      "id": "2026-12-12-mary-hospital-lifts-certified-services-january",
+      "published_at": "2026-12-12T08:05:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "hospital",
+        "queen-mary",
+        "elevators",
+        "pok-fu-lam"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-mary-hospital-lifts-certified-services-january.json",
+      "en": {
+        "headline": "Queen Mary Hospital new block lifts certified as clinical move set for January",
+        "dek": "The Electrical and Mechanical Services Department has issued reuse permits for all 28 lifts after tests, with the Hospital Authority planning staged relocation of services from next month."
+      },
+      "zh": {
+        "headline": "瑪麗醫院新臨床大樓升降機獲批復用證 臨床服務料明年一月起分階段遷入",
+        "dek": "機電工程署完成安全覆檢並批出復用證，醫管局指升降機測試順利，預計明年一月起分階段將服務遷入新大樓。"
+      }
+    },
     {
       "id": "2026-12-12-lifestyle-nutcracker-ballet-cultural-centre",
       "published_at": "2026-12-12T04:22:00+08:00",
@@ -1965,116 +2034,6 @@
       "zh": {
         "headline": "上水坪輋路私家車撞倒78歲途人 82歲司機涉危駕被捕",
         "dek": "途人頭部受傷但仍清醒，送往北區醫院；警方以涉嫌危險駕駛引致他人身體受嚴重傷害拘捕司機。"
-      }
-    },
-    {
-      "id": "2026-12-09-dickson-poon-mmt-three-year-ban",
-      "published_at": "2026-12-09T08:05:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "sfc",
-        "insider-trading",
-        "market-misconduct"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-dickson-poon-mmt-three-year-ban.json",
-      "en": {
-        "headline": "Tribunal bans Sir Dickson Poon from listed company management for three years",
-        "dek": "The Market Misconduct Tribunal ordered the former Dickson Concepts chairman to disgorge about HK$3.48 million in profits and pay fines after insider dealing findings."
-      },
-      "zh": {
-        "headline": "市場失當行為審裁處禁潘迪生參與上市公司管理及證券交易三年",
-        "dek": "審裁處命令前迪生創建主席交出內幕交易利潤約348萬元連複利息，並就披露違反處以罰款。"
-      }
-    },
-    {
-      "id": "2026-12-09-lifestyle-wtt-finals-kai-tak",
-      "published_at": "2026-12-09T08:05:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "lifestyle",
-        "table-tennis",
-        "kai-tak",
-        "wtt",
-        "sport"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-lifestyle-wtt-finals-kai-tak.json",
-      "en": {
-        "headline": "WTT Finals open at Kai Tak Arena with top players in action from today",
-        "dek": "The season-ending table tennis event runs until Sunday, featuring 16 men’s and women’s singles players plus eight mixed doubles pairs, presented by Hang Seng Bank."
-      },
-      "zh": {
-        "headline": "WTT香港總決賽今起在啟德體藝館開打 世界頂尖球手雲集",
-        "dek": "由恒生銀行呈獻的賽季收官戰至周日，16名男女單打及8對混雙爭冠，本地黃鎮廷杜凱琴出戰混雙。"
-      }
-    },
-    {
-      "id": "2026-12-09-thunderstorm-warning-extended-heavy-rain",
-      "published_at": "2026-12-09T08:05:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "thunderstorm",
-        "hko",
-        "cold-front"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-thunderstorm-warning-extended-heavy-rain.json",
-      "en": {
-        "headline": "Observatory extends Thunderstorm Warning to 8:30am amid heavy rain risk",
-        "dek": "The Hong Kong Observatory said a cold front will cross the coast today, bringing showers that may be heavy at times and a drop in temperatures later."
-      },
-      "zh": {
-        "headline": "天文台將雷暴警告延長至上午8時8時30分 廣泛地區或大雨",
-        "dek": "天文台指廣東內陸冷鋒今日橫過沿岸，本港轉吹東北風，雨勢有時頗大及有幾陣雷暴，晚上市區最低約20度。"
-      }
-    },
-    {
-      "id": "2026-12-09-causeway-bay-cheque-theft-arrest",
-      "published_at": "2026-12-09T04:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "causeway-bay",
-        "theft"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-causeway-bay-cheque-theft-arrest.json",
-      "en": {
-        "headline": "Police arrest woman over attempt to cash cheque with found identity card",
-        "dek": "A 28-year-old Bangladeshi woman was arrested on Tuesday after bank staff at an HSBC branch in Causeway Bay alerted police."
-      },
-      "zh": {
-        "headline": "女子涉用拾獲身份證到銅鑼灣滙豐兌票被捕",
-        "dek": "28歲孟加拉裔女子周二被拘捕，警方指她早前在的士內拾獲身份證及支票。"
-      }
-    },
-    {
-      "id": "2026-12-09-thunderstorm-warning-dec9",
-      "published_at": "2026-12-09T04:30:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "thunderstorm",
-        "hko"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-thunderstorm-warning-dec9.json",
-      "en": {
-        "headline": "Observatory issues Thunderstorm Warning valid until 6am",
-        "dek": "The Hong Kong Observatory raised the warning at 4am on Wednesday, expecting a few thunderstorms over the territory."
-      },
-      "zh": {
-        "headline": "天文台上午4時發出雷暴警告 有效至上午6時",
-        "dek": "天文台預料香港有幾陣雷暴，呼籲市民採取預防措施。"
       }
     }
   ]
