@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-12T14:14:03+08:00",
+  "generated_at": "2026-12-12T16:23:13+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 95,
   "articles": [
+    {
+      "id": "2026-12-12-afcd-coral-reef-survey-results",
+      "published_at": "2026-12-12T16:25:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "afcd",
+        "coral",
+        "marine",
+        "environment",
+        "survey"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-afcd-coral-reef-survey-results.json",
+      "en": {
+        "headline": "Agriculture department says Hong Kong coral reefs remain in generally good health",
+        "dek": "The 2026 Reef Check recorded coral coverage from 10.6 to 89.4 percent across 36 sites, with an average health index of 4.17 and only minor bleaching in seven locations."
+      },
+      "zh": {
+        "headline": "漁護署公布珊瑚礁普查結果 今年整體健康狀況大致良好",
+        "dek": "36個普查地點珊瑚覆蓋率由10.6%至89.4%，平均健康指數4.17，七個地點有輕微局部白化。"
+      }
+    },
+    {
+      "id": "2026-12-12-rat-hepatitis-e-fifth-case",
+      "published_at": "2026-12-12T16:25:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "hepatitis",
+        "chai-wan",
+        "rodents",
+        "department-of-health"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-rat-hepatitis-e-fifth-case.json",
+      "en": {
+        "headline": "Centre for Health Protection confirms fifth rat hepatitis E case this year",
+        "dek": "A 64-year-old woman from Eastern District tested positive after developing symptoms last month; rodent traces were found in her building refuse room and four Chai Wan eateries."
+      },
+      "zh": {
+        "headline": "衞生防護中心確認今年第五宗大鼠戊型肝炎個案",
+        "dek": "一名居於東區的64歲女子上月出現病徵後確診，其所住樓宇垃圾房及四間柴灣食肆發現鼠跡。"
+      }
+    },
+    {
+      "id": "2026-12-12-sham-shui-po-sports-ground-toilet-death",
+      "published_at": "2026-12-12T16:25:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "sham-shui-po",
+        "lcsd",
+        "sports-ground",
+        "investigation",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-sham-shui-po-sports-ground-toilet-death.json",
+      "en": {
+        "headline": "Man found dead in Sham Shui Po Sports Ground toilet after three days",
+        "dek": "The Leisure and Cultural Services Department has launched an internal probe after staff noticed a locked cubicle but did not check further, police said."
+      },
+      "zh": {
+        "headline": "深水埗運動場男子倒斃廁格三日始被發現 康文署展開內部調查",
+        "dek": "康文署表示已展開深入內部調查，如發現職員違規或疏忽必嚴肅處理；警方指案件無可疑。"
+      }
+    },
     {
       "id": "2026-12-12-cathay-teen-johannesburg-boarding",
       "published_at": "2026-12-12T14:15:00+08:00",
@@ -2062,51 +2131,6 @@
       "zh": {
         "headline": "學童快樂指數升至近年新高 小四至中三學業壓力增加",
         "dek": "嶺大、中大及港大調查指快樂指數升至6.98、生命價值指數達7.14，小四學業壓力急升11%。"
-      }
-    },
-    {
-      "id": "2026-12-09-lifestyle-animate-cafe-helluva-boss",
-      "published_at": "2026-12-09T14:15:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "cafe",
-        "mong-kok",
-        "animation",
-        "opening"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-lifestyle-animate-cafe-helluva-boss.json",
-      "en": {
-        "headline": "Animate Cafe Hong Kong runs Helluva Boss collaboration in Mong Kok",
-        "dek": "The themed drinks and merchandise at the T.O.P mall outlet run until 11 January, with character drinks priced at HK$43."
-      },
-      "zh": {
-        "headline": "旺角animate cafe舉辦Helluva Boss主題合作",
-        "dek": "T.O.P商場分店推出角色主題飲品及商品，合作活動至明年1月11日，飲品售價43元。"
-      }
-    },
-    {
-      "id": "2026-12-09-ocean-park-deficit-widens",
-      "published_at": "2026-12-09T14:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "ocean-park",
-        "tourism",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-09/2026-12-09-ocean-park-deficit-widens.json",
-      "en": {
-        "headline": "Ocean Park records HK$385 million deficit as local visits fall",
-        "dek": "The park said the 2025-26 shortfall widened about 40 percent from a year earlier amid lower investment income and cautious consumer spending."
-      },
-      "zh": {
-        "headline": "海洋公園2025/26年度虧損擴大至約3.85億元",
-        "dek": "園方指收入因本地訪客人次下跌及投資收益減少而回落，大熊貓相關商品及餐飲則錄得增長。"
       }
     }
   ]
