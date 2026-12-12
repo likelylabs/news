@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-12T18:39:29+08:00",
+  "generated_at": "2026-12-12T20:22:03+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-12-customs-airport-cannabis-seizure",
+      "published_at": "2026-12-12T20:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "drugs",
+        "cannabis",
+        "enforcement"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-customs-airport-cannabis-seizure.json",
+      "en": {
+        "headline": "Customs seize 16 kg of suspected cannabis at airport, arrest two men",
+        "dek": "Officers found about 7 kg and 9 kg of suspected cannabis flowers in the hand luggage of two 46-year-old mainland passengers arriving from Bangkok, plus 64 duty-unpaid cigarettes valued at about HK$3.4 million."
+      },
+      "zh": {
+        "headline": "海關機場破兩宗販毒案 拘兩內地男檢約16公斤大麻花",
+        "dek": "兩名46歲內地男旅客從曼谷抵港，手提行李分別藏約7公斤及9公斤懷疑大麻花，另有64支未完稅香煙，估計總值約340萬元。"
+      }
+    },
+    {
+      "id": "2026-12-12-development-bureau-building-inspection-tenders",
+      "published_at": "2026-12-12T20:30:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "development-bureau",
+        "building-safety",
+        "inspection",
+        "wang-fuk-court"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-12/2026-12-12-development-bureau-building-inspection-tenders.json",
+      "en": {
+        "headline": "Development Bureau aims to tender next week for district building inspection consultants",
+        "dek": "Permanent Secretary Doris Ho said the government plans to divide Hong Kong into more than 10 districts and appoint one consultant firm per district to handle building inspections after the Wang Fuk Court fire."
+      },
+      "zh": {
+        "headline": "發展局爭取最快下周招標 分區委聘顧問公司負責驗樓",
+        "dek": "發展局常任秘書長何珮玲表示，當局計劃將全港劃分為十多個區域，每區委聘一間顧問公司負責驗樓工作，期望提供更具質素及具競爭力的服務。"
+      }
+    },
     {
       "id": "2026-12-12-pricerite-data-breach",
       "published_at": "2026-12-12T18:10:00+08:00",
