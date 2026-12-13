@@ -24,9 +24,17 @@ on:
   workflow_run:
     workflows: ["build-news-index"]
     types: [completed]
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      retry:
+        description: "Self-retry round after a failed deploy (set by this workflow; leave 0)"
+        required: false
+        default: "0"
   schedule:
-    - cron: '*/30 * * * *'   # layer 2: out-of-band self-heal
+    # layer 2: out-of-band self-heal. Asks for every 30 min, but GitHub
+    # throttles it hard: Dec 6-13 2026 it ran 16 times, ~13 h apart. Never
+    # rely on it for prompt recovery; see the self-retry in the resolve step.
+    - cron: '*/30 * * * *'
 
 permissions:
   contents: read
@@ -221,24 +229,38 @@ jobs:
         with:
           timeout: 600000
 
-      # A build-triggered deploy that fails only warns: the scheduled run below
-      # (every 30 min) sees the live feed drifted and redeploys, which is how
-      # the 2026-11-09 Pages slowdown healed. A failed SCHEDULED run stays red,
-      # because then Pages has been failing for 30+ minutes.
+      # All 3 attempts failed: Pages is having a bad spell ("Deployment failed,
+      # try again later"). Each attempt here reuses the same deployment, so
+      # wait, then start a FRESH run of this workflow and let it try again,
+      # up to MAX_RETRY rounds; the round number travels as the `retry`
+      # input, so this cannot loop. Until the rounds run out the run is only
+      # yellow; after that it is red. (Earlier this relied on the 30-min
+      # schedule, which GitHub runs ~twice a day: on 2026-12-13 a failed
+      # deploy left the feed stale ~50 min until an external watchdog
+      # redeployed it.) workflow_dispatch from GITHUB_TOKEN is allowed to
+      # start a run, unlike workflow_run.
       - name: Resolve outcome / hard-fail if all attempts failed
         id: resolve
         if: steps.gate.outputs.go == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RETRY: ${{ inputs.retry || '0' }}
+          MAX_RETRY: "3"
         run: |
           set -euo pipefail
           if   [ "${{ steps.d1.outcome }}" = "success" ]; then url='${{ steps.d1.outputs.page_url }}'
           elif [ "${{ steps.d2.outcome }}" = "success" ]; then url='${{ steps.d2.outputs.page_url }}'
           elif [ "${{ steps.d3.outcome }}" = "success" ]; then url='${{ steps.d3.outputs.page_url }}'
           else
-            if [ "${{ github.event_name }}" = "workflow_run" ]; then
-              echo "::warning title=Pages deploy failed 3x::All deploy attempts failed. The 30-min scheduled reconcile will redeploy; it fails red if Pages is still down."
+            case "$RETRY" in ''|*[!0-9]*) RETRY=0 ;; esac
+            if [ "$RETRY" -lt "$MAX_RETRY" ]; then
+              next=$((RETRY + 1))
+              echo "::warning title=Pages deploy failed 3x::All deploy attempts failed; starting self-retry round ${next}/${MAX_RETRY} in 2 min."
+              sleep 120
+              gh workflow run pages-deploy.yml --repo "$GITHUB_REPOSITORY" --ref main -f retry="$next"
               exit 0
             fi
-            echo "::error title=Pages deploy failed 3x::All deploy attempts failed, including the scheduled reconcile. Check githubstatus.com."
+            echo "::error title=Pages deploy failed::All deploy attempts failed after ${MAX_RETRY} self-retry rounds. Check githubstatus.com; the live feed is behind main."
             exit 1
           fi
           echo "page_url=$url" >> "$GITHUB_OUTPUT"
