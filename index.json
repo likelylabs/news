@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-13T12:10:53+08:00",
+  "generated_at": "2026-12-13T14:14:32+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 86,
   "articles": [
+    {
+      "id": "2026-12-13-cheung-sha-wan-pit-fall-death",
+      "published_at": "2026-12-13T14:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "industrial-accident",
+        "sham-shui-po",
+        "construction",
+        "death",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-cheung-sha-wan-pit-fall-death.json",
+      "en": {
+        "headline": "One worker dies after falling into pit at Cheung Sha Wan construction site",
+        "dek": "Police said one of two male workers who fell into a roughly five-metre pit at a Sham Shui Po site on Sunday morning has died; the other regained consciousness and was taken to hospital."
+      },
+      "zh": {
+        "headline": "長沙灣道地盤兩男工墮深坑 其中一人證實死亡",
+        "dek": "警方表示，周日上午深水埗長沙灣道地盤兩名男工人墮入約5米深坑，其中一人證實死亡，另一人清醒送院。"
+      }
+    },
+    {
+      "id": "2026-12-13-workweek-weather-outlook-dec14-18",
+      "published_at": "2026-12-13T14:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "outlook",
+        "monsoon",
+        "cooler"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-workweek-weather-outlook-dec14-18.json",
+      "en": {
+        "headline": "Observatory forecasts cooler and mainly cloudy conditions for the work week",
+        "dek": "The Hong Kong Observatory said the northeast monsoon will bring slightly cooler mornings and nights from Monday, with mainly cloudy skies and occasional rain patches later in the week."
+      },
+      "zh": {
+        "headline": "天文台料工作周大致多雲轉涼 早晚稍涼",
+        "dek": "香港天文台表示，東北季候風影響下，周一起天氣轉涼，大致多雲，稍後數日有一兩陣雨，早晚稍涼至清涼。"
+      }
+    },
     {
       "id": "2026-12-13-cheung-sha-wan-pit-fall-rescue",
       "published_at": "2026-12-13T12:10:00+08:00",
