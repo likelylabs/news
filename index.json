@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-13T04:15:32+08:00",
+  "generated_at": "2026-12-13T08:05:37+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 86,
   "articles": [
+    {
+      "id": "2026-12-13-lifestyle-brands-products-expo-day2",
+      "published_at": "2026-12-13T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "victoria-park",
+        "expo",
+        "causeway-bay",
+        "shopping"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-lifestyle-brands-products-expo-day2.json",
+      "en": {
+        "headline": "Brands and Products Expo continues at Victoria Park on second day",
+        "dek": "The 60th Hong Kong Brands and Products Expo runs until 4 January at Victoria Park with more than 900 booths, daily free entry after 7pm, and special activities on Sunday."
+      },
+      "zh": {
+        "headline": "第60屆工展會維園第二日繼續舉行 900多攤位開放",
+        "dek": "第60屆香港工展會於銅鑼灣維多利亞公園舉行至1月4日，設超過900個攤位，每日晚上7時後免費入場，周日有多項活動。"
+      }
+    },
+    {
+      "id": "2026-12-13-strong-monsoon-signal-cancelled",
+      "published_at": "2026-12-13T08:05:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "monsoon",
+        "hko",
+        "wind"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-strong-monsoon-signal-cancelled.json",
+      "en": {
+        "headline": "Observatory cancels Strong Monsoon Signal after overnight easterlies",
+        "dek": "The Hong Kong Observatory cancelled the Strong Monsoon Signal at 6:15 a.m. on Sunday after it had been in force since Saturday evening for strong easterly winds."
+      },
+      "zh": {
+        "headline": "天文台上午6時15分取消強烈季候風信號",
+        "dek": "強烈季候風信號自周六晚10時15分生效後，於周日上午6時15分取消，此前預期偏東強風及離岸陣風可達烈風程度。"
+      }
+    },
+    {
+      "id": "2026-12-13-yau-tong-smoking-dispute-arrests",
+      "published_at": "2026-12-13T08:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "yau-tong",
+        "police",
+        "assault",
+        "lei-yue-mun"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-yau-tong-smoking-dispute-arrests.json",
+      "en": {
+        "headline": "Two men arrested after Yau Tong smoking dispute turns violent",
+        "dek": "Police arrested two neighbours at Lei Yue Mun Estate early Sunday after a dispute over smoking escalated, with one allegedly using a metal ruler and the other a samurai sword."
+      },
+      "zh": {
+        "headline": "油塘鯉魚門邨兩男因吸煙爭執持鐵尺及武士刀互襲被捕",
+        "dek": "周日凌晨約1時，油塘鯉魚門邨兩名鄰居因吸煙問題起爭執，一人持約50厘米鐵尺、另一人持約80厘米武士刀互襲，雙雙受傷被捕。"
+      }
+    },
     {
       "id": "2026-12-13-lifestyle-pokefest-3-final-day",
       "published_at": "2026-12-13T04:15:00+08:00",
@@ -1873,184 +1941,6 @@
       "zh": {
         "headline": "50歲男子旺角夜總會暈倒送院不治",
         "dek": "救護員周三晚約11時52分到彌敦道場地發現事主昏迷，送廣華醫院後證實死亡。"
-      }
-    },
-    {
-      "id": "2026-12-10-hko-temperature-drop",
-      "published_at": "2026-12-10T08:05:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "cold-front"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-hko-temperature-drop.json",
-      "en": {
-        "headline": "Temperatures fall 6 to 8 degrees across Hong Kong this morning",
-        "dek": "The Observatory said the northeast monsoon after yesterday's cold front has brought appreciably cooler weather, with urban highs around 21°C today."
-      },
-      "zh": {
-        "headline": "今早各區氣溫普遍較昨日低六至八度",
-        "dek": "天文台指東北季候風影響下天氣顯著轉涼，今日日間最高氣溫約21度，晚上雨勢較為頻密。"
-      }
-    },
-    {
-      "id": "2026-12-10-kowloon-city-taxi-newspaper-crash",
-      "published_at": "2026-12-10T08:05:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "kowloon-city",
-        "crash",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-kowloon-city-taxi-newspaper-crash.json",
-      "en": {
-        "headline": "Taxi collides with newspaper delivery car in Kowloon City, two injured",
-        "dek": "The crash at about 3.29am on Prince Edward Road West sent newspapers across the road; police have not ruled out that a driver misread the traffic signals."
-      },
-      "zh": {
-        "headline": "九龍城的士與運報紙私家車相撞 兩人受傷送院",
-        "dek": "凌晨約3時29分在太子道西與聯合道路口發生碰撞，報紙散落路面，警方不排除有人睇錯燈號。"
-      }
-    },
-    {
-      "id": "2026-12-10-lifestyle-hk-ballet-nutcracker",
-      "published_at": "2026-12-10T08:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "ballet",
-        "hong-kong-cultural-centre",
-        "christmas",
-        "opening"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-lifestyle-hk-ballet-nutcracker.json",
-      "en": {
-        "headline": "Hong Kong Ballet opens sixth season of The Nutcracker tomorrow",
-        "dek": "The production set in early 20th-century Hong Kong runs at the Cultural Centre Grand Theatre from 11 to 27 December, with guest principal Julian MacKay in selected shows."
-      },
-      "zh": {
-        "headline": "港芭《胡桃夾子》明日開演 連續第六年公演",
-        "dek": "以二十世紀初香港為背景的製作於文化中心大劇院上演至27日，客席首席Julian MacKay將於部分場次演出。"
-      }
-    },
-    {
-      "id": "2026-12-10-mei-foo-elderly-man-fall-death",
-      "published_at": "2026-12-10T08:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "mei-foo",
-        "police",
-        "death"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-mei-foo-elderly-man-fall-death.json",
-      "en": {
-        "headline": "73-year-old man dies after falling from Mei Foo flat",
-        "dek": "Police found the man on Broadway shortly after 8pm on Wednesday and certified him dead at the scene; no suicide note was found."
-      },
-      "zh": {
-        "headline": "美孚73歲男子墮樓身亡 警方正調查",
-        "dek": "保安員周三晚上8時後在百老匯發現男子，到場證實死亡，現場沒有發現遺書。"
-      }
-    },
-    {
-      "id": "2026-12-10-customs-airport-endangered-turtles",
-      "published_at": "2026-12-10T04:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "customs",
-        "airport",
-        "endangered-species"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-customs-airport-endangered-turtles.json",
-      "en": {
-        "headline": "Customs seize 20 live endangered turtles in US parcel at airport",
-        "dek": "Officers found the turtles, valued at about HK$26,000, in a parcel declared as clothing and handed the case to the Agriculture, Fisheries and Conservation Department."
-      },
-      "zh": {
-        "headline": "海關機場檢獲20隻懷疑瀕危活龜 市值約2.6萬元",
-        "dek": "關員在由美國寄港、報稱為衣服的包裹中發現該批活龜，案件已轉交漁農自然護理署跟進。"
-      }
-    },
-    {
-      "id": "2026-12-10-electricity-subsidy-extension-2028",
-      "published_at": "2026-12-10T04:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "electricity",
-        "subsidy",
-        "government",
-        "households"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-electricity-subsidy-extension-2028.json",
-      "en": {
-        "headline": "Government extends unused electricity subsidy balances to end of 2028",
-        "dek": "Unused balances under two subsidy schemes will carry forward until 31 December 2028 as many households have yet to exhaust the relief."
-      },
-      "zh": {
-        "headline": "政府延長未用電費補貼結餘有效期至2028年底",
-        "dek": "兩項電費補貼計劃的未用結餘將延至2028年12月31日，因不少住戶尚未用完相關款項。"
-      }
-    },
-    {
-      "id": "2026-12-10-lifestyle-stage-igc-flavour-on-stage",
-      "published_at": "2026-12-10T04:20:00+08:00",
-      "updated_at": "2026-12-10T04:30:00+08:00",
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "west-kowloon",
-        "opening",
-        "food",
-        "shopping"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-lifestyle-stage-igc-flavour-on-stage.json",
-      "en": {
-        "headline": "Stage IGC to open Flavour On Stage dining area on 18 December",
-        "dek": "The ground floor of the new West Kowloon landmark near the high-speed rail station will open first with nearly 40 tenants, including eight first stores in Kowloon."
-      },
-      "zh": {
-        "headline": "西九Stage IGC「饗舞台」12月18日試業",
-        "dek": "鄰近高鐵站的大型地標將率先開放地下樓層，近40商戶進駐，包括8間九龍首店。"
-      }
-    },
-    {
-      "id": "2026-12-10-pat-heung-cannabis-farm-raid",
-      "published_at": "2026-12-10T04:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "drugs",
-        "police",
-        "yuen-long",
-        "pat-heung"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-pat-heung-cannabis-farm-raid.json",
-      "en": {
-        "headline": "Police bust year's largest cannabis farm in Pat Heung, arrest two",
-        "dek": "Officers found nearly 2,000 plants in a 5,000 sq ft structure estimated to yield cannabis worth about HK$57 million a year."
-      },
-      "zh": {
-        "headline": "警方搗破八鄉本年度最大宗大麻種植場 拘捕兩人",
-        "dek": "人員在約5000平方呎鐵皮屋檢獲近2000棵大麻植物，估計每年可產出市值約5700萬元大麻成品。"
       }
     }
   ]
