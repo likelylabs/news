@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-13T16:47:23+08:00",
+  "generated_at": "2026-12-13T18:11:24+08:00",
   "live_window_hours": 72,
   "count": 81,
   "articles": [
+    {
+      "id": "2026-12-13-customs-airport-endangered-turtles",
+      "published_at": "2026-12-13T18:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "endangered-species",
+        "turtles",
+        "smuggling"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-customs-airport-endangered-turtles.json",
+      "en": {
+        "headline": "Customs seize 13 live endangered turtles at airport from US parcel",
+        "dek": "Hong Kong Customs found the suspected scheduled species, valued at about HK$15,000, inside a parcel declared as ceramic mugs at Hong Kong International Airport on Sunday."
+      },
+      "zh": {
+        "headline": "海關機場檢獲13隻懷疑瀕危活龜 來自美國包裹",
+        "dek": "海關周日於香港國際機場在一件報稱載有陶瓷杯的包裹內發現13隻懷疑受管制瀕危物種活龜，估計市值約1萬5千元。"
+      }
+    },
+    {
+      "id": "2026-12-13-east-kowloon-traffic-enforcement-arrests",
+      "published_at": "2026-12-13T18:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "east-kowloon",
+        "traffic",
+        "drug-driving",
+        "arrests"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-east-kowloon-traffic-enforcement-arrests.json",
+      "en": {
+        "headline": "Police arrest 12 drivers in East Kowloon traffic crackdown",
+        "dek": "East Kowloon traffic officers arrested 12 local drivers aged 30 to 59 over a week for suspected drug driving, driving while disqualified and related offences using a new intelligence system."
+      },
+      "zh": {
+        "headline": "東九龍警方一周執法拘12名司機 涉毒駕及停牌駕駛",
+        "dek": "東九龍交通部代號「智曈」行動過去一周拖捕12名30至59歲本地司機，涉嫌毒後駕駛、停牌期間駕駛等罪，並使用新情報系統。"
+      }
+    },
+    {
+      "id": "2026-12-13-ka-ying-rising-hong-kong-sprint-hat-trick",
+      "published_at": "2026-12-13T18:10:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "racing",
+        "sha-tin",
+        "ka-ying-rising",
+        "hong-kong-sprint",
+        "hkjc"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-ka-ying-rising-hong-kong-sprint-hat-trick.json",
+      "en": {
+        "headline": "Ka Ying Rising wins third Longines Hong Kong Sprint at Sha Tin",
+        "dek": "The David Hayes-trained sprinter, ridden by Zac Purton, became the first horse to win the Group One race three times, beating Raging Blizzard by two and a quarter lengths."
+      },
+      "zh": {
+        "headline": "嘉應高升沙田奪得第三屆浪琴香港短途錦標",
+        "dek": "大衛希斯訓練、潘頓策騎的短途馬成為首匹三度勝出一級賽的馬匹，以兩個半馬位擊敗烈風。"
+      }
+    },
     {
       "id": "2026-12-13-mtr-tsuen-wan-line-foreign-object-delay",
       "published_at": "2026-12-13T16:25:00+08:00",
@@ -1764,72 +1833,6 @@
       "zh": {
         "headline": "警上環搗唐樓毒品倉 檢約43.5公斤氯胺酮拘47歲男",
         "dek": "警方周三在上環截查一名男子，在其紙皮箱內檢獲約10公斤懷疑氯胺酮，並在住所再檢獲約33.5公斤，市值逾1800萬元。"
-      }
-    },
-    {
-      "id": "2026-12-10-cfa-47-subversion-appeals-reserved",
-      "published_at": "2026-12-10T18:10:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "court",
-        "cfa",
-        "national-security"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-cfa-47-subversion-appeals-reserved.json",
-      "en": {
-        "headline": "Top court reserves judgment on leave to appeal in 47 subversion case",
-        "dek": "The Court of Final Appeal heard arguments from 11 defendants and indicated four of five certified legal issues are arguable, postponing its decision."
-      },
-      "zh": {
-        "headline": "終院就四十七人案十一名被告上訴許可申請押後裁決",
-        "dek": "終審法院上訴委員會今早聽取陈詞後押後裁決，指上訴庭證明書中四項法律議題具爭議性。"
-      }
-    },
-    {
-      "id": "2026-12-10-customs-tuen-mun-cigarette-smuggling",
-      "published_at": "2026-12-10T18:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "customs",
-        "smuggling",
-        "tuen-mun"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-customs-tuen-mun-cigarette-smuggling.json",
-      "en": {
-        "headline": "Customs seizes HK$4.1 million in suspected illicit cigarettes in Tuen Mun",
-        "dek": "Officers acting with mainland authorities intercepted a speedboat operation at a seafood pier early Thursday and recovered about 910,000 sticks after suspects fled."
-      },
-      "zh": {
-        "headline": "海關聯同內地執法部門屯門檢獲約410萬元私煙",
-        "dek": "關員今晨在屯門海鮮坊碼頭發現快艇轉運紙箱至貨車，疑犯乘快艇逃走，檢獲約91萬支懷疑私煙。"
-      }
-    },
-    {
-      "id": "2026-12-10-hang-seng-close-dec10",
-      "published_at": "2026-12-10T18:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "hang-seng",
-        "stocks",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-hang-seng-close-dec10.json",
-      "en": {
-        "headline": "Hang Seng Index closes 18 points lower at 22424",
-        "dek": "The benchmark ended a narrow session down 0.08 percent at 22,424 after opening lower and trading in a range, with turnover near HK$182 billion."
-      },
-      "zh": {
-        "headline": "恒生指數收市跌18點報22424點",
-        "dek": "恒指今日窄幅波動，最低見約22309點，最高見約22550點，收市報22424點，跌18點，成交約1817億元。"
       }
     }
   ]
