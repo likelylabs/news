@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-13T20:26:50+08:00",
+  "generated_at": "2026-12-13T22:12:56+08:00",
   "live_window_hours": 72,
-  "count": 83,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-12-13-cheung-sha-wan-labour-stop-work",
+      "published_at": "2026-12-13T22:12:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "industrial-accident",
+        "sham-shui-po",
+        "labour-department",
+        "construction",
+        "cheung-sha-wan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-cheung-sha-wan-labour-stop-work.json",
+      "en": {
+        "headline": "Labour Department orders stop to water-tank work after Cheung Sha Wan death",
+        "dek": "The department issued a temporary stop-work notice suspending work inside the tank at the Sham Shui Po site until hazards are eliminated; one worker died and another was injured."
+      },
+      "zh": {
+        "headline": "勞工處就長沙灣地盤致命意外發出停工通知書 暫停水缸內工作",
+        "dek": "勞工處向承建商發出暫時停工通知書，暫停該深水埗地盤水缸內工作，直至消除危害為止；意外釀成一死一傷。"
+      }
+    },
     {
       "id": "2026-12-13-cheung-sha-wan-pit-no-harmful-gas",
       "published_at": "2026-12-13T20:30:00+08:00",
@@ -1841,50 +1864,6 @@
       "zh": {
         "headline": "天文台發出雷暴警告 有效至周五凌晨",
         "dek": "天文台周四晚上11時30分發出雷暴警告，有效至周五上午12時30分，預料本港有局部地區雷暴。"
-      }
-    },
-    {
-      "id": "2026-12-10-prince-of-wales-measles-case",
-      "published_at": "2026-12-10T22:12:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "measles",
-        "prince-of-wales-hospital",
-        "chp"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-prince-of-wales-measles-case.json",
-      "en": {
-        "headline": "Prince of Wales Hospital ward assistant confirmed with measles, 90 contacts identified",
-        "dek": "A 53-year-old female ward assistant has recovered after testing positive for measles, the 10th case this year, with close contacts under medical surveillance and no symptoms reported so far."
-      },
-      "zh": {
-        "headline": "威爾斯親王醫院病房服務員確診麻疹 90名密切接觸者受監察",
-        "dek": "一名53歲女病房服務員確診麻疹並已康復，屬本港今年第十宗個案，密切接觸者暫無病徵，正接受醫學監察。"
-      }
-    },
-    {
-      "id": "2026-12-10-tsim-sha-tsui-beauty-salon-raid",
-      "published_at": "2026-12-10T22:12:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "department-of-health",
-        "tsim-sha-tsui",
-        "unregistered-drugs"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-tsim-sha-tsui-beauty-salon-raid.json",
-      "en": {
-        "headline": "Health Department raids Tsim Sha Tsui beauty salon, seizes over 200 unregistered…",
-        "dek": "Officers searched a salon on Granville Road and recovered more than 200 bottles of suspected unregistered pharmaceutical products or Part 1 poisons, including placental extracts, with investigation ongoing."
-      },
-      "zh": {
-        "headline": "衛生署突擊搜查尖沙咀美容院 檢獲逾200支未經註冊針劑",
-        "dek": "署方在加連威老道一間美容院檢獲超過200支懷疑未經註冊藥劑製品或第1部毒藥，包括人胎精華，案件仍在調查，不排除有人被捕。"
       }
     }
   ]
