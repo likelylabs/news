@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-13T08:05:37+08:00",
+  "generated_at": "2026-12-13T10:13:46+08:00",
   "live_window_hours": 72,
-  "count": 86,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-13-amber-rainstorm-warning-dec13",
+      "published_at": "2026-12-13T10:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "rainstorm",
+        "amber",
+        "hko"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-amber-rainstorm-warning-dec13.json",
+      "en": {
+        "headline": "Observatory issues Amber Rainstorm Warning amid heavy showers",
+        "dek": "The Hong Kong Observatory issued the Amber Rainstorm Warning Signal at 9:50 a.m. on Sunday, saying heavy rain exceeding 30 millimetres an hour has fallen or is expected and is likely to continue."
+      },
+      "zh": {
+        "headline": "天文台上午9時50分發出黃色暴雨警告信號",
+        "dek": "香港天文台於周日上午9時50分發出黃色暴雨警告信號，指本港廣泛地區已錄得或預期有超過每小時30毫米的大雨，並可能持續。"
+      }
+    },
+    {
+      "id": "2026-12-13-thunderstorm-warning-dec13",
+      "published_at": "2026-12-13T10:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "thunderstorm",
+        "hko",
+        "warning"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-thunderstorm-warning-dec13.json",
+      "en": {
+        "headline": "Observatory issues Thunderstorm Warning valid until 11:30 a.m.",
+        "dek": "The Hong Kong Observatory issued a Thunderstorm Warning at 9:20 a.m. on Sunday that remains in force until 11:30 a.m., with isolated squally thunderstorms and gusts reaching 70 kilometres per hour possible."
+      },
+      "zh": {
+        "headline": "天文台發出雷暴警告 有效至上午11時30分",
+        "dek": "香港天文台於周日上午9時20分發出雷暴警告，有效至上午11時30分，預期香港有局部狂風雷暴，陣風可達每小時70公里。"
+      }
+    },
     {
       "id": "2026-12-13-lifestyle-brands-products-expo-day2",
       "published_at": "2026-12-13T08:05:00+08:00",
