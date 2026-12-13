@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-13T14:14:32+08:00",
+  "generated_at": "2026-12-13T16:25:57+08:00",
   "live_window_hours": 72,
-  "count": 86,
+  "count": 84,
   "articles": [
+    {
+      "id": "2026-12-13-mtr-tsuen-wan-line-foreign-object-delay",
+      "published_at": "2026-12-13T16:25:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "mtr",
+        "tsuen-wan-line",
+        "delay",
+        "lai-king",
+        "kwai-fong"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-mtr-tsuen-wan-line-foreign-object-delay.json",
+      "en": {
+        "headline": "MTR Tsuen Wan Line delays ease after foreign object removed from power lines",
+        "dek": "The MTR Corporation said an object on overhead power lines between Lai King and Kwai Fong stations caused 15- to 20-minute delays on Sunday afternoon; the object was removed by about 1:50 p.m. and services were…"
+      },
+      "zh": {
+        "headline": "荃灣線架空電纜異物已移除 列車服務逐步回復正常",
+        "dek": "港鐵表示，周日下午荔景至葵芳站之間架空電纜發現外來物件，來往中環及荃灣車程額外增加15至20分鐘；約下午1時50分物件已移除，服務逐步回復正常。"
+      }
+    },
+    {
+      "id": "2026-12-13-paul-chan-budget-consultation-2027-28",
+      "published_at": "2026-12-13T16:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "budget",
+        "paul-chan",
+        "consultation",
+        "economy",
+        "innovation"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-paul-chan-budget-consultation-2027-28.json",
+      "en": {
+        "headline": "Financial Secretary launches public consultation on 2027-28 Budget",
+        "dek": "Paul Chan said the government will match funding to the first five-year plan and Policy Address while managing finances prudently, as consultation begins under the theme of innovation making life better."
+      },
+      "zh": {
+        "headline": "財政司司長展開2027-28年度財政預算案公眾諮詢",
+        "dek": "陳茂波表示，政府會確保首個五年規劃及施政報告政策有相應資源配合，同時審慎理財，諮詢主題為創新讓生活更美好。"
+      }
+    },
     {
       "id": "2026-12-13-cheung-sha-wan-pit-fall-death",
       "published_at": "2026-12-13T14:15:00+08:00",
@@ -1851,98 +1897,6 @@
       "zh": {
         "headline": "貿發局料明年本港出口增長約一成",
         "dek": "局方指人工智能相關需求將繼續支持香港商品出口，在2026年強勁表現後明年維持增長。"
-      }
-    },
-    {
-      "id": "2026-12-10-banks-prime-rate-rise",
-      "published_at": "2026-12-10T14:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "interest-rates",
-        "hsbc",
-        "boc",
-        "standard-chartered"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-banks-prime-rate-rise.json",
-      "en": {
-        "headline": "Major banks raise Hong Kong dollar prime rates by 0.125 percent",
-        "dek": "HSBC, Bank of China (Hong Kong) and Standard Chartered will lift their prime rates by an eighth of a percentage point from Friday or Monday, the first such rise in more than three years."
-      },
-      "zh": {
-        "headline": "三大發钞行上調港元最優惠利率八分一厘",
-        "dek": "匯豐、中銀香港及渣打宣布上調港元最優惠利率0.125厘，分別於周五或下周一生效，是逾三年來首次上調。"
-      }
-    },
-    {
-      "id": "2026-12-10-icac-guotai-junan-laundering-charges",
-      "published_at": "2026-12-10T14:15:00+08:00",
-      "updated_at": "2026-12-10T14:25:00+08:00",
-      "category": "crime",
-      "tags": [
-        "crime",
-        "icac",
-        "money-laundering",
-        "securities",
-        "court"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-icac-guotai-junan-laundering-charges.json",
-      "en": {
-        "headline": "ICAC charges securities executive and three others over HK$21 million laundering",
-        "dek": "The Independent Commission Against Corruption charged a former Guotai Junan Securities executive, his wife and two associates with 12 counts of money laundering involving more than HK$21 million."
-      },
-      "zh": {
-        "headline": "廉署起訴國泰君安時任高層等四人涉洗黑錢逾2100萬元",
-        "dek": "廉政公署今早落案起訴國泰君安證券一名時任高層、其妻子及另外兩人，共12項洗黑錢罪，涉款逾2100萬元，案件下午在東區裁判法院提訊。"
-      }
-    },
-    {
-      "id": "2026-12-10-lifestyle-hk-bounce-fest-west-kowloon",
-      "published_at": "2026-12-10T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "west-kowloon",
-        "event",
-        "christmas",
-        "family"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-lifestyle-hk-bounce-fest-west-kowloon.json",
-      "en": {
-        "headline": "Hong Kong Bounce Fest opens at West Kowloon Art Park on 18 December",
-        "dek": "A 100,000-square-foot outdoor inflatable carnival themed on local food and transport will run at the Art Park Great Lawn until 3 January, with timed 90-minute sessions."
-      },
-      "zh": {
-        "headline": "「香港地」巨型充氣嘉年華12月18日西九開幕",
-        "dek": "西九文化區藝術公園大草坪將舉行佔地約10萬平方呎的戶外充氣嘉年華，至明年1月3日，設90分鐘分時段入場。"
-      }
-    },
-    {
-      "id": "2026-12-10-police-kwun-tong-nfc-fraud-arrests",
-      "published_at": "2026-12-10T14:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "fraud",
-        "money-laundering",
-        "kwun-tong"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-police-kwun-tong-nfc-fraud-arrests.json",
-      "en": {
-        "headline": "Police arrest eight over remote credit-card fraud centre in Kwun Tong",
-        "dek": "Officers raided an industrial unit in Kwun Tong and arrested eight people suspected of using stolen card data and fake merchants to launder more than HK$18 million."
-      },
-      "zh": {
-        "headline": "警搗觀塘工廈遠端刷卡詐騙中心 拘八人涉款逾1800萬",
-        "dek": "警方在觀塘工業大廈單位採取行動，拘捕六男兩女，涉嫌利用盜取的信用卡資料及虛假商戶清洗逾1800萬元犯罪得益。"
       }
     }
   ]
