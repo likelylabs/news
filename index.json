@@ -1,8 +1,55 @@
 {
-  "generated_at": "2026-12-13T20:24:43+08:00",
+  "generated_at": "2026-12-13T20:26:50+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 83,
   "articles": [
+    {
+      "id": "2026-12-13-cheung-sha-wan-pit-no-harmful-gas",
+      "published_at": "2026-12-13T20:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "industrial-accident",
+        "sham-shui-po",
+        "fire-services",
+        "construction",
+        "cheung-sha-wan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-cheung-sha-wan-pit-no-harmful-gas.json",
+      "en": {
+        "headline": "Fire Services says no harmful gas found at Cheung Sha Wan site",
+        "dek": "Firefighters who attended the Sham Shui Po site on Sunday morning used gas detectors and found no harmful gas leakage; one of the two workers who fell into the pit has died."
+      },
+      "zh": {
+        "headline": "消防處：長沙灣道地盤未發現有害氣體洩漏 兩工墮坑一死一傷",
+        "dek": "消防處人員到場後使用氣體探測器檢測，未有發現有害氣體洩漏；事發於深水埗長沙灣道住宅地盤，兩名男工墮約5米深坑，一人死亡。"
+      }
+    },
+    {
+      "id": "2026-12-13-fehd-eastern-district-rat-hepatitis-e",
+      "published_at": "2026-12-13T20:30:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "fehd",
+        "health",
+        "rats",
+        "hepatitis",
+        "eastern-district",
+        "chai-wan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-13/2026-12-13-fehd-eastern-district-rat-hepatitis-e.json",
+      "en": {
+        "headline": "FEHD captures five live rats after Eastern District rat hepatitis E case",
+        "dek": "A 64-year-old woman with chronic illness in Chai Wan was the fifth local rat hepatitis E case this year; FEHD has inspected premises and set traps since Friday."
+      },
+      "zh": {
+        "headline": "食環署柴灣捕獲5隻活鼠 就大鼠戊肝個案累計檢控16宗",
+        "dek": "居於柴灣樂翠臺的64歲長期病患女子確診大鼠戊型肝炎，是今年第五宗本地個案；食環署自上周五起連日排查，昨晚放置鼠籠捕獲5隻活鼠。"
+      }
+    },
     {
       "id": "2026-12-13-fehd-online-parcel-obstruction-enforcement",
       "published_at": "2026-12-13T20:25:00+08:00",
@@ -1838,70 +1885,6 @@
       "zh": {
         "headline": "衛生署突擊搜查尖沙咀美容院 檢獲逾200支未經註冊針劑",
         "dek": "署方在加連威老道一間美容院檢獲超過200支懷疑未經註冊藥劑製品或第1部毒藥，包括人胎精華，案件仍在調查，不排除有人被捕。"
-      }
-    },
-    {
-      "id": "2026-12-10-hko-friday-forecast-cool-wet",
-      "published_at": "2026-12-10T20:25:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "thunderstorm"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-hko-friday-forecast-cool-wet.json",
-      "en": {
-        "headline": "Observatory forecasts cool rainy Friday with possible thunderstorms",
-        "dek": "Urban temperatures are expected to range from 16 to 20 degrees on Friday, with rain heavier at times and a chance of isolated thunderstorms under the northeast monsoon."
-      },
-      "zh": {
-        "headline": "天文台料周五清涼有雨 初時雨勢較大或有雷暴",
-        "dek": "天文台預測周五市區氣溫介乎16至20度，多雲有雨，初時雨勢有時較大，局部地區可能有雷暴。"
-      }
-    },
-    {
-      "id": "2026-12-10-kwun-tong-vice-ring-arrests",
-      "published_at": "2026-12-10T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "kwun-tong"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-kwun-tong-vice-ring-arrests.json",
-      "en": {
-        "headline": "Police arrest 26 in Kwun Tong operation targeting cross-border vice ring",
-        "dek": "Officers raided premises over two days and dismantled a triad-linked syndicate, seizing cash, condoms and a Maserati suspected of ferrying mainland women."
-      },
-      "zh": {
-        "headline": "警觀塘行動拘26人 搗破跨境賣淫集團",
-        "dek": "觀塘警區周二至周三展開行動，拘捕26人，包括一名13歲女童，並扣留一輛懷疑接載內地女子的瑪莎拉蒂。"
-      }
-    },
-    {
-      "id": "2026-12-10-sheung-wan-ketamine-seizure",
-      "published_at": "2026-12-10T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "drugs",
-        "sheung-wan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-10/2026-12-10-sheung-wan-ketamine-seizure.json",
-      "en": {
-        "headline": "Police seize 43.5kg of suspected ketamine in Sheung Wan, arrest man",
-        "dek": "Officers stopped a 47-year-old man carrying a carton containing about 10kg of the drug and later found another 33.5kg at a storage flat in a tong lau."
-      },
-      "zh": {
-        "headline": "警上環搗唐樓毒品倉 檢約43.5公斤氯胺酮拘47歲男",
-        "dek": "警方周三在上環截查一名男子，在其紙皮箱內檢獲約10公斤懷疑氯胺酮，並在住所再檢獲約33.5公斤，市值逾1800萬元。"
       }
     }
   ]
