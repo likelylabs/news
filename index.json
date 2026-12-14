@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-14T10:14:13+08:00",
+  "generated_at": "2026-12-14T12:10:34+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-12-14-hkust-nancy-ip-reappointment",
+      "published_at": "2026-12-14T12:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "education",
+        "hkust",
+        "university",
+        "leadership"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-hkust-nancy-ip-reappointment.json",
+      "en": {
+        "headline": "HKUST reappoints Nancy Ip as president for second five-year term",
+        "dek": "The council said the appointment runs from October 2027 to October 2032, citing her leadership on the medical school and university growth since 2022."
+      },
+      "zh": {
+        "headline": "科大校董會續任葉玉如校長五年",
+        "dek": "新任期由二〇二七年十月至二〇三二年十月，校董會主席沈向洋讚揚她帶領大學取得顯著進展，包括爭取醫學院批准。"
+      }
+    },
+    {
+      "id": "2026-12-14-west-kowloon-concert-disturbance-arrest",
+      "published_at": "2026-12-14T12:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "west-kowloon",
+        "police",
+        "arrest"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-west-kowloon-concert-disturbance-arrest.json",
+      "en": {
+        "headline": "Man arrested after disturbance outside West Kowloon concert",
+        "dek": "Police said a 30-year-old man was arrested on suspicion of obstructing an officer, common assault and criminal damage after crowds left a concert on Sunday night."
+      },
+      "zh": {
+        "headline": "西九文化區演唱會散場後男子被捕",
+        "dek": "警方表示，一名30歲男子涉嫌阻礙公職人員執行職務、普通襲擊及刑事毀壞被捕，事件發生於周日晚觀眾散場期間。"
+      }
+    },
     {
       "id": "2026-12-14-lifestyle-marrow-ron-collaboration",
       "published_at": "2026-12-14T10:12:00+08:00",
