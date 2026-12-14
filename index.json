@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-15T00:03:53+08:00",
+  "generated_at": "2026-12-15T02:03:55+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 81,
   "articles": [
+    {
+      "id": "2026-12-15-hkjc-football-betting-suspension",
+      "published_at": "2026-12-15T02:05:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "sport",
+        "hkjc",
+        "football",
+        "betting",
+        "technology"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-hkjc-football-betting-suspension.json",
+      "en": {
+        "headline": "Jockey Club suspends football betting after network issue",
+        "dek": "The Hong Kong Jockey Club said football betting was temporarily unavailable due to a network connection problem and that it was following up closely."
+      },
+      "zh": {
+        "headline": "馬會因網絡連接問題暫停足球投注",
+        "dek": "香港賽馬會表示，由於網絡連接問題，足球投注服務暫時未能提供，正密切跟進中。"
+      }
+    },
+    {
+      "id": "2026-12-15-lifestyle-doremi-25th-exhibition",
+      "published_at": "2026-12-15T02:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "mong-kok",
+        "anime",
+        "culture"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-lifestyle-doremi-25th-exhibition.json",
+      "en": {
+        "headline": "Ojamajo Doremi 25th anniversary exhibition continues in Mong Kok",
+        "dek": "The authorised exhibition recreates scenes from the anime, including a classroom, and runs until 3 January at INCUBASE Arena in Mong Kok."
+      },
+      "zh": {
+        "headline": "《小魔女DoReMi》25週年紀念展於旺角展出至明年1月",
+        "dek": "官方授權展覽重現動畫場景，包括美空小學課室，至1月3日在旺角創興廣場地庫舉行。"
+      }
+    },
     {
       "id": "2026-12-15-mtr-hsr-21-new-stops",
       "published_at": "2026-12-15T00:05:00+08:00",
@@ -1799,119 +1845,6 @@
       "zh": {
         "headline": "路易威登「Visionary Journeys」展覽今日於K11 MUSEA開放",
         "dek": "尖沙咀旗艦店11個展廳今日向公眾開放，以工藝示範及新開設咖啡廳回顧品牌逾170年歷史。"
-      }
-    },
-    {
-      "id": "2026-12-12-icac-tung-chung-west-arrests",
-      "published_at": "2026-12-12T00:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "icac",
-        "mtr",
-        "tung-chung",
-        "construction"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-icac-tung-chung-west-arrests.json",
-      "en": {
-        "headline": "ICAC arrests 14 over defective pillars at Tung Chung West MTR station",
-        "dek": "The anti-corruption body said 24 of 32 platform-level concrete pillars had gaps and some were filled with substandard materials, with staff accused of using false documents."
-      },
-      "zh": {
-        "headline": "廉署「鐵壁」行動拘14人 涉東涌西站支柱施工缺陷",
-        "dek": "廉署指月台層32條石屁支柱中有24條出現空隙，部分以不合規格物料填補，涉事人員涉嫌使用虛假文件。"
-      }
-    },
-    {
-      "id": "2026-12-12-lifestyle-brands-products-expo-opens",
-      "published_at": "2026-12-12T00:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "expo",
-        "victoria-park",
-        "shopping",
-        "causeway-bay"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-lifestyle-brands-products-expo-opens.json",
-      "en": {
-        "headline": "60th Hong Kong Brands and Products Expo opens today at Victoria Park",
-        "dek": "The Chinese Manufacturers’ Association event runs for 24 days with more than 900 booths across 11 zones, and free entry after 7pm on most nights."
-      },
-      "zh": {
-        "headline": "第60屆工展會今日維園開鑰 設逾900個攤位",
-        "dek": "由香港中華廠商聯合會主辦，一連24天，大部分晚上7時後免費入場。"
-      }
-    },
-    {
-      "id": "2026-12-12-wai-yuen-tong-data-breach",
-      "published_at": "2026-12-12T00:10:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "data-breach",
-        "privacy",
-        "wai-yuen-tong"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-wai-yuen-tong-data-breach.json",
-      "en": {
-        "headline": "Wai Yuen Tong reports unauthorised access to membership database",
-        "dek": "The company said an external party accessed personal details of members including names and contact information, with the Privacy Commissioner indicating more than 427,000 people may be affected."
-      },
-      "zh": {
-        "headline": "位元堂會員資料庫遭未經授權存取 私隱公署指或影響逾42萬人",
-        "dek": "公司表示外部人士存取了會員姓名及聯絡資料等個人資料，私隱專員公署初步資料顯示可能影響427019人。"
-      }
-    },
-    {
-      "id": "2026-12-12-digital-transformation-scheme-2-0",
-      "published_at": "2026-12-12T00:08:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "sme",
-        "digital"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-digital-transformation-scheme-2-0.json",
-      "en": {
-        "headline": "Government advances enhanced digital support scheme for SMEs across all industries",
-        "dek": "The early launch of the second phase expands funding to at least 10,000 small and medium enterprises for ready-made AI and cybersecurity tools, with a cap of HK$25,000 each."
-      },
-      "zh": {
-        "headline": "政府提前推出優化數碼轉型支援計劃 擴至全行業中小企",
-        "dek": "先導計劃2.0資助範圍擴至所有行業合資格中小企，每家上限2.5萬元，預計惠及至少1萬家，用於現成AI及網絡安全方案。"
-      }
-    },
-    {
-      "id": "2026-12-12-water-network-upgrade-proposal",
-      "published_at": "2026-12-12T00:08:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "development",
-        "water",
-        "infrastructure",
-        "legco"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-water-network-upgrade-proposal.json",
-      "en": {
-        "headline": "Development Bureau proposes HK$54.7 billion water network upgrade over 10 years",
-        "dek": "The plan covers replacement or repair of about 570 kilometres of high-risk mains, with a five-year target to cut pipe bursts and serious leaks by up to 30 percent."
-      },
-      "zh": {
-        "headline": "發展局建議十年動用547億元提升供水網絡",
-        "dek": "計劃涵蓋更換或修復約570公里高風險水管，五年目標將爆裂及嚴重滲漏個案減少最多三成。"
       }
     }
   ]
