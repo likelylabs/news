@@ -1,8 +1,78 @@
 {
-  "generated_at": "2026-12-14T12:10:34+08:00",
+  "generated_at": "2026-12-14T14:15:45+08:00",
   "live_window_hours": 72,
-  "count": 82,
+  "count": 80,
   "articles": [
+    {
+      "id": "2026-12-14-chan-kwok-ki-beijing-shaanxi-trip",
+      "published_at": "2026-12-14T14:13:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "government",
+        "chan-kwok-ki",
+        "beijing",
+        "patriotic-education"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-chan-kwok-ki-beijing-shaanxi-trip.json",
+      "en": {
+        "headline": "Chief Secretary Chan Kwok-ki departs for Beijing and Shaanxi",
+        "dek": "The government said Chan will call on the Hong Kong and Macao Affairs Office on patriotic education before attending a plaque-unveiling ceremony in Yan'an on Wednesday."
+      },
+      "zh": {
+        "headline": "陳國基啓程赴北京及陝西 商討愛國主義教育",
+        "dek": "政府表示，政務司司長將拜訪國務院港澳辦，並於周三出席延安港澳青少年愛國主義教育基地掛牌儀式。"
+      }
+    },
+    {
+      "id": "2026-12-14-kwai-chung-road-drink-driving-collision",
+      "published_at": "2026-12-14T14:13:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "traffic",
+        "kwai-chung",
+        "drink-driving",
+        "police",
+        "arrest"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-kwai-chung-road-drink-driving-collision.json",
+      "en": {
+        "headline": "Driver arrested after Kwai Chung Road collision injures four",
+        "dek": "Police said a 21-year-old man failed a breath test and was arrested for drink-driving after a taxi and private car collided early Monday."
+      },
+      "zh": {
+        "headline": "葵涌道兩車相撞四傷 私家車司機涉酒駕被捕",
+        "dek": "警方表示，周一凌晨的士切線撞及私家車，21歲男司機未能通過酒精呼氣測試，涉嫌酒後駕駛被捕。"
+      }
+    },
+    {
+      "id": "2026-12-14-november-visitor-arrivals-surpass-last-year",
+      "published_at": "2026-12-14T14:13:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "tourism",
+        "visitor-arrivals",
+        "hktb",
+        "economy",
+        "business"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-november-visitor-arrivals-surpass-last-year.json",
+      "en": {
+        "headline": "Hong Kong visitor arrivals in first 11 months exceed last year's total",
+        "dek": "The Tourism Board said November provisional arrivals reached 4.65 million, up 11 percent year on year, taking the year-to-date total to 50.48 million."
+      },
+      "zh": {
+        "headline": "首11個月訪港旅客破5048萬 已超越去年全年",
+        "dek": "旅發局公布，11月初步訪港旅客465萬人次，按年升11%；累計首11個月達5048萬，按年增12%。"
+      }
+    },
     {
       "id": "2026-12-14-hkust-nancy-ip-reappointment",
       "published_at": "2026-12-14T12:15:00+08:00",
@@ -1756,120 +1826,6 @@
       "zh": {
         "headline": "立法會主席李慧琼回顧首個會期通過18項法案批准撥款逾1400億元",
         "dek": "李慧琼指立法會舉行33次會議約324小時，通過醫委會改革、稅務優惠及北部都會區等關鍵法案。"
-      }
-    },
-    {
-      "id": "2026-12-11-hang-seng-midday-drop",
-      "published_at": "2026-12-11T14:11:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "hang-seng",
-        "stocks",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-hang-seng-midday-drop.json",
-      "en": {
-        "headline": "Hang Seng Index drops more than 1 percent at midday to 22190",
-        "dek": "The index fell 234 points to 22190 at the midday close after touching an intraday low of 21892, with financial and property stocks under pressure."
-      },
-      "zh": {
-        "headline": "恒生指數半日跌234點報22190 金融及地產股受壓",
-        "dek": "指數中午收市報22190點，跌234點或逾1%，早段曾低見21892點，重磅金融股及本地地產股下挫。"
-      }
-    },
-    {
-      "id": "2026-12-11-swd-fake-account-wang-fuk",
-      "published_at": "2026-12-11T14:11:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "scam",
-        "swd",
-        "wang-fuk-court",
-        "taipo"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-swd-fake-account-wang-fuk.json",
-      "en": {
-        "headline": "Social Welfare Department warns of fake account targeting Wang Fuk Court residents",
-        "dek": "The department said a fraudulent messaging account using its logo was attempting to steal personal and bank details from Tai Po residents and has referred the case to police."
-      },
-      "zh": {
-        "headline": "社署警告偽冒帳戶圖騙宏福苑居民個人及銀行資料",
-        "dek": "社會福利署指有通訊應用程式帳戶盜用部門標誌、訖稱為署方職員，企圖誘騙大埔宏福苑居民提供資料，事件已交警方跟進。"
-      }
-    },
-    {
-      "id": "2026-12-11-icac-tung-chung-west-arrests",
-      "published_at": "2026-12-11T12:12:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "icac",
-        "mtr",
-        "tung-chung",
-        "construction"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-icac-tung-chung-west-arrests.json",
-      "en": {
-        "headline": "ICAC arrests 14 contractor staff over defective pillars at Tung Chung West station",
-        "dek": "The Independent Commission Against Corruption said it arrested 14 employees of the main contractor, including supervisors, in an operation over alleged false documents and unauthorised repairs at the MTR station site."
-      },
-      "zh": {
-        "headline": "廉署「鐵壁」行動拘東涌西站總承建商14人 涉隱瞞支柱施工缺陷",
-        "dek": "廉政公署指本周拘捕總承建商14名員工，包括項目監督及前線人員，涉嫌使用虛假文件及進行未經授權修補，隱瞞月台支柱缺陷。"
-      }
-    },
-    {
-      "id": "2026-12-11-lifestyle-tai-kwun-circus-plays-2026",
-      "published_at": "2026-12-11T12:12:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "culture",
-        "tai-kwun",
-        "circus",
-        "central",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-lifestyle-tai-kwun-circus-plays-2026.json",
-      "en": {
-        "headline": "Tai Kwun opens ninth edition of Circus Plays with free outdoor shows from today",
-        "dek": "The contemporary circus and outdoor arts festival runs site-wide at Tai Kwun until 1 January, with most performances free and some requiring advance registration or tickets."
-      },
-      "zh": {
-        "headline": "大館第九屆「玩轉大館馬戲季」今日開幕 多數戶外表演免費",
-        "dek": "當代馬戲及戶外藝術節由今日起至明年1月1日在中環大館全場舉行，大部分節目免費，部分需預先登記或購票。"
-      }
-    },
-    {
-      "id": "2026-12-11-weekend-weather-outlook-dec12-13",
-      "published_at": "2026-12-11T12:12:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "weekend",
-        "forecast"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-weekend-weather-outlook-dec12-13.json",
-      "en": {
-        "headline": "Observatory forecasts cloudy Saturday with rain patches, brighter Sunday afternoon",
-        "dek": "The Hong Kong Observatory said Saturday will be mainly cloudy with a few rain patches and winds of force 5 to 7, while Sunday sees temperatures rising to 24 degrees with bright periods later."
-      },
-      "zh": {
-        "headline": "天文台預測周六大致多雲有幾陣雨 周日下午部分時間天色明朗",
-        "dek": "天文台九天天氣預報指周六吹東至東北風5至7級，大致多雲有幾陣雨，周日氣溫回升至24度，下午有明朗時段。"
       }
     }
   ]
