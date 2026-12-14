@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-14T20:27:09+08:00",
+  "generated_at": "2026-12-14T20:29:30+08:00",
   "live_window_hours": 72,
-  "count": 79,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-12-14-customs-lo-wu-live-rabbit",
+      "published_at": "2026-12-14T20:40:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "customs",
+        "lo-wu",
+        "animals",
+        "smuggling"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-customs-lo-wu-live-rabbit.json",
+      "en": {
+        "headline": "Customs seize live rabbit at Lo Wu and arrest passenger",
+        "dek": "A 48-year-old man was arrested after officers found a suspected illegally imported live rabbit valued at about HK$2,000 in his luggage on Saturday."
+      },
+      "zh": {
+        "headline": "海關羅湖管制站檢獲活兔 拘48歲內地男旅客",
+        "dek": "海關上周六在羅湖入境大堂截查一名48歲抵港內地男子，於其行李檢獲懷疑非法進口活兔子，估計市值約2000元。"
+      }
+    },
+    {
+      "id": "2026-12-14-legionnaires-disease-three-cases",
+      "published_at": "2026-12-14T20:40:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "legionnaires",
+        "centre-for-health-protection",
+        "disease"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-legionnaires-disease-three-cases.json",
+      "en": {
+        "headline": "Health authorities report three new Legionnaires' disease cases",
+        "dek": "The Centre for Health Protection said three community-acquired cases involving men aged 54 to 76 were recorded from 6 to 12 December, bringing this year's total to 197."
+      },
+      "zh": {
+        "headline": "衛生防護中心一周錄三宗社區感染退伍軍人病個案",
+        "dek": "中心表示十二月六至十二日錄得三宗社區感染個案，涉及54至76歲男性，今年累計197宗，較去年及前年同期為高。"
+      }
+    },
+    {
+      "id": "2026-12-14-lifestyle-luen-wo-hui-cooked-food-centre",
+      "published_at": "2026-12-14T20:40:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "fanling",
+        "fehd",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-lifestyle-luen-wo-hui-cooked-food-centre.json",
+      "en": {
+        "headline": "Luen Wo Hui cooked food centre reopens after upgrade works",
+        "dek": "The Food and Environmental Hygiene Department held an opening ceremony on Monday for the Fanling centre, which now has 22 stalls and more than 490 seats after enhancements that began last August."
+      },
+      "zh": {
+        "headline": "聯和墟街市熟食中心完成優化 食環署舉行開幕典禮",
+        "dek": "食環署周一在粉嶺聯和墟街市熟食中心舉行開幕典禮，優化工程去年八月展開，完成後設有22個熟食攤檔，座位數增加百分之七至逾490個。"
+      }
+    },
     {
       "id": "2026-12-14-building-repair-expert-group-meeting",
       "published_at": "2026-12-14T20:30:00+08:00",
