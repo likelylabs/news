@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-14T17:01:42+08:00",
+  "generated_at": "2026-12-14T18:09:58+08:00",
   "live_window_hours": 72,
-  "count": 78,
+  "count": 81,
   "articles": [
+    {
+      "id": "2026-12-14-gni-q3-2026",
+      "published_at": "2026-12-14T18:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "economy",
+        "gni",
+        "statistics",
+        "census"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-gni-q3-2026.json",
+      "en": {
+        "headline": "Hong Kong GNI rises 10.2 percent in third quarter",
+        "dek": "The Census and Statistics Department said Gross National Income reached HK$1,011.5 billion, outpacing GDP growth, driven by net investment income inflows."
+      },
+      "zh": {
+        "headline": "第三季本地居民總收入按年升10.2%",
+        "dek": "政府統計處公布，本地居民總收入達10115億元，高於本地生產總值增長，主要受投資收益淨流入帶動。"
+      }
+    },
+    {
+      "id": "2026-12-14-hang-seng-closes-higher",
+      "published_at": "2026-12-14T18:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "market",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-hang-seng-closes-higher.json",
+      "en": {
+        "headline": "Hang Seng Index closes 104 points higher at 22,332",
+        "dek": "The benchmark rose 0.47 percent on Monday with auto stocks leading gains; Geely climbed more than 7 percent."
+      },
+      "zh": {
+        "headline": "恆生指數收市升104點報22332點",
+        "dek": "周一港股高收0.47%，汽車股領漲，吉利升逾7%。"
+      }
+    },
+    {
+      "id": "2026-12-14-kwai-chung-sun-fung-centre-fire",
+      "published_at": "2026-12-14T18:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire",
+        "kwai-chung",
+        "industrial",
+        "police",
+        "injury"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-kwai-chung-sun-fung-centre-fire.json",
+      "en": {
+        "headline": "Three women injured after fire at Kwai Chung industrial building",
+        "dek": "Police said an explosion was reported before the blaze at Sun Fung Centre; two of the injured were unconscious and taken to hospital."
+      },
+      "zh": {
+        "headline": "葵涌新豐中心火警三名女子受傷",
+        "dek": "警方表示現場曾傳出爆炸聲，初步懷疑電磁爐爆炸引致，其中兩人昏迷送院。"
+      }
+    },
     {
       "id": "2026-12-14-had-inspector-bribery-court-mention",
       "published_at": "2026-12-14T16:35:00+08:00",
