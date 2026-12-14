@@ -1,8 +1,94 @@
 {
-  "generated_at": "2026-12-14T18:09:58+08:00",
+  "generated_at": "2026-12-14T20:27:09+08:00",
   "live_window_hours": 72,
-  "count": 81,
+  "count": 79,
   "articles": [
+    {
+      "id": "2026-12-14-building-repair-expert-group-meeting",
+      "published_at": "2026-12-14T20:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "building-safety",
+        "development-bureau",
+        "government",
+        "fire"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-building-repair-expert-group-meeting.json",
+      "en": {
+        "headline": "Building major repair expert group holds first meeting on fire safety",
+        "dek": "The Development Bureau-led group said it will focus on six issues including standards and a timetable for metal scaffolding on repair sites, with recommendations expected in the first half of next year."
+      },
+      "zh": {
+        "headline": "樓宇大型維修專家小組首次會議聚焦六項消防安全議題",
+        "dek": "發展局牽頭的小組表示，將為維修項目金屬棚應用訂定標準及時程，建議料明年上半年完成。"
+      }
+    },
+    {
+      "id": "2026-12-14-meta-platforms-outage",
+      "published_at": "2026-12-14T20:30:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "whatsapp"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-meta-platforms-outage.json",
+      "en": {
+        "headline": "Meta platforms recover after outage hits WhatsApp and Facebook users",
+        "dek": "Users in Hong Kong reported being unable to send images or load feeds on Monday afternoon; a Meta spokesperson said the company was working to restore normal service."
+      },
+      "zh": {
+        "headline": "Meta平台一度故障  WhatsApp傳圖及Facebook服務受影響後恢復",
+        "dek": "香港用戶中午起無法傳送圖片或載入動態，Meta發言人表示正盡快恢復正常服務。"
+      }
+    },
+    {
+      "id": "2026-12-14-online-romance-scam-ethereum",
+      "published_at": "2026-12-14T20:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "scams",
+        "fraud",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-online-romance-scam-ethereum.json",
+      "en": {
+        "headline": "Police warn of 30 online romance scams with over HK$22 million losses",
+        "dek": "CyberDefender said a middle-aged man lost more than HK$15 million in Ethereum after meeting someone claiming to be a crypto expert on a dating platform."
+      },
+      "zh": {
+        "headline": "警方兩周接獲逾30宗網上情緣騙案 損失逾2200萬元",
+        "dek": "守網者表示，一名中年男子在交友平台認識自稱加密貨幣專家後，投資以太幣損失逾1500萬元。"
+      }
+    },
+    {
+      "id": "2026-12-14-stanley-prison-workshop-fight",
+      "published_at": "2026-12-14T20:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "correctional-services"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-stanley-prison-workshop-fight.json",
+      "en": {
+        "headline": "Correctional officers stop fight among four inmates at Stanley Prison",
+        "dek": "The Correctional Services Department said four male prisoners aged 29 to 48 fought in a workshop at noon; three were injured and the case was passed to police."
+      },
+      "zh": {
+        "headline": "赤柱監獄四名在囚人士工場打鬥 懲教人員制止三人受傷",
+        "dek": "懲教署表示，今日中午12時07分四名29至48歲男性在囚人士在工場打鬥，其中三人受傷，案件已交警方調查。"
+      }
+    },
     {
       "id": "2026-12-14-gni-q3-2026",
       "published_at": "2026-12-14T18:20:00+08:00",
@@ -1715,142 +1801,6 @@
       "zh": {
         "headline": "警方拘捕一名男子涉15宗英國ATM未授權提款",
         "dek": "一名42歲外籍男子被拘捕，涉及從香港銀行戶口在英國ATM未授權提取超過24萬港元，警方相信與較早前ATM盜錄器案有關。"
-      }
-    },
-    {
-      "id": "2026-12-11-hk-banks-prime-rate-increase",
-      "published_at": "2026-12-11T20:25:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "banking",
-        "interest-rates",
-        "hkma",
-        "mortgage"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-hk-banks-prime-rate-increase.json",
-      "en": {
-        "headline": "Major banks raise prime rates 0.125 percent after HKMA base rate hike",
-        "dek": "HSBC and Hang Seng lift rates to 5.125 percent from Friday, with BOC Hong Kong, Standard Chartered and others following on Monday, the first increase since 2023."
-      },
-      "zh": {
-        "headline": "主要銀行上調最優惠利率0.125厘 金管局加息後首度跟進",
-        "dek": "滙豐及恒生周五起調升至5.125厘，中銀香港、渣打等周一跟進，屬2023年7月以來首次加息。"
-      }
-    },
-    {
-      "id": "2026-12-11-mong-kok-unregistered-drugs-seizure",
-      "published_at": "2026-12-11T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "health",
-        "drugs",
-        "mong-kok",
-        "department-of-health"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-mong-kok-unregistered-drugs-seizure.json",
-      "en": {
-        "headline": "Department of Health seizes 250 unregistered injections at Mong Kok clinic",
-        "dek": "A 61-year-old woman was arrested after officers found suspected unregistered pharmaceutical products including weight-loss jabs that were not stored under cold-chain conditions."
-      },
-      "zh": {
-        "headline": "衞生署旺角診所檢逾250支未經註冊針劑 61歲女子被捕",
-        "dek": "行動中檢獲包括減肥針等懷疑未經註冊藥劑製品，部分未按冷鏈要求儲存，女子涉嫌非法管有。"
-      }
-    },
-    {
-      "id": "2026-12-11-prince-of-wales-measles-case",
-      "published_at": "2026-12-11T20:25:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "measles",
-        "prince-of-wales",
-        "chp",
-        "hospital"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-prince-of-wales-measles-case.json",
-      "en": {
-        "headline": "Prince of Wales Hospital ward attendant tests positive for measles",
-        "dek": "The Centre for Health Protection said a 53-year-old woman is the city’s 10th measles case this year, with 90 close contacts under surveillance and three healthcare workers advised to pause clinical work."
-      },
-      "zh": {
-        "headline": "威爾斯親王醫院病房服務員確診麻疹 90人列密切接觸者",
-        "dek": "衞生防護中心指53歲女病人為本年第十宗麻疹個案，三名醫護因免疫力不詳獲建議暫停臨床工作。"
-      }
-    },
-    {
-      "id": "2026-12-11-hang-seng-closes-down",
-      "published_at": "2026-12-11T18:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "hang-seng",
-        "stocks",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-hang-seng-closes-down.json",
-      "en": {
-        "headline": "Hang Seng Index closes 0.88 percent lower at 22227",
-        "dek": "The index fell 197 points to 22227.41 at the close after touching a year low of 21892 earlier, with financial stocks under pressure and turnover of HK$214.3 billion."
-      },
-      "zh": {
-        "headline": "恒生指數收市跌197點報22227 金融股受壓",
-        "dek": "指數全日收報22227.41點，跌197點或0.88%，早段曾低見21892點創年內新低，成交額2143億元。"
-      }
-    },
-    {
-      "id": "2026-12-11-san-tin-tech-city-land-resumption-progress",
-      "published_at": "2026-12-11T18:10:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "northern-metropolis",
-        "san-tin",
-        "development",
-        "land"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-san-tin-tech-city-land-resumption-progress.json",
-      "en": {
-        "headline": "Development Bureau says San Tin Technopole land resumption progressing well",
-        "dek": "Officials told the Finance Committee that about 90 percent of affected households in the first phase second stage have been confirmed for rehousing or compensation eligibility."
-      },
-      "zh": {
-        "headline": "發展局指新田科技城首期次階段收地進度良好",
-        "dek": "何珮玲向財委會表示，約206個受影響住戶已全部聯絡，約九成已確定上樓或賠償資格。"
-      }
-    },
-    {
-      "id": "2026-12-11-senior-civil-service-appointments",
-      "published_at": "2026-12-11T18:10:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "government",
-        "civil-service",
-        "development"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-senior-civil-service-appointments.json",
-      "en": {
-        "headline": "Highways chief Yau Kwok-ting to become Development Bureau permanent secretary",
-        "dek": "The government said Yau will take up the post from December 29, while intellectual property deputy director Tsang Chi-sum will become director from December 16."
-      },
-      "zh": {
-        "headline": "路政署長邱國鼎將出任發展局常任秘書長 曾志深升任知識產權署長",
-        "dek": "政府宣布邱國鼎於12月29日起接任發展局常任秘書長（工務），曾志深則於12月16日起出任知識產權署署長。"
       }
     }
   ]
