@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-14T22:12:19+08:00",
+  "generated_at": "2026-12-15T00:03:53+08:00",
   "live_window_hours": 72,
-  "count": 82,
+  "count": 84,
   "articles": [
+    {
+      "id": "2026-12-15-mtr-hsr-21-new-stops",
+      "published_at": "2026-12-15T00:05:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "mtr",
+        "high-speed-rail",
+        "qingdao"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-mtr-hsr-21-new-stops.json",
+      "en": {
+        "headline": "MTR adds 21 direct high-speed rail stops from December 28",
+        "dek": "The operator said the expansion will bring the number of mainland stations reachable directly from West Kowloon to 135, including a new daily service to Qingdao."
+      },
+      "zh": {
+        "headline": "港鐵高鐵香港段12月28日起新增21個直達站點",
+        "dek": "港鐵表示，西九龍站直達內地站點將增至135個，並開通每日一對往返青島的列車。"
+      }
+    },
+    {
+      "id": "2026-12-15-tai-po-road-fatal-crash",
+      "published_at": "2026-12-15T00:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "traffic",
+        "accident",
+        "tai-po",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-tai-po-road-fatal-crash.json",
+      "en": {
+        "headline": "Porsche passenger dies in fiery collision on Tai Po Road",
+        "dek": "A man was certified dead at the scene after a Porsche and a works vehicle caught fire following a collision near Kowloon Reservoir on Monday night, police said."
+      },
+      "zh": {
+        "headline": "大埔公路保時捷與工程車相撞起火 男乘客當場死亡",
+        "dek": "警方表示，周一晚上約10時07分大埔公路沙田嶺段近九龍水塘發生碰撞，保時捷與工程車起火，一名男乘客被救出後證實死亡。"
+      }
+    },
     {
       "id": "2026-12-14-infant-influenza-critical",
       "published_at": "2026-12-14T22:15:00+08:00",
