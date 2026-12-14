@@ -1,8 +1,97 @@
 {
-  "generated_at": "2026-12-15T02:03:55+08:00",
+  "generated_at": "2026-12-15T04:19:05+08:00",
   "live_window_hours": 72,
-  "count": 81,
+  "count": 84,
   "articles": [
+    {
+      "id": "2026-12-15-eclass-platform-outage",
+      "published_at": "2026-12-15T04:16:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "education",
+        "cybersecurity",
+        "schools"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-eclass-platform-outage.json",
+      "en": {
+        "headline": "eClass school platform suffers widespread outage affecting over 1000 schools",
+        "dek": "Parents and students reported connection failures on the campus system, with at least one secondary school extending its Form 1 application deadline after technical problems."
+      },
+      "zh": {
+        "headline": "eClass校園平台大規模故障 逾千校受影響",
+        "dek": "家長及學生反映無法登入系統，至少一所中學因技術問題延長中一入學申請截止日期。"
+      }
+    },
+    {
+      "id": "2026-12-15-fai-sir-motorcycle-arrests",
+      "published_at": "2026-12-15T04:16:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "traffic",
+        "motorcycle"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-fai-sir-motorcycle-arrests.json",
+      "en": {
+        "headline": "Police arrest three including motorcycle instructor Fai Sir over uninsured rentals",
+        "dek": "The Hong Kong Island Traffic Task Force detained a shop owner, an instructor and a trainee after finding motorcycles rented without commercial third-party insurance."
+      },
+      "zh": {
+        "headline": "網紅電單車導師「輝Sir」涉無商業第三保出租車輌 警拘3人",
+        "dek": "港島交通部特遣隊拕捕車行老闆、帶隊職員及一名學員，指電單車在無商業第三者保險下被出租。"
+      }
+    },
+    {
+      "id": "2026-12-15-lifestyle-hk-brands-expo",
+      "published_at": "2026-12-15T04:16:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "shopping",
+        "causeway-bay",
+        "festival",
+        "victoria-park"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-lifestyle-hk-brands-expo.json",
+      "en": {
+        "headline": "Hong Kong Brands and Products Expo continues at Victoria Park until early January",
+        "dek": "The 60th edition of the annual fair features more than 900 booths across 11 zones and runs until 4 January with entry at $10."
+      },
+      "zh": {
+        "headline": "香港工展會在維園舉行至明年1月初",
+        "dek": "第60屆年度博覽設有逾900個攤位，分11個主題區，入場費10元，展期至1月4日。"
+      }
+    },
+    {
+      "id": "2026-12-15-yau-tsim-anti-vice-arrests",
+      "published_at": "2026-12-15T04:16:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "immigration",
+        "yau-tsim-mong"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-yau-tsim-anti-vice-arrests.json",
+      "en": {
+        "headline": "Police and Immigration arrest 34 in Yau Tsim anti-vice and illegal-worker operation",
+        "dek": "Officers raided multiple locations on Monday under the code-name Champion and detained people aged 17 to 54 on suspicion of overstaying, breaching conditions of stay and related offences."
+      },
+      "zh": {
+        "headline": "油尖區反黑工掃黃行動 警聯入境處拕34人",
+        "dek": "執法人員周一以代號「冠軍」突擊搜查多處，拕捕年齡介乎17至54歲人士，涉嫌逾期居留、違反逗留條件等罪行。"
+      }
+    },
     {
       "id": "2026-12-15-hkjc-football-betting-suspension",
       "published_at": "2026-12-15T02:05:00+08:00",
@@ -1822,29 +1911,6 @@
       "zh": {
         "headline": "特區政府及立法會強烈反對美國委員會報告涉國安個案言論",
         "dek": "政府發言人指報告含不實言論，敦促美方立即停止干涉屬中國內政的香港事務。立法會同日發表聲明支持。"
-      }
-    },
-    {
-      "id": "2026-12-12-lifestyle-lv-visionary-journeys-k11",
-      "published_at": "2026-12-12T02:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "exhibition",
-        "tsim-sha-tsui",
-        "fashion",
-        "k11-musea"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-lifestyle-lv-visionary-journeys-k11.json",
-      "en": {
-        "headline": "Louis Vuitton opens Visionary Journeys exhibition at K11 MUSEA",
-        "dek": "The 11-room show at the Tsim Sha Tsui flagship opens to the public today, tracing 170 years of the house with craft demonstrations and a new café."
-      },
-      "zh": {
-        "headline": "路易威登「Visionary Journeys」展覽今日於K11 MUSEA開放",
-        "dek": "尖沙咀旗艦店11個展廳今日向公眾開放，以工藝示範及新開設咖啡廳回顧品牌逾170年歷史。"
       }
     }
   ]
