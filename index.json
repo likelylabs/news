@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-14T14:15:45+08:00",
+  "generated_at": "2026-12-14T16:29:50+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 78,
   "articles": [
+    {
+      "id": "2026-12-14-had-inspector-bribery-court-mention",
+      "published_at": "2026-12-14T16:35:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "icac",
+        "government",
+        "court",
+        "bribery"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-had-inspector-bribery-court-mention.json",
+      "en": {
+        "headline": "Home Affairs inspector appears in court over bribery allegations",
+        "dek": "ICAC told Eastern Court it would seek advice on further charges against Liu Kam-cheong and five others over alleged advantages linked to district works."
+      },
+      "zh": {
+        "headline": "民政總署工程督察涉賄案東區法院提堂",
+        "dek": "廉政公署表示將就廖錦昌及五名共議被告是否加控徵詢法律意見，案件涉及地區小型工程合約。"
+      }
+    },
+    {
+      "id": "2026-12-14-lcsd-hkzbg-ovt-removal",
+      "published_at": "2026-12-14T16:35:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "lcsd",
+        "trees",
+        "central",
+        "safety"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-lcsd-hkzbg-ovt-removal.json",
+      "en": {
+        "headline": "LCSD to remove 17-metre old tree at Zoological Gardens next Monday",
+        "dek": "The Chinese mahogany, listed as an old and valuable tree, has a hollow trunk and poses a collapse risk in a busy area, the department said."
+      },
+      "zh": {
+        "headline": "康文署下周一移除動植物公園十七米香椿古樹",
+        "dek": "該樹列入古樹名木冊，樹幹中空且位於人車繁忙處，有倒塌風險，署方為保障公眾安全決定移除。"
+      }
+    },
     {
       "id": "2026-12-14-chan-kwok-ki-beijing-shaanxi-trip",
       "published_at": "2026-12-14T14:13:00+08:00",
@@ -1738,94 +1784,6 @@
       "zh": {
         "headline": "路政署長邱國鼎將出任發展局常任秘書長 曾志深升任知識產權署長",
         "dek": "政府宣布邱國鼎於12月29日起接任發展局常任秘書長（工務），曾志深則於12月16日起出任知識產權署署長。"
-      }
-    },
-    {
-      "id": "2026-12-11-afcd-dogs-capture-update",
-      "published_at": "2026-12-11T16:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "afcd",
-        "dogs",
-        "public-safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-afcd-dogs-capture-update.json",
-      "en": {
-        "headline": "AFCD has captured 25 unattended dogs in special operation as of Thursday",
-        "dek": "The department conducted 33 capture operations in high-risk areas of Yuen Long, North District, Lantau, Kwun Tong, Tai Po and Cheung Chau, with four dogs microchipped."
-      },
-      "zh": {
-        "headline": "漁護署特別行動至昨日共捕捉25隻無人看管狗隻 當中4隻植有晶片",
-        "dek": "署方於元朗、北區、大嶼山、觀塘、大埔及長洲高風險地點進行33次行動，所有狗隻已送往動物管理中心。"
-      }
-    },
-    {
-      "id": "2026-12-11-finance-committee-cssa-increase",
-      "published_at": "2026-12-11T16:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "welfare",
-        "cssa",
-        "legco"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-finance-committee-cssa-increase.json",
-      "en": {
-        "headline": "Finance Committee approves 1.4 percent rise in CSSA and social security allowances from…",
-        "dek": "The adjustment, based on the Social Security Assistance Index of Prices, will cost about HK$11.9 billion a year and covers CSSA standard rates plus Old Age, Old Age Living and Disability Allowances."
-      },
-      "zh": {
-        "headline": "財委會通過綜援及福利金上調1.4% 明年2月1日起實施",
-        "dek": "按社援指數調整，每年財政承擔約11.9億元，涵蓋綜援標準金額、高齡津貼、長者生活津貼及傷殘津貼。"
-      }
-    },
-    {
-      "id": "2026-12-11-hk-shenzhen-western-rail-link-gazetted",
-      "published_at": "2026-12-11T16:25:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "railway",
-        "northern-metropolis",
-        "hung-shui-kiu"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-hk-shenzhen-western-rail-link-gazetted.json",
-      "en": {
-        "headline": "Government gazettes Hong Kong section of Hong Kong-Shenzhen Western Rail Link scheme",
-        "dek": "The 7.3-kilometre Hong Kong section will have three stations and a depot, with the full 18.1-kilometre link targeted for simultaneous opening in 2035 and a 15-minute journey from Hung Shui Kiu to Qianhai."
-      },
-      "zh": {
-        "headline": "港深西部鐵路香港段方案刊憲 目標2035年開通洪水橋至前海約15分鐘",
-        "dek": "香港段長約7.3公里，設三個新站及車廠，全線約18.1公里，政府目標明年招標並於2035年同步開通。"
-      }
-    },
-    {
-      "id": "2026-12-11-legco-starry-lee-year-end-review",
-      "published_at": "2026-12-11T16:25:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "legco",
-        "starry-lee",
-        "northern-metropolis"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-legco-starry-lee-year-end-review.json",
-      "en": {
-        "headline": "LegCo president reviews first session with 18 bills passed and over HK$140 billion…",
-        "dek": "Starry Lee said the council held 33 meetings totalling about 324 hours, passing key bills on medical regulation, tax incentives and Northern Metropolis development."
-      },
-      "zh": {
-        "headline": "立法會主席李慧琼回顧首個會期通過18項法案批准撥款逾1400億元",
-        "dek": "李慧琼指立法會舉行33次會議約324小時，通過醫委會改革、稅務優惠及北部都會區等關鍵法案。"
       }
     }
   ]
