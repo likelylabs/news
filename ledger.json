@@ -1,24 +1,6 @@
 {
   "covered": [
     {
-      "key": "development-bureau-preapproval-list-misleading",
-      "id": "2026-11-30-development-bureau-preapproval-misleading",
-      "first_seen": "2026-11-30T20:30:00+08:00",
-      "headline_en": "Development Bureau warns companies claiming building-repair preapproval may be misleading"
-    },
-    {
-      "key": "ha-chair-henry-fan-steps-down-nov30",
-      "id": "2026-11-30-ha-chair-henry-fan-steps-down",
-      "first_seen": "2026-11-30T20:30:00+08:00",
-      "headline_en": "Outgoing HA chair Henry Fan says key development goals achieved"
-    },
-    {
-      "key": "luk-fook-dark-web-customer-records",
-      "id": "2026-11-30-luk-fook-dark-web-probe",
-      "first_seen": "2026-11-30T20:30:00+08:00",
-      "headline_en": "Luk Fook launches probe after dark-web post offers customer records"
-    },
-    {
       "key": "cuhk-physical-activity-report-card-2026",
       "id": "2026-11-30-cuhk-physical-activity-report-card",
       "first_seen": "2026-11-30T22:20:00+08:00",
@@ -2387,7 +2369,19 @@
       "id": "2026-12-14-lifestyle-luen-wo-hui-cooked-food-centre",
       "first_seen": "2026-12-14T20:40:00+08:00",
       "headline_en": "Luen Wo Hui cooked food centre reopens after upgrade works"
+    },
+    {
+      "key": "infant-flu-ane-critical-dec14",
+      "id": "2026-12-14-infant-influenza-critical",
+      "first_seen": "2026-12-14T22:15:00+08:00",
+      "headline_en": "11-month-old girl in critical condition with severe influenza"
+    },
+    {
+      "key": "mpox-two-cases-dec14",
+      "id": "2026-12-14-mpox-two-new-cases",
+      "first_seen": "2026-12-14T22:15:00+08:00",
+      "headline_en": "Health authorities investigate two new mpox cases"
     }
   ],
-  "updated_at": "2026-12-14T20:29:30+08:00"
+  "updated_at": "2026-12-14T22:12:19+08:00"
 }

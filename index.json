@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-14T20:29:30+08:00",
+  "generated_at": "2026-12-14T22:12:19+08:00",
   "live_window_hours": 72,
   "count": 82,
   "articles": [
+    {
+      "id": "2026-12-14-infant-influenza-critical",
+      "published_at": "2026-12-14T22:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "influenza",
+        "paediatric",
+        "centre-for-health-protection"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-infant-influenza-critical.json",
+      "en": {
+        "headline": "11-month-old girl in critical condition with severe influenza",
+        "dek": "The Centre for Health Protection said the unvaccinated infant has influenza A complicated by acute necrotising encephalopathy and is in the paediatric intensive care unit at Prince of Wales Hospital."
+      },
+      "zh": {
+        "headline": "11個月大女嬰感染甲流併發腦病變情況危殆",
+        "dek": "衞生防護中心表示，未接種疫苗的女嬰確診甲型流感併發急性壞死性腦病變，現於威爾斯親王醫院兒童深切治療部留醫。"
+      }
+    },
+    {
+      "id": "2026-12-14-mpox-two-new-cases",
+      "published_at": "2026-12-14T22:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "mpox",
+        "centre-for-health-protection",
+        "disease"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-14/2026-12-14-mpox-two-new-cases.json",
+      "en": {
+        "headline": "Health authorities investigate two new mpox cases",
+        "dek": "The Centre for Health Protection said one local and one imported case were confirmed, involving men aged 39 and 40 who reported high-risk contacts."
+      },
+      "zh": {
+        "headline": "衞生防護中心調查兩宗猴痘確診個案",
+        "dek": "中心表示正調查一宗本地及一宗外地輸入個案，分別涉及39歲及40歲男子，兩人報稱曾有高風險性接觸。"
+      }
+    },
     {
       "id": "2026-12-14-customs-lo-wu-live-rabbit",
       "published_at": "2026-12-14T20:40:00+08:00",
@@ -1823,52 +1867,6 @@
       "zh": {
         "headline": "發展局建議十年動用547億元提升供水網絡",
         "dek": "計劃涵蓋更換或修復約570公里高風險水管，五年目標將爆裂及嚴重滲漏個案減少最多三成。"
-      }
-    },
-    {
-      "id": "2026-12-11-customs-joint-smuggling-seizure",
-      "published_at": "2026-12-11T22:09:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "customs",
-        "smuggling",
-        "cigarettes",
-        "tuen-mun"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-customs-joint-smuggling-seizure.json",
-      "en": {
-        "headline": "Customs seize 2.93 million illicit cigarettes and fuel in joint operation",
-        "dek": "Hong Kong Customs working with mainland agencies seized about HK$13 million worth of illicit cigarettes and duty-not-paid fuel off Tuen Mun and Lung Kwu Chau, arresting two men."
-      },
-      "zh": {
-        "headline": "海關聯同內地執法部門檢獲293萬支私煙及未完稅燃料",
-        "dek": "香港海關與內地海關及廣東公安合作，在屯門及龍鼓洲一帶水域檢獲市值約1300萬元私煙及未完稅汽油，拘捕兩名內地男子。"
-      }
-    },
-    {
-      "id": "2026-12-11-police-atm-uk-withdrawals-arrest",
-      "published_at": "2026-12-11T22:09:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "atm",
-        "fraud",
-        "hsbc"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-11/2026-12-11-police-atm-uk-withdrawals-arrest.json",
-      "en": {
-        "headline": "Police arrest man over 15 unauthorised UK ATM withdrawals from Hong Kong accounts",
-        "dek": "A 42-year-old foreign man was arrested in connection with unauthorised withdrawals totalling more than HK$240,000, which police linked to an earlier ATM skimming case."
-      },
-      "zh": {
-        "headline": "警方拘捕一名男子涉15宗英國ATM未授權提款",
-        "dek": "一名42歲外籍男子被拘捕，涉及從香港銀行戶口在英國ATM未授權提取超過24萬港元，警方相信與較早前ATM盜錄器案有關。"
       }
     }
   ]
