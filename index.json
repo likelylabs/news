@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-12-16T02:07:37+08:00",
+  "generated_at": "2026-12-16T04:17:12+08:00",
   "live_window_hours": 72,
-  "count": 96,
+  "count": 99,
   "articles": [
+    {
+      "id": "2026-12-16-cash-old-site-data-incident",
+      "published_at": "2026-12-16T04:20:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "data-breach",
+        "privacy",
+        "cash"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-cash-old-site-data-incident.json",
+      "en": {
+        "headline": "CASH says old members website may have suffered data security incident",
+        "dek": "The composers association reported the case involving a site discontinued in 2024 to police and the privacy commissioner, saying current systems are unaffected."
+      },
+      "zh": {
+        "headline": "作曲家及作詞家協會稱前會員網站或涉資料保安事故 已報警",
+        "dek": "協會指二○二四年停用的會員網站所存部分會員資料可能涉事故，現有系統未受影響。"
+      }
+    },
+    {
+      "id": "2026-12-16-dh-screen-time-guidelines",
+      "published_at": "2026-12-16T04:20:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "children",
+        "department-of-health",
+        "screen-time"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-dh-screen-time-guidelines.json",
+      "en": {
+        "headline": "Department of Health updates screen and social media guidance for children",
+        "dek": "Advisers recommend no screens for under-twos, a one-hour daily cap for ages two to five, and less than two hours of recreational use for older children."
+      },
+      "zh": {
+        "headline": "衞生署更新兒童及青少年使用電子屏幕及社交媒體健康建議",
+        "dek": "建議兩歲以下避免屏幕、二至五歲每日最多一小時，六至十八歲娛樂用途少於兩小時。"
+      }
+    },
+    {
+      "id": "2026-12-16-lifestyle-brands-products-expo-victoria-park",
+      "published_at": "2026-12-16T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "event",
+        "victoria-park",
+        "expo"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-lifestyle-brands-products-expo-victoria-park.json",
+      "en": {
+        "headline": "Brands and Products Expo continues at Victoria Park through early January",
+        "dek": "The 60th edition runs daily until 4 January at the Causeway Bay park, with more than 900 booths across themed zones and entry at 10 dollars."
+      },
+      "zh": {
+        "headline": "第六十屆工展會在維園舉行至一月初",
+        "dek": "銅鑼灣維多利亞公園的工展會每日開放至明年一月四日，設逾九百個攤位，正價門票十元。"
+      }
+    },
+    {
+      "id": "2026-12-16-wong-tai-sin-carpark-drug-bust",
+      "published_at": "2026-12-16T04:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "drugs",
+        "police",
+        "wong-tai-sin",
+        "arrest"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-wong-tai-sin-carpark-drug-bust.json",
+      "en": {
+        "headline": "Police arrest man after seizing HK$894000 drugs from car in Wong Tai Sin",
+        "dek": "Officers raided a private car at Chuk Yuen South Car Park on Monday and found about 1.3 kilograms of suspected cocaine and ketamine."
+      },
+      "zh": {
+        "headline": "警方黃大仙竹園南停車場掃毒 檢近九十萬元毒品 拘五十五歲男",
+        "dek": "九龍城警區特別職務隊星期一突擊搜查私家車，檢獲約一點三公斤懷疑可卡因及氯胺酮。"
+      }
+    },
     {
       "id": "2026-12-16-eclass-schools-cyberattack-suspend",
       "published_at": "2026-12-16T02:06:00+08:00",
@@ -2147,30 +2237,6 @@
       "zh": {
         "headline": "油塘鯉魚門邨兩男因吸煙爭執持鐵尺及武士刀互襲被捕",
         "dek": "周日凌晨約1時，油塘鯉魚門邨兩名鄰居因吸煙問題起爭執，一人持約50厘米鐵尺、另一人持約80厘米武士刀互襲，雙雙受傷被捕。"
-      }
-    },
-    {
-      "id": "2026-12-13-lifestyle-pokefest-3-final-day",
-      "published_at": "2026-12-13T04:15:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "d2-place",
-        "lai-chi-kok",
-        "exhibition",
-        "collectibles",
-        "pokemon"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-lifestyle-pokefest-3-final-day.json",
-      "en": {
-        "headline": "PokeFest 3 holds final day at D2 Place in Lai Chi Kok",
-        "dek": "The unofficial Pokémon fan fest and card show runs until 9pm today across two floors at D2 Place ONE, with a fire-type themed exhibition and trading areas."
-      },
-      "zh": {
-        "headline": "PokeFest 3 荔枝角D2 Place今日最後一日舉行",
-        "dek": "非官方寶可夢粉絲活動及卡展今日於D2 Place ONE兩層場地舉行至晚上9時，包括火系主題展覽及交易區。"
       }
     }
   ]
