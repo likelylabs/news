@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-15T10:14:25+08:00",
+  "generated_at": "2026-12-15T12:09:57+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-12-15-non-local-companies-record-high",
+      "published_at": "2026-12-15T12:30:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "economy",
+        "startups",
+        "investment"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-non-local-companies-record-high.json",
+      "en": {
+        "headline": "Non-local companies in Hong Kong reach record 11810 in 2026",
+        "dek": "The Government said the number rose about 7 percent year on year, exceeding the five-year plan target, while start-ups climbed 8 percent to 5654."
+      },
+      "zh": {
+        "headline": "駐港公司數目創新高達一萬一千八百一十間",
+        "dek": "政府表示，母公司在內地及海外的駐港公司按年升約7%，初創企業亦升至5654間，両項均再創高。"
+      }
+    },
+    {
+      "id": "2026-12-15-weee-park-data-breach",
+      "published_at": "2026-12-15T12:30:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "data-breach",
+        "environment"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-weee-park-data-breach.json",
+      "en": {
+        "headline": "EPD reports unauthorised access to WEEE·PARK donation system",
+        "dek": "A contractor said hackers accessed an internal testing system holding personal data of about 5400 applicants, including names, phone numbers and addresses."
+      },
+      "zh": {
+        "headline": "環保署公布WEEE·PARK電器捐贈系統遭非法進入",
+        "dek": "承辦商通報電器捐贈申請系統被黑客非法進入，涉約5400名申請人個人資料，包括姓名、電話及地址。"
+      }
+    },
     {
       "id": "2026-12-15-hang-seng-opens-lower",
       "published_at": "2026-12-15T10:20:00+08:00",
