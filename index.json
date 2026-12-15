@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-15T08:05:58+08:00",
+  "generated_at": "2026-12-15T10:14:25+08:00",
   "live_window_hours": 72,
-  "count": 82,
+  "count": 80,
   "articles": [
+    {
+      "id": "2026-12-15-hang-seng-opens-lower",
+      "published_at": "2026-12-15T10:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hang-seng",
+        "stocks",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-hang-seng-opens-lower.json",
+      "en": {
+        "headline": "Hang Seng Index opens 1.26 percent lower at 22,050",
+        "dek": "The benchmark fell 282 points at the open on Tuesday as tech and property shares declined following overnight losses on Wall Street."
+      },
+      "zh": {
+        "headline": "恒生指數低開1.26%報22050點",
+        "dek": "周二早市恒指低開282點，科技及地產股受壓，受隔夜美股下跌拖累。"
+      }
+    },
+    {
+      "id": "2026-12-15-police-romance-scams-30-cases",
+      "published_at": "2026-12-15T10:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "scam",
+        "cyber"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-police-romance-scams-30-cases.json",
+      "en": {
+        "headline": "Police receive over 30 romance scam reports with losses topping HK$22 million",
+        "dek": "One middle-aged man lost more than HK$15 million in Ethereum after transferring funds 17 times to a person he met online who posed as an investment expert."
+      },
+      "zh": {
+        "headline": "警方兩周接獲逾30宗網上愛情騙案 損失逾2200萬元",
+        "dek": "一名中年男子向網上認識、自稱投資專家的對象轉帳以太幣17次，損失逾1500萬元。"
+      }
+    },
     {
       "id": "2026-12-15-lifestyle-hong-kong-jelly-tales",
       "published_at": "2026-12-15T08:15:00+08:00",
@@ -1772,98 +1816,6 @@
       "zh": {
         "headline": "衛生署在旺角檢獲逾250支未經註冊針劑包括減肥針 一名女子被捕",
         "dek": "衛生署聯同警方在旺角醫療中心檢獲懷疑未經註冊藥劑製品，拘捕一名61歲女負責人，並警告不當儲存可能帶來感染風險。"
-      }
-    },
-    {
-      "id": "2026-12-12-btri-construction-standards-savings",
-      "published_at": "2026-12-12T10:12:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "construction",
-        "infrastructure",
-        "cost-savings",
-        "standards",
-        "btri"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-btri-construction-standards-savings.json",
-      "en": {
-        "headline": "Building research institute says updated standards save HK$3.5 billion a year",
-        "dek": "BTRi chairman Hon Chi-keung said the government-backed body has cut costs through research, revised engineering designs and product accreditation without compromising safety."
-      },
-      "zh": {
-        "headline": "建築科技研究院指更新標準每年節省約35億元",
-        "dek": "主席韓志強表示，政府支持的機構透過研究、修訂工程設計及產品認證達到節省，並未影響安全。"
-      }
-    },
-    {
-      "id": "2026-12-12-cuhk-3d-print-robot-hip-replacement",
-      "published_at": "2026-12-12T10:12:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "cuhk",
-        "orthopaedics",
-        "3d-printing",
-        "robotics"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-cuhk-3d-print-robot-hip-replacement.json",
-      "en": {
-        "headline": "CUHK pioneers 3D-printed custom hips with robot guidance for complex cases",
-        "dek": "The medical faculty team has used the approach on more than 10 patients, aiming for better fit and longer-lasting implants in primary and revision surgeries."
-      },
-      "zh": {
-        "headline": "中大首創3D打印配機械人輔助全髖關節置換方案",
-        "dek": "團隊已為逾10名患者採用，針對複雜初次或翻修個案，以度身鈦合金髖臼提升精準度及耐用度。"
-      }
-    },
-    {
-      "id": "2026-12-12-apec-finance-ministers-meeting-hong-kong",
-      "published_at": "2026-12-12T08:10:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "apec",
-        "finance",
-        "government",
-        "international"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-apec-finance-ministers-meeting-hong-kong.json",
-      "en": {
-        "headline": "Hong Kong to host APEC Finance Ministers Meeting in October 2026",
-        "dek": "The Central Government has decided to hold the 2026 APEC Finance Ministers Meeting in Hong Kong for the first time, with officials pledging full preparations."
-      },
-      "zh": {
-        "headline": "香港將於明年十月首次承辦APEC財長會議",
-        "dek": "中央政府宣布2026年亞太經合組織財政部長會議將於明年十月在香港舉行，這是首次在港舉辦，行政長官李家超及財政司司長陳茂波歡迎決定並承諾全力籌備。"
-      }
-    },
-    {
-      "id": "2026-12-12-lifestyle-buildings-department-open-day",
-      "published_at": "2026-12-12T08:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "community",
-        "open-day",
-        "building-safety",
-        "yau-ma-tei"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-lifestyle-buildings-department-open-day.json",
-      "en": {
-        "headline": "Buildings Department holds open day today for Building Safety Week",
-        "dek": "The free public event runs from noon to 5pm at the West Kowloon Government Offices North Tower, with booths, games and talks on building safety."
-      },
-      "zh": {
-        "headline": "屋宇署今日舉行樓宇安全周開放日",
-        "dek": "屋宇署於今日中午12時至下午5時在西九龍政府合署北座總部舉行免費開放日，設有互動攤位遊戲、公眾講座及樓宇安全資訊展覽，歡迎市民及家庭參與。"
       }
     }
   ]
