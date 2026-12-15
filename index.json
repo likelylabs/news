@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-15T04:19:05+08:00",
+  "generated_at": "2026-12-15T08:05:58+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-12-15-lifestyle-hong-kong-jelly-tales",
+      "published_at": "2026-12-15T08:15:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "airside",
+        "kai-tak",
+        "food"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-lifestyle-hong-kong-jelly-tales.json",
+      "en": {
+        "headline": "Hong Kong's first jelly-themed exhibition opens at AIRSIDE in Kai Tak",
+        "dek": "The interactive show by Bompas & Parr runs until 3 March at GATE33 and includes edible models of local landmarks such as Lion Rock and the Clock Tower."
+      },
+      "zh": {
+        "headline": "香港首個啡囨主題展《香港啡囨物語》在啟德AIRSIDE舉行",
+        "dek": "展覽由Bompas & Parr聯合策展，展至明年3月3日，設有可食用香港地標啡囨模型，包括獅子山及鐘樓。"
+      }
+    },
+    {
+      "id": "2026-12-15-tsz-ching-estate-knife-attack",
+      "published_at": "2026-12-15T08:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "domestic",
+        "tsz-wan-shan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-tsz-ching-estate-knife-attack.json",
+      "en": {
+        "headline": "Woman arrested after husband injured in Tsz Ching Estate knife attack",
+        "dek": "Police said a 63-year-old woman was detained on suspicion of wounding after allegedly attacking her 66-year-old husband with a fruit knife early on Tuesday."
+      },
+      "zh": {
+        "headline": "慈正邨夫婦爆衝突 63歲婦持生果刀襲夫被拘",
+        "dek": "警方表示，周二凌晨一名63歲女子涉嫌以生果刀襲擊66歲丈夫頸部，已被捕，案件交黃大仙區重案組跟進。"
+      }
+    },
+    {
+      "id": "2026-12-15-university-exam-papers-sale-claims",
+      "published_at": "2026-12-15T08:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "education",
+        "university",
+        "fraud",
+        "hku"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-university-exam-papers-sale-claims.json",
+      "en": {
+        "headline": "Universities deny leak after claims of selling Hong Kong exam papers online",
+        "dek": "Hong Kong Metropolitan University said checks found no evidence of papers being leaked after reports of mainland social media posts offering university finals for sale."
+      },
+      "zh": {
+        "headline": "內地網稱售港大及都大試卷 院校否認外洩",
+        "dek": "香港都會大學表示，經內部查核後並無資料顯示試卷曾經外洩，並譴責擅用校名作商業招俠。"
+      }
+    },
     {
       "id": "2026-12-15-eclass-platform-outage",
       "published_at": "2026-12-15T04:16:00+08:00",
@@ -1797,120 +1864,6 @@
       "zh": {
         "headline": "屋宇署今日舉行樓宇安全周開放日",
         "dek": "屋宇署於今日中午12時至下午5時在西九龍政府合署北座總部舉行免費開放日，設有互動攤位遊戲、公眾講座及樓宇安全資訊展覽，歡迎市民及家庭參與。"
-      }
-    },
-    {
-      "id": "2026-12-12-hk-baseball-east-asia-cup-finals",
-      "published_at": "2026-12-12T08:05:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "sport",
-        "baseball",
-        "east-asia-cup",
-        "hong-kong",
-        "philippines"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-hk-baseball-east-asia-cup-finals.json",
-      "en": {
-        "headline": "Hong Kong baseball team reaches East Asia Cup final after 6-4 win over Singapore",
-        "dek": "The side remains unbeaten after four games and will face the Philippines in the championship match, with a preview game scheduled for this evening in Manila."
-      },
-      "zh": {
-        "headline": "香港棒球隊以6比4擊敗新加坡 晉級東亞杯決賽",
-        "dek": "港隊四戰全勝保持不敗，將於決賽對陣菲律賓，今晚馬尼拉先有預賽對壘。"
-      }
-    },
-    {
-      "id": "2026-12-12-lifestyle-yanchai-flag-day",
-      "published_at": "2026-12-12T08:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "charity",
-        "flag-day",
-        "yanchai",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-lifestyle-yanchai-flag-day.json",
-      "en": {
-        "headline": "Yan Chai Hospital holds territory-wide flag day today for social services fund",
-        "dek": "Volunteers are selling flags from 7am to 12:30pm across Hong Kong, with proceeds supporting the hospital’s elderly, rehabilitation, youth and other community programmes."
-      },
-      "zh": {
-        "headline": "仁濟醫院今日全港賣旗 籌款支持社會服務基金",
-        "dek": "義工由上午7時至中午12時30分在全港各區賣旗，所得款項撥入仁濟社會服務基金，支援安老、復康及青少年等服務。"
-      }
-    },
-    {
-      "id": "2026-12-12-mary-hospital-lifts-certified-services-january",
-      "published_at": "2026-12-12T08:05:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "hospital",
-        "queen-mary",
-        "elevators",
-        "pok-fu-lam"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-mary-hospital-lifts-certified-services-january.json",
-      "en": {
-        "headline": "Queen Mary Hospital new block lifts certified as clinical move set for January",
-        "dek": "The Electrical and Mechanical Services Department has issued reuse permits for all 28 lifts after tests, with the Hospital Authority planning staged relocation of services from next month."
-      },
-      "zh": {
-        "headline": "瑪麗醫院新臨床大樓升降機獲批復用證 臨床服務料明年一月起分階段遷入",
-        "dek": "機電工程署完成安全覆檢並批出復用證，醫管局指升降機測試順利，預計明年一月起分階段將服務遷入新大樓。"
-      }
-    },
-    {
-      "id": "2026-12-12-lifestyle-nutcracker-ballet-cultural-centre",
-      "published_at": "2026-12-12T04:22:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "ballet",
-        "tsim-sha-tsui",
-        "christmas",
-        "cultural-centre"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-lifestyle-nutcracker-ballet-cultural-centre.json",
-      "en": {
-        "headline": "Hong Kong Ballet stages localised Nutcracker at Cultural Centre through late December",
-        "dek": "The production set in early 20th-century Hong Kong includes elements such as the Star Ferry and bun scrambling, with performances continuing today at the Grand Theatre."
-      },
-      "zh": {
-        "headline": "港芭《胡桃夾子》文化中心上演至月底 融入天星小輪等本土元素",
-        "dek": "舞團指版本展現二十世紀初香港面貌，今日文化中心大劇院有下午及晚上兩場演出。"
-      }
-    },
-    {
-      "id": "2026-12-12-cecc-report-response",
-      "published_at": "2026-12-12T04:20:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "national-security",
-        "legco",
-        "us"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-cecc-report-response.json",
-      "en": {
-        "headline": "Government and LegCo reject US commission report on national security cases",
-        "dek": "Officials said the CECC report contained untrue remarks on Hong Kong national security efforts and urged the United States to stop interfering in internal affairs."
-      },
-      "zh": {
-        "headline": "特區政府及立法會強烈反對美國委員會報告涉國安個案言論",
-        "dek": "政府發言人指報告含不實言論，敦促美方立即停止干涉屬中國內政的香港事務。立法會同日發表聲明支持。"
       }
     }
   ]
