@@ -1,8 +1,97 @@
 {
-  "generated_at": "2026-12-15T16:25:42+08:00",
+  "generated_at": "2026-12-15T18:11:31+08:00",
   "live_window_hours": 72,
-  "count": 86,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-15-customs-airport-cocaine-seizure",
+      "published_at": "2026-12-15T18:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "drugs",
+        "cocaine"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-customs-airport-cocaine-seizure.json",
+      "en": {
+        "headline": "Customs seize 3.3 kg of suspected cocaine from Turkish passenger at airport",
+        "dek": "A 40-year-old man arriving from Doha has been charged with trafficking and will appear in West Kowloon Magistrates’ Courts tomorrow."
+      },
+      "zh": {
+        "headline": "海關機場檢獲土耳其旅客手提行李內約3.3公斤懷疑可卡因",
+        "dek": "一名40歲從多哈抵港的土耳其籍男子已被控販運危險藥物，案件明日在西九龍裁判法院提堂。"
+      }
+    },
+    {
+      "id": "2026-12-15-new-year-fireworks-largest-ever",
+      "published_at": "2026-12-15T18:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "culture",
+        "fireworks",
+        "tourism",
+        "victoria-harbour",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-new-year-fireworks-largest-ever.json",
+      "en": {
+        "headline": "Tourism Board announces largest-ever New Year fireworks over Victoria Harbour",
+        "dek": "The 15-minute display on 31 December will launch more than 50,000 fireworks across 1.3 kilometres of the harbour from 23 vessels, with a debut robot dance performance."
+      },
+      "zh": {
+        "headline": "旅發局公布歷來最大規模跨年倒數煙花匯演 延長至15分鐘",
+        "dek": "除夕夜將在維港發放逾5萬枚煙花，範圍橫跨1.3公里，由23艘船隻前後雙層布局施放，並首次加入機械人熱舞表演。"
+      }
+    },
+    {
+      "id": "2026-12-15-sfc-pan-gaofeng-lifetime-ban",
+      "published_at": "2026-12-15T18:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "sfc",
+        "securities",
+        "ban",
+        "misconduct"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-sfc-pan-gaofeng-lifetime-ban.json",
+      "en": {
+        "headline": "SFC bans former Qunyi Securities officer for life over unauthorised share transfer",
+        "dek": "The regulator said Pan Gaofeng arranged the transfer of shares from a client account without authorisation and received HK$1 million from the proceeds."
+      },
+      "zh": {
+        "headline": "證監會終身禁止群益證券前負責人員潘高峰重投業界",
+        "dek": "證監會指潘高峰在未獲授權下促使客戶帳戶股份被轉走，並從出售所得中取得100萬元私利。"
+      }
+    },
+    {
+      "id": "2026-12-15-yuen-long-chicken-farm-wastewater-fine",
+      "published_at": "2026-12-15T18:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "environment",
+        "yuen-long",
+        "wastewater",
+        "epd"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-yuen-long-chicken-farm-wastewater-fine.json",
+      "en": {
+        "headline": "Yuen Long chicken farm operator and worker fined for discharging polluted wastewater",
+        "dek": "The Environmental Protection Department said pale yellow wastewater from the Shek Kong farm flowed into a nearby stream, and the pair were fined a total of HK$25,000."
+      },
+      "zh": {
+        "headline": "元朗石崗養雞場負責人及工人排放污染廢水被判罰共2.5萬元",
+        "dek": "環保署指石崗上村養雞場的淡黃色污水經雨水渠流入附近溪流，兩人在粉嶺裁判法院被裁定違反《水污染管制條例》。"
+      }
+    },
     {
       "id": "2026-12-15-abby-choi-legal-aid-reasons",
       "published_at": "2026-12-15T16:25:00+08:00",
@@ -1924,29 +2013,6 @@
       "zh": {
         "headline": "發展局爭取最快下周招標 分區委聘顧問公司負責驗樓",
         "dek": "發展局常任秘書長何珮玲表示，當局計劃將全港劃分為十多個區域，每區委聘一間顧問公司負責驗樓工作，期望提供更具質素及具競爭力的服務。"
-      }
-    },
-    {
-      "id": "2026-12-12-pricerite-data-breach",
-      "published_at": "2026-12-12T18:10:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "data-breach",
-        "privacy",
-        "pricerite",
-        "cybersecurity",
-        "retail"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-pricerite-data-breach.json",
-      "en": {
-        "headline": "Privacy watchdog receives Pricerite report of suspected hack affecting 1.34 million…",
-        "dek": "The retailer told the Privacy Commissioner that member names, emails and numbers may have been accessed after a November 9 intrusion; 18 people could also have phone and address data exposed."
-      },
-      "zh": {
-        "headline": "私隱公署接獲實惠通報疑遭黑客入侵 初步涉約134萬會員資料",
-        "dek": "實惠於11月9日發現懷疑入侵，會員姓名、電郵及編號可能外洩，另有18人電話及地址或受影響；公司已通知受影響人士並停止相關服務。"
       }
     }
   ]
