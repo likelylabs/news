@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-15T20:25:15+08:00",
+  "generated_at": "2026-12-15T22:16:59+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-15-kmb-longwin-pay-rise",
+      "published_at": "2026-12-15T22:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "kmb",
+        "long-win",
+        "pay-rise",
+        "transport"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-kmb-longwin-pay-rise.json",
+      "en": {
+        "headline": "KMB and Long Win staff to receive 1.5 percent pay rise of at least 430 dollars",
+        "dek": "The companies and unions reached agreement on Tuesday, with frontline increases backdated to June and clerical staff to September, and arrears to be paid this month."
+      },
+      "zh": {
+        "headline": "九巴及龍運全體員工加薪百分之一點五 不少於四百三十元",
+        "dek": "工會與公司星期二達成協議，前線員工追溯至六月一日，文職九月一日，追溯差額本月內發放。"
+      }
+    },
+    {
+      "id": "2026-12-15-marine-policeman-helper-assault-sentencing",
+      "published_at": "2026-12-15T22:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "court",
+        "police",
+        "domestic-helper"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-marine-policeman-helper-assault-sentencing.json",
+      "en": {
+        "headline": "Marine policeman jailed six months for repeated assaults on helper",
+        "dek": "A 44-year-old off-duty marine officer admitted 12 charges and was sentenced at Kwun Tong Court on Tuesday after the helper recorded the violence and fled."
+      },
+      "zh": {
+        "headline": "水警承認十二項襲擊外傭罪 判囚六個月",
+        "dek": "四十四歲休班水警黎鶴齡在觀塘裁判法院承認十二項控罪，裁判官指他身為警員知法犯法，事主長期活在恐懼之中。"
+      }
+    },
+    {
+      "id": "2026-12-15-weee-park-donation-system-hack",
+      "published_at": "2026-12-15T22:20:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "data-breach",
+        "weee-park",
+        "environment",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-weee-park-donation-system-hack.json",
+      "en": {
+        "headline": "WEEE PARK contractor reports hack of appliance donation system affecting 6700 people",
+        "dek": "The Environmental Protection Department said the contractor notified it of unauthorised access involving personal data of about 5400 applicants and 1300 helpers."
+      },
+      "zh": {
+        "headline": "WEEE PARK承辦商電器捐贈系統遭入侵 涉約六千七百人資料",
+        "dek": "環保署表示，承辦商通報系統被黑客進入，涉及約五千四百名申請人個人資料及一千三百名協助人員聯絡資料。"
+      }
+    },
     {
       "id": "2026-12-15-jlpt-cheating-disqualifications",
       "published_at": "2026-12-15T20:25:00+08:00",
@@ -1988,97 +2056,6 @@
       "zh": {
         "headline": "天文台發出強烈季候風信號 預期偏東強風",
         "dek": "天文台周六晚上10時15分發出強烈季候風信號，預期偏東風平均風速超過每小時40公里，陣風間中可達烈風程度，離岸海域風浪較大。"
-      }
-    },
-    {
-      "id": "2026-12-12-axa-hong-kong-macau-data-breach",
-      "published_at": "2026-12-12T22:10:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "data-breach",
-        "privacy",
-        "insurance",
-        "axa",
-        "cybersecurity"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-axa-hong-kong-macau-data-breach.json",
-      "en": {
-        "headline": "AXA reports unauthorised access to some Hong Kong and Macau client data",
-        "dek": "The insurer said it identified the incident on 8 December involving a non-customer-facing system and has notified affected individuals while services continue normally."
-      },
-      "zh": {
-        "headline": "安盛保險港澳客戶及理財顧問部分個人資料遭未授權存取",
-        "dek": "安盛表示於12月8日發現非客戶直接使用系統的資訊安全事故，已採取措施控制情況並通報監管機構，客戶服務運作正常。"
-      }
-    },
-    {
-      "id": "2026-12-12-prince-philip-dental-hospital-data-breach",
-      "published_at": "2026-12-12T22:10:00+08:00",
-      "updated_at": "2026-12-12T22:15:00+08:00",
-      "category": "technology",
-      "tags": [
-        "data-breach",
-        "privacy",
-        "hospital",
-        "cybersecurity",
-        "dental"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-prince-philip-dental-hospital-data-breach.json",
-      "en": {
-        "headline": "Prince Philip Dental Hospital booking system breached, affecting about 32,000 people",
-        "dek": "The Privacy Commissioner said unauthorised access on 8 December exposed personal data of over 21,000 patients and more than 10,000 emergency contacts, with no clinical records involved."
-      },
-      "zh": {
-        "headline": "菲臘牙科醫院網上預約系統遭未授權存取 或影響約3.2萬人",
-        "dek": "個人資料私隱專員公署表示，12月8日系統遭未經授權存取，涉及逾2.1萬名病人及逾1萬名緊急聯絡人個人資料，不涉及病歷。"
-      }
-    },
-    {
-      "id": "2026-12-12-customs-airport-cannabis-seizure",
-      "published_at": "2026-12-12T20:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "airport",
-        "drugs",
-        "cannabis",
-        "enforcement"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-customs-airport-cannabis-seizure.json",
-      "en": {
-        "headline": "Customs seize 16 kg of suspected cannabis at airport, arrest two men",
-        "dek": "Officers found about 7 kg and 9 kg of suspected cannabis flowers in the hand luggage of two 46-year-old mainland passengers arriving from Bangkok, plus 64 duty-unpaid cigarettes valued at about HK$3.4 million."
-      },
-      "zh": {
-        "headline": "海關機場破兩宗販毒案 拘兩內地男檢約16公斤大麻花",
-        "dek": "兩名46歲內地男旅客從曼谷抵港，手提行李分別藏約7公斤及9公斤懷疑大麻花，另有64支未完稅香煙，估計總值約340萬元。"
-      }
-    },
-    {
-      "id": "2026-12-12-development-bureau-building-inspection-tenders",
-      "published_at": "2026-12-12T20:30:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "development-bureau",
-        "building-safety",
-        "inspection",
-        "wang-fuk-court"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-development-bureau-building-inspection-tenders.json",
-      "en": {
-        "headline": "Development Bureau aims to tender next week for district building inspection consultants",
-        "dek": "Permanent Secretary Doris Ho said the government plans to divide Hong Kong into more than 10 districts and appoint one consultant firm per district to handle building inspections after the Wang Fuk Court fire."
-      },
-      "zh": {
-        "headline": "發展局爭取最快下周招標 分區委聘顧問公司負責驗樓",
-        "dek": "發展局常任秘書長何珮玲表示，當局計劃將全港劃分為十多個區域，每區委聘一間顧問公司負責驗樓工作，期望提供更具質素及具競爭力的服務。"
       }
     }
   ]
