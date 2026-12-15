@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-15T12:09:57+08:00",
+  "generated_at": "2026-12-15T14:14:31+08:00",
   "live_window_hours": 72,
-  "count": 82,
+  "count": 84,
   "articles": [
+    {
+      "id": "2026-12-15-abby-choi-kwong-kau-appeal",
+      "published_at": "2026-12-15T14:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "court",
+        "abby-choi",
+        "appeal"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-abby-choi-kwong-kau-appeal.json",
+      "en": {
+        "headline": "Kwong Kau appeals murder conviction in Abby Choi case",
+        "dek": "The former father-in-law of the slain socialite has filed an appeal against his conviction after a jury found him guilty earlier this month."
+      },
+      "zh": {
+        "headline": "鄧球就蔡天鳳案謀殺定罪提出上訴",
+        "dek": "名媛蔡天鳳的前家翁不服本月初被陪審團裁定謀殺罪成，已向上訴庭申請定罪上訴，案件暫未排期。"
+      }
+    },
+    {
+      "id": "2026-12-15-lifestyle-central-winter-wonderland",
+      "published_at": "2026-12-15T14:15:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "central",
+        "event",
+        "tourism"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-lifestyle-central-winter-wonderland.json",
+      "en": {
+        "headline": "Hong Kong Winter Wonderland continues in Central with 22-metre Christmas tree",
+        "dek": "The free Christmas Town at Statue Square Gardens runs until 5 January and features a light show projected on surrounding buildings."
+      },
+      "zh": {
+        "headline": "中環聖誕小鎮繼續開放 設22米高聖誕樹",
+        "dek": "旅發局冬日盛事的中環聖誕小鎮在皇后像廣場花園舉行，免費入場，至明年1月5日，並有燈光秀投射周邊大廈。"
+      }
+    },
+    {
+      "id": "2026-12-15-tai-po-porsche-driver-arrest",
+      "published_at": "2026-12-15T14:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "traffic",
+        "accident",
+        "tai-po"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-tai-po-porsche-driver-arrest.json",
+      "en": {
+        "headline": "Police arrest 20-year-old Porsche driver after fatal Tai Po Road crash",
+        "dek": "Officers detained the driver on suspicion of dangerous driving after the car crossed into the oncoming lane, collided with a works vehicle and caught fire, killing a passenger."
+      },
+      "zh": {
+        "headline": "大埔公路保時捷致命車禍 警方拘捕20歲司機",
+        "dek": "警方表示，周一晚一輚保時捷在大埔公路近九龍水塘越線迎頭撞上工程車後起火，乘客當場死亡，20歲司機涉嫌危險駕駛被拘。"
+      }
+    },
     {
       "id": "2026-12-15-non-local-companies-record-high",
       "published_at": "2026-12-15T12:30:00+08:00",
@@ -1837,29 +1905,6 @@
       "zh": {
         "headline": "香港黃金清算系統將參照倫敦標準 許正宇指有信心明年第一季啟用",
         "dek": "財經事務及庫務局局長許正宇表示，貴金屬中央結算公司與倫敦金銀市場協會簽訂合作協議，系統內黃金將參照其合格交割名單，確保符合國際標準。"
-      }
-    },
-    {
-      "id": "2026-12-12-mong-kok-unregistered-drugs-arrest",
-      "published_at": "2026-12-12T12:10:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "drugs",
-        "mong-kok",
-        "department-of-health",
-        "enforcement"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-mong-kok-unregistered-drugs-arrest.json",
-      "en": {
-        "headline": "Health officials seize over 250 unregistered injections including weight-loss jabs in…",
-        "dek": "A 61-year-old woman was arrested after the Department of Health and police found the products at a medical centre, with warnings about risks from improper storage."
-      },
-      "zh": {
-        "headline": "衛生署在旺角檢獲逾250支未經註冊針劑包括減肥針 一名女子被捕",
-        "dek": "衛生署聯同警方在旺角醫療中心檢獲懷疑未經註冊藥劑製品，拘捕一名61歲女負責人，並警告不當儲存可能帶來感染風險。"
       }
     }
   ]
