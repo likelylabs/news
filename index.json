@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-16T00:03:41+08:00",
+  "generated_at": "2026-12-16T00:04:15+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-15-hk-palace-museum-new-director",
+      "published_at": "2026-12-15T23:45:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "culture",
+        "museum",
+        "west-kowloon",
+        "palace-museum"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-hk-palace-museum-new-director.json",
+      "en": {
+        "headline": "Hong Kong Palace Museum names Li Zhongmou as new director from January",
+        "dek": "The West Kowloon Cultural District Authority appointed the current deputy director to succeed Louis Ng from 5 January 2027."
+      },
+      "zh": {
+        "headline": "香港故宮文化博物館委任李仲謀為新館長 明年一月履新",
+        "dek": "西九文化區管理局宣布，現任副館長李仲謀將於2027年1月5日接替吳志華出任館長。"
+      }
+    },
+    {
+      "id": "2026-12-15-lifestyle-hong-kong-winter-food-fair-preview",
+      "published_at": "2026-12-15T23:45:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "event",
+        "exhibition",
+        "wan-chai"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-lifestyle-hong-kong-winter-food-fair-preview.json",
+      "en": {
+        "headline": "Hong Kong Winter Food Fair returns to Convention Centre later this month",
+        "dek": "The annual fair runs from 24 to 28 December at the Hong Kong Convention and Exhibition Centre alongside three other exhibitions, with entry at 30 dollars."
+      },
+      "zh": {
+        "headline": "香港冬日美食節本月下旬在會展中心舉行",
+        "dek": "第24屆冬日美食節於十二月二十四至二十八日在灣仔香港會議展覽中心舉行，正價門票三十元。"
+      }
+    },
+    {
+      "id": "2026-12-15-taxi-journey-recording-system-reminder",
+      "published_at": "2026-12-15T23:45:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "taxi",
+        "td",
+        "safety"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-taxi-journey-recording-system-reminder.json",
+      "en": {
+        "headline": "Transport Department reminds taxi owners to install journey recorders by late December",
+        "dek": "From 28 December, existing taxis must have an approved Journey Recording System fitted when they undergo annual examinations for licence renewal."
+      },
+      "zh": {
+        "headline": "運輸署提醒的士車主及早安裝行車記錄系統 本月二十八日起驗車須裝妥",
+        "dek": "現有的士由十二月二十八日起續牌年檢時，必須已安裝運輸署認可的行車記錄系統。"
+      }
+    },
     {
       "id": "2026-12-15-kmb-longwin-pay-rise",
       "published_at": "2026-12-15T22:20:00+08:00",
