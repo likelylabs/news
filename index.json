@@ -1,8 +1,97 @@
 {
-  "generated_at": "2026-12-15T14:20:42+08:00",
+  "generated_at": "2026-12-15T16:25:42+08:00",
   "live_window_hours": 72,
-  "count": 85,
+  "count": 86,
   "articles": [
+    {
+      "id": "2026-12-15-abby-choi-legal-aid-reasons",
+      "published_at": "2026-12-15T16:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "court",
+        "abby-choi",
+        "legal-aid"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-abby-choi-legal-aid-reasons.json",
+      "en": {
+        "headline": "Court explains legal aid for three defendants in Abby Choi case",
+        "dek": "The High Court said certificates were granted to ensure a fair trial given the gravity of the murder charges and the complexity of circumstantial evidence."
+      },
+      "zh": {
+        "headline": "法庭交代蔡天鳳案三被告獲批法援原因",
+        "dek": "高等法院指因謀殺罪極為嚴重、案情主要屬環境證供且程序複雜，為確保公平審訊而批出法援。"
+      }
+    },
+    {
+      "id": "2026-12-15-hang-seng-closes-lower",
+      "published_at": "2026-12-15T16:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hang-seng",
+        "stocks",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-hang-seng-closes-lower.json",
+      "en": {
+        "headline": "Hang Seng Index closes 0.9 percent lower at 22140",
+        "dek": "The benchmark finished down about 192 points after opening sharply lower on Tuesday amid continued pressure on technology shares."
+      },
+      "zh": {
+        "headline": "恒生指數收市跌0.9%報22140點",
+        "dek": "周二恒指低開後全日偏軟，收市較上日跌約192點，科技股繼續受壓。"
+      }
+    },
+    {
+      "id": "2026-12-15-lifestyle-hong-kong-industrial-fair",
+      "published_at": "2026-12-15T16:25:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "event",
+        "victoria-park",
+        "food",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-lifestyle-hong-kong-industrial-fair.json",
+      "en": {
+        "headline": "60th Hong Kong Brands and Products Expo continues at Victoria Park",
+        "dek": "The annual fair runs until 4 January at the Causeway Bay venue with a large food section alongside product stalls, open daily from 11am to 9pm."
+      },
+      "zh": {
+        "headline": "第60屆工展會在維園舉行至明年一月四日",
+        "dek": "銅鑼灣維多利亞公園的年度盛事設有美食區，每日上午11時至晚上9時開放，門票10元。"
+      }
+    },
+    {
+      "id": "2026-12-15-red-cross-blood-inventory-low",
+      "published_at": "2026-12-15T16:25:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "red-cross",
+        "blood-donation",
+        "hospital"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-15/2026-12-15-red-cross-blood-inventory-low.json",
+      "en": {
+        "headline": "Red Cross says Hong Kong blood stocks remain at 4 to 6 days",
+        "dek": "The Blood Transfusion Service said inventories are still below the ideal 10 to 11 days, with O and A types particularly low ahead of holiday travel."
+      },
+      "zh": {
+        "headline": "紅十字會指血庫存量約四至六天 籲市民捐血",
+        "dek": "輸血服務中心表示存量仍低於理想的十至十一天，O型及A型血尤其偏低，聖誕外遊高峰將至。"
+      }
+    },
     {
       "id": "2026-12-15-kwai-chung-san-fung-centre-explosion-emsd",
       "published_at": "2026-12-15T14:22:00+08:00",
@@ -1858,75 +1947,6 @@
       "zh": {
         "headline": "私隱公署接獲實惠通報疑遭黑客入侵 初步涉約134萬會員資料",
         "dek": "實惠於11月9日發現懷疑入侵，會員姓名、電郵及編號可能外洩，另有18人電話及地址或受影響；公司已通知受影響人士並停止相關服務。"
-      }
-    },
-    {
-      "id": "2026-12-12-afcd-coral-reef-survey-results",
-      "published_at": "2026-12-12T16:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "afcd",
-        "coral",
-        "marine",
-        "environment",
-        "survey"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-afcd-coral-reef-survey-results.json",
-      "en": {
-        "headline": "Agriculture department says Hong Kong coral reefs remain in generally good health",
-        "dek": "The 2026 Reef Check recorded coral coverage from 10.6 to 89.4 percent across 36 sites, with an average health index of 4.17 and only minor bleaching in seven locations."
-      },
-      "zh": {
-        "headline": "漁護署公布珊瑚礁普查結果 今年整體健康狀況大致良好",
-        "dek": "36個普查地點珊瑚覆蓋率由10.6%至89.4%，平均健康指數4.17，七個地點有輕微局部白化。"
-      }
-    },
-    {
-      "id": "2026-12-12-rat-hepatitis-e-fifth-case",
-      "published_at": "2026-12-12T16:25:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "hepatitis",
-        "chai-wan",
-        "rodents",
-        "department-of-health"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-rat-hepatitis-e-fifth-case.json",
-      "en": {
-        "headline": "Centre for Health Protection confirms fifth rat hepatitis E case this year",
-        "dek": "A 64-year-old woman from Eastern District tested positive after developing symptoms last month; rodent traces were found in her building refuse room and four Chai Wan eateries."
-      },
-      "zh": {
-        "headline": "衞生防護中心確認今年第五宗大鼠戊型肝炎個案",
-        "dek": "一名居於東區的64歲女子上月出現病徵後確診，其所住樓宇垃圾房及四間柴灣食肆發現鼠跡。"
-      }
-    },
-    {
-      "id": "2026-12-12-sham-shui-po-sports-ground-toilet-death",
-      "published_at": "2026-12-12T16:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "sham-shui-po",
-        "lcsd",
-        "sports-ground",
-        "investigation",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-12/2026-12-12-sham-shui-po-sports-ground-toilet-death.json",
-      "en": {
-        "headline": "Man found dead in Sham Shui Po Sports Ground toilet after three days",
-        "dek": "The Leisure and Cultural Services Department has launched an internal probe after staff noticed a locked cubicle but did not check further, police said."
-      },
-      "zh": {
-        "headline": "深水埗運動場男子倒斃廁格三日始被發現 康文署展開內部調查",
-        "dek": "康文署表示已展開深入內部調查，如發現職員違規或疏忽必嚴肅處理；警方指案件無可疑。"
       }
     }
   ]
