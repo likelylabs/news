@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-weee-park-data-breach",
+  "published_at": "2026-12-15T12:30:00+08:00",
+  "category": "technology",
+  "tags": ["technology", "cybersecurity", "data-breach", "environment"],
+  "ai_generated": true,
+  "story_key": "weee-park-donation-system-breach",
+  "en": {
+    "headline": "EPD reports unauthorised access to WEEE·PARK donation system",
+    "dek": "A contractor said hackers accessed an internal testing system holding personal data of about 5400 applicants, including names, phone numbers and addresses.",
+    "body": [
+      "The Environmental Protection Department said on Tuesday that a contractor operating the WEEE·PARK waste electrical and electronic equipment treatment facility reported unauthorised access to its appliance donation application system.",
+      "The system, developed and owned by the contractor and still under internal testing and not yet available for public use, held personal data of about 5,400 applicants including names, telephone numbers, addresses and partial identity document numbers, as well as contact details of about 1,300 social workers or non-governmental organisation staff who assisted with applications.",
+      "Upon discovery, the contractor suspended the system, disconnected relevant servers from external networks, reported the matter to police and notified the Office of the Privacy Commissioner for Personal Data. The department has asked the contractor to conduct a detailed investigation and submit a report within seven days.",
+      "The department said it would consult the Privacy Commissioner and work with the contractor to strengthen system protection measures to prevent similar incidents."
+    ]
+  },
+  "zh": {
+    "headline": "環保署公布WEEE·PARK電器捐贈系統遭非法進入",
+    "dek": "承辦商通報電器捐贈申請系統被黑客非法進入，涉約5400名申請人個人資料，包括姓名、電話及地址。",
+    "body": [
+      "環境保護署周二表示，廢電器電子產品處理及回收設施WEEE·PARK承辦商通報，其電器捐贈申請系統被黑客非法進入。",
+      "該系統由承辦商自資開發及擁有，現正進行內部測試，尚未推出使用。初步調查顯示，事件涉及約5400名申請人的個人資料，包括姓名、電話號碼、地址及部分身份證明文件號碼，以及約1300名協助申請的社工或非政府機構人員聯絡資料。",
+      "發現事件後，承辦商已即時中斷相關系統運作及伺服器對外連接，并已向警方報案及通知個人資料私隱專員公署。環保署已要求承辦商深入調查並於7天內提交報告。",
+      "署方表示會徵詢私隱專員公署意見，並與承辦商全面檢視事件，進一步加強電腦系統保護措施，防止同類事件再次發生。"
+    ]
+  }
+}
