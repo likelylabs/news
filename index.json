@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-16T20:24:14+08:00",
+  "generated_at": "2026-12-16T22:16:56+08:00",
   "live_window_hours": 72,
-  "count": 104,
+  "count": 101,
   "articles": [
+    {
+      "id": "2026-12-16-infant-flu-death",
+      "published_at": "2026-12-16T22:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "chp",
+        "influenza",
+        "children",
+        "vaccination"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-infant-flu-death.json",
+      "en": {
+        "headline": "Unvaccinated 11-month-old girl dies of influenza A, fifth child death this season",
+        "dek": "The Centre for Health Protection said the infant, previously in critical condition with acute necrotising encephalopathy, died on Wednesday at Prince of Wales Hospital."
+      },
+      "zh": {
+        "headline": "未接種疫苗11個月大女嬰染甲流不治 本季第五宗兒童死亡",
+        "dek": "衛生防護中心指女嬰早前確診甲型流感併發急性壞死性腦病變，星期三在威爾斯親王醫院離世。"
+      }
+    },
+    {
+      "id": "2026-12-16-japanese-smuggling-endangered-animals-sentence",
+      "published_at": "2026-12-16T22:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "customs",
+        "wildlife",
+        "afcd",
+        "endangered-species"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-japanese-smuggling-endangered-animals-sentence.json",
+      "en": {
+        "headline": "Japanese man jailed 20 months for smuggling endangered tortoises and lizards",
+        "dek": "A 27-year-old man was convicted at District Court of illegal import and animal cruelty after Customs found the reptiles packed without food or water in his luggage in March."
+      },
+      "zh": {
+        "headline": "日籍男子走私瀕危龜隻及蜥蛐罪成 判監20個月",
+        "dek": "一名27歲男子三月在行李內藏匿瀕危動物抵港，區域法院裁定非法進口及殘酷對待動物罪名成立。"
+      }
+    },
+    {
+      "id": "2026-12-16-sheung-shui-knife-attack",
+      "published_at": "2026-12-16T22:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "sheung-shui",
+        "knife-attack"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-sheung-shui-knife-attack.json",
+      "en": {
+        "headline": "Two men slashed in Sheung Shui street attack, one briefly unconscious",
+        "dek": "Police said four knife-wielding assailants attacked the pair near San Hong Street and San Kung Street around 6.21 pm; both were taken to North District Hospital and later regained consciousness."
+      },
+      "zh": {
+        "headline": "上水街頭兩男遭刀手斬傷 一人一度昏迷送院",
+        "dek": "警方指傍晚約6時21分，約四名持刀男子在新功街與新康街交界襲擊兩人，兩人其後在北區醫院恢復清醒。"
+      }
+    },
     {
       "id": "2026-12-16-e-channel-age-expansion",
       "published_at": "2026-12-16T20:20:00+08:00",
@@ -2205,145 +2273,6 @@
       "zh": {
         "headline": "第60屆工展會維園續舉至明年初",
         "dek": "中華廠商聯合會舉辦的工展會於銅鑼灣維多利亞公園舉行至明年一月四日，設逾900個撰位分十一個展區。"
-      }
-    },
-    {
-      "id": "2026-12-13-cheung-sha-wan-labour-stop-work",
-      "published_at": "2026-12-13T22:12:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "industrial-accident",
-        "sham-shui-po",
-        "labour-department",
-        "construction",
-        "cheung-sha-wan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-cheung-sha-wan-labour-stop-work.json",
-      "en": {
-        "headline": "Labour Department orders stop to water-tank work after Cheung Sha Wan death",
-        "dek": "The department issued a temporary stop-work notice suspending work inside the tank at the Sham Shui Po site until hazards are eliminated; one worker died and another was injured."
-      },
-      "zh": {
-        "headline": "勞工處就長沙灣地盤致命意外發出停工通知書 暫停水缸內工作",
-        "dek": "勞工處向承建商發出暫時停工通知書，暫停該深水埗地盤水缸內工作，直至消除危害為止；意外釀成一死一傷。"
-      }
-    },
-    {
-      "id": "2026-12-13-cheung-sha-wan-pit-no-harmful-gas",
-      "published_at": "2026-12-13T20:30:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "industrial-accident",
-        "sham-shui-po",
-        "fire-services",
-        "construction",
-        "cheung-sha-wan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-cheung-sha-wan-pit-no-harmful-gas.json",
-      "en": {
-        "headline": "Fire Services says no harmful gas found at Cheung Sha Wan site",
-        "dek": "Firefighters who attended the Sham Shui Po site on Sunday morning used gas detectors and found no harmful gas leakage; one of the two workers who fell into the pit has died."
-      },
-      "zh": {
-        "headline": "消防處：長沙灣道地盤未發現有害氣體洩漏 兩工墮坑一死一傷",
-        "dek": "消防處人員到場後使用氣體探測器檢測，未有發現有害氣體洩漏；事發於深水埗長沙灣道住宅地盤，兩名男工墮約5米深坑，一人死亡。"
-      }
-    },
-    {
-      "id": "2026-12-13-fehd-eastern-district-rat-hepatitis-e",
-      "published_at": "2026-12-13T20:30:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "fehd",
-        "health",
-        "rats",
-        "hepatitis",
-        "eastern-district",
-        "chai-wan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-fehd-eastern-district-rat-hepatitis-e.json",
-      "en": {
-        "headline": "FEHD captures five live rats after Eastern District rat hepatitis E case",
-        "dek": "A 64-year-old woman with chronic illness in Chai Wan was the fifth local rat hepatitis E case this year; FEHD has inspected premises and set traps since Friday."
-      },
-      "zh": {
-        "headline": "食環署柴灣捕獲5隻活鼠 就大鼠戊肝個案累計檢控16宗",
-        "dek": "居於柴灣樂翠臺的64歲長期病患女子確診大鼠戊型肝炎，是今年第五宗本地個案；食環署自上周五起連日排查，昨晚放置鼠籠捕獲5隻活鼠。"
-      }
-    },
-    {
-      "id": "2026-12-13-fehd-online-parcel-obstruction-enforcement",
-      "published_at": "2026-12-13T20:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fehd",
-        "enforcement",
-        "online-shopping",
-        "parcels",
-        "kowloon-city"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-fehd-online-parcel-obstruction-enforcement.json",
-      "en": {
-        "headline": "FEHD to extend parcel street obstruction enforcement citywide later this month",
-        "dek": "The Food and Environmental Hygiene Department said a pilot in Kowloon City that issued five fixed penalty notices will be rolled out across Hong Kong after further publicity."
-      },
-      "zh": {
-        "headline": "食環署本月下旬全面推展打擊網購包裹阻街執法",
-        "dek": "食環署表示，九龍城區試驗計劃已發出5張定額罰款通知書，問題獲解決後將於本月下旬逐步推展至全港各區。"
-      }
-    },
-    {
-      "id": "2026-12-13-soco-transitional-housing-energy-subsidy",
-      "published_at": "2026-12-13T20:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "soco",
-        "transitional-housing",
-        "energy",
-        "subsidy",
-        "climate"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-soco-transitional-housing-energy-subsidy.json",
-      "en": {
-        "headline": "SoCO allocates nearly HK$500,000 for energy-saving appliance subsidies at transitional…",
-        "dek": "Eligible households in three SoCO transitional housing projects can claim up to HK$1,000 to buy specified energy-saving appliances, with the scheme expected to help at least about 460 households."
-      },
-      "zh": {
-        "headline": "社協撥款近50萬元推過渡房屋節能津貼 每戶最高1000元",
-        "dek": "社協為旗下三個過渡性房屋項目合資格住戶提供最高1000元實報實銷津貼購置節能電器，預計至少約460戶受惠，申請者須在「綠綠賞」累積100積分。"
-      }
-    },
-    {
-      "id": "2026-12-13-ymca-youth-isolation-sleep-survey",
-      "published_at": "2026-12-13T20:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "ymca",
-        "youth",
-        "survey",
-        "isolation",
-        "sleep"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-ymca-youth-isolation-sleep-survey.json",
-      "en": {
-        "headline": "YMCA survey finds nearly half of Hong Kong youths feel isolated and three-quarters lack…",
-        "dek": "A survey of 2,783 people aged 10 to 24 found 49.2 per cent sometimes or often felt socially isolated and 76.4 per cent reported insufficient sleep, with many choosing to stay up for private time."
-      },
-      "zh": {
-        "headline": "中青調查：近半青年感社交孤立 逾七成半自評睡眠不足",
-        "dek": "香港中華基督教青年會調查2783名10至24歲青年，49.2%有時或經常感到社交孤立，76.4%自評睡眠不足，當中逾四成屬主動熬夜爭取私人時間。"
       }
     }
   ]
