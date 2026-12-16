@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-12-16T12:11:10+08:00",
+  "generated_at": "2026-12-16T14:13:44+08:00",
   "live_window_hours": 72,
-  "count": 99,
+  "count": 103,
   "articles": [
+    {
+      "id": "2026-12-16-hang-seng-afternoon-narrows",
+      "published_at": "2026-12-16T14:13:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hang-seng",
+        "stocks",
+        "market",
+        "hkex"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-hang-seng-afternoon-narrows.json",
+      "en": {
+        "headline": "Hang Seng Index narrows afternoon losses to 154 points",
+        "dek": "The index stood at 21971 points in early afternoon trading, down 0.7 percent after opening at a year low of 21807."
+      },
+      "zh": {
+        "headline": "恒指下午跌幅收窄至154點 報21971點",
+        "dek": "恒生指數星期三下午較早時報21971點，跌154點或0.7%，開市時曾創今年新低。"
+      }
+    },
+    {
+      "id": "2026-12-16-hk-electric-denies-data-sale",
+      "published_at": "2026-12-16T14:13:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "data-breach",
+        "privacy",
+        "hk-electric"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-hk-electric-denies-data-sale.json",
+      "en": {
+        "headline": "HK Electric says alleged customer data for sale is inaccurate",
+        "dek": "The company reviewed its systems after dark-web claims of more than one million records and confirmed the listed data is not genuine and systems remain normal."
+      },
+      "zh": {
+        "headline": "港燈稱疑遭兜售客戶資料不真確 系統維持正常",
+        "dek": "港燈檢視系統後證實所列出的所謂客戶資料並不真確，系統及資料完整性維持正常。"
+      }
+    },
+    {
+      "id": "2026-12-16-lifestyle-comic-heroes-exhibition",
+      "published_at": "2026-12-16T14:13:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "central",
+        "comics",
+        "culture"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-lifestyle-comic-heroes-exhibition.json",
+      "en": {
+        "headline": "American comics and superheroes exhibition continues in Central through December 24",
+        "dek": "JPS Collectible displays rare original art, a Stan Lee-signed Spider-Man page and vintage toys that once sold for hundreds of dollars and now command high prices."
+      },
+      "zh": {
+        "headline": "中環美漫英雄珍藏展展至十二月二十四日",
+        "dek": "JPS Collectible展出史丹李簽名蜘蛛俠原稿及昔日僅售數百元、現估值約三十萬元的玩具。"
+      }
+    },
+    {
+      "id": "2026-12-16-tai-po-diagonal-crossing",
+      "published_at": "2026-12-16T14:13:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "pedestrian",
+        "tai-po",
+        "transport-department"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-tai-po-diagonal-crossing.json",
+      "en": {
+        "headline": "Transport Department opens diagonal crossing at Tai Po Tai Wo Road junction",
+        "dek": "The new crossing at Tai Wo Road and Chui Lok Street shortens walking distance for residents heading to the MTR station, bus stops and nearby estates, with dropped kerbs added."
+      },
+      "zh": {
+        "headline": "大埔太和路與翠樂街對角行人過路處啟用",
+        "dek": "運輸署公布新過路處方便居民往返港鐵太和站及附近屋邨，步行距離及時間預期縮短約三成。"
+      }
+    },
     {
       "id": "2026-12-16-emergency-alert-system-test",
       "published_at": "2026-12-16T12:15:00+08:00",
