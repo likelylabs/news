@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-17T00:04:44+08:00",
+  "generated_at": "2026-12-17T02:03:31+08:00",
   "live_window_hours": 72,
-  "count": 103,
+  "count": 101,
   "articles": [
+    {
+      "id": "2026-12-17-eclass-cyberattack-50-schools",
+      "published_at": "2026-12-17T02:05:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "education",
+        "cybersecurity",
+        "schools",
+        "eclass",
+        "data-breach"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-eclass-cyberattack-50-schools.json",
+      "en": {
+        "headline": "eClass cyberattack affects data at about 50 schools, services expected Friday",
+        "dek": "The school platform said unauthorised access hit roughly 50 institutions; the Education Bureau directed the supplier to secure systems while HKCERT warned of phishing."
+      },
+      "zh": {
+        "headline": "eClass網攻約50校資料遭未經授權存取 料星期五恢復服務",
+        "dek": "校園平台確認約50所學校資料被未經授權存取，教育局已責成供應商確保系統安全，網絡安全中心提醒防精準釣魚。"
+      }
+    },
+    {
+      "id": "2026-12-17-emergency-alert-test-sai-kung",
+      "published_at": "2026-12-17T02:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "emergency",
+        "security",
+        "sai-kung",
+        "public-safety",
+        "mobile-alert"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-emergency-alert-test-sai-kung.json",
+      "en": {
+        "headline": "Security Bureau to test emergency mobile alerts in Sai Kung on January 6",
+        "dek": "The trial in Lai Chi Chong will send a 10-second alarm and vibration to nearby phones to raise public awareness of the system after response times were shortened."
+      },
+      "zh": {
+        "headline": "保安局1月6日在西貢荔枝莊測試緊急警示系統",
+        "dek": "試驗將向附近手機發出約10秒警報及震動，以提升市民對系統的認識，有關區域較少人流以減少影響。"
+      }
+    },
+    {
+      "id": "2026-12-17-lifestyle-hkbpe-60th-anniversary",
+      "published_at": "2026-12-17T02:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "expo",
+        "victoria-park",
+        "shopping",
+        "causeway-bay"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-lifestyle-hkbpe-60th-anniversary.json",
+      "en": {
+        "headline": "60th Hong Kong Brands and Products Expo continues at Victoria Park",
+        "dek": "The Chinese Manufacturers' Association event runs until January 4 with more than 900 booths across 11 zones, open daily from 11am."
+      },
+      "zh": {
+        "headline": "第60屆工展會在維園繼續舉行",
+        "dek": "由中華廠商聯合會舉辦的戶外博覽會設逾900個攤位，分11個主題區，展期至1月4日，每日早上11時開放。"
+      }
+    },
     {
       "id": "2026-12-17-ich-bearers-announced",
       "published_at": "2026-12-17T00:03:00+08:00",
@@ -2204,119 +2273,6 @@
       "zh": {
         "headline": "西九聖誕活動藝術公園持續至明年一月 設12米聖誕樹",
         "dek": "免費海濱節目至1月3日，指定日子設聖誕市集，並有逾百場表演。"
-      }
-    },
-    {
-      "id": "2026-12-14-apicta-awards-2026-hk-wins",
-      "published_at": "2026-12-14T02:02:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "apicta",
-        "innovation",
-        "education"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-apicta-awards-2026-hk-wins.json",
-      "en": {
-        "headline": "Hong Kong teams win 14 awards at Asia Pacific ICT Awards 2026",
-        "dek": "The Hong Kong Computer Society led 20 teams that secured seven winner awards, tying for the most among 15 economies at the Jakarta event."
-      },
-      "zh": {
-        "headline": "港隊亞太資訊及通訊科技大獎奪14獎 大獎數目並列第一",
-        "dek": "香港電腦學會帶領20隊參賽，在雅加達賽事中奪得七個大獎，與其他經濟體並列最多。"
-      }
-    },
-    {
-      "id": "2026-12-14-fifth-plenum-seminar-dec14",
-      "published_at": "2026-12-14T02:02:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "government",
-        "seminar",
-        "central-government"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-fifth-plenum-seminar-dec14.json",
-      "en": {
-        "headline": "Government hosts seminar on Fifth Plenum spirit this morning",
-        "dek": "Two central delegation members will address Hong Kong officials and community representatives from 9:30 a.m. at the Central Government Offices."
-      },
-      "zh": {
-        "headline": "政府今早舉辦二十屆五中全會精神研討會",
-        "dek": "中央宣講團兩名成員將於上午九時三十分在政府總部向香港管治團隊及各界代表致辭。"
-      }
-    },
-    {
-      "id": "2026-12-14-lifestyle-building-safety-weeks-exhibition",
-      "published_at": "2026-12-14T02:02:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "building-safety",
-        "exhibition",
-        "west-kowloon",
-        "public-education"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-lifestyle-building-safety-weeks-exhibition.json",
-      "en": {
-        "headline": "Building Safety Weeks roving exhibition opens today at West Kowloon offices",
-        "dek": "The Buildings Department exhibition runs until 18 December at its headquarters, covering renovation, window safety and major repairs through interactive displays."
-      },
-      "zh": {
-        "headline": "樓宇安全周巡迴展覽今日西九龍政府合署展開",
-        "dek": "屋宇署總部展覽至本月十八日，透過互動遊戲介紹家居裝修、窗戶安全及大維修注意事項。"
-      }
-    },
-    {
-      "id": "2026-12-14-lcsd-sham-shui-po-sports-ground-cleaner-replaced",
-      "published_at": "2026-12-14T00:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lcsd",
-        "sham-shui-po",
-        "sports-ground",
-        "cleaner",
-        "death"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-lcsd-sham-shui-po-sports-ground-cleaner-replaced.json",
-      "en": {
-        "headline": "LCSD replaces cleaner after man found dead in sports ground toilet",
-        "dek": "The department ordered the contractor to replace an outsourced cleaner who noticed a locked cubicle for three nights without reporting it; the 45-year-old was found on Friday."
-      },
-      "zh": {
-        "headline": "康文署要求承辦商撤換深水埗運動場外判清潔工",
-        "dek": "署方經初步調查，同一外判員工連續數晚發現廁格反鎖未上報，已要求即時撤換；45歲男子周五被發現倒斃。"
-      }
-    },
-    {
-      "id": "2026-12-14-lifestyle-brands-products-expo-continues",
-      "published_at": "2026-12-14T00:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "expo",
-        "victoria-park",
-        "causeway-bay",
-        "shopping"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-lifestyle-brands-products-expo-continues.json",
-      "en": {
-        "headline": "60th Brands and Products Expo continues at Victoria Park through early January",
-        "dek": "The Chinese Manufacturers' Association event runs daily until 4 January at the Causeway Bay park, with more than 900 outdoor booths across 11 zones."
-      },
-      "zh": {
-        "headline": "第60屆工展會維園續舉至明年初",
-        "dek": "中華廠商聯合會舉辦的工展會於銅鑼灣維多利亞公園舉行至明年一月四日，設逾900個撰位分十一個展區。"
       }
     }
   ]
