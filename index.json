@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-16T17:15:39+08:00",
+  "generated_at": "2026-12-16T18:09:41+08:00",
   "live_window_hours": 72,
-  "count": 102,
+  "count": 104,
   "articles": [
+    {
+      "id": "2026-12-16-illicit-cigarettes-joint-operation",
+      "published_at": "2026-12-16T18:08:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "customs",
+        "smuggling",
+        "crime",
+        "cigarettes"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-illicit-cigarettes-joint-operation.json",
+      "en": {
+        "headline": "Customs seize 100 million suspected illicit cigarettes in joint operation",
+        "dek": "Hong Kong, mainland and Australian officers seized the cigarettes over three months; one man was arrested in Hong Kong and the haul would have attracted more than HK$700 million in tax."
+      },
+      "zh": {
+        "headline": "海關聯同內地及澳洲檢獲約一億支懷疑私煙",
+        "dek": "三地過去三個月聯合行動檢獲約一億支未完稅香煙，香港拘捕一名內地男子，估計逃稅逾七億港元。"
+      }
+    },
+    {
+      "id": "2026-12-16-privacy-law-48h-notification-proposal",
+      "published_at": "2026-12-16T18:08:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "privacy",
+        "data-breach",
+        "legislation",
+        "legislative-council"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-privacy-law-48h-notification-proposal.json",
+      "en": {
+        "headline": "Government proposes 48-hour mandatory data-breach reporting and fines up to HK$8 million",
+        "dek": "Data users would have to notify the privacy commissioner and affected people within 48 hours; processors would also be regulated directly under the overhaul."
+      },
+      "zh": {
+        "headline": "政府建議引入48小時強制資料外洩通報 最高罰款800萬或營業額一成",
+        "dek": "資料使用者須在察覺外洩後48小時內通報私隱專員及受影響人士，資料處理者亦會直接受規管。"
+      }
+    },
     {
       "id": "2026-12-16-g19-superyacht-marina-proposal",
       "published_at": "2026-12-16T16:25:00+08:00",
