@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-16T18:09:41+08:00",
+  "generated_at": "2026-12-16T20:24:14+08:00",
   "live_window_hours": 72,
   "count": 104,
   "articles": [
+    {
+      "id": "2026-12-16-e-channel-age-expansion",
+      "published_at": "2026-12-16T20:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "immigration",
+        "e-channel",
+        "airport",
+        "travel"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-e-channel-age-expansion.json",
+      "en": {
+        "headline": "Immigration Department expands e-channel service to 7-year-olds from Thursday",
+        "dek": "Eligible holders of visa identity documents aged 7 to 10 and at least 1.1 metres tall can use face-recognition channels without prior registration; airport flight token services also lower the age limit."
+      },
+      "zh": {
+        "headline": "入境處明日起擴展e-道至七歲持簽證身份書人士",
+        "dek": "七至十歲、身高1.1米或以上並持有效簽證身份書的香港居民可免登記使用容貌識別e-道；機場登機易及容易飛服務年齡亦下調至七歲。"
+      }
+    },
+    {
+      "id": "2026-12-16-hotpot-carbon-monoxide",
+      "published_at": "2026-12-16T20:20:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "carbon-monoxide",
+        "hotpot",
+        "chp"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-hotpot-carbon-monoxide.json",
+      "en": {
+        "headline": "Four people suffer carbon monoxide poisoning in two hotpot cases",
+        "dek": "A 32-year-old woman fell ill at a Causeway Bay restaurant while three others became sick at home; one briefly lost consciousness and received hyperbaric treatment."
+      },
+      "zh": {
+        "headline": "兩宗打邊爐疑一氧化碳中毒個案 四人受影響",
+        "dek": "銅鑼灣食肆一名32歲女子及家中三人出現不適，其中一人一度失去知覺並接受高壓氧治療，衛生防護中心提醒保持通風。"
+      }
+    },
+    {
+      "id": "2026-12-16-kai-tak-transit-tender",
+      "published_at": "2026-12-16T20:20:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "kai-tak",
+        "infrastructure",
+        "sun-hung-kai"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-kai-tak-transit-tender.json",
+      "en": {
+        "headline": "Sun Hung Kai-led consortium wins HK$3.3 billion Kai Tak transit tender",
+        "dek": "The joint venture with Transport International will finance, build and operate the 3.5-kilometre elevated system linking the cruise terminal to the MTR station, with operations expected in 2031."
+      },
+      "zh": {
+        "headline": "新地及載通合組公司投得啟德智慧綠色運輸系統標書",
+        "dek": "33億元項目全長3.5公里設六個高架站，連接郵輪碼頭與港鐵站，預計2031年通車，單程票價約6元多。"
+      }
+    },
     {
       "id": "2026-12-16-illicit-cigarettes-joint-operation",
       "published_at": "2026-12-16T18:08:00+08:00",
@@ -2278,75 +2344,6 @@
       "zh": {
         "headline": "中青調查：近半青年感社交孤立 逾七成半自評睡眠不足",
         "dek": "香港中華基督教青年會調查2783名10至24歲青年，49.2%有時或經常感到社交孤立，76.4%自評睡眠不足，當中逾四成屬主動熬夜爭取私人時間。"
-      }
-    },
-    {
-      "id": "2026-12-13-customs-airport-endangered-turtles",
-      "published_at": "2026-12-13T18:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "airport",
-        "endangered-species",
-        "turtles",
-        "smuggling"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-customs-airport-endangered-turtles.json",
-      "en": {
-        "headline": "Customs seize 13 live endangered turtles at airport from US parcel",
-        "dek": "Hong Kong Customs found the suspected scheduled species, valued at about HK$15,000, inside a parcel declared as ceramic mugs at Hong Kong International Airport on Sunday."
-      },
-      "zh": {
-        "headline": "海關機場檢獲13隻懷疑瀕危活龜 來自美國包裹",
-        "dek": "海關周日於香港國際機場在一件報稱載有陶瓷杯的包裹內發現13隻懷疑受管制瀕危物種活龜，估計市值約1萬5千元。"
-      }
-    },
-    {
-      "id": "2026-12-13-east-kowloon-traffic-enforcement-arrests",
-      "published_at": "2026-12-13T18:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "east-kowloon",
-        "traffic",
-        "drug-driving",
-        "arrests"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-east-kowloon-traffic-enforcement-arrests.json",
-      "en": {
-        "headline": "Police arrest 12 drivers in East Kowloon traffic crackdown",
-        "dek": "East Kowloon traffic officers arrested 12 local drivers aged 30 to 59 over a week for suspected drug driving, driving while disqualified and related offences using a new intelligence system."
-      },
-      "zh": {
-        "headline": "東九龍警方一周執法拘12名司機 涉毒駕及停牌駕駛",
-        "dek": "東九龍交通部代號「智曈」行動過去一周拖捕12名30至59歲本地司機，涉嫌毒後駕駛、停牌期間駕駛等罪，並使用新情報系統。"
-      }
-    },
-    {
-      "id": "2026-12-13-ka-ying-rising-hong-kong-sprint-hat-trick",
-      "published_at": "2026-12-13T18:10:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "racing",
-        "sha-tin",
-        "ka-ying-rising",
-        "hong-kong-sprint",
-        "hkjc"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-ka-ying-rising-hong-kong-sprint-hat-trick.json",
-      "en": {
-        "headline": "Ka Ying Rising wins third Longines Hong Kong Sprint at Sha Tin",
-        "dek": "The David Hayes-trained sprinter, ridden by Zac Purton, became the first horse to win the Group One race three times, beating Raging Blizzard by two and a quarter lengths."
-      },
-      "zh": {
-        "headline": "嘉應高升沙田奪得第三屆浪琴香港短途錦標",
-        "dek": "大衛希斯訓練、潘頓策騎的短途馬成為首匹三度勝出一級賽的馬匹，以兩個半馬位擊敗烈風。"
       }
     }
   ]
