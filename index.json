@@ -1,8 +1,51 @@
 {
-  "generated_at": "2026-12-16T10:12:42+08:00",
+  "generated_at": "2026-12-16T12:11:10+08:00",
   "live_window_hours": 72,
-  "count": 101,
+  "count": 99,
   "articles": [
+    {
+      "id": "2026-12-16-emergency-alert-system-test",
+      "published_at": "2026-12-16T12:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "sai-kung",
+        "emergency-alert",
+        "security-bureau"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-emergency-alert-system-test.json",
+      "en": {
+        "headline": "Government to test emergency alert system in Sai Kung on 6 January",
+        "dek": "The test will send a message to phones in the Lai Chi Chong area at 1 pm, with a 10-second sound and vibration, and the message will state it is only a test."
+      },
+      "zh": {
+        "headline": "政府下月六日西貢荔枝莊測試緊急警示系統",
+        "dek": "測試將於下午一時進行，身處荔枝莊一帶的市民手機可能收到十秒聲響及震動的測試訊息，訊息會列明屬測試性質。"
+      }
+    },
+    {
+      "id": "2026-12-16-mtr-tst-train-smoke",
+      "published_at": "2026-12-16T12:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "mtr",
+        "tsuen-wan-line",
+        "tsim-sha-tsui"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-mtr-tst-train-smoke.json",
+      "en": {
+        "headline": "MTR train emits smoke at Tsim Sha Tsui Station over suspected braking issue",
+        "dek": "Passengers on a Tsuen Wan-bound train had to get off on Wednesday morning after smoke was reported; no one was injured and the train returned to a depot."
+      },
+      "zh": {
+        "headline": "港鐵尖沙咀站往荃灣列車疑制動問題冒煙 乘客須落車",
+        "dek": "星期三上午約九時四十六分，警方接報尖沙咀站有列車事故，一列往荃灣方向列車懷疑因制動問題冒煙，無人受傷。"
+      }
+    },
     {
       "id": "2026-12-16-hang-seng-opens-year-low",
       "published_at": "2026-12-16T10:15:00+08:00",
@@ -2194,96 +2237,6 @@
       "zh": {
         "headline": "天文台料工作周大致多雲轉涼 早晚稍涼",
         "dek": "香港天文台表示，東北季候風影響下，周一起天氣轉涼，大致多雲，稍後數日有一兩陣雨，早晚稍涼至清涼。"
-      }
-    },
-    {
-      "id": "2026-12-13-cheung-sha-wan-pit-fall-rescue",
-      "published_at": "2026-12-13T12:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "industrial-accident",
-        "sham-shui-po",
-        "construction",
-        "fire-services",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-cheung-sha-wan-pit-fall-rescue.json",
-      "en": {
-        "headline": "Firefighters rescue two workers from pit at Cheung Sha Wan construction site",
-        "dek": "Two men who fell into a roughly five-metre pit at a Sham Shui Po site on Sunday morning were rescued after about two hours; one was conscious on the way to hospital while the other remained unconscious amid reports of…"
-      },
-      "zh": {
-        "headline": "長沙灣道地盤兩男工墮深坑約兩小時後獲救 一清醒一昏迷",
-        "dek": "周日上午約8時40分，深水埗長沙灣道280至284號地盤兩名男工人墮入約5米深坑昏迷，消防約兩小時後救出；一人清醒送往明愛醫院，另一人仍昏迷，現場測得不明氣體。"
-      }
-    },
-    {
-      "id": "2026-12-13-lifestyle-discovery-bay-christmas-market-final",
-      "published_at": "2026-12-13T12:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "discovery-bay",
-        "market",
-        "christmas",
-        "handmade"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-lifestyle-discovery-bay-christmas-market-final.json",
-      "en": {
-        "headline": "Discovery Bay Christmas Market holds final day at DB Plaza",
-        "dek": "The Handmade Hong Kong market featuring local makers runs until 6 p.m. today at Discovery Bay Plaza, closing the organisers' last Christmas market series of 2026."
-      },
-      "zh": {
-        "headline": "愉景灣聖誕市集今日最後一日 於愉景廣場舉行至下午6時",
-        "dek": "Handmade Hong Kong主辦的愉景灣聖誕市集今日於愉景灣廣場繼續舉行至下午6時，為2026年該系列最後一場市集。"
-      }
-    },
-    {
-      "id": "2026-12-13-amber-rainstorm-warning-dec13",
-      "published_at": "2026-12-13T10:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "rainstorm",
-        "amber",
-        "hko"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-amber-rainstorm-warning-dec13.json",
-      "en": {
-        "headline": "Observatory issues Amber Rainstorm Warning amid heavy showers",
-        "dek": "The Hong Kong Observatory issued the Amber Rainstorm Warning Signal at 9:50 a.m. on Sunday, saying heavy rain exceeding 30 millimetres an hour has fallen or is expected and is likely to continue."
-      },
-      "zh": {
-        "headline": "天文台上午9時50分發出黃色暴雨警告信號",
-        "dek": "香港天文台於周日上午9時50分發出黃色暴雨警告信號，指本港廣泛地區已錄得或預期有超過每小時30毫米的大雨，並可能持續。"
-      }
-    },
-    {
-      "id": "2026-12-13-thunderstorm-warning-dec13",
-      "published_at": "2026-12-13T10:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "thunderstorm",
-        "hko",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-thunderstorm-warning-dec13.json",
-      "en": {
-        "headline": "Observatory issues Thunderstorm Warning valid until 11:30 a.m.",
-        "dek": "The Hong Kong Observatory issued a Thunderstorm Warning at 9:20 a.m. on Sunday that remains in force until 11:30 a.m., with isolated squally thunderstorms and gusts reaching 70 kilometres per hour possible."
-      },
-      "zh": {
-        "headline": "天文台發出雷暴警告 有效至上午11時30分",
-        "dek": "香港天文台於周日上午9時20分發出雷暴警告，有效至上午11時30分，預期香港有局部狂風雷暴，陣風可達每小時70公里。"
       }
     }
   ]
