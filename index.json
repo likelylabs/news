@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-16T22:17:49+08:00",
+  "generated_at": "2026-12-17T00:04:07+08:00",
   "live_window_hours": 72,
-  "count": 101,
+  "count": 103,
   "articles": [
+    {
+      "id": "2026-12-17-ich-bearers-announced",
+      "published_at": "2026-12-17T00:03:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "culture",
+        "heritage",
+        "lcsd",
+        "intangible-cultural-heritage"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-ich-bearers-announced.json",
+      "en": {
+        "headline": "LCSD announces first cohort of intangible cultural heritage bearers",
+        "dek": "The Intangible Cultural Heritage Office recognised 21 individuals and 15 groups for 18 traditions including Cantonese opera, fire dragon dances and milk tea-making."
+      },
+      "zh": {
+        "headline": "康文署公布首批非物質文化遺產傳承人",
+        "dek": "非遺辦事處認定21名個人及15個群體傳承人，涵蓋粵劇、舞火龍及港式奶茶制作等共18個項目。"
+      }
+    },
+    {
+      "id": "2026-12-17-wong-tai-sin-mtr-smoke",
+      "published_at": "2026-12-17T00:03:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "mtr",
+        "wong-tai-sin",
+        "transport",
+        "smoke"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-wong-tai-sin-mtr-smoke.json",
+      "en": {
+        "headline": "MTR investigates smoke report at Wong Tai Sin station platform",
+        "dek": "Police said they received a report of smoke at the Kwun Tong line station around 9.50 pm on Wednesday; officers found no fire and no injuries."
+      },
+      "zh": {
+        "headline": "港鐵調查黃大仙站月台冒煙報告",
+        "dek": "警方指星期三晚上約7時50分接報觀塘綫車站冒煙，到場後未發現火警，無人受傷。"
+      }
+    },
     {
       "id": "2026-12-16-infant-flu-death",
       "published_at": "2026-12-16T22:15:00+08:00",
