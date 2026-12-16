@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-16T14:13:44+08:00",
+  "generated_at": "2026-12-16T16:25:45+08:00",
   "live_window_hours": 72,
-  "count": 103,
+  "count": 102,
   "articles": [
+    {
+      "id": "2026-12-16-g19-superyacht-marina-proposal",
+      "published_at": "2026-12-16T16:25:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "politics",
+        "transport",
+        "tourism",
+        "west-kowloon",
+        "legislative-council"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-g19-superyacht-marina-proposal.json",
+      "en": {
+        "headline": "G19 lawmakers propose superyacht marina along West Kowloon waterfront",
+        "dek": "The bloc suggests converting surplus berths at the China Ferry Terminal into a facility for more than 200 vessels, potentially operational within five years."
+      },
+      "zh": {
+        "headline": "G19議員建議西九海濱建超級遊艇碼頭",
+        "dek": "議員團建議將中港城碼頭剩餘泊位改建，容納逾二百艘遊艇，估計五年內可運作。"
+      }
+    },
+    {
+      "id": "2026-12-16-hang-seng-closes-down",
+      "published_at": "2026-12-16T16:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hang-seng",
+        "stocks",
+        "market",
+        "hkex"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-hang-seng-closes-down.json",
+      "en": {
+        "headline": "Hang Seng Index closes 169 points lower at 21956",
+        "dek": "The benchmark fell 0.77 percent on Wednesday after hitting a year low of 21714 earlier in the session."
+      },
+      "zh": {
+        "headline": "恒指收市跌169點報21956點",
+        "dek": "恒生指數星期三全日下跌0.77%，早段曾創今年新低21714點。"
+      }
+    },
+    {
+      "id": "2026-12-16-tsuen-wan-missing-man-found",
+      "published_at": "2026-12-16T16:25:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "police",
+        "tsuen-wan",
+        "missing-person"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-tsuen-wan-missing-man-found.json",
+      "en": {
+        "headline": "Police find missing 54-year-old man from Tsuen Wan at Caritas Hospital",
+        "dek": "Lau Wai-man was located on Wednesday with abrasions to his head, hands and feet; police said the case is not suspicious."
+      },
+      "zh": {
+        "headline": "荃灣失蹤五十四歲男子於明愛醫院尋回",
+        "dek": "劉偉民星期三被尋回，頭部、手部及腳部有擦傷，警方指案件沒有可疑。"
+      }
+    },
     {
       "id": "2026-12-16-hang-seng-afternoon-narrows",
       "published_at": "2026-12-16T14:13:00+08:00",
@@ -2235,98 +2303,6 @@
       "zh": {
         "headline": "嘉應高升沙田奪得第三屆浪琴香港短途錦標",
         "dek": "大衛希斯訓練、潘頓策騎的短途馬成為首匹三度勝出一級賽的馬匹，以兩個半馬位擊敗烈風。"
-      }
-    },
-    {
-      "id": "2026-12-13-mtr-tsuen-wan-line-foreign-object-delay",
-      "published_at": "2026-12-13T16:25:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "mtr",
-        "tsuen-wan-line",
-        "delay",
-        "lai-king",
-        "kwai-fong"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-mtr-tsuen-wan-line-foreign-object-delay.json",
-      "en": {
-        "headline": "MTR Tsuen Wan Line delays ease after foreign object removed from power lines",
-        "dek": "The MTR Corporation said an object on overhead power lines between Lai King and Kwai Fong stations caused 15- to 20-minute delays on Sunday afternoon; the object was removed by about 1:50 p.m. and services were…"
-      },
-      "zh": {
-        "headline": "荃灣線架空電纜異物已移除 列車服務逐步回復正常",
-        "dek": "港鐵表示，周日下午荔景至葵芳站之間架空電纜發現外來物件，來往中環及荃灣車程額外增加15至20分鐘；約下午1時50分物件已移除，服務逐步回復正常。"
-      }
-    },
-    {
-      "id": "2026-12-13-paul-chan-budget-consultation-2027-28",
-      "published_at": "2026-12-13T16:25:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "budget",
-        "paul-chan",
-        "consultation",
-        "economy",
-        "innovation"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-paul-chan-budget-consultation-2027-28.json",
-      "en": {
-        "headline": "Financial Secretary launches public consultation on 2027-28 Budget",
-        "dek": "Paul Chan said the government will match funding to the first five-year plan and Policy Address while managing finances prudently, as consultation begins under the theme of innovation making life better."
-      },
-      "zh": {
-        "headline": "財政司司長展開2027-28年度財政預算案公眾諮詢",
-        "dek": "陳茂波表示，政府會確保首個五年規劃及施政報告政策有相應資源配合，同時審慎理財，諮詢主題為創新讓生活更美好。"
-      }
-    },
-    {
-      "id": "2026-12-13-cheung-sha-wan-pit-fall-death",
-      "published_at": "2026-12-13T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "industrial-accident",
-        "sham-shui-po",
-        "construction",
-        "death",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-cheung-sha-wan-pit-fall-death.json",
-      "en": {
-        "headline": "One worker dies after falling into pit at Cheung Sha Wan construction site",
-        "dek": "Police said one of two male workers who fell into a roughly five-metre pit at a Sham Shui Po site on Sunday morning has died; the other regained consciousness and was taken to hospital."
-      },
-      "zh": {
-        "headline": "長沙灣道地盤兩男工墮深坑 其中一人證實死亡",
-        "dek": "警方表示，周日上午深水埗長沙灣道地盤兩名男工人墮入約5米深坑，其中一人證實死亡，另一人清醒送院。"
-      }
-    },
-    {
-      "id": "2026-12-13-workweek-weather-outlook-dec14-18",
-      "published_at": "2026-12-13T14:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "outlook",
-        "monsoon",
-        "cooler"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-workweek-weather-outlook-dec14-18.json",
-      "en": {
-        "headline": "Observatory forecasts cooler and mainly cloudy conditions for the work week",
-        "dek": "The Hong Kong Observatory said the northeast monsoon will bring slightly cooler mornings and nights from Monday, with mainly cloudy skies and occasional rain patches later in the week."
-      },
-      "zh": {
-        "headline": "天文台料工作周大致多雲轉涼 早晚稍涼",
-        "dek": "香港天文台表示，東北季候風影響下，周一起天氣轉涼，大致多雲，稍後數日有一兩陣雨，早晚稍涼至清涼。"
       }
     }
   ]
