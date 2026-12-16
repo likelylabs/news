@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-16T08:09:14+08:00",
+  "generated_at": "2026-12-16T10:12:42+08:00",
   "live_window_hours": 72,
-  "count": 98,
+  "count": 101,
   "articles": [
+    {
+      "id": "2026-12-16-hang-seng-opens-year-low",
+      "published_at": "2026-12-16T10:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "hang-seng",
+        "stocks",
+        "market",
+        "hkex"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-hang-seng-opens-year-low.json",
+      "en": {
+        "headline": "Hang Seng Index opens at 21807 points, a new low for the year",
+        "dek": "The benchmark fell 318 points or 1.44 percent at the start of trade on Wednesday, also breaking below the 22000 level."
+      },
+      "zh": {
+        "headline": "恒指競價時段報21807點 創今年新低跌318點",
+        "dek": "恒生指數星期三開市報21807點，跌318點或1.44%，失守兩萬二關口。"
+      }
+    },
+    {
+      "id": "2026-12-16-lifestyle-maxims-palace-moko",
+      "published_at": "2026-12-16T10:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "opening",
+        "mong-kok",
+        "dim-sum"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-lifestyle-maxims-palace-moko.json",
+      "en": {
+        "headline": "Maxim's Palace opens seventh branch at MOKO in Mong Kok",
+        "dek": "The new outlet keeps hand-pushed dim sum carts and adds live suckling pig carving and a dim sum academy."
+      },
+      "zh": {
+        "headline": "美心皇宮旺角MOKO第七間分店開業",
+        "dek": "新店保留手推點心車，並設現場燒乳豬及點心學院。"
+      }
+    },
+    {
+      "id": "2026-12-16-weee-park-appliance-donation-hack",
+      "published_at": "2026-12-16T10:15:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "data-breach",
+        "privacy",
+        "epd",
+        "cybersecurity"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-weee-park-appliance-donation-hack.json",
+      "en": {
+        "headline": "EPD contractor system hacked, data of 5400 appliance donors affected",
+        "dek": "The Environmental Protection Department said a WEEE·PARK donation application system under internal testing was breached, involving names, phones, addresses and partial ID numbers."
+      },
+      "zh": {
+        "headline": "環保署承辦商電器捐贈系統遭入侵 涉約5400名申請人資料",
+        "dek": "環保署公布WEEE·PARK電器捐贈申請系統被黑客非法進入，涉及申請人姓名、電話、地址及部分身份證明文件號碼。"
+      }
+    },
     {
       "id": "2026-12-16-causeway-bay-nursing-room-vaping-report",
       "published_at": "2026-12-16T08:10:00+08:00",
