@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-16T04:17:12+08:00",
+  "generated_at": "2026-12-16T08:09:14+08:00",
   "live_window_hours": 72,
-  "count": 99,
+  "count": 98,
   "articles": [
+    {
+      "id": "2026-12-16-causeway-bay-nursing-room-vaping-report",
+      "published_at": "2026-12-16T08:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "police",
+        "vaping",
+        "causeway-bay",
+        "students"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-causeway-bay-nursing-room-vaping-report.json",
+      "en": {
+        "headline": "Parent reports students suspected of vaping in Causeway Bay mall nursing room",
+        "dek": "A social media user filed an online police report after finding secondary students in a baby-care room with a strong fruity smell, though video did not show active use."
+      },
+      "zh": {
+        "headline": "銅鑼灣商場育嬰室疑有中學生聚集 家長聞果味煙霧向警方網上報案",
+        "dek": "有市民指至少五名學生佔用哺乳室，開門後聞到濃烈水果煙味，已向商場管理處投訴並網上報案。"
+      }
+    },
+    {
+      "id": "2026-12-16-lifestyle-airport-express-winter-promo",
+      "published_at": "2026-12-16T08:10:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "lifestyle",
+        "transport",
+        "mtr",
+        "airport-express",
+        "fares"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-16/2026-12-16-lifestyle-airport-express-winter-promo.json",
+      "en": {
+        "headline": "MTR launches Airport Express winter fares with free rides for children until mid-February",
+        "dek": "Students and seniors get half-price between the city and the airport, with new same-day return prices to AsiaWorld-Expo starting in January."
+      },
+      "zh": {
+        "headline": "港鐵推出機場快綫冬日優惠 小童免費至明年二月中",
+        "dek": "學生及長者往返機場半價，明年一月起亞博館即日來回成人票價由青衣低至五十三元。"
+      }
+    },
     {
       "id": "2026-12-16-cash-old-site-data-incident",
       "published_at": "2026-12-16T04:20:00+08:00",
@@ -2169,74 +2215,6 @@
       "zh": {
         "headline": "天文台發出雷暴警告 有效至上午11時30分",
         "dek": "香港天文台於周日上午9時20分發出雷暴警告，有效至上午11時30分，預期香港有局部狂風雷暴，陣風可達每小時70公里。"
-      }
-    },
-    {
-      "id": "2026-12-13-lifestyle-brands-products-expo-day2",
-      "published_at": "2026-12-13T08:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "victoria-park",
-        "expo",
-        "causeway-bay",
-        "shopping"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-lifestyle-brands-products-expo-day2.json",
-      "en": {
-        "headline": "Brands and Products Expo continues at Victoria Park on second day",
-        "dek": "The 60th Hong Kong Brands and Products Expo runs until 4 January at Victoria Park with more than 900 booths, daily free entry after 7pm, and special activities on Sunday."
-      },
-      "zh": {
-        "headline": "第60屆工展會維園第二日繼續舉行 900多攤位開放",
-        "dek": "第60屆香港工展會於銅鑼灣維多利亞公園舉行至1月4日，設超過900個攤位，每日晚上7時後免費入場，周日有多項活動。"
-      }
-    },
-    {
-      "id": "2026-12-13-strong-monsoon-signal-cancelled",
-      "published_at": "2026-12-13T08:05:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "monsoon",
-        "hko",
-        "wind"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-strong-monsoon-signal-cancelled.json",
-      "en": {
-        "headline": "Observatory cancels Strong Monsoon Signal after overnight easterlies",
-        "dek": "The Hong Kong Observatory cancelled the Strong Monsoon Signal at 6:15 a.m. on Sunday after it had been in force since Saturday evening for strong easterly winds."
-      },
-      "zh": {
-        "headline": "天文台上午6時15分取消強烈季候風信號",
-        "dek": "強烈季候風信號自周六晚10時15分生效後，於周日上午6時15分取消，此前預期偏東強風及離岸陣風可達烈風程度。"
-      }
-    },
-    {
-      "id": "2026-12-13-yau-tong-smoking-dispute-arrests",
-      "published_at": "2026-12-13T08:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "yau-tong",
-        "police",
-        "assault",
-        "lei-yue-mun"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-13/2026-12-13-yau-tong-smoking-dispute-arrests.json",
-      "en": {
-        "headline": "Two men arrested after Yau Tong smoking dispute turns violent",
-        "dek": "Police arrested two neighbours at Lei Yue Mun Estate early Sunday after a dispute over smoking escalated, with one allegedly using a metal ruler and the other a samurai sword."
-      },
-      "zh": {
-        "headline": "油塘鯉魚門邨兩男因吸煙爭執持鐵尺及武士刀互襲被捕",
-        "dek": "周日凌晨約1時，油塘鯉魚門邨兩名鄰居因吸煙問題起爭執，一人持約50厘米鐵尺、另一人持約80厘米武士刀互襲，雙雙受傷被捕。"
       }
     }
   ]
