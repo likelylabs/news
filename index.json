@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-17T16:25:18+08:00",
+  "generated_at": "2026-12-17T18:10:11+08:00",
   "live_window_hours": 72,
-  "count": 104,
+  "count": 106,
   "articles": [
+    {
+      "id": "2026-12-17-erb-to-upskill-ai-programme",
+      "published_at": "2026-12-17T18:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "education",
+        "ai",
+        "labour",
+        "skills-training"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-erb-to-upskill-ai-programme.json",
+      "en": {
+        "headline": "Employees Retraining Board to become Upskill Hong Kong and launch AI courses",
+        "dek": "From 1 April the body will offer about 100 free AI skills courses over 18 months expected to reach at least 40,000 employees, with no academic entry requirements."
+      },
+      "zh": {
+        "headline": "僱員再培訓局明年4月易名技能提升局 推AI技能計劃",
+        "dek": "計劃為期18個月提供約100項免費課程，預計惠及至少4萬名僱員，不設學歷限制。"
+      }
+    },
+    {
+      "id": "2026-12-17-hong-kong-gold-association-established",
+      "published_at": "2026-12-17T18:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "gold",
+        "precious-metals",
+        "finance",
+        "christopher-hui"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-hong-kong-gold-association-established.json",
+      "en": {
+        "headline": "Hong Kong Gold Association formally established to bridge government and industry",
+        "dek": "Secretary for Financial Services and the Treasury Christopher Hui welcomed the new body, which plans membership recruitment early next year and full operations within 2027."
+      },
+      "zh": {
+        "headline": "港金協會正式成立 許正宇指可發揮橋樑作用",
+        "dek": "財庫局局長歡迎新組織成立，協會預計明年初招募會員，明年內全面運作。"
+      }
+    },
+    {
+      "id": "2026-12-17-over-700-smes-ai-security-scan",
+      "published_at": "2026-12-17T18:10:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "cybersecurity",
+        "ai",
+        "sme",
+        "sun-dong"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-over-700-smes-ai-security-scan.json",
+      "en": {
+        "headline": "More than 700 SMEs and NGOs sign up for free AI security scans",
+        "dek": "Secretary for Innovation, Technology and Industry Sun Dong said the figure rose from about 600 amid a recent surge in cyberattacks affecting millions of people."
+      },
+      "zh": {
+        "headline": "逾700間中小企及非政府機構申請免費AI保安掃描",
+        "dek": "創新科技及工業局局長孫東表示，數字由約600宗上升，正值本港近期網絡攻擊頻發。"
+      }
+    },
+    {
+      "id": "2026-12-17-unemployment-holds-3-8",
+      "published_at": "2026-12-17T18:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "unemployment",
+        "labour",
+        "economy",
+        "census-statistics"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-unemployment-holds-3-8.json",
+      "en": {
+        "headline": "Unemployment rate holds at 3.8 percent for September to November",
+        "dek": "The seasonally adjusted rate stayed unchanged while underemployment fell slightly to 1.9 percent, with total employed persons at about 3.65 million."
+      },
+      "zh": {
+        "headline": "9月至11月失業率維持3.8% 就業不足率微跌至1.9%",
+        "dek": "經季節性調整失業率與上期相同，總就業人數約365萬，失業人數減少約4600人。"
+      }
+    },
     {
       "id": "2026-12-17-ai-welfare-lab-privacy",
       "published_at": "2026-12-17T16:30:00+08:00",
@@ -2295,52 +2383,6 @@
       "zh": {
         "headline": "葵涌新豐中心火警三名女子受傷",
         "dek": "警方表示現場曾傳出爆炸聲，初步懷疑電磁爐爆炸引致，其中兩人昏迷送院。"
-      }
-    },
-    {
-      "id": "2026-12-14-had-inspector-bribery-court-mention",
-      "published_at": "2026-12-14T16:35:00+08:00",
-      "updated_at": "2026-12-14T16:45:00+08:00",
-      "category": "crime",
-      "tags": [
-        "crime",
-        "icac",
-        "government",
-        "court",
-        "bribery"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-had-inspector-bribery-court-mention.json",
-      "en": {
-        "headline": "Home Affairs inspector appears in court over bribery allegations",
-        "dek": "ICAC told Eastern Court it would seek advice on further charges against Liu Kam-cheong and five others over alleged advantages linked to district works."
-      },
-      "zh": {
-        "headline": "民政總署工程督察涉賄案東區法院提堂",
-        "dek": "廉政公署表示將就廖錦昌及五名共議被告是否加控徵詢法律意見，案件涉及地區小型工程合約。"
-      }
-    },
-    {
-      "id": "2026-12-14-lcsd-hkzbg-ovt-removal",
-      "published_at": "2026-12-14T16:35:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "lcsd",
-        "trees",
-        "central",
-        "safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-lcsd-hkzbg-ovt-removal.json",
-      "en": {
-        "headline": "LCSD to remove 17-metre old tree at Zoological Gardens next Monday",
-        "dek": "The Chinese mahogany, listed as an old and valuable tree, has a hollow trunk and poses a collapse risk in a busy area, the department said."
-      },
-      "zh": {
-        "headline": "康文署下周一移除動植物公園十七米香椿古樹",
-        "dek": "該樹列入古樹名木冊，樹幹中空且位於人車繁忙處，有倒塌風險，署方為保障公眾安全決定移除。"
       }
     }
   ]
