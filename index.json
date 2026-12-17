@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-17T22:13:40+08:00",
+  "generated_at": "2026-12-18T00:03:49+08:00",
   "live_window_hours": 72,
   "count": 102,
   "articles": [
+    {
+      "id": "2026-12-18-kwun-tong-community-living-room-opens",
+      "published_at": "2026-12-18T00:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "kwun-tong",
+        "subdivided-flats",
+        "social-welfare"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-kwun-tong-community-living-room-opens.json",
+      "en": {
+        "headline": "Kwun Tong Community Living Room opens as 11th this year",
+        "dek": "Chief Secretary Chan Kwok-ki said the 2,500-square-foot facility is expected to serve 270 subdivided-flat households and about 43,000 visits annually."
+      },
+      "zh": {
+        "headline": "觀塘社區客廳開幕 今年已開11間",
+        "dek": "政務司司長陳國基表示，新客廳實用面積約2500平方呎，預計可服務270個劎房戶，全年約4.3萬人次。"
+      }
+    },
+    {
+      "id": "2026-12-18-lifestyle-7-eleven-russell-street",
+      "published_at": "2026-12-18T00:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "causeway-bay",
+        "retail",
+        "7-eleven",
+        "opening"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-lifestyle-7-eleven-russell-street.json",
+      "en": {
+        "headline": "7-Eleven reopens on Russell Street after more than 20 years",
+        "dek": "The 4,680-square-foot store at Plaza 2000 in Causeway Bay opened Thursday and drew queues for limited-edition collectibles."
+      },
+      "zh": {
+        "headline": "7-Eleven相隔逾20年重返羅素街開業",
+        "dek": "銅鑼灣二千年廣場地下新店面積約4680平方呎，星期四開業即吸引市民排隊購買限量珍藏品。"
+      }
+    },
     {
       "id": "2026-12-17-hkia-november-passenger-traffic",
       "published_at": "2026-12-17T22:15:00+08:00",
@@ -2250,50 +2295,6 @@
       "zh": {
         "headline": "大埔公路保時捷與工程車相撞起火 男乘客當場死亡",
         "dek": "警方表示，周一晚上約10時07分大埔公路沙田嶺段近九龍水塘發生碰撞，保時捷與工程車起火，一名男乘客被救出後證實死亡。"
-      }
-    },
-    {
-      "id": "2026-12-14-infant-influenza-critical",
-      "published_at": "2026-12-14T22:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "influenza",
-        "paediatric",
-        "centre-for-health-protection"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-infant-influenza-critical.json",
-      "en": {
-        "headline": "11-month-old girl in critical condition with severe influenza",
-        "dek": "The Centre for Health Protection said the unvaccinated infant has influenza A complicated by acute necrotising encephalopathy and is in the paediatric intensive care unit at Prince of Wales Hospital."
-      },
-      "zh": {
-        "headline": "11個月大女嬰感染甲流併發腦病變情況危殆",
-        "dek": "衞生防護中心表示，未接種疫苗的女嬰確診甲型流感併發急性壞死性腦病變，現於威爾斯親王醫院兒童深切治療部留醫。"
-      }
-    },
-    {
-      "id": "2026-12-14-mpox-two-new-cases",
-      "published_at": "2026-12-14T22:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "mpox",
-        "centre-for-health-protection",
-        "disease"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-mpox-two-new-cases.json",
-      "en": {
-        "headline": "Health authorities investigate two new mpox cases",
-        "dek": "The Centre for Health Protection said one local and one imported case were confirmed, involving men aged 39 and 40 who reported high-risk contacts."
-      },
-      "zh": {
-        "headline": "衞生防護中心調查兩宗猴痘確診個案",
-        "dek": "中心表示正調查一宗本地及一宗外地輸入個案，分別涉及39歲及40歲男子，兩人報稱曾有高風險性接觸。"
       }
     }
   ]
