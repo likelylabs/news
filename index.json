@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-17T20:23:55+08:00",
+  "generated_at": "2026-12-17T22:13:40+08:00",
   "live_window_hours": 72,
-  "count": 107,
+  "count": 102,
   "articles": [
+    {
+      "id": "2026-12-17-hkia-november-passenger-traffic",
+      "published_at": "2026-12-17T22:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "airport",
+        "aviation",
+        "passenger-traffic",
+        "hkia"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-hkia-november-passenger-traffic.json",
+      "en": {
+        "headline": "Airport Authority reports 5.36 million passengers in November",
+        "dek": "Year-to-date traffic reaches 60 million, an 8.7 percent rise, while November cargo volume fell 4.3 percent mainly due to European rules on low-value shipments."
+      },
+      "zh": {
+        "headline": "機管局公布11月機場客運量536萬人次",
+        "dek": "今年首11個月客運量達6000萬人次，按年升8.7%；11月貨運量跌4.3%，主因歐盟低值貨物政策。"
+      }
+    },
+    {
+      "id": "2026-12-17-kenneth-fok-sfoc-president",
+      "published_at": "2026-12-17T22:15:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "sports",
+        "olympic",
+        "sfoc",
+        "kenneth-fok"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-kenneth-fok-sfoc-president.json",
+      "en": {
+        "headline": "Kenneth Fok elected Sports Federation and Olympic Committee president",
+        "dek": "Timothy Fok steps down after 28 years as president and becomes permanent honorary president; the annual general meeting also elected nine new officers."
+      },
+      "zh": {
+        "headline": "霍啟剛當選港協暨奧委會會長",
+        "dek": "霍震霆卸任28年會長職務並成為永遠名譽會長，周年大會同時選出九名義務委員。"
+      }
+    },
     {
       "id": "2026-12-17-asean-hong-kong-trade-centre-opens",
       "published_at": "2026-12-17T20:25:00+08:00",
@@ -2250,160 +2294,6 @@
       "zh": {
         "headline": "衞生防護中心調查兩宗猴痘確診個案",
         "dek": "中心表示正調查一宗本地及一宗外地輸入個案，分別涉及39歲及40歲男子，兩人報稱曾有高風險性接觸。"
-      }
-    },
-    {
-      "id": "2026-12-14-customs-lo-wu-live-rabbit",
-      "published_at": "2026-12-14T20:40:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "customs",
-        "lo-wu",
-        "animals",
-        "smuggling"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-customs-lo-wu-live-rabbit.json",
-      "en": {
-        "headline": "Customs seize live rabbit at Lo Wu and arrest passenger",
-        "dek": "A 48-year-old man was arrested after officers found a suspected illegally imported live rabbit valued at about HK$2,000 in his luggage on Saturday."
-      },
-      "zh": {
-        "headline": "海關羅湖管制站檢獲活兔 拘48歲內地男旅客",
-        "dek": "海關上周六在羅湖入境大堂截查一名48歲抵港內地男子，於其行李檢獲懷疑非法進口活兔子，估計市值約2000元。"
-      }
-    },
-    {
-      "id": "2026-12-14-legionnaires-disease-three-cases",
-      "published_at": "2026-12-14T20:40:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "legionnaires",
-        "centre-for-health-protection",
-        "disease"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-legionnaires-disease-three-cases.json",
-      "en": {
-        "headline": "Health authorities report three new Legionnaires' disease cases",
-        "dek": "The Centre for Health Protection said three community-acquired cases involving men aged 54 to 76 were recorded from 6 to 12 December, bringing this year's total to 197."
-      },
-      "zh": {
-        "headline": "衛生防護中心一周錄三宗社區感染退伍軍人病個案",
-        "dek": "中心表示十二月六至十二日錄得三宗社區感染個案，涉及54至76歲男性，今年累計197宗，較去年及前年同期為高。"
-      }
-    },
-    {
-      "id": "2026-12-14-lifestyle-luen-wo-hui-cooked-food-centre",
-      "published_at": "2026-12-14T20:40:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "fanling",
-        "fehd",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-lifestyle-luen-wo-hui-cooked-food-centre.json",
-      "en": {
-        "headline": "Luen Wo Hui cooked food centre reopens after upgrade works",
-        "dek": "The Food and Environmental Hygiene Department held an opening ceremony on Monday for the Fanling centre, which now has 22 stalls and more than 490 seats after enhancements that began last August."
-      },
-      "zh": {
-        "headline": "聯和墟街市熟食中心完成優化 食環署舉行開幕典禮",
-        "dek": "食環署周一在粉嶺聯和墟街市熟食中心舉行開幕典禮，優化工程去年八月展開，完成後設有22個熟食攤檔，座位數增加百分之七至逾490個。"
-      }
-    },
-    {
-      "id": "2026-12-14-building-repair-expert-group-meeting",
-      "published_at": "2026-12-14T20:30:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "building-safety",
-        "development-bureau",
-        "government",
-        "fire"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-building-repair-expert-group-meeting.json",
-      "en": {
-        "headline": "Building major repair expert group holds first meeting on fire safety",
-        "dek": "The Development Bureau-led group said it will focus on six issues including standards and a timetable for metal scaffolding on repair sites, with recommendations expected in the first half of next year."
-      },
-      "zh": {
-        "headline": "樓宇大型維修專家小組首次會議聚焦六項消防安全議題",
-        "dek": "發展局牽頭的小組表示，將為維修項目金屬棚應用訂定標準及時程，建議料明年上半年完成。"
-      }
-    },
-    {
-      "id": "2026-12-14-meta-platforms-outage",
-      "published_at": "2026-12-14T20:30:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "whatsapp"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-meta-platforms-outage.json",
-      "en": {
-        "headline": "Meta platforms recover after outage hits WhatsApp and Facebook users",
-        "dek": "Users in Hong Kong reported being unable to send images or load feeds on Monday afternoon; a Meta spokesperson said the company was working to restore normal service."
-      },
-      "zh": {
-        "headline": "Meta平台一度故障  WhatsApp傳圖及Facebook服務受影響後恢復",
-        "dek": "香港用戶中午起無法傳送圖片或載入動態，Meta發言人表示正盡快恢復正常服務。"
-      }
-    },
-    {
-      "id": "2026-12-14-online-romance-scam-ethereum",
-      "published_at": "2026-12-14T20:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "scams",
-        "fraud",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-online-romance-scam-ethereum.json",
-      "en": {
-        "headline": "Police warn of 30 online romance scams with over HK$22 million losses",
-        "dek": "CyberDefender said a middle-aged man lost more than HK$15 million in Ethereum after meeting someone claiming to be a crypto expert on a dating platform."
-      },
-      "zh": {
-        "headline": "警方兩周接獲逾30宗網上情緣騙案 損失逾2200萬元",
-        "dek": "守網者表示，一名中年男子在交友平台認識自稱加密貨幣專家後，投資以太幣損失逾1500萬元。"
-      }
-    },
-    {
-      "id": "2026-12-14-stanley-prison-workshop-fight",
-      "published_at": "2026-12-14T20:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "correctional-services"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-stanley-prison-workshop-fight.json",
-      "en": {
-        "headline": "Correctional officers stop fight among four inmates at Stanley Prison",
-        "dek": "The Correctional Services Department said four male prisoners aged 29 to 48 fought in a workshop at noon; three were injured and the case was passed to police."
-      },
-      "zh": {
-        "headline": "赤柱監獄四名在囚人士工場打鬥 懲教人員制止三人受傷",
-        "dek": "懲教署表示，今日中午12時07分四名29至48歲男性在囚人士在工場打鬥，其中三人受傷，案件已交警方調查。"
       }
     }
   ]
