@@ -1,1 +1,29 @@
-PLACEHOLDER
+{
+  "id": "2026-12-17-data-breach-notification-proposal",
+  "published_at": "2026-12-17T10:15:00+08:00",
+  "category": "technology",
+  "tags": ["privacy", "data-breach", "cybersecurity", "legislation", "pcpd"],
+  "breaking": false,
+  "ai_generated": true,
+  "story_key": "data-breach-notification-48h-proposal",
+  "en": {
+    "headline": "Government proposes 48-hour mandatory data breach reporting with fines up to HK$8 million",
+    "dek": "The Constitutional and Mainland Affairs Bureau and Privacy Commissioner outlined amendments requiring data users to notify the watchdog and affected people within 48 hours of becoming aware of a high-risk breach.",
+    "body": [
+      "The Hong Kong government has proposed amendments to the Personal Data (Privacy) Ordinance that would introduce a mandatory personal data breach notification mechanism. Data users would have to report high-risk incidents to the Privacy Commissioner for Personal Data and notify affected individuals within 48 hours of becoming aware of the breach, according to a paper submitted to the Legislative Council Panel on Constitutional Affairs.",
+      "The proposal follows a sharp rise in reported breaches. The Office of the Privacy Commissioner received 345 notifications in the first 11 months of 2026, up 53 percent from the same period last year. Of those, 128 came in October and November alone. Officials noted that some organisations had waited days or, in the worst cases, more than four months before reporting, and that existing voluntary arrangements lacked sufficient deterrence.",
+      "Under the proposals, the Privacy Commissioner would be empowered to impose administrative fines of up to HK$8 million for failure to report or for breaches of data protection principles. For data users or processors whose previous-year local turnover exceeded HK$80 million, the maximum fine could reach 10 percent of that turnover. The government also proposed direct regulation of data processors, including third-party IT and cloud providers, and requirements for clear personal data retention policies.",
+      "High-risk cases that would trigger mandatory notification include those involving a large number of individuals, sensitive financial or health data, or ongoing unexplained leaks. Incidents limited to a small number of documents containing only non-sensitive personal data would not require reporting. The Legislative Council panel is expected to discuss the proposals on 21 December."
+    ]
+  },
+  "zh": {
+    "headline": "政府建議引入48小時強制資料外洩通報 最高罰款800萬或營業額一成",
+    "dek": "政制及內地事務局與私隱專員向立法會提交文件，建議資料使用者在察覺高風險外洩後48小時內通報公署及通知受影響人士。",
+    "body": [
+      "政府向立法會政制事務委員會提交文件，建議修訂《個人資料（私隱）條例》，引入強制性個人資料外洩通報機制。資料使用者在察覺高風險外洩事故後，須於48小時內向個人資料私隱專員公署通報，並通知受影響的資料當事人。",
+      "建議源於近年外洩通報急增。私隱專員公署今年首11個月接獲345宗通報，較去年同期上升53%，其中10月至11月便有128宗，佔全年逾三分之一。當局指出，部分機構延遲數日甚至超過四個月才通報，現行自願機制缺乏足夠阻嚇力。",
+      "方案建議私隱專員可直接施加行政罰款，違反強制通報或保障資料原則最高可罰800萬元；若資料使用者或處理者上一個財政年度本地營業額超過8000萬元，最高罰款則為該營業額的10%。政府亦建議直接規管資料處理者，包括第三方資訊科技及雲端服務供應商，並要求訂立清晰的個人資料保留政策。",
+      "須強制通報的高風險個案包括涉及大量當事人、金融或健康等敏感資料，或原因未明而外洩仍在持續的事故。若只涉及少量載有非敏感個人資料的文件遺失，則毋須通報。立法會政制事務委員會預計於12月21日討論有關建議。"
+    ]
+  }
+}
