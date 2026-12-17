@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-18T02:04:37+08:00",
+  "generated_at": "2026-12-18T04:17:47+08:00",
   "live_window_hours": 72,
-  "count": 103,
+  "count": 99,
   "articles": [
+    {
+      "id": "2026-12-18-customs-tsuen-wan-illicit-cigarettes",
+      "published_at": "2026-12-18T04:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "illicit-cigarettes",
+        "tsuen-wan",
+        "smuggling"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-customs-tsuen-wan-illicit-cigarettes.json",
+      "en": {
+        "headline": "Customs seize 1.65 million illicit cigarettes in Tsuen Wan raid",
+        "dek": "Officers arrested two men aged 39 and 49 and detained a truck after finding a suspected storage and packing site in an industrial building."
+      },
+      "zh": {
+        "headline": "海關荃灣搞私煙倉 檢獲約165萬支香煙 拘兩男",
+        "dek": "人員在工業大廈單位及貨車內檢獲市值約740萬元懷疑私煙，兩名分別39歲及49歲男子被捕，並扣查一輛貨車。"
+      }
+    },
+    {
+      "id": "2026-12-18-lifestyle-merry-balloon-park",
+      "published_at": "2026-12-18T04:15:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "kai-tak",
+        "event",
+        "christmas",
+        "balloons"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-lifestyle-merry-balloon-park.json",
+      "en": {
+        "headline": "Merry Balloon Park opens at Kai Tak Sports Park today",
+        "dek": "The 10-day market runs until 27 December with giant balloons of Snoopy, Cookie Monster and other characters, plus games and food stalls."
+      },
+      "zh": {
+        "headline": "Merry Balloon Park 大型IP氣球市集今日於啟德開幕",
+        "dek": "市集至12月27日在啟德體育園東營舉行，現場有Snoopy、Cookie Monster等巨型氣球，以及攤位遊戲和美食攤檔。"
+      }
+    },
     {
       "id": "2026-12-18-blue-cross-cyberattack",
       "published_at": "2026-12-18T02:02:00+08:00",
@@ -2182,141 +2227,6 @@
       "zh": {
         "headline": "內地網稱售港大及都大試卷 院校否認外洩",
         "dek": "香港都會大學表示，經內部查核後並無資料顯示試卷曾經外洩，並譴責擅用校名作商業招俠。"
-      }
-    },
-    {
-      "id": "2026-12-15-eclass-platform-outage",
-      "published_at": "2026-12-15T04:16:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "education",
-        "cybersecurity",
-        "schools"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-eclass-platform-outage.json",
-      "en": {
-        "headline": "eClass school platform suffers widespread outage affecting over 1000 schools",
-        "dek": "Parents and students reported connection failures on the campus system, with at least one secondary school extending its Form 1 application deadline after technical problems."
-      },
-      "zh": {
-        "headline": "eClass校園平台大規模故障 逾千校受影響",
-        "dek": "家長及學生反映無法登入系統，至少一所中學因技術問題延長中一入學申請截止日期。"
-      }
-    },
-    {
-      "id": "2026-12-15-fai-sir-motorcycle-arrests",
-      "published_at": "2026-12-15T04:16:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "traffic",
-        "motorcycle"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-fai-sir-motorcycle-arrests.json",
-      "en": {
-        "headline": "Police arrest three including motorcycle instructor Fai Sir over uninsured rentals",
-        "dek": "The Hong Kong Island Traffic Task Force detained a shop owner, an instructor and a trainee after finding motorcycles rented without commercial third-party insurance."
-      },
-      "zh": {
-        "headline": "網紅電單車導師「輝Sir」涉無商業第三保出租車輌 警拘3人",
-        "dek": "港島交通部特遣隊拕捕車行老闆、帶隊職員及一名學員，指電單車在無商業第三者保險下被出租。"
-      }
-    },
-    {
-      "id": "2026-12-15-lifestyle-hk-brands-expo",
-      "published_at": "2026-12-15T04:16:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "shopping",
-        "causeway-bay",
-        "festival",
-        "victoria-park"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-lifestyle-hk-brands-expo.json",
-      "en": {
-        "headline": "Hong Kong Brands and Products Expo continues at Victoria Park until early January",
-        "dek": "The 60th edition of the annual fair features more than 900 booths across 11 zones and runs until 4 January with entry at $10."
-      },
-      "zh": {
-        "headline": "香港工展會在維園舉行至明年1月初",
-        "dek": "第60屆年度博覽設有逾900個攤位，分11個主題區，入場費10元，展期至1月4日。"
-      }
-    },
-    {
-      "id": "2026-12-15-yau-tsim-anti-vice-arrests",
-      "published_at": "2026-12-15T04:16:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "immigration",
-        "yau-tsim-mong"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-yau-tsim-anti-vice-arrests.json",
-      "en": {
-        "headline": "Police and Immigration arrest 34 in Yau Tsim anti-vice and illegal-worker operation",
-        "dek": "Officers raided multiple locations on Monday under the code-name Champion and detained people aged 17 to 54 on suspicion of overstaying, breaching conditions of stay and related offences."
-      },
-      "zh": {
-        "headline": "油尖區反黑工掃黃行動 警聯入境處拕34人",
-        "dek": "執法人員周一以代號「冠軍」突擊搜查多處，拕捕年齡介乎17至54歲人士，涉嫌逾期居留、違反逗留條件等罪行。"
-      }
-    },
-    {
-      "id": "2026-12-15-hkjc-football-betting-suspension",
-      "published_at": "2026-12-15T02:05:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "sport",
-        "hkjc",
-        "football",
-        "betting",
-        "technology"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-hkjc-football-betting-suspension.json",
-      "en": {
-        "headline": "Jockey Club suspends football betting after network issue",
-        "dek": "The Hong Kong Jockey Club said football betting was temporarily unavailable due to a network connection problem and that it was following up closely."
-      },
-      "zh": {
-        "headline": "馬會因網絡連接問題暫停足球投注",
-        "dek": "香港賽馬會表示，由於網絡連接問題，足球投注服務暫時未能提供，正密切跟進中。"
-      }
-    },
-    {
-      "id": "2026-12-15-lifestyle-doremi-25th-exhibition",
-      "published_at": "2026-12-15T02:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "exhibition",
-        "mong-kok",
-        "anime",
-        "culture"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-lifestyle-doremi-25th-exhibition.json",
-      "en": {
-        "headline": "Ojamajo Doremi 25th anniversary exhibition continues in Mong Kok",
-        "dek": "The authorised exhibition recreates scenes from the anime, including a classroom, and runs until 3 January at INCUBASE Arena in Mong Kok."
-      },
-      "zh": {
-        "headline": "《小魔女DoReMi》25週年紀念展於旺角展出至明年1月",
-        "dek": "官方授權展覽重現動畫場景，包括美空小學課室，至1月3日在旺角創興廣場地庫舉行。"
       }
     }
   ]
