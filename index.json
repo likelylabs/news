@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-17T10:13:21+08:00",
+  "generated_at": "2026-12-17T10:13:58+08:00",
   "live_window_hours": 72,
-  "count": 97,
+  "count": 98,
   "articles": [
+    {
+      "id": "2026-12-17-data-breach-notification-proposal",
+      "published_at": "2026-12-17T10:15:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "privacy",
+        "data-breach",
+        "cybersecurity",
+        "legislation",
+        "pcpd"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-data-breach-notification-proposal.json",
+      "en": {
+        "headline": "Government proposes 48-hour mandatory data breach reporting with fines up to HK$8 million",
+        "dek": "The Constitutional and Mainland Affairs Bureau and Privacy Commissioner outlined amendments requiring data users to notify the watchdog and affected people within 48 hours of becoming aware of a high-risk breach."
+      },
+      "zh": {
+        "headline": "政府建議引入48小時強制資料外洩通報 最高罰款800萬或營業額一成",
+        "dek": "政制及內地事務局與私隱專員向立法會提交文件，建議資料使用者在察覺高風險外洩後48小時內通報公署及通知受影響人士。"
+      }
+    },
     {
       "id": "2026-12-17-lifestyle-ishowspeed-hk-return",
       "published_at": "2026-12-17T08:05:00+08:00",
