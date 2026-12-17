@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-17T12:09:19+08:00",
+  "generated_at": "2026-12-17T14:17:47+08:00",
   "live_window_hours": 72,
-  "count": 103,
+  "count": 101,
   "articles": [
+    {
+      "id": "2026-12-17-hkhs-ngo-ran-hao-ran-sale",
+      "published_at": "2026-12-17T14:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "housing",
+        "hkhs",
+        "kai-tak",
+        "kwun-tong",
+        "subsidised-housing"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-hkhs-ngo-ran-hao-ran-sale.json",
+      "en": {
+        "headline": "Housing Society launches 3202 units in Kai Tak and Kwun Tong at 70 percent of market value",
+        "dek": "Applications for the Hemasky and Hemma Sapphire subsidised sale projects open from 2pm Friday until 7 January, with prices ranging from 2.616 million to 10.983 million dollars."
+      },
+      "zh": {
+        "headline": "房協推出啟德翱然及觀塘灋然 合共3202個單位市價七折發售",
+        "dek": "兩個市區資助出售房屋項目明起接受申請至1月7日，售價介乎261.6萬至1098.3萬元。"
+      }
+    },
+    {
+      "id": "2026-12-17-lifestyle-central-market-meowment",
+      "published_at": "2026-12-17T14:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "central-market",
+        "christmas",
+        "art-installation",
+        "design"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-lifestyle-central-market-meowment.json",
+      "en": {
+        "headline": "Giant denim cat installation on display at Central Market for Christmas",
+        "dek": "The 5.5-metre Meowment sculpture, made from upcycled fabrics by students and community members, sits on the Grand Staircase until 3 January."
+      },
+      "zh": {
+        "headline": "中環街市聖誕期間展出巨型牛仔布貓裝置",
+        "dek": "長5.5米的Meowment裝置由學生及社區人士以回收布料製作，置於大樓梯直至1月3日。"
+      }
+    },
+    {
+      "id": "2026-12-17-shue-yan-eform-data-breach",
+      "published_at": "2026-12-17T14:20:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "data-breach",
+        "cybersecurity",
+        "shue-yan",
+        "university"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-shue-yan-eform-data-breach.json",
+      "en": {
+        "headline": "Shue Yan University reports eForm breach affecting over 7700 accounts",
+        "dek": "The university said personal data including names, emails, addresses and phone numbers of staff, students, parents and applicants was exposed after a cybersecurity incident on Tuesday."
+      },
+      "zh": {
+        "headline": "樹仁大學eForm系統資料外泄 涉逾7700個帳戶",
+        "dek": "校方表示周二發現網上表格系統網絡安全事故，職員、學生、家長及申請者等的姓名、電郵、地址及電話外泄。"
+      }
+    },
     {
       "id": "2026-12-17-hzmb-autos-smart-passage-pilot",
       "published_at": "2026-12-17T12:09:00+08:00",
@@ -2205,120 +2273,6 @@
       "zh": {
         "headline": "康文署下周一移除動植物公園十七米香椿古樹",
         "dek": "該樹列入古樹名木冊，樹幹中空且位於人車繁忙處，有倒塌風險，署方為保障公眾安全決定移除。"
-      }
-    },
-    {
-      "id": "2026-12-14-chan-kwok-ki-beijing-shaanxi-trip",
-      "published_at": "2026-12-14T14:13:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "government",
-        "chan-kwok-ki",
-        "beijing",
-        "patriotic-education"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-chan-kwok-ki-beijing-shaanxi-trip.json",
-      "en": {
-        "headline": "Chief Secretary Chan Kwok-ki departs for Beijing and Shaanxi",
-        "dek": "The government said Chan will call on the Hong Kong and Macao Affairs Office on patriotic education before attending a plaque-unveiling ceremony in Yan'an on Wednesday."
-      },
-      "zh": {
-        "headline": "陳國基啓程赴北京及陝西 商討愛國主義教育",
-        "dek": "政府表示，政務司司長將拜訪國務院港澳辦，並於周三出席延安港澳青少年愛國主義教育基地掛牌儀式。"
-      }
-    },
-    {
-      "id": "2026-12-14-kwai-chung-road-drink-driving-collision",
-      "published_at": "2026-12-14T14:13:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "traffic",
-        "kwai-chung",
-        "drink-driving",
-        "police",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-kwai-chung-road-drink-driving-collision.json",
-      "en": {
-        "headline": "Driver arrested after Kwai Chung Road collision injures four",
-        "dek": "Police said a 21-year-old man failed a breath test and was arrested for drink-driving after a taxi and private car collided early Monday."
-      },
-      "zh": {
-        "headline": "葵涌道兩車相撞四傷 私家車司機涉酒駕被捕",
-        "dek": "警方表示，周一凌晨的士切線撞及私家車，21歲男司機未能通過酒精呼氣測試，涉嫌酒後駕駛被捕。"
-      }
-    },
-    {
-      "id": "2026-12-14-november-visitor-arrivals-surpass-last-year",
-      "published_at": "2026-12-14T14:13:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "tourism",
-        "visitor-arrivals",
-        "hktb",
-        "economy",
-        "business"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-november-visitor-arrivals-surpass-last-year.json",
-      "en": {
-        "headline": "Hong Kong visitor arrivals in first 11 months exceed last year's total",
-        "dek": "The Tourism Board said November provisional arrivals reached 4.65 million, up 11 percent year on year, taking the year-to-date total to 50.48 million."
-      },
-      "zh": {
-        "headline": "首11個月訪港旅客破5048萬 已超越去年全年",
-        "dek": "旅發局公布，11月初步訪港旅客465萬人次，按年升11%；累計首11個月達5048萬，按年增12%。"
-      }
-    },
-    {
-      "id": "2026-12-14-hkust-nancy-ip-reappointment",
-      "published_at": "2026-12-14T12:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "education",
-        "hkust",
-        "university",
-        "leadership"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-hkust-nancy-ip-reappointment.json",
-      "en": {
-        "headline": "HKUST reappoints Nancy Ip as president for second five-year term",
-        "dek": "The council said the appointment runs from October 2027 to October 2032, citing her leadership on the medical school and university growth since 2022."
-      },
-      "zh": {
-        "headline": "科大校董會續任葉玉如校長五年",
-        "dek": "新任期由二〇二七年十月至二〇三二年十月，校董會主席沈向洋讚揚她帶領大學取得顯著進展，包括爭取醫學院批准。"
-      }
-    },
-    {
-      "id": "2026-12-14-west-kowloon-concert-disturbance-arrest",
-      "published_at": "2026-12-14T12:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "west-kowloon",
-        "police",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-west-kowloon-concert-disturbance-arrest.json",
-      "en": {
-        "headline": "Man arrested after disturbance outside West Kowloon concert",
-        "dek": "Police said a 30-year-old man was arrested on suspicion of obstructing an officer, common assault and criminal damage after crowds left a concert on Sunday night."
-      },
-      "zh": {
-        "headline": "西九文化區演唱會散場後男子被捕",
-        "dek": "警方表示，一名30歲男子涉嫌阻礙公職人員執行職務、普通襲擊及刑事毀壞被捕，事件發生於周日晚觀眾散場期間。"
       }
     }
   ]
