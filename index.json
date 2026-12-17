@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-18T00:03:49+08:00",
+  "generated_at": "2026-12-18T02:04:37+08:00",
   "live_window_hours": 72,
-  "count": 102,
+  "count": 103,
   "articles": [
+    {
+      "id": "2026-12-18-blue-cross-cyberattack",
+      "published_at": "2026-12-18T02:02:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "cybersecurity",
+        "insurance",
+        "aia",
+        "data-security"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-blue-cross-cyberattack.json",
+      "en": {
+        "headline": "Blue Cross suspends online platforms after detecting cyberattack",
+        "dek": "The insurer said it found the attack on Wednesday and has paused all electronic services while strengthening defences, with no evidence so far of unauthorised access to customer data."
+      },
+      "zh": {
+        "headline": "藍十字保險電腦系統遭網絡攻擊 電子平台及應用程式暫停服務",
+        "dek": "公司表示星期三發現攻擊，目前未有發現客戶資料遭未經授權存取，正強化防護並待確認安全後盡快恢復。"
+      }
+    },
+    {
+      "id": "2026-12-18-ca-tv-codes-consultation",
+      "published_at": "2026-12-18T02:02:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "communications-authority",
+        "television",
+        "ai",
+        "consultation"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-ca-tv-codes-consultation.json",
+      "en": {
+        "headline": "Communications Authority opens consultation on TV advertising and AI rules",
+        "dek": "The one-month public consultation on revised television programme and advertising codes runs until 16 January, with changes aimed for mid-2027."
+      },
+      "zh": {
+        "headline": "通訊局就電視業務守則修訂展開公眾諮詢",
+        "dek": "諮詢為期一個月至明年1月16日，目標明年年中落實，建議包括引入新型廣告及為使用人工智能訂立原則。"
+      }
+    },
+    {
+      "id": "2026-12-18-lifestyle-science-museum-meet-the-ocean",
+      "published_at": "2026-12-18T02:02:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "science-museum",
+        "ocean",
+        "tsim-sha-tsui"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-lifestyle-science-museum-meet-the-ocean.json",
+      "en": {
+        "headline": "Science Museum opens immersive Meet the Ocean exhibition",
+        "dek": "The special show runs from today until 14 April 2027 at the Tsim Sha Tsui East museum, combining digital light-and-shadow effects with marine science."
+      },
+      "zh": {
+        "headline": "科學館「遇見海洋」沉浸式展覽今日起舉行",
+        "dek": "展覽至明年4月14日在尖沙咀東部科學館舉行，結合光影數碼科技與海洋科學，帶領觀眾探索海洋演化。"
+      }
+    },
     {
       "id": "2026-12-18-kwun-tong-community-living-room-opens",
       "published_at": "2026-12-18T00:05:00+08:00",
@@ -2250,51 +2317,6 @@
       "zh": {
         "headline": "《小魔女DoReMi》25週年紀念展於旺角展出至明年1月",
         "dek": "官方授權展覽重現動畫場景，包括美空小學課室，至1月3日在旺角創興廣場地庫舉行。"
-      }
-    },
-    {
-      "id": "2026-12-15-mtr-hsr-21-new-stops",
-      "published_at": "2026-12-15T00:05:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "mtr",
-        "high-speed-rail",
-        "qingdao"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-mtr-hsr-21-new-stops.json",
-      "en": {
-        "headline": "MTR adds 21 direct high-speed rail stops from December 28",
-        "dek": "The operator said the expansion will bring the number of mainland stations reachable directly from West Kowloon to 135, including a new daily service to Qingdao."
-      },
-      "zh": {
-        "headline": "港鐵高鐵香港段12月28日起新增21個直達站點",
-        "dek": "港鐵表示，西九龍站直達內地站點將增至135個，並開通每日一對往返青島的列車。"
-      }
-    },
-    {
-      "id": "2026-12-15-tai-po-road-fatal-crash",
-      "published_at": "2026-12-15T00:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "traffic",
-        "accident",
-        "tai-po",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-tai-po-road-fatal-crash.json",
-      "en": {
-        "headline": "Porsche passenger dies in fiery collision on Tai Po Road",
-        "dek": "A man was certified dead at the scene after a Porsche and a works vehicle caught fire following a collision near Kowloon Reservoir on Monday night, police said."
-      },
-      "zh": {
-        "headline": "大埔公路保時捷與工程車相撞起火 男乘客當場死亡",
-        "dek": "警方表示，周一晚上約10時07分大埔公路沙田嶺段近九龍水塘發生碰撞，保時捷與工程車起火，一名男乘客被救出後證實死亡。"
       }
     }
   ]
