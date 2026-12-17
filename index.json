@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-17T10:14:21+08:00",
+  "generated_at": "2026-12-17T12:09:19+08:00",
   "live_window_hours": 72,
-  "count": 100,
+  "count": 103,
   "articles": [
+    {
+      "id": "2026-12-17-hzmb-autos-smart-passage-pilot",
+      "published_at": "2026-12-17T12:09:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "immigration",
+        "hzmb",
+        "smart-passage",
+        "technology",
+        "border"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-hzmb-autos-smart-passage-pilot.json",
+      "en": {
+        "headline": "Immigration Department prepares AUTOS smart passage pilot at bridge port",
+        "dek": "Director Kwok Chun-fan inspected testing of the AI facial recognition system that will let eligible private car users clear the Hong Kong-Zhuhai-Macao Bridge port without showing documents."
+      },
+      "zh": {
+        "headline": "入境處準備在港珠澳大橋口岸推出「智通行」先導計劃",
+        "dek": "處長郭俊峯視察結合人工智能與容貌識別的系統測試，合資格私家車旅客過關時毋須出示證件。"
+      }
+    },
+    {
+      "id": "2026-12-17-lifestyle-hk-baseball-open-starts",
+      "published_at": "2026-12-17T12:09:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "lifestyle",
+        "baseball",
+        "sai-tso-wan",
+        "sport",
+        "international"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-lifestyle-hk-baseball-open-starts.json",
+      "en": {
+        "headline": "12th Hong Kong International Baseball Open starts today at Sai Tso Wan",
+        "dek": "The four-day men's tournament organised by the Baseball Association of Hong Kong, China runs until Sunday with free admission and matches involving the Hong Kong team and Falcons."
+      },
+      "zh": {
+        "headline": "第十二屆香港國際棒球公開賽今日在晒草灣開打",
+        "dek": "中國香港棒球總會主辦的男子賽事為期四日至星期日，免費入場，港隊今日下午1時30分對飛隼。"
+      }
+    },
+    {
+      "id": "2026-12-17-yuen-long-south-phase2-groundbreaking",
+      "published_at": "2026-12-17T12:09:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "property",
+        "northern-metropolis",
+        "yuen-long",
+        "new-world",
+        "cr-land"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-yuen-long-south-phase2-groundbreaking.json",
+      "en": {
+        "headline": "New World and CR Land break ground on Yuen Long South Phase 2",
+        "dek": "The joint residential project in the Northern Metropolis will provide about 1,100 units in two towers, mainly two-bedroom flats, with sales expected as early as 2028."
+      },
+      "zh": {
+        "headline": "新世界與華潤置地元朗南二期動工 料建約1100伙",
+        "dek": "北部都會區住宅項目完成補地價後正式動工，兩幢住宅主打兩房，最快2028年推售。"
+      }
+    },
     {
       "id": "2026-12-17-customs-cigarette-seizure-joint-op",
       "published_at": "2026-12-17T10:15:00+08:00",
