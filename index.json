@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-17T18:10:11+08:00",
+  "generated_at": "2026-12-17T20:23:55+08:00",
   "live_window_hours": 72,
-  "count": 106,
+  "count": 107,
   "articles": [
+    {
+      "id": "2026-12-17-asean-hong-kong-trade-centre-opens",
+      "published_at": "2026-12-17T20:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "asean",
+        "trade",
+        "rcep",
+        "economic-cooperation"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-asean-hong-kong-trade-centre-opens.json",
+      "en": {
+        "headline": "ASEAN Hong Kong Economic and Trade Centre opens to deepen regional ties",
+        "dek": "Secretary-General Kao Kim Hourn attended the ceremony and reiterated support for Hong Kong joining RCEP, citing 2025 two-way trade of about 155 billion US dollars."
+      },
+      "zh": {
+        "headline": "東盟香港經貿中心開幕 秘書長重申支持港加入RCEP",
+        "dek": "高金洪出席典禮，指2025年雙邊貿易約1550億美元，香港為東盟第七大貿易夥伴及第四大外來直接投資來源。"
+      }
+    },
+    {
+      "id": "2026-12-17-customs-river-vessel-smuggling-dec8",
+      "published_at": "2026-12-17T20:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "smuggling",
+        "endangered-species",
+        "river-trade"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-customs-river-vessel-smuggling-dec8.json",
+      "en": {
+        "headline": "Customs seize goods worth about 1.7 million dollars in river vessel smuggling cases",
+        "dek": "Officers inspected two vessels bound for Macao on 8 December and found suspected endangered shark fins, seahorses, live turtles and dried fish maws; a 58-year-old man was arrested and released on bail."
+      },
+      "zh": {
+        "headline": "海關破兩宗內河船走私案 檢獲約值170萬元貨物",
+        "dek": "關員12月8日抽查兩艘往澳門內河船，檢獲懷疑瀕危魚翅、海馬、活龜及乾魚肚等，一名58歲本地男子被捕後保釋。"
+      }
+    },
+    {
+      "id": "2026-12-17-hk-kazakhstan-visa-extension",
+      "published_at": "2026-12-17T20:25:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "visa",
+        "kazakhstan",
+        "immigration",
+        "security-bureau"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-hk-kazakhstan-visa-extension.json",
+      "en": {
+        "headline": "Hong Kong and Kazakhstan extend mutual visa-free stay to 30 days",
+        "dek": "Security Bureau Secretary Tang Ping-keung and the Kazakh ambassador signed a protocol today extending the previous 14-day limit, effective after Kazakhstan completes internal procedures."
+      },
+      "zh": {
+        "headline": "港哈簽署修訂議定書 互免簽證逗留期延至30日",
+        "dek": "保安局局長鄧炳強與哈薩克駐華大使今日簽署，將原有14日免簽延長至最長30日，待哈薩克完成內部程序後生效。"
+      }
+    },
+    {
+      "id": "2026-12-17-qmh-new-clinical-block-services-jan11",
+      "published_at": "2026-12-17T20:25:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "queen-mary-hospital",
+        "hospital-authority",
+        "health-services",
+        "lifts"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-qmh-new-clinical-block-services-jan11.json",
+      "en": {
+        "headline": "Queen Mary Hospital to begin moving clinical services to new block on 11 January",
+        "dek": "Hospital Authority chief executive Libby Lee said the emergency room in the new building will open on 20 January, with full services expected by Lunar New Year."
+      },
+      "zh": {
+        "headline": "瑪麗醫院明年1月11日起逐步搬入新臨床大樓",
+        "dek": "醫管局行政總裁李夏茵表示，新急症室將於1月20日啟用，預計農曆新年前全面投入服務。"
+      }
+    },
     {
       "id": "2026-12-17-erb-to-upskill-ai-programme",
       "published_at": "2026-12-17T18:10:00+08:00",
@@ -2316,73 +2404,6 @@
       "zh": {
         "headline": "赤柱監獄四名在囚人士工場打鬥 懲教人員制止三人受傷",
         "dek": "懲教署表示，今日中午12時07分四名29至48歲男性在囚人士在工場打鬥，其中三人受傷，案件已交警方調查。"
-      }
-    },
-    {
-      "id": "2026-12-14-gni-q3-2026",
-      "published_at": "2026-12-14T18:20:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "economy",
-        "gni",
-        "statistics",
-        "census"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-gni-q3-2026.json",
-      "en": {
-        "headline": "Hong Kong GNI rises 10.2 percent in third quarter",
-        "dek": "The Census and Statistics Department said Gross National Income reached HK$1,011.5 billion, outpacing GDP growth, driven by net investment income inflows."
-      },
-      "zh": {
-        "headline": "第三季本地居民總收入按年升10.2%",
-        "dek": "政府統計處公布，本地居民總收入達10115億元，高於本地生產總值增長，主要受投資收益淨流入帶動。"
-      }
-    },
-    {
-      "id": "2026-12-14-hang-seng-closes-higher",
-      "published_at": "2026-12-14T18:20:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "market",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-hang-seng-closes-higher.json",
-      "en": {
-        "headline": "Hang Seng Index closes 104 points higher at 22,332",
-        "dek": "The benchmark rose 0.47 percent on Monday with auto stocks leading gains; Geely climbed more than 7 percent."
-      },
-      "zh": {
-        "headline": "恆生指數收市升104點報22332點",
-        "dek": "周一港股高收0.47%，汽車股領漲，吉利升逾7%。"
-      }
-    },
-    {
-      "id": "2026-12-14-kwai-chung-sun-fung-centre-fire",
-      "published_at": "2026-12-14T18:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fire",
-        "kwai-chung",
-        "industrial",
-        "police",
-        "injury"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-14/2026-12-14-kwai-chung-sun-fung-centre-fire.json",
-      "en": {
-        "headline": "Three women injured after fire at Kwai Chung industrial building",
-        "dek": "Police said an explosion was reported before the blaze at Sun Fung Centre; two of the injured were unconscious and taken to hospital."
-      },
-      "zh": {
-        "headline": "葵涌新豐中心火警三名女子受傷",
-        "dek": "警方表示現場曾傳出爆炸聲，初步懷疑電磁爐爆炸引致，其中兩人昏迷送院。"
       }
     }
   ]
