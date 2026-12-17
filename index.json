@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-17T14:17:47+08:00",
+  "generated_at": "2026-12-17T16:25:18+08:00",
   "live_window_hours": 72,
-  "count": 101,
+  "count": 104,
   "articles": [
+    {
+      "id": "2026-12-17-ai-welfare-lab-privacy",
+      "published_at": "2026-12-17T16:30:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "ai",
+        "welfare",
+        "privacy",
+        "legco",
+        "chris-sun"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-ai-welfare-lab-privacy.json",
+      "en": {
+        "headline": "Secretary says AI welfare lab projects will comply with privacy laws",
+        "dek": "Chris Sun told lawmakers the HK$300 million laboratory will develop tools such as speech-to-text for case notes without transmitting personal data for training."
+      },
+      "zh": {
+        "headline": "孫玉菁稱社福人工智能實驗室項目會符合私隱法例",
+        "dek": "勞福局局長在立法會福利事務委員會上表示，3億元實驗室將開發語音轉文字等工具，過程不涉及傳輸個人資料作訓練。"
+      }
+    },
+    {
+      "id": "2026-12-17-guangdong-care-homes-add-7",
+      "published_at": "2026-12-17T16:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "elderly",
+        "guangdong",
+        "care-homes",
+        "greater-bay-area",
+        "social-welfare"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-guangdong-care-homes-add-7.json",
+      "en": {
+        "headline": "Social Welfare Department adds seven Guangdong care homes to subsidised scheme",
+        "dek": "The seven new residential care homes in Guangzhou, Foshan, Shenzhen, Zhaoqing, Huizhou and Jiangmen will join from 28 December, bringing the total to 36."
+      },
+      "zh": {
+        "headline": "社署宣布廣東院舍計劃28日起新增七家安老院",
+        "dek": "新增院舍位於廣州、佛山、深圳、肇慶、惠州及江門，總數增至36家，為有意在大灣區養老的香港長者提供更多選擇。"
+      }
+    },
+    {
+      "id": "2026-12-17-hang-seng-close-down",
+      "published_at": "2026-12-17T16:30:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "market",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-17/2026-12-17-hang-seng-close-down.json",
+      "en": {
+        "headline": "Hang Seng Index closes lower at around 21870 points on Thursday",
+        "dek": "The benchmark fell roughly 85 points or 0.4 per cent, extending recent declines, with banking shares among the weaker performers."
+      },
+      "zh": {
+        "headline": "恒生指數星期四收低至約21870點",
+        "dek": "指數全日下跌約85點或0.4%，延續近期跌勢，銀行股表現較弱。"
+      }
+    },
     {
       "id": "2026-12-17-hkhs-ngo-ran-hao-ran-sale",
       "published_at": "2026-12-17T14:20:00+08:00",
