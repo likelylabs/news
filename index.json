@@ -1,8 +1,97 @@
 {
-  "generated_at": "2026-12-18T08:05:17+08:00",
+  "generated_at": "2026-12-18T10:13:44+08:00",
   "live_window_hours": 72,
-  "count": 102,
+  "count": 103,
   "articles": [
+    {
+      "id": "2026-12-18-eclass-phased-recovery",
+      "published_at": "2026-12-18T10:20:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "eclass",
+        "cybersecurity",
+        "schools",
+        "education"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-eclass-phased-recovery.json",
+      "en": {
+        "headline": "eClass begins phased recovery of school services from 9am today",
+        "dek": "The platform that suffered a cyberattack affecting about 50 schools said independent security experts will monitor the restart and halt it immediately if anomalies appear."
+      },
+      "zh": {
+        "headline": "eClass今早9時起分階段恢復學校服務",
+        "dek": "平台早前遭網絡攻擊影響約50間學校，恢復期間由獨立網絡保安專家監察，偵測異常即時暫停。"
+      }
+    },
+    {
+      "id": "2026-12-18-hkhs-hemma-applications-open",
+      "published_at": "2026-12-18T10:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "housing",
+        "kai-tak",
+        "kwun-tong",
+        "subsidised-housing"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-hkhs-hemma-applications-open.json",
+      "en": {
+        "headline": "Housing Society opens applications for 3202 subsidised flats in Kai Tak and Kwun Tong",
+        "dek": "Applications for Hemma Sky and Hemma Sapphire run from 2pm today until 7 January, with prices from about HK$2.62 million at roughly 70 per cent of market value."
+      },
+      "zh": {
+        "headline": "房協「翱然」「灝然」今起接受申請 共3202伙資助出售單位",
+        "dek": "啟德翱然及觀塘灝然今午2時起接受申請至1月7日，售價約市值七折，最低約262萬元。"
+      }
+    },
+    {
+      "id": "2026-12-18-hksar-condemns-us-cecc-report",
+      "published_at": "2026-12-18T10:20:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "national-security",
+        "us",
+        "cecc",
+        "government-statement"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-hksar-condemns-us-cecc-report.json",
+      "en": {
+        "headline": "HKSAR Government strongly condemns US CECC 2026 annual report",
+        "dek": "A government spokesman said the report made untrue slanders and smears against Hong Kong and demanded the United States stop interfering in the city’s affairs."
+      },
+      "zh": {
+        "headline": "特區政府強烈譴責美國國會及行政當局中國委員會2026年報告",
+        "dek": "政府發言人指報告對香港情況作出失實詆毀及污衊抹黑，要求美方立即停止干涉香港事務。"
+      }
+    },
+    {
+      "id": "2026-12-18-lifestyle-hk-bounce-fest-opens",
+      "published_at": "2026-12-18T10:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "west-kowloon",
+        "event",
+        "christmas",
+        "family"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-lifestyle-hk-bounce-fest-opens.json",
+      "en": {
+        "headline": "Hong Kong Bounce Fest opens at West Kowloon Art Park today",
+        "dek": "The 100,000-square-foot inflatable carnival with Hong Kong-themed zones runs until 3 January at the Great Lawn, with timed sessions and tickets from HK$179."
+      },
+      "zh": {
+        "headline": "香港地巨型充氣嘉年華今日於西九藝術公園開幕",
+        "dek": "逾10萬平方呎充氣設施以香港主題分區，即日至1月3日在大草坪舉行，門票由179元起。"
+      }
+    },
     {
       "id": "2026-12-18-fanling-illicit-cigarettes-warehouse",
       "published_at": "2026-12-18T08:15:00+08:00",
@@ -2227,73 +2316,6 @@
       "zh": {
         "headline": "警方兩周接獲逾30宗網上愛情騙案 損失逾2200萬元",
         "dek": "一名中年男子向網上認識、自稱投資專家的對象轉帳以太幣17次，損失逾1500萬元。"
-      }
-    },
-    {
-      "id": "2026-12-15-lifestyle-hong-kong-jelly-tales",
-      "published_at": "2026-12-15T08:15:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "exhibition",
-        "airside",
-        "kai-tak",
-        "food"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-lifestyle-hong-kong-jelly-tales.json",
-      "en": {
-        "headline": "Hong Kong's first jelly-themed exhibition opens at AIRSIDE in Kai Tak",
-        "dek": "The interactive show by Bompas & Parr runs until 3 March at GATE33 and includes edible models of local landmarks such as Lion Rock and the Clock Tower."
-      },
-      "zh": {
-        "headline": "香港首個啡囨主題展《香港啡囨物語》在啟德AIRSIDE舉行",
-        "dek": "展覽由Bompas & Parr聯合策展，展至明年3月3日，設有可食用香港地標啡囨模型，包括獅子山及鐘樓。"
-      }
-    },
-    {
-      "id": "2026-12-15-tsz-ching-estate-knife-attack",
-      "published_at": "2026-12-15T08:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "domestic",
-        "tsz-wan-shan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-tsz-ching-estate-knife-attack.json",
-      "en": {
-        "headline": "Woman arrested after husband injured in Tsz Ching Estate knife attack",
-        "dek": "Police said a 63-year-old woman was detained on suspicion of wounding after allegedly attacking her 66-year-old husband with a fruit knife early on Tuesday."
-      },
-      "zh": {
-        "headline": "慈正邨夫婦爆衝突 63歲婦持生果刀襲夫被拘",
-        "dek": "警方表示，周二凌晨一名63歲女子涉嫌以生果刀襲擊66歲丈夫頸部，已被捕，案件交黃大仙區重案組跟進。"
-      }
-    },
-    {
-      "id": "2026-12-15-university-exam-papers-sale-claims",
-      "published_at": "2026-12-15T08:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "education",
-        "university",
-        "fraud",
-        "hku"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-university-exam-papers-sale-claims.json",
-      "en": {
-        "headline": "Universities deny leak after claims of selling Hong Kong exam papers online",
-        "dek": "Hong Kong Metropolitan University said checks found no evidence of papers being leaked after reports of mainland social media posts offering university finals for sale."
-      },
-      "zh": {
-        "headline": "內地網稱售港大及都大試卷 院校否認外洩",
-        "dek": "香港都會大學表示，經內部查核後並無資料顯示試卷曾經外洩，並譴責擅用校名作商業招俠。"
       }
     }
   ]
