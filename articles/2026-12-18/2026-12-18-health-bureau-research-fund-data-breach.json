@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-18-health-bureau-research-fund-data-breach",
+  "published_at": "2026-12-18T22:25:00+08:00",
+  "category": "technology",
+  "tags": ["cybersecurity", "data-breach", "health-bureau", "privacy"],
+  "ai_generated": true,
+  "story_key": "health-bureau-research-fund-data-breach-dec18",
+  "en": {
+    "headline": "Health Bureau says research fund system breach affected about 5000 accounts",
+    "dek": "An external consultant confirmed unauthorised access to personal data of about 5000 accounts and payment details of 2600 non-local reviewers, some including bank account numbers.",
+    "body": [
+      "The Health Bureau announced on Friday that a system security incident occurred earlier at the research project management system of its Research Fund Secretariat, involving suspected unauthorised access to system accounts and data.",
+      "The secretariat detected the suspected unauthorised login activities on 2 December and immediately disconnected the system from the internet. The bureau reported the incident the same day to the Digital Policy Office, the Security Bureau and the Cyber Security and Technology Crime Bureau of the police, and notified the Privacy Commissioner the following day.",
+      "An external independent consultant's report submitted on 17 December confirmed that about 5000 accounts were affected. The data mainly comprised names, office addresses, office email addresses, office telephone numbers and some personal mobile numbers, but not identity card numbers. In addition, payment information of about 2600 non-local reviewers was accessed without authorisation, of which about 1000 records contained bank account numbers.",
+      "The bureau said it has notified the affected individuals and, as a precaution, will also notify the remaining approximately 27000 system users. External services of the system resumed on 14 December after vulnerabilities were patched and security strengthened, with no further incidents recorded since then. The system is used for administrative processing of Health and Medical Research Fund projects and is maintained by an outsourced contractor."
+    ]
+  },
+  "zh": {
+    "headline": "醫衛局公布研究基金系統保安事件 約5000帳戶受影響",
+    "dek": "外部顧問報告確認約5000個帳戶個人資料及2600名非本地評審員收款資料遭未經授權取用，當中約1000項載有銀行帳戶號碼。",
+    "body": [
+      "醫務衞生局周五公布，轄下研究基金秘書處的研究項目管理電腦系統早前發生系統保安事件，涉及系統帳戶及資料懷疑遭到未經授權取用。",
+      "秘書處於12月2日偵測到懷疑未經授權登入活動後，即時將系統與互聯網斷開連接。醫衛局同日已向數字政策辦公室、保安局和警方網絡罪科通報事件，並於翌日通知個人資料私隱專員公署。",
+      "外部獨立事件應變顧問於12月17日提交的報告確認，受影響帳戶約5000個。資料主要包括姓名、辦公室地址、辦公室電郵及辦公室電話號碼，以及部分個人手提電話號碼，但不涉及身份證號碼。另外約2600名非本地評審員的收款資料亦遭未經授權查閱，其中約1000項紀錄載有銀行帳戶號碼。",
+      "醫衛局表示已通知受影響人士，並為慎重起見，亦會陸續通知約其27000名其他系統用戶。系統於修補軟件漏洞及加強保安後，已於12月14日恢復對外服務，其後未再錄得保安事件。該系統用於處理醫療衞生研究基金資助項目的文書往來，並由外判承辦商負責維護。"
+    ]
+  }
+}
