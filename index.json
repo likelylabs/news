@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-18T10:13:44+08:00",
+  "generated_at": "2026-12-18T12:10:28+08:00",
   "live_window_hours": 72,
-  "count": 103,
+  "count": 105,
   "articles": [
+    {
+      "id": "2026-12-18-fehd-disciplinary-possible",
+      "published_at": "2026-12-18T12:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fehd",
+        "civil-service",
+        "discipline",
+        "government"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-fehd-disciplinary-possible.json",
+      "en": {
+        "headline": "FEHD director does not rule out disciplinary action including dismissal for suspended…",
+        "dek": "Yuen Kwok-ki said the department is reviewing evidence in the case of 13 officers accused of obtaining approval for union activities then being absent, and the most serious penalty for proven misconduct would be…"
+      },
+      "zh": {
+        "headline": "食環署署長不排除對停職人員進行紀律程序 最嚴重可革職",
+        "dek": "袁旭健指署方正審視13名涉嫌騙取批准後擅離職守人員的證據，嚴重失當行為最嚴重懲處包括革職。"
+      }
+    },
+    {
+      "id": "2026-12-18-mtr-hung-shui-kiu-foundations",
+      "published_at": "2026-12-18T12:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "mtr",
+        "hung-shui-kiu",
+        "tuen-ma-line",
+        "construction"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-mtr-hung-shui-kiu-foundations.json",
+      "en": {
+        "headline": "MTR completes all foundation works for Hung Shui Kiu station",
+        "dek": "The operator said the station, being built using a first-of-its-kind sliding method onto the operating Tuen Ma Line viaduct, is targeted for completion in 2030."
+      },
+      "zh": {
+        "headline": "港鐵完成洪水橋站所有地基工程 目標2030年竣工",
+        "dek": "公司指以全球首創平移建造法將車站結構嵌入營運中的屯馬綫高架橋，預計明年分階段平移，2030年完工。"
+      }
+    },
+    {
+      "id": "2026-12-18-sha-tin-shek-mun-land-tender",
+      "published_at": "2026-12-18T12:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "land-sale",
+        "sha-tin",
+        "property",
+        "tender"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-sha-tin-shek-mun-land-tender.json",
+      "en": {
+        "headline": "Sha Tin Shek Mun residential site draws at least seven bids",
+        "dek": "The tender for the Tai Chung Kiu Road site closed at noon, with developers including Cheung Kong, Sino, K. Wah, Chinachem and China Overseas among those submitting offers."
+      },
+      "zh": {
+        "headline": "沙田石門住宅地截標 暫收最少七份標書",
+        "dek": "大涌橋路地皮中午截標，現場所見最少七份標書，入標發展商包括長實、信和、嘉華、華懋及中國海外。"
+      }
+    },
+    {
+      "id": "2026-12-18-weekend-weather-outlook-dec19-20",
+      "published_at": "2026-12-18T12:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "weekend",
+        "cold-front"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-weekend-weather-outlook-dec19-20.json",
+      "en": {
+        "headline": "Observatory forecasts rainy cooler Saturday then cold dry Sunday",
+        "dek": "A cold front is expected to cross the south China coast on Saturday, bringing more frequent rain and appreciably lower temperatures, with urban minima around 11 degrees on Sunday."
+      },
+      "zh": {
+        "headline": "天文台料周六有雨轉涼 周日寒冷乾燥",
+        "dek": "冷鋒預料周六橫過華南沿岸，帶來較頻密降雨及明顯降溫，周日市區最低氣溫約11度。"
+      }
+    },
     {
       "id": "2026-12-18-eclass-phased-recovery",
       "published_at": "2026-12-18T10:20:00+08:00",
@@ -2272,50 +2360,6 @@
       "zh": {
         "headline": "環保署公布WEEE·PARK電器捐贈系統遭非法進入",
         "dek": "承辦商通報電器捐贈申請系統被黑客非法進入，涉約5400名申請人個人資料，包括姓名、電話及地址。"
-      }
-    },
-    {
-      "id": "2026-12-15-hang-seng-opens-lower",
-      "published_at": "2026-12-15T10:20:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "hang-seng",
-        "stocks",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-hang-seng-opens-lower.json",
-      "en": {
-        "headline": "Hang Seng Index opens 1.26 percent lower at 22,050",
-        "dek": "The benchmark fell 282 points at the open on Tuesday as tech and property shares declined following overnight losses on Wall Street."
-      },
-      "zh": {
-        "headline": "恒生指數低開1.26%報22050點",
-        "dek": "周二早市恒指低開282點，科技及地產股受壓，受隔夜美股下跌拖累。"
-      }
-    },
-    {
-      "id": "2026-12-15-police-romance-scams-30-cases",
-      "published_at": "2026-12-15T10:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "scam",
-        "cyber"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-police-romance-scams-30-cases.json",
-      "en": {
-        "headline": "Police receive over 30 romance scam reports with losses topping HK$22 million",
-        "dek": "One middle-aged man lost more than HK$15 million in Ethereum after transferring funds 17 times to a person he met online who posed as an investment expert."
-      },
-      "zh": {
-        "headline": "警方兩周接獲逾30宗網上愛情騙案 損失逾2200萬元",
-        "dek": "一名中年男子向網上認識、自稱投資專家的對象轉帳以太幣17次，損失逾1500萬元。"
       }
     }
   ]
