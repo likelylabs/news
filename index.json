@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-18T18:10:00+08:00",
+  "generated_at": "2026-12-18T20:24:20+08:00",
   "live_window_hours": 72,
-  "count": 107,
+  "count": 105,
   "articles": [
+    {
+      "id": "2026-12-18-fehd-hawker-disciplinary-proceedings",
+      "published_at": "2026-12-18T20:22:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fehd",
+        "civil-service",
+        "disciplinary",
+        "hawker",
+        "integrity"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-fehd-hawker-disciplinary-proceedings.json",
+      "en": {
+        "headline": "FEHD orders disciplinary proceedings against 11 hawker officers over unauthorised absence",
+        "dek": "The department said the action under the Public Service (Administration) Order follows review of evidence in cases where officers allegedly used union activities as a pretext to leave duty."
+      },
+      "zh": {
+        "headline": "食環署就11名小販管理主任下令開展紀律處分程序 最嚴重可革職",
+        "dek": "署方審視證據及人員申述後，根據《公務人員（管理）命令》第10條就涉嫌騙取離崗批准及擅離職守事件採取行動。"
+      }
+    },
+    {
+      "id": "2026-12-18-hkeaa-dse-2027-anti-cheating",
+      "published_at": "2026-12-18T20:22:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "education",
+        "dse",
+        "hkeaa",
+        "cheating",
+        "exam"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-hkeaa-dse-2027-anti-cheating.json",
+      "en": {
+        "headline": "HKEAA bans smart glasses in 2027 DSE with cancellation of all results for violations",
+        "dek": "The examinations authority will also require candidates to switch off mobile phones before entering venues and tighten early-departure rules across local and mainland centres."
+      },
+      "zh": {
+        "headline": "考評局2027年文憑試起禁戴智慧眼鏡 違規取消全部成績",
+        "dek": "所有本地及內地試場將加強檢查電子器材，考生須於首節筆試前45分鐘到達，手機必須完全關機。"
+      }
+    },
     {
       "id": "2026-12-18-hsi-closes-up-133-points",
       "published_at": "2026-12-18T18:09:00+08:00",
@@ -2312,95 +2358,6 @@
       "zh": {
         "headline": "慈正邨單位氣體泄漏 約五十人疏散",
         "dek": "警方指維修工人誤把水管當燃氣管剪斷，無人受傷，並無爆炸。"
-      }
-    },
-    {
-      "id": "2026-12-15-customs-airport-cocaine-seizure",
-      "published_at": "2026-12-15T18:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "airport",
-        "drugs",
-        "cocaine"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-customs-airport-cocaine-seizure.json",
-      "en": {
-        "headline": "Customs seize 3.3 kg of suspected cocaine from Turkish passenger at airport",
-        "dek": "A 40-year-old man arriving from Doha has been charged with trafficking and will appear in West Kowloon Magistrates’ Courts tomorrow."
-      },
-      "zh": {
-        "headline": "海關機場檢獲土耳其旅客手提行李內約3.3公斤懷疑可卡因",
-        "dek": "一名40歲從多哈抵港的土耳其籍男子已被控販運危險藥物，案件明日在西九龍裁判法院提堂。"
-      }
-    },
-    {
-      "id": "2026-12-15-new-year-fireworks-largest-ever",
-      "published_at": "2026-12-15T18:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "culture",
-        "fireworks",
-        "tourism",
-        "victoria-harbour",
-        "new-year"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-new-year-fireworks-largest-ever.json",
-      "en": {
-        "headline": "Tourism Board announces largest-ever New Year fireworks over Victoria Harbour",
-        "dek": "The 15-minute display on 31 December will launch more than 50,000 fireworks across 1.3 kilometres of the harbour from 23 vessels, with a debut robot dance performance."
-      },
-      "zh": {
-        "headline": "旅發局公布歷來最大規模跨年倒數煙花匯演 延長至15分鐘",
-        "dek": "除夕夜將在維港發放逾5萬枚煙花，範圍橫跨1.3公里，由23艘船隻前後雙層布局施放，並首次加入機械人熱舞表演。"
-      }
-    },
-    {
-      "id": "2026-12-15-sfc-pan-gaofeng-lifetime-ban",
-      "published_at": "2026-12-15T18:20:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "sfc",
-        "securities",
-        "ban",
-        "misconduct"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-sfc-pan-gaofeng-lifetime-ban.json",
-      "en": {
-        "headline": "SFC bans former Qunyi Securities officer for life over unauthorised share transfer",
-        "dek": "The regulator said Pan Gaofeng arranged the transfer of shares from a client account without authorisation and received HK$1 million from the proceeds."
-      },
-      "zh": {
-        "headline": "證監會終身禁止群益證券前負責人員潘高峰重投業界",
-        "dek": "證監會指潘高峰在未獲授權下促使客戶帳戶股份被轉走，並從出售所得中取得100萬元私利。"
-      }
-    },
-    {
-      "id": "2026-12-15-yuen-long-chicken-farm-wastewater-fine",
-      "published_at": "2026-12-15T18:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "environment",
-        "yuen-long",
-        "wastewater",
-        "epd"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-yuen-long-chicken-farm-wastewater-fine.json",
-      "en": {
-        "headline": "Yuen Long chicken farm operator and worker fined for discharging polluted wastewater",
-        "dek": "The Environmental Protection Department said pale yellow wastewater from the Shek Kong farm flowed into a nearby stream, and the pair were fined a total of HK$25,000."
-      },
-      "zh": {
-        "headline": "元朗石崗養雞場負責人及工人排放污染廢水被判罰共2.5萬元",
-        "dek": "環保署指石崗上村養雞場的淡黃色污水經雨水渠流入附近溪流，兩人在粉嶺裁判法院被裁定違反《水污染管制條例》。"
       }
     }
   ]
