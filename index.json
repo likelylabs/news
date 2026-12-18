@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-18T16:26:27+08:00",
+  "generated_at": "2026-12-18T16:28:24+08:00",
   "live_window_hours": 72,
-  "count": 102,
+  "count": 104,
   "articles": [
+    {
+      "id": "2026-12-18-cross-dept-illegal-fuel-operation",
+      "published_at": "2026-12-18T16:28:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "customs",
+        "fuel",
+        "smuggling"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-cross-dept-illegal-fuel-operation.json",
+      "en": {
+        "headline": "Police, Customs and Fire Services seize 20,000 litres of illicit fuel and arrest 11",
+        "dek": "A cross-department operation dismantled a triad-controlled cross-border smuggling and distribution network for untaxed petrol, detaining four vehicles."
+      },
+      "zh": {
+        "headline": "警方聯同海關消防瓦解黑幫鬼油供應鏈 檢逾2萬公升非法燃油拘11人",
+        "dek": "跨部門代號「勇盟」行動針對三合會操控的跨境走私及分銷團伙，扣查4輛粵港車，市值約73.7萬元燃油。"
+      }
+    },
+    {
+      "id": "2026-12-18-customs-magpie-karaoke-raids",
+      "published_at": "2026-12-18T16:28:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "copyright",
+        "karaoke",
+        "party-rooms"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-customs-magpie-karaoke-raids.json",
+      "en": {
+        "headline": "Customs seize HK$600,000 in equipment in raids on karaoke party rooms",
+        "dek": "Officers raided 18 party rooms and one bar in a three-week operation, arresting three people over suspected copyright infringement."
+      },
+      "zh": {
+        "headline": "海關「喜鵀」行動搜查18間派對房及酒吧 檢值60萬元器材拘3人",
+        "dek": "關員在九龍及新界多區突擊行動，檢獲19套懷疑載有侵權卡拉OK歌曲播放裝置，3人涉嫌違反版權條例被捕。"
+      }
+    },
     {
       "id": "2026-12-18-blue-cross-cyberattack-suspend",
       "published_at": "2026-12-18T16:25:00+08:00",
