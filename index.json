@@ -1,8 +1,55 @@
 {
-  "generated_at": "2026-12-18T22:14:17+08:00",
+  "generated_at": "2026-12-19T00:04:08+08:00",
   "live_window_hours": 72,
-  "count": 105,
+  "count": 101,
   "articles": [
+    {
+      "id": "2026-12-19-aia-carnival-rides-delay",
+      "published_at": "2026-12-19T00:03:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "aia-carnival",
+        "central-harbourfront",
+        "amusement-rides",
+        "emsd",
+        "safety"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-19/2026-12-19-aia-carnival-rides-delay.json",
+      "en": {
+        "headline": "Amusement rides at AIA Carnival will not open on Tuesday due to approval delays",
+        "dek": "The Electrical and Mechanical Services Department said it cannot complete safety permits in time after some components arrived late from shipping delays."
+      },
+      "zh": {
+        "headline": "友邦嘉年華機動遊戲周二開幕時未能啟用 機電署指審批時間不足",
+        "dek": "機電工程署表示，部分組件因船期延誤遲抵港，技術上無法在開幕前完成所有安全許可證審批。"
+      }
+    },
+    {
+      "id": "2026-12-19-lifestyle-zoofari-park-opening",
+      "published_at": "2026-12-19T00:03:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "zoofari-park",
+        "yuen-long",
+        "playground",
+        "family",
+        "opening"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-19/2026-12-19-lifestyle-zoofari-park-opening.json",
+      "en": {
+        "headline": "African savannah-themed playground Zoofari Park opens in Yuen Long today",
+        "dek": "The nearly 20,000-square-foot outdoor space at YOHO MALL I features an eight-metre climbable lion and timed entry via mall points."
+      },
+      "zh": {
+        "headline": "元朗形點獅家樂園今日開幕 全港首個非洲草原主題戶外遊樂場",
+        "dek": "佔地近二萬平方呎的戶外空間設有八米高可攀爬獅子裝置，入場需透過商場積分換領時段證。"
+      }
+    },
     {
       "id": "2026-12-18-chp-mpox-case",
       "published_at": "2026-12-18T22:25:00+08:00",
@@ -2223,141 +2270,6 @@
       "zh": {
         "headline": "跑馬地星期三舉行夜間賽事 共九場賽事",
         "dek": "賽事於下午六時四十分開始，草地C跑道，公眾席門票十元，主題為冬日仙境。"
-      }
-    },
-    {
-      "id": "2026-12-15-hk-palace-museum-new-director",
-      "published_at": "2026-12-15T23:45:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "culture",
-        "museum",
-        "west-kowloon",
-        "palace-museum"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-hk-palace-museum-new-director.json",
-      "en": {
-        "headline": "Hong Kong Palace Museum names Li Zhongmou as new director from January",
-        "dek": "The West Kowloon Cultural District Authority appointed the current deputy director to succeed Louis Ng from 5 January 2027."
-      },
-      "zh": {
-        "headline": "香港故宮文化博物館委任李仲謀為新館長 明年一月履新",
-        "dek": "西九文化區管理局宣布，現任副館長李仲謀將於2027年1月5日接替吳志華出任館長。"
-      }
-    },
-    {
-      "id": "2026-12-15-lifestyle-hong-kong-winter-food-fair-preview",
-      "published_at": "2026-12-15T23:45:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "event",
-        "exhibition",
-        "wan-chai"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-lifestyle-hong-kong-winter-food-fair-preview.json",
-      "en": {
-        "headline": "Hong Kong Winter Food Fair returns to Convention Centre later this month",
-        "dek": "The annual fair runs from 24 to 28 December at the Hong Kong Convention and Exhibition Centre alongside three other exhibitions, with entry at 30 dollars."
-      },
-      "zh": {
-        "headline": "香港冬日美食節本月下旬在會展中心舉行",
-        "dek": "第24屆冬日美食節於十二月二十四至二十八日在灣仔香港會議展覽中心舉行，正價門票三十元。"
-      }
-    },
-    {
-      "id": "2026-12-15-taxi-journey-recording-system-reminder",
-      "published_at": "2026-12-15T23:45:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "taxi",
-        "td",
-        "safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-taxi-journey-recording-system-reminder.json",
-      "en": {
-        "headline": "Transport Department reminds taxi owners to install journey recorders by late December",
-        "dek": "From 28 December, existing taxis must have an approved Journey Recording System fitted when they undergo annual examinations for licence renewal."
-      },
-      "zh": {
-        "headline": "運輸署提醒的士車主及早安裝行車記錄系統 本月二十八日起驗車須裝妥",
-        "dek": "現有的士由十二月二十八日起續牌年檢時，必須已安裝運輸署認可的行車記錄系統。"
-      }
-    },
-    {
-      "id": "2026-12-15-kmb-longwin-pay-rise",
-      "published_at": "2026-12-15T22:20:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "kmb",
-        "long-win",
-        "pay-rise",
-        "transport"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-kmb-longwin-pay-rise.json",
-      "en": {
-        "headline": "KMB and Long Win staff to receive 1.5 percent pay rise of at least 430 dollars",
-        "dek": "The companies and unions reached agreement on Tuesday, with frontline increases backdated to June and clerical staff to September, and arrears to be paid this month."
-      },
-      "zh": {
-        "headline": "九巴及龍運全體員工加薪百分之一點五 不少於四百三十元",
-        "dek": "工會與公司星期二達成協議，前線員工追溯至六月一日，文職九月一日，追溯差額本月內發放。"
-      }
-    },
-    {
-      "id": "2026-12-15-marine-policeman-helper-assault-sentencing",
-      "published_at": "2026-12-15T22:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "court",
-        "police",
-        "domestic-helper"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-marine-policeman-helper-assault-sentencing.json",
-      "en": {
-        "headline": "Marine policeman jailed six months for repeated assaults on helper",
-        "dek": "A 44-year-old off-duty marine officer admitted 12 charges and was sentenced at Kwun Tong Court on Tuesday after the helper recorded the violence and fled."
-      },
-      "zh": {
-        "headline": "水警承認十二項襲擊外傭罪 判囚六個月",
-        "dek": "四十四歲休班水警黎鶴齡在觀塘裁判法院承認十二項控罪，裁判官指他身為警員知法犯法，事主長期活在恐懼之中。"
-      }
-    },
-    {
-      "id": "2026-12-15-weee-park-donation-system-hack",
-      "published_at": "2026-12-15T22:20:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "data-breach",
-        "weee-park",
-        "environment",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-weee-park-donation-system-hack.json",
-      "en": {
-        "headline": "WEEE PARK contractor reports hack of appliance donation system affecting 6700 people",
-        "dek": "The Environmental Protection Department said the contractor notified it of unauthorised access involving personal data of about 5400 applicants and 1300 helpers."
-      },
-      "zh": {
-        "headline": "WEEE PARK承辦商電器捐贈系統遭入侵 涉約六千七百人資料",
-        "dek": "環保署表示，承辦商通報系統被黑客進入，涉及約五千四百名申請人個人資料及一千三百名協助人員聯絡資料。"
       }
     }
   ]
