@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-18T16:33:19+08:00",
+  "generated_at": "2026-12-18T18:10:00+08:00",
   "live_window_hours": 72,
-  "count": 105,
+  "count": 107,
   "articles": [
+    {
+      "id": "2026-12-18-hsi-closes-up-133-points",
+      "published_at": "2026-12-18T18:09:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "stocks",
+        "hang-seng",
+        "market",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-hsi-closes-up-133-points.json",
+      "en": {
+        "headline": "Hang Seng Index rises 133 points to close above 22,000",
+        "dek": "The benchmark ended Friday at 22,006 after rebounding from three consecutive losing sessions, with turnover of about HK$213.5 billion."
+      },
+      "zh": {
+        "headline": "恒生指數升133點收報22006點 重上二萬二關",
+        "dek": "恒指周五反彈0.61%，成交約2135億元，結束連續三個交易日下跌。"
+      }
+    },
+    {
+      "id": "2026-12-18-police-anti-triad-youth-arrests",
+      "published_at": "2026-12-18T18:09:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "triad",
+        "arrest",
+        "youth",
+        "money-laundering"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-police-anti-triad-youth-arrests.json",
+      "en": {
+        "headline": "Police arrest 20 including four secondary students in anti-triad operation",
+        "dek": "Hong Kong Island anti-triad officers dismantled a money-laundering centre and a debt-collection group that recruited teenagers over eight days."
+      },
+      "zh": {
+        "headline": "警方反三合會行動拘20人包括4名中學生 瓦解洗黑錢中心",
+        "dek": "港島總區反三合會組一連8日行動，搗破利用青少年經營的洗黑錢中心及非法收數團伙。"
+      }
+    },
     {
       "id": "2026-12-18-tai-kok-tsui-bus-driver-sentenced",
       "published_at": "2026-12-18T16:35:00+08:00",
