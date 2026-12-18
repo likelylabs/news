@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-19T02:03:14+08:00",
+  "generated_at": "2026-12-19T04:16:29+08:00",
   "live_window_hours": 72,
-  "count": 102,
+  "count": 99,
   "articles": [
+    {
+      "id": "2026-12-19-immd-operation-breakthrough-arrests",
+      "published_at": "2026-12-19T04:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "immigration",
+        "illegal-workers",
+        "enforcement",
+        "crime"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-19/2026-12-19-immd-operation-breakthrough-arrests.json",
+      "en": {
+        "headline": "Immigration Department arrests 103 in 11-day anti-illegal worker operation",
+        "dek": "Operation Breakthrough targeted construction, renovation and catering, with officers posing as customers on social media to book cross-border services before making arrests."
+      },
+      "zh": {
+        "headline": "入境處「突破」行動一連11日拘捕103人",
+        "dek": "行動重點針對建造、裝修及飲食業，調查人員以「放蛇」方式在社交平台喬裝顧客預訂跨境服務後拘捕。"
+      }
+    },
+    {
+      "id": "2026-12-19-lifestyle-tai-kwun-circus-plays-weekend",
+      "published_at": "2026-12-19T04:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "tai-kwun",
+        "circus",
+        "central",
+        "free-event"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-19/2026-12-19-lifestyle-tai-kwun-circus-plays-weekend.json",
+      "en": {
+        "headline": "Tai Kwun stages free circus performances across its courtyards this weekend",
+        "dek": "Circus Plays 2026 continues with illuminated roaming shows, clown acts and acrobatics at the Parade Ground and Prison Yard, most of them free to attend."
+      },
+      "zh": {
+        "headline": "大館本周末多個庭院上演免費馬戲表演",
+        "dek": "「馬戲紛呈2026」繼續呈獻燈光巡遊、小丑及雜技，多在閱兵廣場及監獄操場免費上演。"
+      }
+    },
     {
       "id": "2026-12-19-cold-front-arrival",
       "published_at": "2026-12-19T02:05:00+08:00",
@@ -2176,122 +2221,6 @@
       "zh": {
         "headline": "警方黃大仙竹園南停車場掃毒 檢近九十萬元毒品 拘五十五歲男",
         "dek": "九龍城警區特別職務隊星期一突擊搜查私家車，檢獲約一點三公斤懷疑可卡因及氯胺酮。"
-      }
-    },
-    {
-      "id": "2026-12-16-eclass-schools-cyberattack-suspend",
-      "published_at": "2026-12-16T02:06:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "cybersecurity",
-        "education",
-        "eclass",
-        "schools",
-        "data-breach"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-16/2026-12-16-eclass-schools-cyberattack-suspend.json",
-      "en": {
-        "headline": "eClass suspends service after cyberattack affecting hundreds of schools",
-        "dek": "The Education Bureau has urged the operator to fix security loopholes, while schools switch to paper-based processes after the cloud platform went offline on Tuesday."
-      },
-      "zh": {
-        "headline": "eClass遭網絡攻擊後全日暫停服務 影響數百間學校",
-        "dek": "教育局已要求營運商修補保安漏洞，學校改用紙本程序處理行政事宜，雲端平台星期二全面離線。"
-      }
-    },
-    {
-      "id": "2026-12-16-hk-blood-reserves-4-days",
-      "published_at": "2026-12-16T02:06:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "blood",
-        "red-cross",
-        "donation",
-        "hospitals"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-16/2026-12-16-hk-blood-reserves-4-days.json",
-      "en": {
-        "headline": "Hong Kong blood reserves drop to about four days as Red Cross urges donations",
-        "dek": "The Blood Transfusion Service said stocks of O and A types are especially low, with weather swings and holiday travel cutting donations while demand rises."
-      },
-      "zh": {
-        "headline": "本港血庫存量跌至約四日 紅十字會呼籲市民捐血",
-        "dek": "輸血服務中心指O型及A型血尤其偏低，天氣反覆及長假期外遊令捐血減少，同時病人需求上升。"
-      }
-    },
-    {
-      "id": "2026-12-16-hkia-worlds-leading-airport-2026",
-      "published_at": "2026-12-16T02:05:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "airport",
-        "hkia",
-        "tourism",
-        "awards",
-        "aviation"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-16/2026-12-16-hkia-worlds-leading-airport-2026.json",
-      "en": {
-        "headline": "Hong Kong International Airport named World’s Leading Airport for 2026",
-        "dek": "The airport also won the customer experience title for a second year, ending Dubai International Airport’s six-year run at the World Travel Awards."
-      },
-      "zh": {
-        "headline": "香港國際機場獲選2026年全球最佳機場",
-        "dek": "機場連續第二年奪得全球最佳顧客體驗機場獎項，並打破杜拜國際機場六年連勝紀錄。"
-      }
-    },
-    {
-      "id": "2026-12-16-icc-global-trade-finance-hub",
-      "published_at": "2026-12-16T02:05:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "hkma",
-        "trade",
-        "finance",
-        "icc"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-16/2026-12-16-icc-global-trade-finance-hub.json",
-      "en": {
-        "headline": "HKMA and ICC sign agreement to set up global trade finance hub in Hong Kong",
-        "dek": "The International Chamber of Commerce will establish its first trade finance hub outside Paris under a bilateral deal signed on Tuesday."
-      },
-      "zh": {
-        "headline": "金管局與國際商會簽署協議 在港成立全球貿易融資中心",
-        "dek": "國際商會將在香港設立巴黎總部以外首個全球貿易融資中心，雙方星期二簽署雙邊協議。"
-      }
-    },
-    {
-      "id": "2026-12-16-lifestyle-happy-valley-night-race-dec16",
-      "published_at": "2026-12-16T02:05:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "lifestyle",
-        "sport",
-        "happy-valley",
-        "racing",
-        "event"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-16/2026-12-16-lifestyle-happy-valley-night-race-dec16.json",
-      "en": {
-        "headline": "Happy Valley hosts night race meeting with nine races on Wednesday",
-        "dek": "The meeting starts at 6.40 pm on the turf C course under a Winter Wonderland theme, with public enclosure entry at 10 dollars."
-      },
-      "zh": {
-        "headline": "跑馬地星期三舉行夜間賽事 共九場賽事",
-        "dek": "賽事於下午六時四十分開始，草地C跑道，公眾席門票十元，主題為冬日仙境。"
       }
     }
   ]
