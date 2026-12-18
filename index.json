@@ -1,8 +1,119 @@
 {
-  "generated_at": "2026-12-18T14:16:03+08:00",
+  "generated_at": "2026-12-18T16:26:27+08:00",
   "live_window_hours": 72,
-  "count": 104,
+  "count": 102,
   "articles": [
+    {
+      "id": "2026-12-18-blue-cross-cyberattack-suspend",
+      "published_at": "2026-12-18T16:25:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "cybersecurity",
+        "insurance",
+        "blue-cross",
+        "aia"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-blue-cross-cyberattack-suspend.json",
+      "en": {
+        "headline": "Blue Cross suspends online and app services after detecting cyberattack",
+        "dek": "The AIA subsidiary said no unauthorised access to customer data has been found so far and services will resume once security is confirmed."
+      },
+      "zh": {
+        "headline": "藍十字保險發現網絡攻擊 電子平台及App暫停服務",
+        "dek": "友邦旗下公司指目前未發現客戶資料被未經授權存取，確認安全後將盡快恢復服務。"
+      }
+    },
+    {
+      "id": "2026-12-18-icac-jockey-club-nurse-charges",
+      "published_at": "2026-12-18T16:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "icac",
+        "jockey-club",
+        "corruption",
+        "nurse"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-icac-jockey-club-nurse-charges.json",
+      "en": {
+        "headline": "ICAC charges Jockey Club nurse over alleged fake receipts totalling more than 27000…",
+        "dek": "A 42-year-old former registered nurse faces 13 charges of using false documents and will appear at Sha Tin Court on Monday."
+      },
+      "zh": {
+        "headline": "廉署起訴賽馬會護士 涉使用假單據報銷逾2.7萬元",
+        "dek": "42歲前註冊護士被控13項代理人意圖欺騙其主事人而使用文件罪，下周一在沙田裁判法院答辯。"
+      }
+    },
+    {
+      "id": "2026-12-18-immigration-103-illegal-workers",
+      "published_at": "2026-12-18T16:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "immigration",
+        "illegal-workers",
+        "enforcement",
+        "construction"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-immigration-103-illegal-workers.json",
+      "en": {
+        "headline": "Immigration officers arrest 103 in 11-day anti-illegal worker operation",
+        "dek": "Officers raided 673 locations and detained 73 suspected illegal workers, 27 employers and three others, using drones and undercover bookings for home renovation services."
+      },
+      "zh": {
+        "headline": "入境處「突破」行動拘捕103人 涉非法勞工及僱主",
+        "dek": "職員巡查673個地點，拘捕73名懷疑非法勞工、27名僱主及3名協助者，並動用無人機及喬裝顧客預約上門裝修。"
+      }
+    },
+    {
+      "id": "2026-12-18-lifestyle-wan-chai-pickle-carnival",
+      "published_at": "2026-12-18T16:25:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "wan-chai",
+        "event",
+        "harbourfront",
+        "family"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-lifestyle-wan-chai-pickle-carnival.json",
+      "en": {
+        "headline": "Wan Chai harbourfront Pickle and Chill carnival opens for three days",
+        "dek": "The free-entry event organised by the Hong Kong Playground Association runs until Sunday at the water sports and recreation area, with music, markets and pickleball."
+      },
+      "zh": {
+        "headline": "灣仔海濱Pickle & Chill嘉年華今日開幕 一連3日免費入場",
+        "dek": "香港遊樂場協會主辦，至週日在水上運動及康樂主題區舉行，設音樂、市集及匹克球等活動。"
+      }
+    },
+    {
+      "id": "2026-12-18-privacy-ordinance-advisory-support",
+      "published_at": "2026-12-18T16:25:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "privacy",
+        "pcpd",
+        "legislation",
+        "data-breach"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-18/2026-12-18-privacy-ordinance-advisory-support.json",
+      "en": {
+        "headline": "Two advisory committees support proposed amendments to Privacy Ordinance",
+        "dek": "The Privacy Commissioner said the committees backed directions including mandatory data-breach reporting, retention policies and administrative fines."
+      },
+      "zh": {
+        "headline": "兩個諮詢委員會一致支持修訂私隱條例建議方向",
+        "dek": "私隱專員指委員會支持強制外洩通報、保留時限政策及行政罰款等修例方向。"
+      }
+    },
     {
       "id": "2026-12-18-airport-t2-assault-arrest",
       "published_at": "2026-12-18T14:15:00+08:00",
@@ -2179,163 +2290,6 @@
       "zh": {
         "headline": "元朗石崗養雞場負責人及工人排放污染廢水被判罰共2.5萬元",
         "dek": "環保署指石崗上村養雞場的淡黃色污水經雨水渠流入附近溪流，兩人在粉嶺裁判法院被裁定違反《水污染管制條例》。"
-      }
-    },
-    {
-      "id": "2026-12-15-abby-choi-legal-aid-reasons",
-      "published_at": "2026-12-15T16:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "court",
-        "abby-choi",
-        "legal-aid"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-abby-choi-legal-aid-reasons.json",
-      "en": {
-        "headline": "Court explains legal aid for three defendants in Abby Choi case",
-        "dek": "The High Court said certificates were granted to ensure a fair trial given the gravity of the murder charges and the complexity of circumstantial evidence."
-      },
-      "zh": {
-        "headline": "法庭交代蔡天鳳案三被告獲批法援原因",
-        "dek": "高等法院指因謀殺罪極為嚴重、案情主要屬環境證供且程序複雜，為確保公平審訊而批出法援。"
-      }
-    },
-    {
-      "id": "2026-12-15-hang-seng-closes-lower",
-      "published_at": "2026-12-15T16:25:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "hang-seng",
-        "stocks",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-hang-seng-closes-lower.json",
-      "en": {
-        "headline": "Hang Seng Index closes 0.9 percent lower at 22140",
-        "dek": "The benchmark finished down about 192 points after opening sharply lower on Tuesday amid continued pressure on technology shares."
-      },
-      "zh": {
-        "headline": "恒生指數收市跌0.9%報22140點",
-        "dek": "周二恒指低開後全日偏軟，收市較上日跌約192點，科技股繼續受壓。"
-      }
-    },
-    {
-      "id": "2026-12-15-lifestyle-hong-kong-industrial-fair",
-      "published_at": "2026-12-15T16:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "event",
-        "victoria-park",
-        "food",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-lifestyle-hong-kong-industrial-fair.json",
-      "en": {
-        "headline": "60th Hong Kong Brands and Products Expo continues at Victoria Park",
-        "dek": "The annual fair runs until 4 January at the Causeway Bay venue with a large food section alongside product stalls, open daily from 11am to 9pm."
-      },
-      "zh": {
-        "headline": "第60屆工展會在維園舉行至明年一月四日",
-        "dek": "銅鑼灣維多利亞公園的年度盛事設有美食區，每日上午11時至晚上9時開放，門票10元。"
-      }
-    },
-    {
-      "id": "2026-12-15-red-cross-blood-inventory-low",
-      "published_at": "2026-12-15T16:25:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "red-cross",
-        "blood-donation",
-        "hospital"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-red-cross-blood-inventory-low.json",
-      "en": {
-        "headline": "Red Cross says Hong Kong blood stocks remain at 4 to 6 days",
-        "dek": "The Blood Transfusion Service said inventories are still below the ideal 10 to 11 days, with O and A types particularly low ahead of holiday travel."
-      },
-      "zh": {
-        "headline": "紅十字會指血庫存量約四至六天 籲市民捐血",
-        "dek": "輸血服務中心表示存量仍低於理想的十至十一天，O型及A型血尤其偏低，聖誕外遊高峰將至。"
-      }
-    },
-    {
-      "id": "2026-12-15-kwai-chung-san-fung-centre-explosion-emsd",
-      "published_at": "2026-12-15T14:22:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "accident",
-        "kwai-chung",
-        "fire",
-        "emsd",
-        "workplace"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-kwai-chung-san-fung-centre-explosion-emsd.json",
-      "en": {
-        "headline": "EMSD says overheated oil in industrial pot caused Kwai Chung factory explosion",
-        "dek": "The Electrical and Mechanical Services Department said preliminary checks pointed to an industrial heating oil pot in a food factory at San Fung Centre, where two women remain in critical condition after Monday’s blast."
-      },
-      "zh": {
-        "headline": "機電署：葵涌新豐中心工場爆炸涉工業油鍋過熱生壓",
-        "dek": "機電工程署表示，初步調查顯示事故涉及食品工場內的工業加熱夾層油鍋，鍋內油過熱產生壓力爆炸，兩名女工目前情況危殆。"
-      }
-    },
-    {
-      "id": "2026-12-15-csd-psychology-conference-recidivism",
-      "published_at": "2026-12-15T14:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "correctional-services",
-        "rehabilitation",
-        "csd"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-csd-psychology-conference-recidivism.json",
-      "en": {
-        "headline": "Security chief says inmate psychological services cut recidivism to 22 percent",
-        "dek": "Chris Tang told the opening of the Correctional Services Department’s 50th anniversary psychology conference that rates fell from 37 percent for those released in 2003."
-      },
-      "zh": {
-        "headline": "鄧炳強指懲教署心理服務助減再犯率至22%",
-        "dek": "保安局局長在懲教署心理服務五十周年會議開幕禮表示，本地更生人士再犯罪率由2003年的37%降至2023年的22%。"
-      }
-    },
-    {
-      "id": "2026-12-15-lifestyle-harbour-christmas-market",
-      "published_at": "2026-12-15T14:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "central",
-        "market",
-        "event"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-15/2026-12-15-lifestyle-harbour-christmas-market.json",
-      "en": {
-        "headline": "Harbour Christmas Market continues at Central’s Anchor Plaza until mid-February",
-        "dek": "The free waterfront market presented by Old But Gold features more than 300 rotating vendors offering vintage clothing, vinyl and lifestyle goods, open daily from noon to 9pm."
-      },
-      "zh": {
-        "headline": "中環Anchor Plaza維港聖誕市集持續至二月中",
-        "dek": "由Old But Gold呈獻的免費海濱市集設有逾300個輪換檔主，提供復古服飾、黑膠及生活用品，每日中午至晚上9時開放。"
       }
     }
   ]
