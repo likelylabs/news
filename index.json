@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-19T07:47:33+08:00",
+  "generated_at": "2026-12-19T08:05:43+08:00",
   "live_window_hours": 72,
-  "count": 95,
+  "count": 97,
   "articles": [
+    {
+      "id": "2026-12-19-discovery-bay-water-outage",
+      "published_at": "2026-12-19T08:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "discovery-bay",
+        "water-supply",
+        "wsd",
+        "outage"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-19/2026-12-19-discovery-bay-water-outage.json",
+      "en": {
+        "headline": "Discovery Bay residents face second day without water after main burst",
+        "dek": "The Water Supplies Department said the incident involved the private freshwater system, with temporary tanks and tankers providing supplies while repairs continue."
+      },
+      "zh": {
+        "headline": "愉景灣食水管爆裂 居民第二日無正常供水",
+        "dek": "水務署指事故涉及私人供水系統，已安排水車及臨時水缸提供應急食水，管理公司正進行搶修。"
+      }
+    },
+    {
+      "id": "2026-12-19-district-flag-day-dec19",
+      "published_at": "2026-12-19T08:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "flag-day",
+        "swd",
+        "charity",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-19/2026-12-19-district-flag-day-dec19.json",
+      "en": {
+        "headline": "Three charities hold district flag sales across Hong Kong today",
+        "dek": "Sales run from 7am to 12.30pm on Hong Kong Island, Kowloon and the New Territories, with distinct bag and flag colours to help the public identify them."
+      },
+      "zh": {
+        "headline": "三個分區賣旗日今日舉行 社署呼籲市民認明旗袋顏色",
+        "dek": "港島、九龍及新界三區分別由不同機構賣旗，時間由上午七時至中午十二時半，旗袋及旗幟顏色各有分別。"
+      }
+    },
     {
       "id": "2026-12-19-immd-operation-breakthrough-arrests",
       "published_at": "2026-12-19T04:20:00+08:00",
