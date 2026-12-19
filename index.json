@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-20T00:04:17+08:00",
+  "generated_at": "2026-12-20T00:05:21+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-20-aia-carnival-rides-delay",
+      "published_at": "2026-12-20T00:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "aia-carnival",
+        "harbourfront",
+        "rides",
+        "emsd"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-aia-carnival-rides-delay.json",
+      "en": {
+        "headline": "AIA Carnival to open Tuesday with some rides unavailable after shipping delays",
+        "dek": "Organisers said the Central Harbourfront event will proceed as scheduled on 22 December, but delayed components left insufficient time for full safety tests and permits on all rides."
+      },
+      "zh": {
+        "headline": "友邦嘉年華周二如期開幕 部分機動遊戲因船期延誤未能即時開放",
+        "dek": "主辦方表示中環海濱活動將於12月22日如期舉行，但機件遲抵令部分機動遊戲未能趕及完成安全測試及取得營運許可證。"
+      }
+    },
+    {
+      "id": "2026-12-20-customs-airport-cocaine-japanese",
+      "published_at": "2026-12-20T00:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "drugs",
+        "cocaine"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-customs-airport-cocaine-japanese.json",
+      "en": {
+        "headline": "Customs seize HK$2.2 million in suspected cocaine from Japanese passenger at airport",
+        "dek": "A 43-year-old Japanese man arriving from Brazil via Spain was arrested after officers found about 3.2 kilograms of suspected cocaine in a false compartment of his suitcase."
+      },
+      "zh": {
+        "headline": "海關機場檢獲約220萬元懷疑可卡因 拘捕日籍男子",
+        "dek": "一名43歲日本籍男子由巴西經西班牙抵港，海關在其寄艙行李箱夾層發現約3.2公斤懷疑可卡因，將他拘捕並控以販運危險藥物罪。"
+      }
+    },
+    {
+      "id": "2026-12-20-lifestyle-wan-chai-pickle-chill-carnival",
+      "published_at": "2026-12-20T00:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "wan-chai",
+        "harbourfront",
+        "carnival",
+        "pickleball"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-lifestyle-wan-chai-pickle-chill-carnival.json",
+      "en": {
+        "headline": "Harbour Pickle and Chill Carnival continues at Wan Chai waterfront through Sunday",
+        "dek": "The free three-day event organised by the Hong Kong Playground Association runs until 20 December with water pickleball, pet activities, markets and performances."
+      },
+      "zh": {
+        "headline": "海濱Pickle & Chill嘉年華延至周日在灣仔海濱舉行",
+        "dek": "香港遊樂場協會主辦的免費三日活動至12月20日，設有水上匹克球、寵物活動、市集及表演。"
+      }
+    },
     {
       "id": "2026-12-19-hung-hom-man-dead",
       "published_at": "2026-12-19T18:20:00+08:00",
