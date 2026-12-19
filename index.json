@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-20T02:15:09+08:00",
+  "generated_at": "2026-12-20T02:53:01+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-20-aberdeen-wah-fu-taxi-elderly-death",
+      "published_at": "2026-12-20T03:00:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "aberdeen",
+        "wah-fu",
+        "police",
+        "death"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-aberdeen-wah-fu-taxi-elderly-death.json",
+      "en": {
+        "headline": "Elderly man dies after collapsing in taxi near Wah Fu Estate",
+        "dek": "Police are investigating after an elderly passenger collapsed in a taxi near Wah Fu Estate in Aberdeen and died later in hospital."
+      },
+      "zh": {
+        "headline": "香港仔華富邨老翁乘的士晃倒 送院後不治",
+        "dek": "警方正調查一宗香港仔華富邨附近的士內老翁乘客晃倒事件，傷者送院後不治。"
+      }
+    },
+    {
+      "id": "2026-12-20-lifestyle-cozy-cocoa-market-olympian",
+      "published_at": "2026-12-20T03:00:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "olympian-city",
+        "christmas",
+        "market",
+        "food"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-lifestyle-cozy-cocoa-market-olympian.json",
+      "en": {
+        "headline": "Cozy Cocoa Market continues at Olympian City through the weekend",
+        "dek": "The chocolate-themed Christmas market at Olympian City 2's outdoor OC Commons runs today until 9pm with stalls of cocoa drinks and crafts."
+      },
+      "zh": {
+        "headline": "奧海城暖笠笠可可市集周末繼續舉行",
+        "dek": "奧海城2期戶外OC Commons的巧克力主題聖誕市集今日持續至晚上9時，設有可可飲品及手工藝品摊位。"
+      }
+    },
     {
       "id": "2026-12-20-hko-urban-min-temp-10c",
       "published_at": "2026-12-20T02:15:00+08:00",
