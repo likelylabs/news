@@ -1,12 +1,6 @@
 {
   "covered": [
     {
-      "key": "fake-tenant-crypto-romance-scam-dec5",
-      "id": "2026-12-05-fake-tenant-crypto-romance-scam",
-      "first_seen": "2026-12-05T18:10:00+08:00",
-      "headline_en": "Woman loses nearly HK$2m in fake-tenant romance and crypto scam"
-    },
-    {
       "key": "cold-front-outlook-dec5",
       "id": "2026-12-05-cold-front-next-week",
       "first_seen": "2026-12-05T20:20:00+08:00",
@@ -2501,7 +2495,25 @@
       "id": "2026-12-19-tai-po-car-fire",
       "first_seen": "2026-12-19T16:40:00+08:00",
       "headline_en": "Driver escapes unhurt as car catches fire on Lam Kam Road in Tai Po"
+    },
+    {
+      "key": "hung-hom-drowning-dec19",
+      "id": "2026-12-19-hung-hom-man-dead",
+      "first_seen": "2026-12-19T18:20:00+08:00",
+      "headline_en": "Man pulled from sea off Hung Hom pronounced dead"
+    },
+    {
+      "key": "strong-monsoon-signal-dec19",
+      "id": "2026-12-19-strong-monsoon-signal",
+      "first_seen": "2026-12-19T18:20:00+08:00",
+      "headline_en": "Observatory issues Strong Monsoon Signal as northerly winds strengthen"
+    },
+    {
+      "key": "temporary-cold-shelters-open-dec19",
+      "id": "2026-12-19-temporary-cold-shelters",
+      "first_seen": "2026-12-19T18:20:00+08:00",
+      "headline_en": "Home Affairs Department opens 18 temporary cold shelters"
     }
   ],
-  "updated_at": "2026-12-19T16:40:05+08:00"
+  "updated_at": "2026-12-19T18:20:02+08:00"
 }

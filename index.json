@@ -1,8 +1,72 @@
 {
-  "generated_at": "2026-12-19T16:40:05+08:00",
+  "generated_at": "2026-12-19T18:20:02+08:00",
   "live_window_hours": 72,
-  "count": 97,
+  "count": 98,
   "articles": [
+    {
+      "id": "2026-12-19-hung-hom-man-dead",
+      "published_at": "2026-12-19T18:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "hung-hom",
+        "police",
+        "drowning"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-19/2026-12-19-hung-hom-man-dead.json",
+      "en": {
+        "headline": "Man pulled from sea off Hung Hom pronounced dead",
+        "dek": "Police received a report at about 2:08pm of a man floating in the water off Wan Hoi Street; divers brought him ashore where paramedics certified him dead."
+      },
+      "zh": {
+        "headline": "紅磡灣海街對開海域撈起男子證實死亡",
+        "dek": "警方下午約2時08分接報紅磡灣海街對開有男子浮在海面，潛水員將其救上岸後由救護員證實死亡。"
+      }
+    },
+    {
+      "id": "2026-12-19-strong-monsoon-signal",
+      "published_at": "2026-12-19T18:20:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "strong-monsoon",
+        "observatory",
+        "cold-front"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-19/2026-12-19-strong-monsoon-signal.json",
+      "en": {
+        "headline": "Observatory issues Strong Monsoon Signal as northerly winds strengthen",
+        "dek": "The Hong Kong Observatory issued the Strong Monsoon Signal at 4:30pm, warning of mean winds exceeding 40 km/h from the north with occasional gale-force gusts."
+      },
+      "zh": {
+        "headline": "天文台發出強烈季候風信號 北風增強",
+        "dek": "天文台下午4時30分發出強烈季候風信號，預料北風平均風速超過每小時40公里，陣風間中達烈風程度。"
+      }
+    },
+    {
+      "id": "2026-12-19-temporary-cold-shelters",
+      "published_at": "2026-12-19T18:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "cold-shelters",
+        "home-affairs",
+        "cold-weather"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-19/2026-12-19-temporary-cold-shelters.json",
+      "en": {
+        "headline": "Home Affairs Department opens 18 temporary cold shelters",
+        "dek": "The 18 shelters across Hong Kong will remain open while the Cold Weather Warning is in force and provide free bedding, hot meals and hot water."
+      },
+      "zh": {
+        "headline": "民政事務總署開放18間臨時避寒中心",
+        "dek": "全港18間臨時避寒中心在寒冷天氣警告生效期間繼續開放，並免費提供墊褥、熱食及熱水。"
+      }
+    },
     {
       "id": "2026-12-19-elderly-screening-drive",
       "published_at": "2026-12-19T16:40:00+08:00",
@@ -2128,50 +2192,6 @@
       "zh": {
         "headline": "新地及載通合組公司投得啟德智慧綠色運輸系統標書",
         "dek": "33億元項目全長3.5公里設六個高架站，連接郵輪碼頭與港鐵站，預計2031年通車，單程票價約6元多。"
-      }
-    },
-    {
-      "id": "2026-12-16-illicit-cigarettes-joint-operation",
-      "published_at": "2026-12-16T18:08:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "customs",
-        "smuggling",
-        "crime",
-        "cigarettes"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-16/2026-12-16-illicit-cigarettes-joint-operation.json",
-      "en": {
-        "headline": "Customs seize 100 million suspected illicit cigarettes in joint operation",
-        "dek": "Hong Kong, mainland and Australian officers seized the cigarettes over three months; one man was arrested in Hong Kong and the haul would have attracted more than HK$700 million in tax."
-      },
-      "zh": {
-        "headline": "海關聯同內地及澳洲檢獲約一億支懷疑私煙",
-        "dek": "三地過去三個月聯合行動檢獲約一億支未完稅香煙，香港拘捕一名內地男子，估計逃稅逾七億港元。"
-      }
-    },
-    {
-      "id": "2026-12-16-privacy-law-48h-notification-proposal",
-      "published_at": "2026-12-16T18:08:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "privacy",
-        "data-breach",
-        "legislation",
-        "legislative-council"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-16/2026-12-16-privacy-law-48h-notification-proposal.json",
-      "en": {
-        "headline": "Government proposes 48-hour mandatory data-breach reporting and fines up to HK$8 million",
-        "dek": "Data users would have to notify the privacy commissioner and affected people within 48 hours; processors would also be regulated directly under the overhaul."
-      },
-      "zh": {
-        "headline": "政府建議引入48小時強制資料外洩通報 最高罰款800萬或營業額一成",
-        "dek": "資料使用者須在察覺外洩後48小時內通報私隱專員及受影響人士，資料處理者亦會直接受規管。"
       }
     }
   ]
