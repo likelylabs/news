@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-20T00:05:21+08:00",
+  "generated_at": "2026-12-20T02:15:09+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-20-hko-urban-min-temp-10c",
+      "published_at": "2026-12-20T02:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "cold-weather-warning",
+        "observatory",
+        "temperature",
+        "monsoon"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-hko-urban-min-temp-10c.json",
+      "en": {
+        "headline": "Observatory lowers today's urban minimum to about 10 degrees",
+        "dek": "The Hong Kong Observatory said in an early-morning bulletin that urban areas would see a minimum of about 10 degrees today, with very cold conditions on high ground and in parts of the New Territories."
+      },
+      "zh": {
+        "headline": "天文台下調今日市區最低氣溫至約10度",
+        "dek": "天文台凌晨更新預報，指今日市區最低氣溫約10度，高地及新界部分地區嚴寒，寒冷天氣警告及強烈季候風信號持續生效。"
+      }
+    },
+    {
+      "id": "2026-12-20-lifestyle-westk-bounce-fest",
+      "published_at": "2026-12-20T02:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "west-kowloon",
+        "carnival",
+        "family",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-lifestyle-westk-bounce-fest.json",
+      "en": {
+        "headline": "Hong Kong Bounce Fest continues at West Kowloon Art Park this weekend",
+        "dek": "The large inflatable playground themed around local food and transport icons runs at the Great Lawn until early January, with tickets including timed play sessions."
+      },
+      "zh": {
+        "headline": "西九文化區香港彈跳嘉年華本周末繼續舉行",
+        "dek": "以本地美食及交通工具為主題的大型充氣遊樂場在藝術公園大草坪舉行，門票包括限時遊玩時段，活動至一月初。"
+      }
+    },
     {
       "id": "2026-12-20-aia-carnival-rides-delay",
       "published_at": "2026-12-20T00:05:00+08:00",
@@ -2012,75 +2058,6 @@
       "zh": {
         "headline": "拖船工人家屬促海事處徹查鐵鈎擊中頭部致死意外",
         "dek": "一名53歲男子上月在屯門拖船被鐵鈎擊中頭部，留醫17日後不治，兩名兒子促請海事處調查自製組件是否合規。"
-      }
-    },
-    {
-      "id": "2026-12-17-eclass-cyberattack-50-schools",
-      "published_at": "2026-12-17T02:05:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "education",
-        "cybersecurity",
-        "schools",
-        "eclass",
-        "data-breach"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-eclass-cyberattack-50-schools.json",
-      "en": {
-        "headline": "eClass cyberattack affects data at about 50 schools, services expected Friday",
-        "dek": "The school platform said unauthorised access hit roughly 50 institutions; the Education Bureau directed the supplier to secure systems while HKCERT warned of phishing."
-      },
-      "zh": {
-        "headline": "eClass網攻約50校資料遭未經授權存取 料星期五恢復服務",
-        "dek": "校園平台確認約50所學校資料被未經授權存取，教育局已責成供應商確保系統安全，網絡安全中心提醒防精準釣魚。"
-      }
-    },
-    {
-      "id": "2026-12-17-emergency-alert-test-sai-kung",
-      "published_at": "2026-12-17T02:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "emergency",
-        "security",
-        "sai-kung",
-        "public-safety",
-        "mobile-alert"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-emergency-alert-test-sai-kung.json",
-      "en": {
-        "headline": "Security Bureau to test emergency mobile alerts in Sai Kung on January 6",
-        "dek": "The trial in Lai Chi Chong will send a 10-second alarm and vibration to nearby phones to raise public awareness of the system after response times were shortened."
-      },
-      "zh": {
-        "headline": "保安局1月6日在西貢荔枝莊測試緊急警示系統",
-        "dek": "試驗將向附近手機發出約10秒警報及震動，以提升市民對系統的認識，有關區域較少人流以減少影響。"
-      }
-    },
-    {
-      "id": "2026-12-17-lifestyle-hkbpe-60th-anniversary",
-      "published_at": "2026-12-17T02:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "expo",
-        "victoria-park",
-        "shopping",
-        "causeway-bay"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-lifestyle-hkbpe-60th-anniversary.json",
-      "en": {
-        "headline": "60th Hong Kong Brands and Products Expo continues at Victoria Park",
-        "dek": "The Chinese Manufacturers' Association event runs until January 4 with more than 900 booths across 11 zones, open daily from 11am."
-      },
-      "zh": {
-        "headline": "第60屆工展會在維園繼續舉行",
-        "dek": "由中華廠商聯合會舉辦的戶外博覽會設逾900個攤位，分11個主題區，展期至1月4日，每日早上11時開放。"
       }
     }
   ]
