@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-20T14:14:38+08:00",
+  "generated_at": "2026-12-20T16:25:33+08:00",
   "live_window_hours": 72,
   "count": 96,
   "articles": [
+    {
+      "id": "2026-12-20-fei-ngo-shan-hiker-rescued",
+      "published_at": "2026-12-20T16:24:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "hiker",
+        "fei-ngo-shan",
+        "rescue",
+        "flying-service",
+        "cold-weather"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-fei-ngo-shan-hiker-rescued.json",
+      "en": {
+        "headline": "Rescuers find 68-year-old hiker on Fei Ngo Shan after nearly 13 hours",
+        "dek": "A Government Flying Service helicopter assisted the search for a man who went missing while hiking alone on Kowloon Peak amid cold weather; he was located at a pavilion around 3am and taken to hospital."
+      },
+      "zh": {
+        "headline": "飛鵝山行山六旬漢失聯近13小時後尋回",
+        "dek": "一名68歲李姓男子周六下午獨自在飛鵝山行山後失聯，政府飛行服務隊凌晨出動直升機協助搜索，最終在扎山道涼亭發現事主，送往聯合醫院治理。"
+      }
+    },
+    {
+      "id": "2026-12-20-hko-forecast-revised-9c",
+      "published_at": "2026-12-20T16:24:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "observatory",
+        "cold-weather-warning",
+        "forecast",
+        "temperature"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-hko-forecast-revised-9c.json",
+      "en": {
+        "headline": "Observatory revises urban minimum to around 9 degrees tonight and Monday morning",
+        "dek": "Under the intense winter monsoon, the Observatory said temperatures will drop to about 9 degrees in urban areas overnight and on Monday morning, with very cold conditions over parts of the New Territories and…"
+      },
+      "zh": {
+        "headline": "天文台下調今晚及明早市區最低氣溫至約9度",
+        "dek": "受強烈冬季季候風影響，天文台預料今晚及周一早上市區最低氣溫在9度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點。寒冷天氣警告及強烈季候風信號持續生效。"
+      }
+    },
+    {
+      "id": "2026-12-20-tung-chung-sha-tin-drink-driving-arrests",
+      "published_at": "2026-12-20T16:24:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "drink-driving",
+        "tung-chung",
+        "sha-tin"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-tung-chung-sha-tin-drink-driving-arrests.json",
+      "en": {
+        "headline": "Police arrest two drivers after collisions with alcohol nearly three times the limit",
+        "dek": "A 41-year-old man and a 49-year-old woman were arrested after separate crashes in Tung Chung and Sha Tin on Saturday; both failed breath tests showing alcohol nearly three times the legal limit."
+      },
+      "zh": {
+        "headline": "警方拘捕兩名司機 東涌沙田撞車涉酒測超標近三倍",
+        "dek": "周六東涌及沙田先後發生私家車相撞，41歲外籍男司機及49歲本地女司機未能通過酒精呼氣測試，體內酒精比例據悉超標近三倍，涉嫌酒後駕駛被捕。"
+      }
+    },
     {
       "id": "2026-12-20-west-kowloon-tai-kok-tsui-walkway",
       "published_at": "2026-12-20T14:15:00+08:00",
@@ -2078,74 +2147,6 @@
       "zh": {
         "headline": "恒生指數星期四收低至約21870點",
         "dek": "指數全日下跌約85點或0.4%，延續近期跌勢，銀行股表現較弱。"
-      }
-    },
-    {
-      "id": "2026-12-17-hkhs-ngo-ran-hao-ran-sale",
-      "published_at": "2026-12-17T14:20:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "housing",
-        "hkhs",
-        "kai-tak",
-        "kwun-tong",
-        "subsidised-housing"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-hkhs-ngo-ran-hao-ran-sale.json",
-      "en": {
-        "headline": "Housing Society launches 3202 units in Kai Tak and Kwun Tong at 70 percent of market value",
-        "dek": "Applications for the Hemasky and Hemma Sapphire subsidised sale projects open from 2pm Friday until 7 January, with prices ranging from 2.616 million to 10.983 million dollars."
-      },
-      "zh": {
-        "headline": "房協推出啟德翱然及觀塘灋然 合共3202個單位市價七折發售",
-        "dek": "兩個市區資助出售房屋項目明起接受申請至1月7日，售價介乎261.6萬至1098.3萬元。"
-      }
-    },
-    {
-      "id": "2026-12-17-lifestyle-central-market-meowment",
-      "published_at": "2026-12-17T14:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "central-market",
-        "christmas",
-        "art-installation",
-        "design"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-lifestyle-central-market-meowment.json",
-      "en": {
-        "headline": "Giant denim cat installation on display at Central Market for Christmas",
-        "dek": "The 5.5-metre Meowment sculpture, made from upcycled fabrics by students and community members, sits on the Grand Staircase until 3 January."
-      },
-      "zh": {
-        "headline": "中環街市聖誕期間展出巨型牛仔布貓裝置",
-        "dek": "長5.5米的Meowment裝置由學生及社區人士以回收布料製作，置於大樓梯直至1月3日。"
-      }
-    },
-    {
-      "id": "2026-12-17-shue-yan-eform-data-breach",
-      "published_at": "2026-12-17T14:20:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "data-breach",
-        "cybersecurity",
-        "shue-yan",
-        "university"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-shue-yan-eform-data-breach.json",
-      "en": {
-        "headline": "Shue Yan University reports eForm breach affecting over 7700 accounts",
-        "dek": "The university said personal data including names, emails, addresses and phone numbers of staff, students, parents and applicants was exposed after a cybersecurity incident on Tuesday."
-      },
-      "zh": {
-        "headline": "樹仁大學eForm系統資料外泄 涉逾7700個帳戶",
-        "dek": "校方表示周二發現網上表格系統網絡安全事故，職員、學生、家長及申請者等的姓名、電郵、地址及電話外泄。"
       }
     }
   ]
