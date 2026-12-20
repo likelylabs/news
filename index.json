@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-20T20:26:50+08:00",
+  "generated_at": "2026-12-20T22:12:50+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-20-hko-forecast-revised-8c",
+      "published_at": "2026-12-20T22:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "observatory",
+        "cold-weather",
+        "forecast",
+        "temperature"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-hko-forecast-revised-8c.json",
+      "en": {
+        "headline": "Observatory revises urban minimum to around 8 degrees tonight and Monday morning",
+        "dek": "Under the intense winter monsoon the Hong Kong Observatory said temperatures will drop to about 8 degrees in urban areas overnight and on Monday morning, with severe cold in the New Territories."
+      },
+      "zh": {
+        "headline": "天文台再下調預測 今晚明早市區最低氣溫約8度",
+        "dek": "受強烈冬季季候風影響，天文台預料今晚及周一早上市區最低氣溫在8度左右，新界嚴寒，高地氣溫更低並可能結冰。"
+      }
+    },
+    {
+      "id": "2026-12-20-kwun-tong-cross-border-unlicensed-car-arrest",
+      "published_at": "2026-12-20T22:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "transport",
+        "unlicensed-vehicle",
+        "kwun-tong"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-kwun-tong-cross-border-unlicensed-car-arrest.json",
+      "en": {
+        "headline": "Police arrest 50-year-old driver in Kwun Tong over cross-border unlicensed hire",
+        "dek": "Officers posing as passengers booked a ride to Huizhou for 1,500 yuan and arrested the local driver after boarding a dual-plate seven-seater."
+      },
+      "zh": {
+        "headline": "警方觀塘放蛇拘50歲司機 涉跨境白牌車非法載客取酬",
+        "dek": "東九龍交通部人員喬裝乘客預約前往惠州，對方索價1500元人民幣，警員上車後表明身份，當場拘捕本地男司機。"
+      }
+    },
     {
       "id": "2026-12-20-customs-airport-cannabis-bangkok",
       "published_at": "2026-12-20T20:25:00+08:00",
