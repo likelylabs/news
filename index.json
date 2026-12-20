@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-20T18:09:21+08:00",
+  "generated_at": "2026-12-20T20:26:13+08:00",
   "live_window_hours": 72,
-  "count": 96,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-20-customs-airport-cannabis-bangkok",
+      "published_at": "2026-12-20T20:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "customs",
+        "airport",
+        "drugs",
+        "cannabis"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-customs-airport-cannabis-bangkok.json",
+      "en": {
+        "headline": "Customs seize HK$1.6 million in suspected cannabis at airport from Bangkok passenger",
+        "dek": "Hong Kong Customs arrested a 46-year-old mainland man at the airport on Sunday after finding about 7.4 kilograms of suspected cannabis flowers in his hand luggage."
+      },
+      "zh": {
+        "headline": "海關機場檢獲約一百六十萬元懷疑大麻花 拘捕內地男旅客",
+        "dek": "香港海關周日在香港國際機場檢獲約七點四公斤懷疑大麻花，估計市值約一百六十萬元，並拘捕一名從曼谷抵港的四十六歲內地男旅客。"
+      }
+    },
+    {
+      "id": "2026-12-20-six-year-old-flu-critical",
+      "published_at": "2026-12-20T20:25:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "influenza",
+        "children",
+        "chp",
+        "vaccination"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-six-year-old-flu-critical.json",
+      "en": {
+        "headline": "Centre for Health Protection reports critical flu case in unvaccinated six-year-old",
+        "dek": "A previously healthy six-year-old girl is in critical condition with influenza A complicated by encephalopathy, the Centre for Health Protection said on Sunday."
+      },
+      "zh": {
+        "headline": "衛生防護中心錄得六歲女童甲型流感併發腦病變危殆個案",
+        "dek": "一名過往健康良好的六歲女童確診甲型流感併發腦病變，目前於瑪嘉烈醫院兒童深切治療部留醫，情況危殆。"
+      }
+    },
     {
       "id": "2026-12-20-hko-frost-warning",
       "published_at": "2026-12-20T18:08:00+08:00",
@@ -1972,182 +2018,6 @@
       "zh": {
         "headline": "霍啟剛當選港協暨奧委會會長",
         "dek": "霍震霆卸任28年會長職務並成為永遠名譽會長，周年大會同時選出九名義務委員。"
-      }
-    },
-    {
-      "id": "2026-12-17-asean-hong-kong-trade-centre-opens",
-      "published_at": "2026-12-17T20:25:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "asean",
-        "trade",
-        "rcep",
-        "economic-cooperation"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-asean-hong-kong-trade-centre-opens.json",
-      "en": {
-        "headline": "ASEAN Hong Kong Economic and Trade Centre opens to deepen regional ties",
-        "dek": "Secretary-General Kao Kim Hourn attended the ceremony and reiterated support for Hong Kong joining RCEP, citing 2025 two-way trade of about 155 billion US dollars."
-      },
-      "zh": {
-        "headline": "東盟香港經貿中心開幕 秘書長重申支持港加入RCEP",
-        "dek": "高金洪出席典禮，指2025年雙邊貿易約1550億美元，香港為東盟第七大貿易夥伴及第四大外來直接投資來源。"
-      }
-    },
-    {
-      "id": "2026-12-17-customs-river-vessel-smuggling-dec8",
-      "published_at": "2026-12-17T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "smuggling",
-        "endangered-species",
-        "river-trade"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-customs-river-vessel-smuggling-dec8.json",
-      "en": {
-        "headline": "Customs seize goods worth about 1.7 million dollars in river vessel smuggling cases",
-        "dek": "Officers inspected two vessels bound for Macao on 8 December and found suspected endangered shark fins, seahorses, live turtles and dried fish maws; a 58-year-old man was arrested and released on bail."
-      },
-      "zh": {
-        "headline": "海關破兩宗內河船走私案 檢獲約值170萬元貨物",
-        "dek": "關員12月8日抽查兩艘往澳門內河船，檢獲懷疑瀕危魚翅、海馬、活龜及乾魚肚等，一名58歲本地男子被捕後保釋。"
-      }
-    },
-    {
-      "id": "2026-12-17-hk-kazakhstan-visa-extension",
-      "published_at": "2026-12-17T20:25:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "visa",
-        "kazakhstan",
-        "immigration",
-        "security-bureau"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-hk-kazakhstan-visa-extension.json",
-      "en": {
-        "headline": "Hong Kong and Kazakhstan extend mutual visa-free stay to 30 days",
-        "dek": "Security Bureau Secretary Tang Ping-keung and the Kazakh ambassador signed a protocol today extending the previous 14-day limit, effective after Kazakhstan completes internal procedures."
-      },
-      "zh": {
-        "headline": "港哈簽署修訂議定書 互免簽證逗留期延至30日",
-        "dek": "保安局局長鄧炳強與哈薩克駐華大使今日簽署，將原有14日免簽延長至最長30日，待哈薩克完成內部程序後生效。"
-      }
-    },
-    {
-      "id": "2026-12-17-qmh-new-clinical-block-services-jan11",
-      "published_at": "2026-12-17T20:25:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "queen-mary-hospital",
-        "hospital-authority",
-        "health-services",
-        "lifts"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-qmh-new-clinical-block-services-jan11.json",
-      "en": {
-        "headline": "Queen Mary Hospital to begin moving clinical services to new block on 11 January",
-        "dek": "Hospital Authority chief executive Libby Lee said the emergency room in the new building will open on 20 January, with full services expected by Lunar New Year."
-      },
-      "zh": {
-        "headline": "瑪麗醫院明年1月11日起逐步搬入新臨床大樓",
-        "dek": "醫管局行政總裁李夏茵表示，新急症室將於1月20日啟用，預計農曆新年前全面投入服務。"
-      }
-    },
-    {
-      "id": "2026-12-17-erb-to-upskill-ai-programme",
-      "published_at": "2026-12-17T18:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "education",
-        "ai",
-        "labour",
-        "skills-training"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-erb-to-upskill-ai-programme.json",
-      "en": {
-        "headline": "Employees Retraining Board to become Upskill Hong Kong and launch AI courses",
-        "dek": "From 1 April the body will offer about 100 free AI skills courses over 18 months expected to reach at least 40,000 employees, with no academic entry requirements."
-      },
-      "zh": {
-        "headline": "僱員再培訓局明年4月易名技能提升局 推AI技能計劃",
-        "dek": "計劃為期18個月提供約100項免費課程，預計惠及至少4萬名僱員，不設學歷限制。"
-      }
-    },
-    {
-      "id": "2026-12-17-hong-kong-gold-association-established",
-      "published_at": "2026-12-17T18:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "gold",
-        "precious-metals",
-        "finance",
-        "christopher-hui"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-hong-kong-gold-association-established.json",
-      "en": {
-        "headline": "Hong Kong Gold Association formally established to bridge government and industry",
-        "dek": "Secretary for Financial Services and the Treasury Christopher Hui welcomed the new body, which plans membership recruitment early next year and full operations within 2027."
-      },
-      "zh": {
-        "headline": "港金協會正式成立 許正宇指可發揮橋樑作用",
-        "dek": "財庫局局長歡迎新組織成立，協會預計明年初招募會員，明年內全面運作。"
-      }
-    },
-    {
-      "id": "2026-12-17-over-700-smes-ai-security-scan",
-      "published_at": "2026-12-17T18:10:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "cybersecurity",
-        "ai",
-        "sme",
-        "sun-dong"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-over-700-smes-ai-security-scan.json",
-      "en": {
-        "headline": "More than 700 SMEs and NGOs sign up for free AI security scans",
-        "dek": "Secretary for Innovation, Technology and Industry Sun Dong said the figure rose from about 600 amid a recent surge in cyberattacks affecting millions of people."
-      },
-      "zh": {
-        "headline": "逾700間中小企及非政府機構申請免費AI保安掃描",
-        "dek": "創新科技及工業局局長孫東表示，數字由約600宗上升，正值本港近期網絡攻擊頻發。"
-      }
-    },
-    {
-      "id": "2026-12-17-unemployment-holds-3-8",
-      "published_at": "2026-12-17T18:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "unemployment",
-        "labour",
-        "economy",
-        "census-statistics"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-unemployment-holds-3-8.json",
-      "en": {
-        "headline": "Unemployment rate holds at 3.8 percent for September to November",
-        "dek": "The seasonally adjusted rate stayed unchanged while underemployment fell slightly to 1.9 percent, with total employed persons at about 3.65 million."
-      },
-      "zh": {
-        "headline": "9月至11月失業率維持3.8% 就業不足率微跌至1.9%",
-        "dek": "經季節性調整失業率與上期相同，總就業人數約365萬，失業人數減少約4600人。"
       }
     }
   ]
