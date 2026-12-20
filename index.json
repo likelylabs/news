@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-20T08:04:27+08:00",
+  "generated_at": "2026-12-20T10:11:36+08:00",
   "live_window_hours": 72,
   "count": 96,
   "articles": [
+    {
+      "id": "2026-12-20-lifestyle-repulse-bay-christmas-market",
+      "published_at": "2026-12-20T10:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "repulse-bay",
+        "christmas",
+        "market",
+        "south-side"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-lifestyle-repulse-bay-christmas-market.json",
+      "en": {
+        "headline": "Repulse Bay Christmas Market continues today with 9-metre tree at Palm Court",
+        "dek": "The Repulse Bay’s Christmas Market runs today from 11am to 6pm at Palm Court, featuring vendors of seasonal goods around a 9-metre Christmas tree by the bay."
+      },
+      "zh": {
+        "headline": "淺水灣影灣園聖誕市集今日續辦 棕櫚庭設9米聖誕樹",
+        "dek": "淺水灣影灣園聖誕市集今日上午11時至下午6時在棕櫚庭舉行，以9米高聖誕樹為中心，設有節日商品攤檔。"
+      }
+    },
+    {
+      "id": "2026-12-20-yellow-fire-danger-warning",
+      "published_at": "2026-12-20T10:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "fire-danger-warning",
+        "observatory",
+        "hikers",
+        "dry-weather"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-yellow-fire-danger-warning.json",
+      "en": {
+        "headline": "Observatory issues Yellow Fire Danger Warning amid dry monsoon conditions",
+        "dek": "The Hong Kong Observatory issued the Yellow Fire Danger Warning at 9am on Sunday, saying the fire risk is high, and urged people to prevent fires while hikers stay vigilant."
+      },
+      "zh": {
+        "headline": "天文台發出黃色火災危險警告 乾燥天氣下風險頗高",
+        "dek": "天文台周日早上9時發出黃色火災危險警告，指火災危險性頗高，並提醒市民防範火災，郊遊人士提高警覺。"
+      }
+    },
     {
       "id": "2026-12-20-diamond-hill-minibus-driver-assault",
       "published_at": "2026-12-20T08:10:00+08:00",
@@ -2102,52 +2148,6 @@
       "zh": {
         "headline": "新地牽頭財團中標啟德智慧綠色集運系統 造價33億元",
         "dek": "綠色智軌控股將負責融資、興建及營運約3.5公里高架系統，設六個車站，預計2031年投入服務。"
-      }
-    },
-    {
-      "id": "2026-12-17-lifestyle-ishowspeed-hk-return",
-      "published_at": "2026-12-17T08:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "tourism",
-        "ishowspeed",
-        "influencer",
-        "hong-kong-tourism-board"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-lifestyle-ishowspeed-hk-return.json",
-      "en": {
-        "headline": "Tourism Board assisting IShowSpeed team with Hong Kong filming plans",
-        "dek": "The board said it is contacting venues and helping with permits after the YouTuber’s production team asked for support on a possible return visit."
-      },
-      "zh": {
-        "headline": "旅發局正協助IShowSpeed團隊申請香港拍攝許可",
-        "dek": "旅發局指應製作團隊要求，正聯絡取景場地營運機構及協助辦理拍攝申請，最終行程由團隊決定。"
-      }
-    },
-    {
-      "id": "2026-12-17-sheung-shui-knife-attack-arrests",
-      "published_at": "2026-12-17T08:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "sheung-shui",
-        "knife-attack",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-sheung-shui-knife-attack-arrests.json",
-      "en": {
-        "headline": "Police arrest two men over Sheung Shui street knife attack",
-        "dek": "Officers detained a 36-year-old man on Wednesday night and a 37-year-old man early Thursday on suspicion of wounding after two victims were slashed in the thighs."
-      },
-      "zh": {
-        "headline": "警方就上水街頭刀傷案拘捕兩名男子",
-        "dek": "警方星期三晚上拘捕一名36歲男子，星期四凌晨再拘捕一名37歲男子，兩人均涉嫌傷人，兩名傷者大腿中刀。"
       }
     }
   ]
