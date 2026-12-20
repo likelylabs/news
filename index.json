@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-12-20T10:11:36+08:00",
+  "generated_at": "2026-12-20T12:11:29+08:00",
   "live_window_hours": 72,
-  "count": 96,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-20-hko-tai-mo-shan-1-degree",
+      "published_at": "2026-12-20T12:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "cold-weather-warning",
+        "observatory",
+        "temperature",
+        "tai-mo-shan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-hko-tai-mo-shan-1-degree.json",
+      "en": {
+        "headline": "Observatory records 10.3 degrees as Tai Mo Shan falls to 1 degree",
+        "dek": "The Hong Kong Observatory said the temperature at its headquarters reached 10.3 degrees by mid-morning on Sunday, the lowest so far this winter, while Tai Mo Shan recorded 1 degree under the Cold Weather Warning."
+      },
+      "zh": {
+        "headline": "天文台錄得10.3度 大帽山低見1度",
+        "dek": "天文台表示周日早上總部氣溫降至10.3度，為入冬以來最低，大帽山錄得1度，寒冷天氣警告持續生效。"
+      }
+    },
+    {
+      "id": "2026-12-20-hkpc-cybersecurity-incidents-rising",
+      "published_at": "2026-12-20T12:15:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "cybersecurity",
+        "productivity-council",
+        "personal-data",
+        "sme"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-hkpc-cybersecurity-incidents-rising.json",
+      "en": {
+        "headline": "Productivity Council says cybersecurity incidents continue to rise",
+        "dek": "The Hong Kong Productivity Council said the city recorded 25 cybersecurity incidents last month and the figure for this month already far exceeds that, with personal data of more than 7.5 million people affected."
+      },
+      "zh": {
+        "headline": "生產力局指網安事故持續上升",
+        "dek": "生產力促進局表示上月本港有25宗網絡安全事故，本月數字已遠超上月，涉及個人資料人次超過750萬。"
+      }
+    },
+    {
+      "id": "2026-12-20-hung-hom-new-year-drone-fireworks",
+      "published_at": "2026-12-20T12:15:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "new-year",
+        "drone",
+        "fireworks",
+        "hung-hom",
+        "culture"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-hung-hom-new-year-drone-fireworks.json",
+      "en": {
+        "headline": "Financial Secretary says Hung Hom drone show will add fireworks on New Year’s Eve",
+        "dek": "Paul Chan said the New Year’s Eve performance at Hung Hom Bayfront will include fireworks elements for the first time, after an initial deployment of 5,000 drones the night before."
+      },
+      "zh": {
+        "headline": "陳茂波：紅磡海濱元旦夜無人機匯演加入煙火",
+        "dek": "財政司司長陳茂波表示，紅磡海濱元旦夜無人機表演將首次加入煙火元素，前一晚先以5000架無人機演出。"
+      }
+    },
+    {
+      "id": "2026-12-20-temporary-cold-shelters-open",
+      "published_at": "2026-12-20T12:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "weather",
+        "cold-shelters",
+        "home-affairs",
+        "elderly"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-temporary-cold-shelters-open.json",
+      "en": {
+        "headline": "Home Affairs opens 18 temporary cold shelters as warning stays in force",
+        "dek": "The Home Affairs Department said it has opened 18 temporary cold shelters across the city, offering free bedding, hot meals and water while the Cold Weather Warning remains in effect."
+      },
+      "zh": {
+        "headline": "民政事務總署開放18間臨時避寒中心",
+        "dek": "民政事務總署表示已在各區開放18間臨時避寒中心，在寒冷天氣警告生效期間提供免費墊褥、熱食及熱水。"
+      }
+    },
     {
       "id": "2026-12-20-lifestyle-repulse-bay-christmas-market",
       "published_at": "2026-12-20T10:15:00+08:00",
@@ -2010,144 +2100,6 @@
       "zh": {
         "headline": "樹仁大學eForm系統資料外泄 涉逾7700個帳戶",
         "dek": "校方表示周二發現網上表格系統網絡安全事故，職員、學生、家長及申請者等的姓名、電郵、地址及電話外泄。"
-      }
-    },
-    {
-      "id": "2026-12-17-hzmb-autos-smart-passage-pilot",
-      "published_at": "2026-12-17T12:09:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "immigration",
-        "hzmb",
-        "smart-passage",
-        "technology",
-        "border"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-hzmb-autos-smart-passage-pilot.json",
-      "en": {
-        "headline": "Immigration Department prepares AUTOS smart passage pilot at bridge port",
-        "dek": "Director Kwok Chun-fan inspected testing of the AI facial recognition system that will let eligible private car users clear the Hong Kong-Zhuhai-Macao Bridge port without showing documents."
-      },
-      "zh": {
-        "headline": "入境處準備在港珠澳大橋口岸推出「智通行」先導計劃",
-        "dek": "處長郭俊峯視察結合人工智能與容貌識別的系統測試，合資格私家車旅客過關時毋須出示證件。"
-      }
-    },
-    {
-      "id": "2026-12-17-lifestyle-hk-baseball-open-starts",
-      "published_at": "2026-12-17T12:09:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "lifestyle",
-        "baseball",
-        "sai-tso-wan",
-        "sport",
-        "international"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-lifestyle-hk-baseball-open-starts.json",
-      "en": {
-        "headline": "12th Hong Kong International Baseball Open starts today at Sai Tso Wan",
-        "dek": "The four-day men's tournament organised by the Baseball Association of Hong Kong, China runs until Sunday with free admission and matches involving the Hong Kong team and Falcons."
-      },
-      "zh": {
-        "headline": "第十二屆香港國際棒球公開賽今日在晒草灣開打",
-        "dek": "中國香港棒球總會主辦的男子賽事為期四日至星期日，免費入場，港隊今日下午1時30分對飛隼。"
-      }
-    },
-    {
-      "id": "2026-12-17-yuen-long-south-phase2-groundbreaking",
-      "published_at": "2026-12-17T12:09:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "property",
-        "northern-metropolis",
-        "yuen-long",
-        "new-world",
-        "cr-land"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-yuen-long-south-phase2-groundbreaking.json",
-      "en": {
-        "headline": "New World and CR Land break ground on Yuen Long South Phase 2",
-        "dek": "The joint residential project in the Northern Metropolis will provide about 1,100 units in two towers, mainly two-bedroom flats, with sales expected as early as 2028."
-      },
-      "zh": {
-        "headline": "新世界與華潤置地元朗南二期動工 料建約1100伙",
-        "dek": "北部都會區住宅項目完成補地價後正式動工，兩幢住宅主打兩房，最快2028年推售。"
-      }
-    },
-    {
-      "id": "2026-12-17-customs-cigarette-seizure-joint-op",
-      "published_at": "2026-12-17T10:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "smuggling",
-        "cigarettes",
-        "crime",
-        "enforcement"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-customs-cigarette-seizure-joint-op.json",
-      "en": {
-        "headline": "Hong Kong Customs and partners seize about 100 million illicit cigarettes in joint…",
-        "dek": "The three-month Trailblazer II operation with mainland and Australian authorities dismantled a syndicate using Hong Kong as a transit hub, with potential tax losses exceeding HK$700 million."
-      },
-      "zh": {
-        "headline": "海關聯同內地及澳洲檢獲約一億支私煙 瓦解跨國走私集團",
-        "dek": "為期三個月的「截流II」聯合行動針對以香港為中轉站的集團，若成功走私將導致逾7億元稅款損失。"
-      }
-    },
-    {
-      "id": "2026-12-17-data-breach-notification-proposal",
-      "published_at": "2026-12-17T10:15:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "privacy",
-        "data-breach",
-        "cybersecurity",
-        "legislation",
-        "pcpd"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-data-breach-notification-proposal.json",
-      "en": {
-        "headline": "Government proposes 48-hour mandatory data breach reporting with fines up to HK$8 million",
-        "dek": "The Constitutional and Mainland Affairs Bureau and Privacy Commissioner outlined amendments requiring data users to notify the watchdog and affected people within 48 hours of becoming aware of a high-risk breach."
-      },
-      "zh": {
-        "headline": "政府建議引入48小時強制資料外洩通報 最高罰款800萬或營業額一成",
-        "dek": "政制及內地事務局與私隱專員向立法會提交文件，建議資料使用者在察覺高風險外洩後48小時內通報公署及通知受影響人士。"
-      }
-    },
-    {
-      "id": "2026-12-17-kai-tak-smart-green-transit-awarded",
-      "published_at": "2026-12-17T10:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "kai-tak",
-        "transport",
-        "mass-transit",
-        "infrastructure",
-        "sun-hung-kai"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-kai-tak-smart-green-transit-awarded.json",
-      "en": {
-        "headline": "Sun Hung Kai-led consortium awarded HK$3.3 billion Kai Tak smart green transit contract",
-        "dek": "Smart & Green Transit Holdings will finance, build and operate the 3.5-kilometre elevated system with six stations, expected to open in 2031."
-      },
-      "zh": {
-        "headline": "新地牽頭財團中標啟德智慧綠色集運系統 造價33億元",
-        "dek": "綠色智軌控股將負責融資、興建及營運約3.5公里高架系統，設六個車站，預計2031年投入服務。"
       }
     }
   ]
