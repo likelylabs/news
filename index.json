@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-20T16:25:41+08:00",
+  "generated_at": "2026-12-20T18:09:21+08:00",
   "live_window_hours": 72,
   "count": 96,
   "articles": [
+    {
+      "id": "2026-12-20-hko-frost-warning",
+      "published_at": "2026-12-20T18:08:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "frost-warning",
+        "observatory",
+        "cold-weather",
+        "new-territories"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-hko-frost-warning.json",
+      "en": {
+        "headline": "Observatory issues Frost Warning for inland New Territories and high ground",
+        "dek": "The Hong Kong Observatory issued a Frost Warning at 4:30pm, warning that ground frost may form over inland areas of the New Territories and on high ground tonight and Monday morning."
+      },
+      "zh": {
+        "headline": "天文台發出霜凍警告 新界內陸及高地今晚明早或有地面霜",
+        "dek": "天文台下午4時30分發出霜凍警告，提醒農友及有關人士，今晚及明早新界內陸或高地可能出現地面霜。"
+      }
+    },
+    {
+      "id": "2026-12-20-justice-drive-taxi-crash",
+      "published_at": "2026-12-20T18:08:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "taxi",
+        "admiralty",
+        "crash",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-justice-drive-taxi-crash.json",
+      "en": {
+        "headline": "Taxi driver escapes injury after vehicle mounts planter on Justice Drive",
+        "dek": "A 37-year-old part-time taxi driver lost control on Justice Drive in Admiralty at 1:49pm, mounting a roadside planter; he climbed out unhurt with no passengers on board."
+      },
+      "zh": {
+        "headline": "金鐘正義道的士失控撞上花槽 司機自行爬出無礙",
+        "dek": "一名37歲兼職的士司機周日下午1時49分在金鐘正義道下斜路段失控，車輚衝上路邊花槽，司機自行爬出，車內無乘客，人無受傷。"
+      }
+    },
+    {
+      "id": "2026-12-20-lifestyle-china-hk-city-christmas-market",
+      "published_at": "2026-12-20T18:08:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "market",
+        "tsim-sha-tsui",
+        "china-hong-kong-city"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-lifestyle-china-hk-city-christmas-market.json",
+      "en": {
+        "headline": "China Hong Kong City car-boot Christmas market runs today by the harbour",
+        "dek": "The free-entry market at China Hong Kong City in Tsim Sha Tsui continues today from 2pm to 9pm, with outdoor stalls at the Dolphin Pool platform garden and indoor vendors on the second floor."
+      },
+      "zh": {
+        "headline": "中港城車尾箱聖誕市集今日維港海旁繼續舉行",
+        "dek": "尖沙咀中港城車尾箱聖誕市集今日下午2時至晚上9時免費入場，戶外設於海豚池平台花園，室內則在商場2樓。"
+      }
+    },
     {
       "id": "2026-12-20-fei-ngo-shan-hiker-rescued",
       "published_at": "2026-12-20T16:24:00+08:00",
@@ -2079,74 +2148,6 @@
       "zh": {
         "headline": "9月至11月失業率維持3.8% 就業不足率微跌至1.9%",
         "dek": "經季節性調整失業率與上期相同，總就業人數約365萬，失業人數減少約4600人。"
-      }
-    },
-    {
-      "id": "2026-12-17-ai-welfare-lab-privacy",
-      "published_at": "2026-12-17T16:30:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "ai",
-        "welfare",
-        "privacy",
-        "legco",
-        "chris-sun"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-ai-welfare-lab-privacy.json",
-      "en": {
-        "headline": "Secretary says AI welfare lab projects will comply with privacy laws",
-        "dek": "Chris Sun told lawmakers the HK$300 million laboratory will develop tools such as speech-to-text for case notes without transmitting personal data for training."
-      },
-      "zh": {
-        "headline": "孫玉菁稱社福人工智能實驗室項目會符合私隱法例",
-        "dek": "勞福局局長在立法會福利事務委員會上表示，3億元實驗室將開發語音轉文字等工具，過程不涉及傳輸個人資料作訓練。"
-      }
-    },
-    {
-      "id": "2026-12-17-guangdong-care-homes-add-7",
-      "published_at": "2026-12-17T16:30:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "elderly",
-        "guangdong",
-        "care-homes",
-        "greater-bay-area",
-        "social-welfare"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-guangdong-care-homes-add-7.json",
-      "en": {
-        "headline": "Social Welfare Department adds seven Guangdong care homes to subsidised scheme",
-        "dek": "The seven new residential care homes in Guangzhou, Foshan, Shenzhen, Zhaoqing, Huizhou and Jiangmen will join from 28 December, bringing the total to 36."
-      },
-      "zh": {
-        "headline": "社署宣布廣東院舍計劃28日起新增七家安老院",
-        "dek": "新增院舍位於廣州、佛山、深圳、肇慶、惠州及江門，總數增至36家，為有意在大灣區養老的香港長者提供更多選擇。"
-      }
-    },
-    {
-      "id": "2026-12-17-hang-seng-close-down",
-      "published_at": "2026-12-17T16:30:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "market",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-hang-seng-close-down.json",
-      "en": {
-        "headline": "Hang Seng Index closes lower at around 21870 points on Thursday",
-        "dek": "The benchmark fell roughly 85 points or 0.4 per cent, extending recent declines, with banking shares among the weaker performers."
-      },
-      "zh": {
-        "headline": "恒生指數星期四收低至約21870點",
-        "dek": "指數全日下跌約85點或0.4%，延續近期跌勢，銀行股表現較弱。"
       }
     }
   ]
