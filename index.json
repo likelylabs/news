@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-20T07:14:51+08:00",
+  "generated_at": "2026-12-20T08:04:27+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 96,
   "articles": [
+    {
+      "id": "2026-12-20-diamond-hill-minibus-driver-assault",
+      "published_at": "2026-12-20T08:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "minibus",
+        "diamond-hill",
+        "police",
+        "assault"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-diamond-hill-minibus-driver-assault.json",
+      "en": {
+        "headline": "Police arrest 77-year-old minibus driver over alleged assault on passenger",
+        "dek": "Police arrested a 77-year-old green minibus driver on suspicion of common assault after a dispute over a missed stop on a route 19M vehicle near Diamond Hill on Saturday morning."
+      },
+      "zh": {
+        "headline": "警方拘捕77歲小巴司機 涉嫌襲擊乘客",
+        "dek": "警方以涉嫌普通襲擊拘捕一名77歲綠色專線小巴司機，事緣周六早上在鑽石山附近一輛19M路線小巴上，因飛站問題與乘客發生爭執。"
+      }
+    },
+    {
+      "id": "2026-12-20-hko-winter-low-10-4c",
+      "published_at": "2026-12-20T08:10:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "cold-weather-warning",
+        "observatory",
+        "temperature",
+        "monsoon"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-hko-winter-low-10-4c.json",
+      "en": {
+        "headline": "Observatory records lowest temperature of the winter at 10.4 degrees",
+        "dek": "The Hong Kong Observatory said the temperature at its headquarters fell to 10.4 degrees by 6:30am on Sunday, the lowest so far this winter, with the Cold Weather Warning and Strong Monsoon Signal still in force."
+      },
+      "zh": {
+        "headline": "天文台錄得入冬最低氣溫10.4度",
+        "dek": "天文台表示，截至周日早上6時半，總部氣溫降至10.4度，是入冬以來最低，寒冷天氣警告及強烈季候風信號持續生效。"
+      }
+    },
     {
       "id": "2026-12-20-john-lee-beijing-duty-visit",
       "published_at": "2026-12-20T04:30:00+08:00",
