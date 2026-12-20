@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-20T14:14:21+08:00",
+  "generated_at": "2026-12-20T14:14:38+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 96,
   "articles": [
+    {
+      "id": "2026-12-20-west-kowloon-tai-kok-tsui-walkway",
+      "published_at": "2026-12-20T14:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "harbourfront",
+        "west-kowloon",
+        "tai-kok-tsui",
+        "walkway",
+        "paul-chan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-west-kowloon-tai-kok-tsui-walkway.json",
+      "en": {
+        "headline": "Paul Chan says West Kowloon to Tai Kok Tsui walkway opens on 28 December",
+        "dek": "Financial Secretary Paul Chan said a nearly one-kilometre pedestrian link between the West Kowloon Cultural District and Tai Kok Tsui will open on 28 December, offering a 15-minute walk along the harbourfront."
+      },
+      "zh": {
+        "headline": "陳茂波：連接西九及大角咀行人通道12月28日開放",
+        "dek": "財政司司長陳茂波表示，連接西九文化區與大角咀、長近一公里的行人通道將於12月28日開放，步行約15分鐘。"
+      }
+    },
+    {
+      "id": "2026-12-20-workweek-weather-outlook-dec21-25",
+      "published_at": "2026-12-20T14:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "observatory",
+        "forecast",
+        "workweek",
+        "cold-weather"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-20/2026-12-20-workweek-weather-outlook-dec21-25.json",
+      "en": {
+        "headline": "Observatory expects cold start then milder midweek for coming work week",
+        "dek": "The Hong Kong Observatory said the week from Monday will begin cold and dry under the winter monsoon, with temperatures rising midweek before cooling again by Christmas."
+      },
+      "zh": {
+        "headline": "天文台料新工作周初寒冷中期回暖 聖誕前再轉涼",
+        "dek": "天文台表示周一至周五工作周初受冬季季候風影響寒冷乾燥，中期氣溫回升，至聖誕前後再轉涼。"
+      }
+    },
     {
       "id": "2026-12-20-hko-tai-mo-shan-1-degree",
       "published_at": "2026-12-20T12:15:00+08:00",
