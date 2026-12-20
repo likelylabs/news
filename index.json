@@ -1,8 +1,55 @@
 {
-  "generated_at": "2026-12-21T00:04:32+08:00",
+  "generated_at": "2026-12-21T02:04:33+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-21-lifestyle-hotpot-queues-cold",
+      "published_at": "2026-12-21T02:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "hotpot",
+        "cold-weather",
+        "kowloon-city",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-lifestyle-hotpot-queues-cold.json",
+      "en": {
+        "headline": "Shoppers queue for hotpot ingredients at Kowloon City market as cold weather sets in",
+        "dek": "With the Cold Weather Warning in force and urban temperatures near 8 degrees, stalls selling beef and other hotpot ingredients at Kowloon City market reported longer queues on Sunday as residents prepared to cook at…"
+      },
+      "zh": {
+        "headline": "天氣轉冷 九龍城街市火鍋食材檔口出現人龍",
+        "dek": "寒冷天氣警告生效，市區氣溫跌至約8度，周日九龍城街市牛肉及火鍋配料檔口有市民排隊購買食材，準備在家打邊爐。"
+      }
+    },
+    {
+      "id": "2026-12-21-sham-shui-po-drug-intercept",
+      "published_at": "2026-12-21T02:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "drugs",
+        "sham-shui-po",
+        "arrest"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-sham-shui-po-drug-intercept.json",
+      "en": {
+        "headline": "Police intercept suspected drug vehicle in Sham Shui Po and arrest two men",
+        "dek": "Officers set up a roadblock on Tai Po Road near Wong Chuk Street on Sunday evening and detained a driver and passenger after finding suspected drugs including etomidate cartridges and cocaine in the car."
+      },
+      "zh": {
+        "headline": "警方深水埗大埔道截查毒品快餐車 兩男被捕",
+        "dek": "西九龍衝鋒隊周日晚上在大埔道近黃竹街設路障，截獲一輛私家車，檢獲依托咪酯煙彈、可卡因等多類懷疑毒品，車上男司機及男乘客被捕。"
+      }
+    },
     {
       "id": "2026-12-21-cathay-cx695-aborted-takeoff",
       "published_at": "2026-12-21T00:03:00+08:00",
@@ -1954,118 +2001,6 @@
       "zh": {
         "headline": "Merry Balloon Park 大型IP氣球市集今日於啟德開幕",
         "dek": "市集至12月27日在啟德體育園東營舉行，現場有Snoopy、Cookie Monster等巨型氣球，以及攤位遊戲和美食攤檔。"
-      }
-    },
-    {
-      "id": "2026-12-18-blue-cross-cyberattack",
-      "published_at": "2026-12-18T02:02:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "cybersecurity",
-        "insurance",
-        "aia",
-        "data-security"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-blue-cross-cyberattack.json",
-      "en": {
-        "headline": "Blue Cross suspends online platforms after detecting cyberattack",
-        "dek": "The insurer said it found the attack on Wednesday and has paused all electronic services while strengthening defences, with no evidence so far of unauthorised access to customer data."
-      },
-      "zh": {
-        "headline": "藍十字保險電腦系統遭網絡攻擊 電子平台及應用程式暫停服務",
-        "dek": "公司表示星期三發現攻擊，目前未有發現客戶資料遭未經授權存取，正強化防護並待確認安全後盡快恢復。"
-      }
-    },
-    {
-      "id": "2026-12-18-ca-tv-codes-consultation",
-      "published_at": "2026-12-18T02:02:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "communications-authority",
-        "television",
-        "ai",
-        "consultation"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-ca-tv-codes-consultation.json",
-      "en": {
-        "headline": "Communications Authority opens consultation on TV advertising and AI rules",
-        "dek": "The one-month public consultation on revised television programme and advertising codes runs until 16 January, with changes aimed for mid-2027."
-      },
-      "zh": {
-        "headline": "通訊局就電視業務守則修訂展開公眾諮詢",
-        "dek": "諮詢為期一個月至明年1月16日，目標明年年中落實，建議包括引入新型廣告及為使用人工智能訂立原則。"
-      }
-    },
-    {
-      "id": "2026-12-18-lifestyle-science-museum-meet-the-ocean",
-      "published_at": "2026-12-18T02:02:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "exhibition",
-        "science-museum",
-        "ocean",
-        "tsim-sha-tsui"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-lifestyle-science-museum-meet-the-ocean.json",
-      "en": {
-        "headline": "Science Museum opens immersive Meet the Ocean exhibition",
-        "dek": "The special show runs from today until 14 April 2027 at the Tsim Sha Tsui East museum, combining digital light-and-shadow effects with marine science."
-      },
-      "zh": {
-        "headline": "科學館「遇見海洋」沉浸式展覽今日起舉行",
-        "dek": "展覽至明年4月14日在尖沙咀東部科學館舉行，結合光影數碼科技與海洋科學，帶領觀眾探索海洋演化。"
-      }
-    },
-    {
-      "id": "2026-12-18-kwun-tong-community-living-room-opens",
-      "published_at": "2026-12-18T00:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "kwun-tong",
-        "subdivided-flats",
-        "social-welfare"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-kwun-tong-community-living-room-opens.json",
-      "en": {
-        "headline": "Kwun Tong Community Living Room opens as 11th this year",
-        "dek": "Chief Secretary Chan Kwok-ki said the 2,500-square-foot facility is expected to serve 270 subdivided-flat households and about 43,000 visits annually."
-      },
-      "zh": {
-        "headline": "觀塘社區客廳開幕 今年已開11間",
-        "dek": "政務司司長陳國基表示，新客廳實用面積約2500平方呎，預計可服務270個劎房戶，全年約4.3萬人次。"
-      }
-    },
-    {
-      "id": "2026-12-18-lifestyle-7-eleven-russell-street",
-      "published_at": "2026-12-18T00:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "causeway-bay",
-        "retail",
-        "7-eleven",
-        "opening"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-lifestyle-7-eleven-russell-street.json",
-      "en": {
-        "headline": "7-Eleven reopens on Russell Street after more than 20 years",
-        "dek": "The 4,680-square-foot store at Plaza 2000 in Causeway Bay opened Thursday and drew queues for limited-edition collectibles."
-      },
-      "zh": {
-        "headline": "7-Eleven相隔逾20年重返羅素街開業",
-        "dek": "銅鑼灣二千年廣場地下新店面積約4680平方呎，星期四開業即吸引市民排隊購買限量珍藏品。"
       }
     }
   ]
