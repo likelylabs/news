@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-20T22:12:50+08:00",
+  "generated_at": "2026-12-21T00:04:32+08:00",
   "live_window_hours": 72,
   "count": 92,
   "articles": [
+    {
+      "id": "2026-12-21-cathay-cx695-aborted-takeoff",
+      "published_at": "2026-12-21T00:03:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "airport",
+        "cathay-pacific",
+        "safety",
+        "flight"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-cathay-cx695-aborted-takeoff.json",
+      "en": {
+        "headline": "Cathay Pacific flight to New Delhi aborts takeoff at Hong Kong airport over hot brake",
+        "dek": "Police said they received a report at 6:29pm that Cathay Pacific flight CX695 could not take off because of a hot brake; no one was injured and passengers were transferred to another flight."
+      },
+      "zh": {
+        "headline": "國泰CX695飛新德里航班香港機場中止起飛 制動系統過熱無人傷",
+        "dek": "警方表示傍晚6時29分接報國泰航空CX695航班因制動系統過熱無法起飛，機上無人受傷，乘客其後轉乘其他航班。"
+      }
+    },
+    {
+      "id": "2026-12-21-tai-mo-shan-road-closed-cold",
+      "published_at": "2026-12-21T00:03:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "cold-weather",
+        "tai-mo-shan",
+        "road-closure",
+        "observatory"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-tai-mo-shan-road-closed-cold.json",
+      "en": {
+        "headline": "Transport Department closes Tai Mo Shan Road near Route Twisk amid cold weather",
+        "dek": "The Transport Department said all lanes of Tai Mo Shan Road in both directions near Route Twisk are closed because of the cold, as temperatures on the peak fell below freezing."
+      },
+      "zh": {
+        "headline": "運輸署因寒冷天氣封閉大帽山道近荃錦公路全線",
+        "dek": "運輸署表示，因應寒冷天氣，大帽山道來回方向近荃錦公路全線封閉，禁止所有車輛駛入，市民請留意最新交通消息。"
+      }
+    },
     {
       "id": "2026-12-20-hko-forecast-revised-8c",
       "published_at": "2026-12-20T22:15:00+08:00",
@@ -2020,50 +2066,6 @@
       "zh": {
         "headline": "7-Eleven相隔逾20年重返羅素街開業",
         "dek": "銅鑼灣二千年廣場地下新店面積約4680平方呎，星期四開業即吸引市民排隊購買限量珍藏品。"
-      }
-    },
-    {
-      "id": "2026-12-17-hkia-november-passenger-traffic",
-      "published_at": "2026-12-17T22:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "airport",
-        "aviation",
-        "passenger-traffic",
-        "hkia"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-hkia-november-passenger-traffic.json",
-      "en": {
-        "headline": "Airport Authority reports 5.36 million passengers in November",
-        "dek": "Year-to-date traffic reaches 60 million, an 8.7 percent rise, while November cargo volume fell 4.3 percent mainly due to European rules on low-value shipments."
-      },
-      "zh": {
-        "headline": "機管局公布11月機場客運量536萬人次",
-        "dek": "今年首11個月客運量達6000萬人次，按年升8.7%；11月貨運量跌4.3%，主因歐盟低值貨物政策。"
-      }
-    },
-    {
-      "id": "2026-12-17-kenneth-fok-sfoc-president",
-      "published_at": "2026-12-17T22:15:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "sports",
-        "olympic",
-        "sfoc",
-        "kenneth-fok"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-17/2026-12-17-kenneth-fok-sfoc-president.json",
-      "en": {
-        "headline": "Kenneth Fok elected Sports Federation and Olympic Committee president",
-        "dek": "Timothy Fok steps down after 28 years as president and becomes permanent honorary president; the annual general meeting also elected nine new officers."
-      },
-      "zh": {
-        "headline": "霍啟剛當選港協暨奧委會會長",
-        "dek": "霍震霆卸任28年會長職務並成為永遠名譽會長，周年大會同時選出九名義務委員。"
       }
     }
   ]
