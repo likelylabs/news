@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-21T02:04:33+08:00",
+  "generated_at": "2026-12-21T04:17:54+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-21-lifestyle-harbourfront-stalls-trial",
+      "published_at": "2026-12-21T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "harbourfront",
+        "central",
+        "tsim-sha-tsui"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-lifestyle-harbourfront-stalls-trial.json",
+      "en": {
+        "headline": "First light-food stalls begin trial on Central and Tsim Sha Tsui harbourfronts",
+        "dek": "Financial Secretary Paul Chan said the first four stalls offering local snacks, coffee and drinks will open for trial operations ahead of Christmas."
+      },
+      "zh": {
+        "headline": "中環及尖沙咀海濱輕食攤檔開始試業",
+        "dek": "財政司司長陳茂波表示，首批四個供應本地小食、咖啡及飲品的攤檔在聖誕前開始試業。"
+      }
+    },
+    {
+      "id": "2026-12-21-tuen-mun-crew-collapse-death",
+      "published_at": "2026-12-21T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "accident",
+        "tuen-mun",
+        "cold-weather"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-tuen-mun-crew-collapse-death.json",
+      "en": {
+        "headline": "Crew member dies after collapsing on cargo vessel at Tuen Mun River Trade Terminal",
+        "dek": "Police said a 49-year-old man surnamed Ting was found unconscious after a meal on board and was later pronounced dead at Tuen Mun Hospital."
+      },
+      "zh": {
+        "headline": "屯門內河碼頭貨輪船員飯後昏迷送院不治",
+        "dek": "警方表示，49歲丁姓男子在船上用餐後休息期間被發現昏迷，送往屯門醫院後證實死亡。"
+      }
+    },
+    {
+      "id": "2026-12-21-workweek-weather-outlook-dec21",
+      "published_at": "2026-12-21T04:20:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "observatory",
+        "forecast",
+        "cold-weather"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-workweek-weather-outlook-dec21.json",
+      "en": {
+        "headline": "Observatory outlook: cold start to the week then milder midweek before another drop",
+        "dek": "The Hong Kong Observatory expects the intense winter monsoon to ease slightly so temperatures rise through midweek, with a cold front bringing cooler conditions again from Christmas Day."
+      },
+      "zh": {
+        "headline": "天文台展望：本周初寒冷 中段回暖 聖誕後再度轉涼",
+        "dek": "天文台預料強烈冬季季候風稍為減弱，中段氣溫回升，聖誕節有冷鋒過境，其後沿岸會再逐步轉冷。"
+      }
+    },
     {
       "id": "2026-12-21-lifestyle-hotpot-queues-cold",
       "published_at": "2026-12-21T02:05:00+08:00",
@@ -1956,51 +2023,6 @@
       "zh": {
         "headline": "樹仁大學eForm系統資料外洩 涉逾7700個帳戶",
         "dek": "校方指職員、學生、家長、申請者及活動參加者的姓名、電郵、地址及電話外洩，本月第二宗事故，已通報私隱專員及報警。"
-      }
-    },
-    {
-      "id": "2026-12-18-customs-tsuen-wan-illicit-cigarettes",
-      "published_at": "2026-12-18T04:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "illicit-cigarettes",
-        "tsuen-wan",
-        "smuggling"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-customs-tsuen-wan-illicit-cigarettes.json",
-      "en": {
-        "headline": "Customs seize 1.65 million illicit cigarettes in Tsuen Wan raid",
-        "dek": "Officers arrested two men aged 39 and 49 and detained a truck after finding a suspected storage and packing site in an industrial building."
-      },
-      "zh": {
-        "headline": "海關荃灣搞私煙倉 檢獲約165萬支香煙 拘兩男",
-        "dek": "人員在工業大廈單位及貨車內檢獲市值約740萬元懷疑私煙，兩名分別39歲及49歲男子被捕，並扣查一輛貨車。"
-      }
-    },
-    {
-      "id": "2026-12-18-lifestyle-merry-balloon-park",
-      "published_at": "2026-12-18T04:15:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "kai-tak",
-        "event",
-        "christmas",
-        "balloons"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-lifestyle-merry-balloon-park.json",
-      "en": {
-        "headline": "Merry Balloon Park opens at Kai Tak Sports Park today",
-        "dek": "The 10-day market runs until 27 December with giant balloons of Snoopy, Cookie Monster and other characters, plus games and food stalls."
-      },
-      "zh": {
-        "headline": "Merry Balloon Park 大型IP氣球市集今日於啟德開幕",
-        "dek": "市集至12月27日在啟德體育園東營舉行，現場有Snoopy、Cookie Monster等巨型氣球，以及攤位遊戲和美食攤檔。"
       }
     }
   ]
