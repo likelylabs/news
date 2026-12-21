@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-21T12:09:57+08:00",
+  "generated_at": "2026-12-21T14:16:01+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 84,
   "articles": [
+    {
+      "id": "2026-12-21-hang-seng-midday-up",
+      "published_at": "2026-12-21T14:20:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "market",
+        "tech"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-hang-seng-midday-up.json",
+      "en": {
+        "headline": "Hang Seng rises 194 points at midday on tech gains",
+        "dek": "The index ended the morning session up 0.88 percent at 22201 as technology stocks led the advance and turnover exceeded 99 billion Hong Kong dollars."
+      },
+      "zh": {
+        "headline": "恒指半日升194點報22201 科技股帶動",
+        "dek": "恒生指數周一上午收市升194點或0.88%，報22201點，科技股領漲，半日成交逾998億元。"
+      }
+    },
+    {
+      "id": "2026-12-21-po-pin-chau-barrier-climbing",
+      "published_at": "2026-12-21T14:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "po-pin-chau",
+        "sai-kung",
+        "afcd",
+        "hiking",
+        "safety"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-po-pin-chau-barrier-climbing.json",
+      "en": {
+        "headline": "Authorities warn of enforcement after visitors climb barriers at Po Pin Chau",
+        "dek": "The Agriculture, Fisheries and Conservation Department said it would take action as necessary after footage showed people scaling barriers to an unofficial trail near High Island Reservoir."
+      },
+      "zh": {
+        "headline": "破邊洲有人爬越水馬 漁護署警告會執法",
+        "dek": "漁農自然護理署表示，有片段顯示有人爬越近西貢萬宜水庫東壩的水馬，進入非正規山徑，署方會視乎情況採取執法行動。"
+      }
+    },
     {
       "id": "2026-12-21-sfc-hung-sing-securities-cyber",
       "published_at": "2026-12-21T12:10:00+08:00",
@@ -1849,182 +1894,6 @@
       "zh": {
         "headline": "兩個諮詢委員會一致支持修訂私隱條例建議方向",
         "dek": "私隱專員指委員會支持強制外洩通報、保留時限政策及行政罰款等修例方向。"
-      }
-    },
-    {
-      "id": "2026-12-18-airport-t2-assault-arrest",
-      "published_at": "2026-12-18T14:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "airport",
-        "assault",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-airport-t2-assault-arrest.json",
-      "en": {
-        "headline": "Police arrest British Chinese man after airport Terminal 2 assault on staff",
-        "dek": "A 36-year-old man is alleged to have tackled a 50-year-old female staff member from behind outside a shop in the non-restricted area on Thursday evening."
-      },
-      "zh": {
-        "headline": "機場二號客運大樓女職員遭從後撲倒頭傷 英籍華裔男被捕",
-        "dek": "警方指36歲男子涉嫌襲擊致造成身體傷害，事件於周四晚上7時許在非禁區發生，女事主清醒送院。"
-      }
-    },
-    {
-      "id": "2026-12-18-edb-self-financed-subsidy-freeze",
-      "published_at": "2026-12-18T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "education",
-        "edb",
-        "subsidy",
-        "self-financed"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-edb-self-financed-subsidy-freeze.json",
-      "en": {
-        "headline": "Education Bureau freezes self-financed degree subsidy at 35120 dollars for third year",
-        "dek": "Eligible students on full-time locally accredited self-financed bachelor programmes will receive the same annual amount in the 2027/28 academic year."
-      },
-      "zh": {
-        "headline": "教育局公布下學年自資學士學位課程免審查資助額維持35120元",
-        "dek": "2027/28學年合資格新生及舊生每年可獲同一金額資助，連續第三年未按通脹調整。"
-      }
-    },
-    {
-      "id": "2026-12-18-hkicl-website-suspension",
-      "published_at": "2026-12-18T14:15:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "cybersecurity",
-        "hkicl",
-        "finance",
-        "hkma"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-hkicl-website-suspension.json",
-      "en": {
-        "headline": "Interbank clearing operator briefly suspends public website over cybersecurity",
-        "dek": "Hong Kong Interbank Clearing Limited said the move was precautionary and that clearing and settlement systems continued to operate normally."
-      },
-      "zh": {
-        "headline": "香港銀行同業結算公司因網絡安全考慮短暫暫停公開網站",
-        "dek": "公司指此舉屬預防措施，銀行同業結算及交收系統運作如常，網站已恢復服務。"
-      }
-    },
-    {
-      "id": "2026-12-18-hung-shui-kiu-green-transit-tender",
-      "published_at": "2026-12-18T14:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "hung-shui-kiu",
-        "green-transit",
-        "tender"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-hung-shui-kiu-green-transit-tender.json",
-      "en": {
-        "headline": "Government launches open tender for Hung Shui Kiu West Line green transit system",
-        "dek": "The procurement and operation contract covers financing, design, construction and a 20-year franchise, with phased opening targeted from 2031."
-      },
-      "zh": {
-        "headline": "政府展開洪水橋西線綠色集體運輸系統公開招標",
-        "dek": "合約涵蓋融資、設計、建造及20年專營權，第一階段目標2031年啟用，並以田心路用地發展權作財務資助。"
-      }
-    },
-    {
-      "id": "2026-12-18-fehd-disciplinary-possible",
-      "published_at": "2026-12-18T12:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fehd",
-        "civil-service",
-        "discipline",
-        "government"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-fehd-disciplinary-possible.json",
-      "en": {
-        "headline": "FEHD director does not rule out disciplinary action including dismissal for suspended…",
-        "dek": "Yuen Kwok-ki said the department is reviewing evidence in the case of 13 officers accused of obtaining approval for union activities then being absent, and the most serious penalty for proven misconduct would be…"
-      },
-      "zh": {
-        "headline": "食環署署長不排除對停職人員進行紀律程序 最嚴重可革職",
-        "dek": "袁旭健指署方正審視13名涉嫌騙取批准後擅離職守人員的證據，嚴重失當行為最嚴重懲處包括革職。"
-      }
-    },
-    {
-      "id": "2026-12-18-mtr-hung-shui-kiu-foundations",
-      "published_at": "2026-12-18T12:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "mtr",
-        "hung-shui-kiu",
-        "tuen-ma-line",
-        "construction"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-mtr-hung-shui-kiu-foundations.json",
-      "en": {
-        "headline": "MTR completes all foundation works for Hung Shui Kiu station",
-        "dek": "The operator said the station, being built using a first-of-its-kind sliding method onto the operating Tuen Ma Line viaduct, is targeted for completion in 2030."
-      },
-      "zh": {
-        "headline": "港鐵完成洪水橋站所有地基工程 目標2030年竣工",
-        "dek": "公司指以全球首創平移建造法將車站結構嵌入營運中的屯馬綫高架橋，預計明年分階段平移，2030年完工。"
-      }
-    },
-    {
-      "id": "2026-12-18-sha-tin-shek-mun-land-tender",
-      "published_at": "2026-12-18T12:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "land-sale",
-        "sha-tin",
-        "property",
-        "tender"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-sha-tin-shek-mun-land-tender.json",
-      "en": {
-        "headline": "Sha Tin Shek Mun residential site draws at least seven bids",
-        "dek": "The tender for the Tai Chung Kiu Road site closed at noon, with developers including Cheung Kong, Sino, K. Wah, Chinachem and China Overseas among those submitting offers."
-      },
-      "zh": {
-        "headline": "沙田石門住宅地截標 暫收最少七份標書",
-        "dek": "大涌橋路地皮中午截標，現場所見最少七份標書，入標發展商包括長實、信和、嘉華、華懋及中國海外。"
-      }
-    },
-    {
-      "id": "2026-12-18-weekend-weather-outlook-dec19-20",
-      "published_at": "2026-12-18T12:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "weekend",
-        "cold-front"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-weekend-weather-outlook-dec19-20.json",
-      "en": {
-        "headline": "Observatory forecasts rainy cooler Saturday then cold dry Sunday",
-        "dek": "A cold front is expected to cross the south China coast on Saturday, bringing more frequent rain and appreciably lower temperatures, with urban minima around 11 degrees on Sunday."
-      },
-      "zh": {
-        "headline": "天文台料周六有雨轉涼 周日寒冷乾燥",
-        "dek": "冷鋒預料周六橫過華南沿岸，帶來較頻密降雨及明顯降溫，周日市區最低氣溫約11度。"
       }
     }
   ]
