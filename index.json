@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-21T22:21:08+08:00",
+  "generated_at": "2026-12-21T22:24:13+08:00",
   "live_window_hours": 72,
-  "count": 83,
+  "count": 84,
   "articles": [
+    {
+      "id": "2026-12-21-wong-tai-sin-hospital-flu-cluster-update",
+      "published_at": "2026-12-21T22:25:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "influenza",
+        "hospital",
+        "wong-tai-sin"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-wong-tai-sin-hospital-flu-cluster-update.json",
+      "en": {
+        "headline": "Wong Tai Sin Hospital reports two more influenza A cases in ward",
+        "dek": "The Hospital Authority said two female patients aged 48 and 76 tested positive after contact tracing in the same infirmary ward; one is serious due to underlying illness."
+      },
+      "zh": {
+        "headline": "黃大仙醫院療養病房再多兩名女病人確診甲型流感",
+        "dek": "醫院管理局表示，經接觸追蹤後，同一療養病房兩名分別48歲及76歲女病人對甲型流感病毒呈陽性，其中一人因自身疾病情況嚴重。"
+      }
+    },
     {
       "id": "2026-12-21-education-bureau-primary-merger-scheme",
       "published_at": "2026-12-21T22:20:00+08:00",
