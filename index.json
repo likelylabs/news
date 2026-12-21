@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-21T07:44:21+08:00",
+  "generated_at": "2026-12-21T08:05:58+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-21-hko-records-9-5c-winter-low",
+      "published_at": "2026-12-21T08:20:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "observatory",
+        "cold-weather",
+        "temperature",
+        "monsoon"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-hko-records-9-5c-winter-low.json",
+      "en": {
+        "headline": "Observatory records 9.5 degrees as winter low as monsoon eases",
+        "dek": "The Hong Kong Observatory recorded a minimum of 9.5 degrees early Monday, the lowest of the winter so far, before cancelling the Strong Monsoon Signal."
+      },
+      "zh": {
+        "headline": "天文台錄得9.5度入冬新低 強烈季候風信號早上取消",
+        "dek": "天文台清晨錄得最低氣溫9.5度，是入冬以來最低紀錄，並於上午7時05分取消強烈季候風信號。"
+      }
+    },
+    {
+      "id": "2026-12-21-lifestyle-brands-expo-solstice-supplies",
+      "published_at": "2026-12-21T08:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "expo",
+        "winter-solstice",
+        "victoria-park"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-lifestyle-brands-expo-solstice-supplies.json",
+      "en": {
+        "headline": "Shoppers stock up on Winter Solstice ingredients at Brands and Products Expo",
+        "dek": "Vendors at the Hong Kong Brands and Products Expo reported stronger sales of dried seafood and hotpot items on Sunday as residents prepared for the Winter Solstice."
+      },
+      "zh": {
+        "headline": "市民赴工展採購冬至食材 海味及火鍋檔口生意增",
+        "dek": "香港工展會周日有市民採購乾海味及火鍋食材準備冬至，攔主表示銷量較往年同期上升。"
+      }
+    },
     {
       "id": "2026-12-21-lifestyle-harbourfront-stalls-trial",
       "published_at": "2026-12-21T04:20:00+08:00",
