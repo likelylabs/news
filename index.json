@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-21T22:24:13+08:00",
+  "generated_at": "2026-12-22T00:20:45+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-12-22-kwai-chung-hospital-chickenpox-cluster",
+      "published_at": "2026-12-22T00:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "hospital",
+        "kwai-chung",
+        "chickenpox",
+        "infection"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-kwai-chung-hospital-chickenpox-cluster.json",
+      "en": {
+        "headline": "Kwai Chung Hospital reports chickenpox cluster in male ward",
+        "dek": "The hospital said three patients aged 20 to 35 tested positive; the first has recovered while two remain isolated in stable condition."
+      },
+      "zh": {
+        "headline": "葵涌醫院男病房出現水痘個案組群 三人確診",
+        "dek": "醫院表示，三名介乎20至35歲病人對水痘病毒呈陽性，首名病人已康復，另兩人仍在隔離治療，情況穩定。"
+      }
+    },
+    {
+      "id": "2026-12-22-lee-1000-events-hksar-30th-anniversary",
+      "published_at": "2026-12-22T00:15:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "john-lee",
+        "hksar-anniversary",
+        "celebrations",
+        "beijing",
+        "politics"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-lee-1000-events-hksar-30th-anniversary.json",
+      "en": {
+        "headline": "Lee says over 1,000 events planned for HKSAR 30th anniversary",
+        "dek": "The Chief Executive told reporters after briefing President Xi that the unprecedented programme will run through 2027 across Hong Kong, the mainland and overseas."
+      },
+      "zh": {
+        "headline": "李家超稱回歸30周年將辦逾千項慶祝活動",
+        "dek": "行政長官在北京向習近平述職後表示，各政策局及部門已籌劃史無前例的多元化活動，貫穿2027年並遍及香港、內地及海外。"
+      }
+    },
+    {
+      "id": "2026-12-22-mpf-full-portability-phase-one",
+      "published_at": "2026-12-22T00:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "mpf",
+        "pension",
+        "finance",
+        "employees",
+        "mpfa"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-mpf-full-portability-phase-one.json",
+      "en": {
+        "headline": "First phase of MPF full portability takes effect for eligible employees",
+        "dek": "Employees who started their current job on or after 1 May 2025 can now transfer employer mandatory contributions once a calendar year, the MPFA said."
+      },
+      "zh": {
+        "headline": "強積金全自由行首階段實施 約百萬僱員可轉移僱主供款",
+        "dek": "積金局表示，2025年5月1日或之後開始現職的僱員，現可每年一次將現職僱主強制性供款產生的強積金全數轉至自選計劃個人帳戶。"
+      }
+    },
     {
       "id": "2026-12-21-wong-tai-sin-hospital-flu-cluster-update",
       "published_at": "2026-12-21T22:25:00+08:00",
@@ -1782,119 +1851,6 @@
       "zh": {
         "headline": "冷鋒今日橫過華南沿岸 本港有雨及氣溫顯著下降",
         "dek": "天文台預料北風增強及雨勢漸頻密，今晚市區最低約13度，星期日及星期一早晚寒冷，市區最低約10至11度。"
-      }
-    },
-    {
-      "id": "2026-12-19-aia-carnival-rides-delay",
-      "published_at": "2026-12-19T00:03:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "aia-carnival",
-        "central-harbourfront",
-        "amusement-rides",
-        "emsd",
-        "safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-aia-carnival-rides-delay.json",
-      "en": {
-        "headline": "Amusement rides at AIA Carnival will not open on Tuesday due to approval delays",
-        "dek": "The Electrical and Mechanical Services Department said it cannot complete safety permits in time after some components arrived late from shipping delays."
-      },
-      "zh": {
-        "headline": "友邦嘉年華機動遊戲周二開幕時未能啟用 機電署指審批時間不足",
-        "dek": "機電工程署表示，部分組件因船期延誤遲抵港，技術上無法在開幕前完成所有安全許可證審批。"
-      }
-    },
-    {
-      "id": "2026-12-19-lifestyle-zoofari-park-opening",
-      "published_at": "2026-12-19T00:03:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "zoofari-park",
-        "yuen-long",
-        "playground",
-        "family",
-        "opening"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-lifestyle-zoofari-park-opening.json",
-      "en": {
-        "headline": "African savannah-themed playground Zoofari Park opens in Yuen Long today",
-        "dek": "The nearly 20,000-square-foot outdoor space at YOHO MALL I features an eight-metre climbable lion and timed entry via mall points."
-      },
-      "zh": {
-        "headline": "元朗形點獅家樂園今日開幕 全港首個非洲草原主題戶外遊樂場",
-        "dek": "佔地近二萬平方呎的戶外空間設有八米高可攀爬獅子裝置，入場需透過商場積分換領時段證。"
-      }
-    },
-    {
-      "id": "2026-12-18-chp-mpox-case",
-      "published_at": "2026-12-18T22:25:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "mpox",
-        "chp",
-        "health",
-        "vaccination"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-chp-mpox-case.json",
-      "en": {
-        "headline": "Centre for Health Protection investigates new confirmed Mpox case",
-        "dek": "The case involves a 36-year-old man who had high-risk sexual contacts with two men in Hong Kong and had not received the Mpox vaccination."
-      },
-      "zh": {
-        "headline": "衛生防護中心調查新增確診猴痘個案",
-        "dek": "個案涉及36歲男子，曾於香港與兩名男子有高風險性接觸，並未接種猴痘疫苗。"
-      }
-    },
-    {
-      "id": "2026-12-18-health-bureau-research-fund-data-breach",
-      "published_at": "2026-12-18T22:25:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "cybersecurity",
-        "data-breach",
-        "health-bureau",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-health-bureau-research-fund-data-breach.json",
-      "en": {
-        "headline": "Health Bureau says research fund system breach affected about 5000 accounts",
-        "dek": "An external consultant confirmed unauthorised access to personal data of about 5000 accounts and payment details of 2600 non-local reviewers, some including bank account numbers."
-      },
-      "zh": {
-        "headline": "醫衛局公布研究基金系統保安事件 約5000帳戶受影響",
-        "dek": "外部顧問報告確認約5000個帳戶個人資料及2600名非本地評審員收款資料遭未經授權取用，當中約1000項載有銀行帳戶號碼。"
-      }
-    },
-    {
-      "id": "2026-12-18-medical-council-reform-implementation",
-      "published_at": "2026-12-18T22:25:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "medical-council",
-        "health",
-        "legislation",
-        "reform"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-medical-council-reform-implementation.json",
-      "en": {
-        "headline": "Medical Registration Amendment Ordinance gazetted and takes effect today",
-        "dek": "The reforms to the Medical Council include changes to its composition, faster complaint handling and immediate suspension of practice for doctors convicted of serious offences."
-      },
-      "zh": {
-        "headline": "《2026年醫生註冊（修訂）條例》刊憲 即日實施",
-        "dek": "醫委會改革包括優化組成、加快申訴處理及對干犯严重罪行醫生即時停止行醫資格。"
       }
     }
   ]
