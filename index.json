@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-21T14:16:01+08:00",
+  "generated_at": "2026-12-21T16:31:23+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 80,
   "articles": [
+    {
+      "id": "2026-12-21-hang-seng-close-up",
+      "published_at": "2026-12-21T16:29:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "market",
+        "tech"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-hang-seng-close-up.json",
+      "en": {
+        "headline": "Hang Seng closes up nearly 1 percent near 22205",
+        "dek": "The index finished Monday higher as technology stocks continued to lead gains after a strong midday session, with turnover remaining solid."
+      },
+      "zh": {
+        "headline": "恒指全日收升近1% 報約22205點",
+        "dek": "科技股繼續帶動，恒指周一收市上升約198點或0.9%，延續半日的升勢，成交保持活躍。"
+      }
+    },
+    {
+      "id": "2026-12-21-hkcert-christmas-scam-warning",
+      "published_at": "2026-12-21T16:29:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "cybersecurity",
+        "hkcert",
+        "scams",
+        "christmas",
+        "shopping"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-hkcert-christmas-scam-warning.json",
+      "en": {
+        "headline": "HKCERT warns of targeted scams during Christmas shopping",
+        "dek": "The centre said scammers may use personal data from recent breaches to impersonate shops, delivery firms or banks, and urged people to verify requests through official channels."
+      },
+      "zh": {
+        "headline": "HKCERT提醒聖誕購物高峰提防精準詐騙",
+        "dek": "中心指騙徒或利用近期資料外洩所得個人資料，冒充購物平台、速遞公司或銀行，呼籲市民經官方渠道核實。"
+      }
+    },
+    {
+      "id": "2026-12-21-sham-shui-po-jewellery-robbery",
+      "published_at": "2026-12-21T16:29:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "sham-shui-po",
+        "robbery",
+        "arrest"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-sham-shui-po-jewellery-robbery.json",
+      "en": {
+        "headline": "Man arrested after knife robbery at Sham Shui Po jewellery shop",
+        "dek": "Police said a man entered a shop on Tai Po Road with a knife around 14:27, took a gold chain, and was detained on the scene after two staff were slightly injured."
+      },
+      "zh": {
+        "headline": "深水埗金舖遭持刀搶劫 男子當場被捕",
+        "dek": "警方表示，下午約2時27分一名男子持刀闖入大埔道一間金舖掠去金鏈，兩名職員輕傷，疑犯在現場被制服。"
+      }
+    },
     {
       "id": "2026-12-21-hang-seng-midday-up",
       "published_at": "2026-12-21T14:20:00+08:00",
@@ -1739,161 +1807,6 @@
       "zh": {
         "headline": "大角咀違規左轉撞斃途人 旅遊巴司機認危駕致死判囚36個月",
         "dek": "52歲男子承認危險駕駛引致他人死亡，2024年在禁止左轉路口撞倒正在綠燈過路的途人。"
-      }
-    },
-    {
-      "id": "2026-12-18-cross-dept-illegal-fuel-operation",
-      "published_at": "2026-12-18T16:28:00+08:00",
-      "updated_at": "2026-12-18T16:31:00+08:00",
-      "category": "crime",
-      "tags": [
-        "police",
-        "customs",
-        "fuel",
-        "smuggling"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-cross-dept-illegal-fuel-operation.json",
-      "en": {
-        "headline": "Police, Customs and Fire Services seize 20,000 litres of illicit fuel and arrest 11",
-        "dek": "A cross-department operation dismantled a triad-controlled cross-border smuggling and distribution network for untaxed petrol, detaining four vehicles."
-      },
-      "zh": {
-        "headline": "警方聯同海關消防瓦解黑幫鬼油供應鏈 檢逾2萬公升非法燃油拘11人",
-        "dek": "跨部門代號「勇盟」行動針對三合會操控的跨境走私及分銷團伙，扣查4輛粵港車，市值約73.7萬元燃油。"
-      }
-    },
-    {
-      "id": "2026-12-18-customs-magpie-karaoke-raids",
-      "published_at": "2026-12-18T16:28:00+08:00",
-      "updated_at": "2026-12-18T16:32:00+08:00",
-      "category": "crime",
-      "tags": [
-        "customs",
-        "copyright",
-        "karaoke",
-        "party-rooms"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-customs-magpie-karaoke-raids.json",
-      "en": {
-        "headline": "Customs seize HK$600,000 in equipment in raids on karaoke party rooms",
-        "dek": "Officers raided 18 party rooms and one bar in a three-week operation, arresting three people over suspected copyright infringement."
-      },
-      "zh": {
-        "headline": "海關「喜鵲」行動搜查18間派對房及酒吧 檢值60萬元器材拘3人",
-        "dek": "關員在九龍及新界多區突擊行動，檢獲19套懷疑載有侵權卡拉OK歌曲播放裝置，3人涉嫌違反版權條例被捕。"
-      }
-    },
-    {
-      "id": "2026-12-18-blue-cross-cyberattack-suspend",
-      "published_at": "2026-12-18T16:25:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "cybersecurity",
-        "insurance",
-        "blue-cross",
-        "aia"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-blue-cross-cyberattack-suspend.json",
-      "en": {
-        "headline": "Blue Cross suspends online and app services after detecting cyberattack",
-        "dek": "The AIA subsidiary said no unauthorised access to customer data has been found so far and services will resume once security is confirmed."
-      },
-      "zh": {
-        "headline": "藍十字保險發現網絡攻擊 電子平台及App暫停服務",
-        "dek": "友邦旗下公司指目前未發現客戶資料被未經授權存取，確認安全後將盡快恢復服務。"
-      }
-    },
-    {
-      "id": "2026-12-18-icac-jockey-club-nurse-charges",
-      "published_at": "2026-12-18T16:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "icac",
-        "jockey-club",
-        "corruption",
-        "nurse"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-icac-jockey-club-nurse-charges.json",
-      "en": {
-        "headline": "ICAC charges Jockey Club nurse over alleged fake receipts totalling more than 27000…",
-        "dek": "A 42-year-old former registered nurse faces 13 charges of using false documents and will appear at Sha Tin Court on Monday."
-      },
-      "zh": {
-        "headline": "廉署起訴賽馬會護士 涉使用假單據報銷逾2.7萬元",
-        "dek": "42歲前註冊護士被控13項代理人意圖欺騙其主事人而使用文件罪，下周一在沙田裁判法院答辯。"
-      }
-    },
-    {
-      "id": "2026-12-18-immigration-103-illegal-workers",
-      "published_at": "2026-12-18T16:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "immigration",
-        "illegal-workers",
-        "enforcement",
-        "construction"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-immigration-103-illegal-workers.json",
-      "en": {
-        "headline": "Immigration officers arrest 103 in 11-day anti-illegal worker operation",
-        "dek": "Officers raided 673 locations and detained 73 suspected illegal workers, 27 employers and three others, using drones and undercover bookings for home renovation services."
-      },
-      "zh": {
-        "headline": "入境處「突破」行動拘捕103人 涉非法勞工及僱主",
-        "dek": "職員巡查673個地點，拘捕73名懷疑非法勞工、27名僱主及3名協助者，並動用無人機及喬裝顧客預約上門裝修。"
-      }
-    },
-    {
-      "id": "2026-12-18-lifestyle-wan-chai-pickle-carnival",
-      "published_at": "2026-12-18T16:25:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "wan-chai",
-        "event",
-        "harbourfront",
-        "family"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-lifestyle-wan-chai-pickle-carnival.json",
-      "en": {
-        "headline": "Wan Chai harbourfront Pickle and Chill carnival opens for three days",
-        "dek": "The free-entry event organised by the Hong Kong Playground Association runs until Sunday at the water sports and recreation area, with music, markets and pickleball."
-      },
-      "zh": {
-        "headline": "灣仔海濱Pickle & Chill嘉年華今日開幕 一連3日免費入場",
-        "dek": "香港遊樂場協會主辦，至週日在水上運動及康樂主題區舉行，設音樂、市集及匹克球等活動。"
-      }
-    },
-    {
-      "id": "2026-12-18-privacy-ordinance-advisory-support",
-      "published_at": "2026-12-18T16:25:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "privacy",
-        "pcpd",
-        "legislation",
-        "data-breach"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-privacy-ordinance-advisory-support.json",
-      "en": {
-        "headline": "Two advisory committees support proposed amendments to Privacy Ordinance",
-        "dek": "The Privacy Commissioner said the committees backed directions including mandatory data-breach reporting, retention policies and administrative fines."
-      },
-      "zh": {
-        "headline": "兩個諮詢委員會一致支持修訂私隱條例建議方向",
-        "dek": "私隱專員指委員會支持強制外洩通報、保留時限政策及行政罰款等修例方向。"
       }
     }
   ]
