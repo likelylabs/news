@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-21T08:08:46+08:00",
+  "generated_at": "2026-12-21T10:13:05+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-21-hung-shui-kiu-slashing",
+      "published_at": "2026-12-21T10:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "hung-shui-kiu",
+        "wounding"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-hung-shui-kiu-slashing.json",
+      "en": {
+        "headline": "Police hunt four men after pair slashed outside Hung Shui Kiu convenience store",
+        "dek": "A man and woman, both about 30, were attacked by four knife-wielding men early Monday on Hung Tai Road and later treated at Tuen Mun Hospital."
+      },
+      "zh": {
+        "headline": "洪水橋便利店外一男一女遭斬傷 警方紉捕四名持刀男子",
+        "dek": "周一凌晨洪泰路一間便利店外，兩名約30歲男女遭四名持刀男子襲擊，其後轉送屯門醫院治理。"
+      }
+    },
+    {
+      "id": "2026-12-21-lifestyle-frieren-exhibition-mong-kok",
+      "published_at": "2026-12-21T10:25:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "anime",
+        "mong-kok",
+        "culture"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-lifestyle-frieren-exhibition-mong-kok.json",
+      "en": {
+        "headline": "Frieren anime exhibition continues at Mong Kok through early January",
+        "dek": "The official Frieren: Beyond Journey’s End exhibition remains open at INCUBASE Arena in Chong Hing Square until 3 January, with five themed areas and photo props."
+      },
+      "zh": {
+        "headline": "《葬送的芙莉蓮》特展旺角展至一月初",
+        "dek": "官方授權的《葬送的芙莉蓮》特展在旺角創興廣場INCUBASE Arena展至1月3日，設五大展區及拍照道具。"
+      }
+    },
     {
       "id": "2026-12-21-hko-records-9-5c-winter-low",
       "published_at": "2026-12-21T08:20:00+08:00",
@@ -2025,73 +2070,6 @@
       "zh": {
         "headline": "香港地巨型充氣嘉年華今日於西九藝術公園開幕",
         "dek": "逾10萬平方呎充氣設施以香港主題分區，即日至1月3日在大草坪舉行，門票由179元起。"
-      }
-    },
-    {
-      "id": "2026-12-18-fanling-illicit-cigarettes-warehouse",
-      "published_at": "2026-12-18T08:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "illicit-cigarettes",
-        "fanling",
-        "smuggling"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-fanling-illicit-cigarettes-warehouse.json",
-      "en": {
-        "headline": "Customs seize 11.42 million illicit cigarettes from Fanling warehouse",
-        "dek": "A 49-year-old man was arrested at a secluded site on Lau Shui Heung Road that officers said had operated for about a week ahead of the holidays."
-      },
-      "zh": {
-        "headline": "海關粉嶺流水響道檢獲1142萬支私煙 拘49歲男司機",
-        "dek": "人員在偏僻鐵皮場檢獲市值約5140萬元懷疑未完稅香煙，倉庫運作約一星期，疑趁聖誕前囤貨供應高稅市場。"
-      }
-    },
-    {
-      "id": "2026-12-18-lifestyle-independent-bookstores-closing",
-      "published_at": "2026-12-18T08:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "books",
-        "causeway-bay",
-        "sham-shui-po",
-        "closing"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-lifestyle-independent-bookstores-closing.json",
-      "en": {
-        "headline": "Lok Man Causeway Bay and Hunter Sham Shui Po bookstores to close early next year",
-        "dek": "The 48-year-old Lok Man store said it will operate until early February, while Hunter’s Kielung Street branch set 31 January as its last day after the lease expires."
-      },
-      "zh": {
-        "headline": "樂文銅鑼灣店明年2月休業 獵人深水埗店1月底結束門市",
-        "dek": "開業48年的樂文書店表示銅鑼灣分店營業至2月上旬後休業，並指後會有期；獵人書店基隆街店租約期滿，最後營業日為1月31日。"
-      }
-    },
-    {
-      "id": "2026-12-18-shue-yan-eform-data-breach",
-      "published_at": "2026-12-18T08:15:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "cybersecurity",
-        "university",
-        "data-security",
-        "shue-yan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-shue-yan-eform-data-breach.json",
-      "en": {
-        "headline": "Shue Yan University reports data breach affecting over 7700 accounts",
-        "dek": "The university said personal data including names, emails, addresses and phone numbers was leaked from its online form system, the second incident this month."
-      },
-      "zh": {
-        "headline": "樹仁大學eForm系統資料外洩 涉逾7700個帳戶",
-        "dek": "校方指職員、學生、家長、申請者及活動參加者的姓名、電郵、地址及電話外洩，本月第二宗事故，已通報私隱專員及報警。"
       }
     }
   ]
