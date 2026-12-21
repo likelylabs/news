@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-21T10:13:43+08:00",
+  "generated_at": "2026-12-21T12:09:57+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-21-sfc-hung-sing-securities-cyber",
+      "published_at": "2026-12-21T12:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "sfc",
+        "securities",
+        "cybersecurity",
+        "hung-sing"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-sfc-hung-sing-securities-cyber.json",
+      "en": {
+        "headline": "SFC asks brokers to review trades after Hung Sing Securities cyber incident",
+        "dek": "The Securities and Futures Commission said it had contacted relevant brokers to examine and report any suspicious transactions linked to the recent unauthorised access at Hung Sing Securities."
+      },
+      "zh": {
+        "headline": "鴻昇證券遭入侵 證監會要求券商審查舉報可疑交易",
+        "dek": "證監會表示，就鴻昇證券交易系統遭未經授權第三方入侵，已迅速聯絡相關券商，要求審查及舉報可疑交易，並採取措施保障相關款項。"
+      }
+    },
+    {
+      "id": "2026-12-21-tuen-mun-highway-driver-death",
+      "published_at": "2026-12-21T12:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "accident",
+        "tuen-mun",
+        "police",
+        "road-safety"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-21/2026-12-21-tuen-mun-highway-driver-death.json",
+      "en": {
+        "headline": "Driver dies after car hits barrier on Tuen Mun Highway near Tai Lam Kok",
+        "dek": "Police said a man in his 60s lost consciousness while driving a BYD car towards Kowloon early Monday and was later pronounced dead at Tuen Mun Hospital."
+      },
+      "zh": {
+        "headline": "屯門公路近大欖角私家車撞石壆 六旬司機送院不治",
+        "dek": "警方表示，周一清晨一輛比亞迪私家車沿屯門公路往九龍方向行駛時，司機昏迷撞向路肩，其後在屯門醫院證實不治。"
+      }
+    },
     {
       "id": "2026-12-21-hung-shui-kiu-slashing",
       "published_at": "2026-12-21T10:25:00+08:00",
@@ -1981,95 +2025,6 @@
       "zh": {
         "headline": "天文台料周六有雨轉涼 周日寒冷乾燥",
         "dek": "冷鋒預料周六橫過華南沿岸，帶來較頻密降雨及明顯降溫，周日市區最低氣溫約11度。"
-      }
-    },
-    {
-      "id": "2026-12-18-eclass-phased-recovery",
-      "published_at": "2026-12-18T10:20:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "eclass",
-        "cybersecurity",
-        "schools",
-        "education"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-eclass-phased-recovery.json",
-      "en": {
-        "headline": "eClass begins phased recovery of school services from 9am today",
-        "dek": "The platform that suffered a cyberattack affecting about 50 schools said independent security experts will monitor the restart and halt it immediately if anomalies appear."
-      },
-      "zh": {
-        "headline": "eClass今早9時起分階段恢復學校服務",
-        "dek": "平台早前遭網絡攻擊影響約50間學校，恢復期間由獨立網絡保安專家監察，偵測異常即時暫停。"
-      }
-    },
-    {
-      "id": "2026-12-18-hkhs-hemma-applications-open",
-      "published_at": "2026-12-18T10:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "housing",
-        "kai-tak",
-        "kwun-tong",
-        "subsidised-housing"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-hkhs-hemma-applications-open.json",
-      "en": {
-        "headline": "Housing Society opens applications for 3202 subsidised flats in Kai Tak and Kwun Tong",
-        "dek": "Applications for Hemma Sky and Hemma Sapphire run from 2pm today until 7 January, with prices from about HK$2.62 million at roughly 70 per cent of market value."
-      },
-      "zh": {
-        "headline": "房協「翱然」「灝然」今起接受申請 共3202伙資助出售單位",
-        "dek": "啟德翱然及觀塘灝然今午2時起接受申請至1月7日，售價約市值七折，最低約262萬元。"
-      }
-    },
-    {
-      "id": "2026-12-18-hksar-condemns-us-cecc-report",
-      "published_at": "2026-12-18T10:20:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "national-security",
-        "us",
-        "cecc",
-        "government-statement"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-hksar-condemns-us-cecc-report.json",
-      "en": {
-        "headline": "HKSAR Government strongly condemns US CECC 2026 annual report",
-        "dek": "A government spokesman said the report made untrue slanders and smears against Hong Kong and demanded the United States stop interfering in the city’s affairs."
-      },
-      "zh": {
-        "headline": "特區政府強烈譴責美國國會及行政當局中國委員會2026年報告",
-        "dek": "政府發言人指報告對香港情況作出失實詆毀及污衊抹黑，要求美方立即停止干涉香港事務。"
-      }
-    },
-    {
-      "id": "2026-12-18-lifestyle-hk-bounce-fest-opens",
-      "published_at": "2026-12-18T10:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "west-kowloon",
-        "event",
-        "christmas",
-        "family"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-18/2026-12-18-lifestyle-hk-bounce-fest-opens.json",
-      "en": {
-        "headline": "Hong Kong Bounce Fest opens at West Kowloon Art Park today",
-        "dek": "The 100,000-square-foot inflatable carnival with Hong Kong-themed zones runs until 3 January at the Great Lawn, with timed sessions and tickets from HK$179."
-      },
-      "zh": {
-        "headline": "香港地巨型充氣嘉年華今日於西九藝術公園開幕",
-        "dek": "逾10萬平方呎充氣設施以香港主題分區，即日至1月3日在大草坪舉行，門票由179元起。"
       }
     }
   ]
