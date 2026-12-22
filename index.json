@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-22T16:30:43+08:00",
+  "generated_at": "2026-12-22T18:09:46+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-22-chp-3yo-girl-flu-critical",
+      "published_at": "2026-12-22T18:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "influenza",
+        "chp",
+        "paediatric",
+        "vaccination"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-chp-3yo-girl-flu-critical.json",
+      "en": {
+        "headline": "Three-year-old girl in critical condition with influenza A complications",
+        "dek": "The Centre for Health Protection said the unvaccinated child developed acute necrotising encephalopathy and is in paediatric intensive care."
+      },
+      "zh": {
+        "headline": "三歲女童染甲流併發腦病變危殆",
+        "dek": "衛生防護中心表示，未接種疫苗的女童出現急性壞死性腦病變，現正於兒童深切治療部留醫。"
+      }
+    },
+    {
+      "id": "2026-12-22-hang-seng-closes-up-15",
+      "published_at": "2026-12-22T18:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "finance",
+        "hang-seng",
+        "stocks",
+        "tech"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-hang-seng-closes-up-15.json",
+      "en": {
+        "headline": "Hang Seng Index closes up 15 points as tech shares fall sharply",
+        "dek": "The benchmark ended at 22,230.68 points, up 0.07 percent, while the Hang Seng Tech Index dropped 2.66 percent amid US chip control concerns."
+      },
+      "zh": {
+        "headline": "恒指收升15點報22230點 科技股大跌",
+        "dek": "恒生指數收報22230.68點，升0.07%，恒生科技指數則跌2.66%，市場關注美國晶片管制。"
+      }
+    },
     {
       "id": "2026-12-22-epd-msw-disposal-2025",
       "published_at": "2026-12-22T16:30:00+08:00",
@@ -1954,70 +2000,6 @@
       "zh": {
         "headline": "民政事務總署開放18間臨時避寒中心",
         "dek": "全港18間臨時避寒中心在寒冷天氣警告生效期間繼續開放，並免費提供墊褥、熱食及熱水。"
-      }
-    },
-    {
-      "id": "2026-12-19-elderly-screening-drive",
-      "published_at": "2026-12-19T16:40:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "elderly",
-        "health-screening",
-        "public-health"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-elderly-screening-drive.json",
-      "en": {
-        "headline": "Government to launch screening for up to 120,000 elderly residents a year",
-        "dek": "The programme targeting people aged 65 to 69 will assess mobility, eyesight, cognition and other areas to detect early signs of decline."
-      },
-      "zh": {
-        "headline": "政府將推出每年最多12萬長者健康篩查計劃",
-        "dek": "針對65至69歲人士的計劃將評估活動能力、視力、認知等七方面，以偵測早期衰退跡象。"
-      }
-    },
-    {
-      "id": "2026-12-19-po-pin-chau-fee-proposal",
-      "published_at": "2026-12-19T16:40:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "sai-kung",
-        "po-pin-chau",
-        "afcd",
-        "hiking"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-po-pin-chau-fee-proposal.json",
-      "en": {
-        "headline": "AFCD director suggests HK$50-60 fee for Po Pin Chau to cut no-shows",
-        "dek": "Mickey Lai said a modest charge could discourage people from booking trail slots they do not use after the trial saw a 50 percent no-show rate."
-      },
-      "zh": {
-        "headline": "漁護署署長建議破邊洲收50至60元費用減爽約",
-        "dek": "黎堅明指適度收費或可減少預約後不到場的情況，試行期間約一半預約者未有出現。"
-      }
-    },
-    {
-      "id": "2026-12-19-tai-po-car-fire",
-      "published_at": "2026-12-19T16:40:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "tai-po",
-        "car-fire",
-        "traffic"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-tai-po-car-fire.json",
-      "en": {
-        "headline": "Driver escapes unhurt as car catches fire on Lam Kam Road in Tai Po",
-        "dek": "A 44-year-old woman got out of her Fiat Abarth seconds before the vehicle burst into flames along the road towards Tai Po. No other vehicles were involved."
-      },
-      "zh": {
-        "headline": "大埔林錦公路私家車起火 司機及時逃出無受傷",
-        "dek": "44歲女司機在車輛猛烈起火前數秒逃出菲亞特Abarth，事發林錦公路往大埔方向，無其他車輛涉事。"
       }
     }
   ]
