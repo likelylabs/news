@@ -1,8 +1,99 @@
 {
-  "generated_at": "2026-12-22T04:17:49+08:00",
+  "generated_at": "2026-12-22T08:06:05+08:00",
   "live_window_hours": 72,
-  "count": 85,
+  "count": 87,
   "articles": [
+    {
+      "id": "2026-12-22-cold-weather-warning-morning-update",
+      "published_at": "2026-12-22T08:05:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "observatory",
+        "cold-weather",
+        "warning"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-cold-weather-warning-morning-update.json",
+      "en": {
+        "headline": "Cold Weather Warning continues as New Territories temperatures fall below 12C",
+        "dek": "The Observatory said the warning issued on 19 December remains in force, with this morning's readings in the New Territories generally under 12 degrees."
+      },
+      "zh": {
+        "headline": "寒冷天氣警告持續生效 今早新界氣溫普遍降至12度以下",
+        "dek": "天文台表示12月19日發出的寒冷天氣警告仍然生效，今早新界氣溫普遍下降至12度以下。"
+      }
+    },
+    {
+      "id": "2026-12-22-cpi-november-2-2-percent",
+      "published_at": "2026-12-22T08:05:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "cpi",
+        "inflation",
+        "statistics",
+        "census"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-cpi-november-2-2-percent.json",
+      "en": {
+        "headline": "Consumer prices rise 2.2 percent in November, underlying inflation 2.1 percent",
+        "dek": "The Census and Statistics Department said the composite CPI increase matched October's rate, while underlying inflation edged up slightly after excluding one-off relief measures."
+      },
+      "zh": {
+        "headline": "11月綜合消費物價指數按年升2.2% 基本通脹率2.1%",
+        "dek": "政府統計處公布，綜合消費物價指數升幅與10月相同，剔除一次性紓困措施後基本通脹率略高於上月。"
+      }
+    },
+    {
+      "id": "2026-12-22-tsim-sha-tsui-fake-id-arrest",
+      "published_at": "2026-12-22T08:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "tsim-sha-tsui",
+        "arrest",
+        "fake-id"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-tsim-sha-tsui-fake-id-arrest.json",
+      "en": {
+        "headline": "Police arrest mainland man over suspected fake ID at Tsim Sha Tsui bank",
+        "dek": "Officers detained a 29-year-old man on suspicion of using a false instrument after bank staff reported him at a Fubon branch on Cameron Road."
+      },
+      "zh": {
+        "headline": "警方尖沙咀銀行拘捕內地男子 涉嫌行使虛假文書",
+        "dek": "銀行職員發現男子出示懷疑虛假文件後報警，警方在金馬倫道富邦銀行分行拘捕一名29歲男子。"
+      }
+    },
+    {
+      "id": "2026-12-22-tuen-mun-restaurant-dispute",
+      "published_at": "2026-12-22T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "tuen-mun",
+        "police",
+        "dispute",
+        "restaurant"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-tuen-mun-restaurant-dispute.json",
+      "en": {
+        "headline": "Police classify Tuen Mun restaurant incident as dispute after video circulates",
+        "dek": "Officers said no one was injured after a diner and staff filed reports following a confrontation outside a Fu Tai Estate shopping centre restaurant on Monday evening."
+      },
+      "zh": {
+        "headline": "屯門富泰商場酒樓爭執 警方列作糾紛案處理",
+        "dek": "警方表示，周一晚上接獲食客及職員雙方報案，到場後確認無人受傷，案件列作糾紛處理。"
+      }
+    },
     {
       "id": "2026-12-22-lifestyle-aia-carnival-hours",
       "published_at": "2026-12-22T04:20:00+08:00",
@@ -1876,51 +1967,6 @@
       "zh": {
         "headline": "三個分區賣旗日今日舉行 社署呼籲市民認明旗袋顏色",
         "dek": "港島、九龍及新界三區分別由不同機構賣旗，時間由上午七時至中午十二時半，旗袋及旗幟顏色各有分別。"
-      }
-    },
-    {
-      "id": "2026-12-19-immd-operation-breakthrough-arrests",
-      "published_at": "2026-12-19T04:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "immigration",
-        "illegal-workers",
-        "enforcement",
-        "crime"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-immd-operation-breakthrough-arrests.json",
-      "en": {
-        "headline": "Immigration Department arrests 103 in 11-day anti-illegal worker operation",
-        "dek": "Operation Breakthrough targeted construction, renovation and catering, with officers posing as customers on social media to book cross-border services before making arrests."
-      },
-      "zh": {
-        "headline": "入境處「突破」行動一連11日拘捕103人",
-        "dek": "行動重點針對建造、裝修及飲食業，調查人員以「放蛇」方式在社交平台喬裝顧客預訂跨境服務後拘捕。"
-      }
-    },
-    {
-      "id": "2026-12-19-lifestyle-tai-kwun-circus-plays-weekend",
-      "published_at": "2026-12-19T04:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "tai-kwun",
-        "circus",
-        "central",
-        "free-event"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-lifestyle-tai-kwun-circus-plays-weekend.json",
-      "en": {
-        "headline": "Tai Kwun stages free circus performances across its courtyards this weekend",
-        "dek": "Circus Plays 2026 continues with illuminated roaming shows, clown acts and acrobatics at the Parade Ground and Prison Yard, most of them free to attend."
-      },
-      "zh": {
-        "headline": "大館本周末多個庭院上演免費馬戲表演",
-        "dek": "「馬戲紛呈2026」繼續呈獻燈光巡遊、小丑及雜技，多在閱兵廣場及監獄操場免費上演。"
       }
     }
   ]
