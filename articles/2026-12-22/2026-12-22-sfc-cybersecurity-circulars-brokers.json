@@ -1,1 +1,29 @@
-PLACEHOLDER
+{
+  "id": "2026-12-22-sfc-cybersecurity-circulars-brokers",
+  "published_at": "2026-12-22T16:30:00+08:00",
+  "category": "business",
+  "tags": ["business", "cybersecurity", "sfc", "brokers", "finance"],
+  "breaking": false,
+  "ai_generated": true,
+  "story_key": "sfc-cybersecurity-circulars-dec21",
+  "en": {
+    "headline": "Securities regulator orders brokers to patch systems after unauthorised trades",
+    "dek": "The SFC issued circulars requiring licensed firms to apply security updates by Thursday after reports of unauthorised transactions linked to a Microsoft vulnerability.",
+    "body": [
+      "The Securities and Futures Commission said on Monday that several licensed corporations had reported unauthorised transactions in client accounts in December. Preliminary assessments suggested that attackers may have exploited a vulnerability in Microsoft Internet Information Services to access internet trading systems in some cases.",
+      "In circulars issued to the industry, the regulator instructed firms to identify all relevant servers supporting their internet trading platforms and to test and deploy the applicable security patch without delay, and in any event no later than 24 December. It also set out steps for monitoring client accounts for signs of suspicious activity and for reporting incidents to the Commission within 12 hours of identifying them.",
+      "Reports indicated that 13 brokerages had sold about HK$35.8 million of Global Strategic Group shares in unauthorised trades on 17 December. Two firms cancelled part of the trades while others froze the bulk of the proceeds and filed suspicious transaction reports. The Commission said it would take regulatory action against firms that fail to maintain proper cybersecurity hygiene or safeguard client assets.",
+      "The guidance also covered stronger controls for virtual asset withdrawals and clearer requirements for notifying the regulator and affected clients of cybersecurity incidents. An SFC executive director said the Commission would act promptly against firms showing deficiencies in identifying or reporting suspicious transactions."
+    ]
+  },
+  "zh": {
+    "headline": "證監會要求券商周四前修補系統 因應未經授權交易",
+    "dek": "證監會發出通函，要求持牌法團最遲周四完成安全更新，此前有券商報告客戶帳戶出現未經授權交易，部分或與微軟漏洞有關。",
+    "body": [
+      "證券及期貨事務監察委員會周一表示，十二月有多間持牌法團向其報告客戶帳戶出現未經授權交易。初步評估顯示，部分個案中攻擊者或利用微軟互聯網信息服務的漏洞，進入網上交易系統。",
+      "監管機構向業界發出通函，要求法團立即識別支援其互聯網交易平台的所有相關伺服器，並在不延遲的情況下測試及部署適用的安全修補程式，最遲不遲於十二月二十四日。通函亦列出監察客戶帳戶可疑活動的步驟，以及在識別事件後十二小時內向證監會報告的要求。",
+      "有報導指，十三間券商在十二月十七日出售約三千五百八十萬港元環球戰略集團股份的未經授權交易。兩間公司取消部分交易，其餘則凍結大部分所得並提交可疑交易報告。證監會表示，對未能維持適當網絡安全衛生或保障客戶資產的法團，會採取監管行動。",
+      "指引亦涵蓋加強虛擬資產提取的控制，以及更清晰的網絡安全事件向監管機構及受影響客戶通報要求。證監會一名執行董事表示，對在識別或報告可疑交易方面出現不足的法團，會迅速採取行動。"
+    ]
+  }
+}
