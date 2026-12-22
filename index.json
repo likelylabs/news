@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-22T22:12:58+08:00",
+  "generated_at": "2026-12-23T00:04:44+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-23-had-recruitment-email-privacy",
+      "published_at": "2026-12-23T00:03:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "privacy",
+        "home-affairs",
+        "data-breach",
+        "government",
+        "pcpd"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-had-recruitment-email-privacy.json",
+      "en": {
+        "headline": "Home Affairs Department apologises after recruitment emails show other applicants'…",
+        "dek": "The department said some confirmation emails sent on Tuesday morning for non-civil service contract posts improperly displayed other recipients' email addresses and has reported the matter to the privacy commissioner."
+      },
+      "zh": {
+        "headline": "民政總署招聘電郵誤顯其他申請人地址 已致歉並通報私隱公署",
+        "dek": "署方表示，周二早上就非公務員合約行政助理職位發出的部分確認電郵不當地顯示其他收件人電郵地址，已即日致歉並通報個人資料私隱專員公署。"
+      }
+    },
+    {
+      "id": "2026-12-23-lifestyle-aia-carnival-opening",
+      "published_at": "2026-12-23T00:03:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "carnival",
+        "central",
+        "christmas",
+        "events"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-lifestyle-aia-carnival-opening.json",
+      "en": {
+        "headline": "AIA Carnival opens at Central Harbourfront with later hours after shipping delays",
+        "dek": "The organiser said the event opened at 5pm on Tuesday and will open at 3pm on Wednesday and noon on Thursday while final safety checks on rides continue."
+      },
+      "zh": {
+        "headline": "友邦嘉年華中環海濱開幕 因運輸延誤調整開放時間",
+        "dek": "主辦單位表示，嘉年華周二下午五時開放，周三下午三時、周四中午十二時才開放，以便完成機動遊戲安全檢查。"
+      }
+    },
+    {
+      "id": "2026-12-23-mid-levels-car-park-plunge",
+      "published_at": "2026-12-23T00:03:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "accident",
+        "crash",
+        "mid-levels",
+        "police",
+        "fire"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-mid-levels-car-park-plunge.json",
+      "en": {
+        "headline": "Driver dies after car plunges from Mid-Levels car park onto Robinson Road",
+        "dek": "Police said a private car crashed through a wall at Pacific Heights on Old Peak Road at about 7.45am on Tuesday, overturned and caught fire, killing the driver."
+      },
+      "zh": {
+        "headline": "半山停車場私家車墮羅便臣道 司機死亡",
+        "dek": "警方表示，周二早上約七時四十五分，舊山頂道柏詩苑停車場一輛私家車撞穿圍牆墮下羅便臣道，翻側起火，司機不治。"
+      }
+    },
     {
       "id": "2026-12-22-fehd-nam-shan-poultry",
       "published_at": "2026-12-22T22:20:00+08:00",
