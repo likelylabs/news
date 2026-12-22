@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-22T12:16:36+08:00",
+  "generated_at": "2026-12-22T14:16:36+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-22-dh-oral-product-warning",
+      "published_at": "2026-12-22T14:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "department-of-health",
+        "medicine",
+        "sham-shui-po",
+        "warning"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-dh-oral-product-warning.json",
+      "en": {
+        "headline": "Health Department warns against oral product containing undeclared drugs",
+        "dek": "Tests found diclofenac, phenylbutazone and prednisone acetate in a product sold in Sham Shui Po; two people were arrested on Monday."
+      },
+      "zh": {
+        "headline": "衛生署警告含未標示受管制藥物的口服產品",
+        "dek": "化驗發現深水埗售賣產品含雙氯芬酸、保泰松及醋酸潑尼松；周一拘捕兩人。"
+      }
+    },
+    {
+      "id": "2026-12-22-infrastructure-green-bond-reports",
+      "published_at": "2026-12-22T14:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "bonds",
+        "finance",
+        "green",
+        "infrastructure"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-infrastructure-green-bond-reports.json",
+      "en": {
+        "headline": "Government releases 2026 infrastructure and green bond reports",
+        "dek": "The Financial Services and the Treasury Bureau said about HK$229.3 billion in infrastructure bonds and HK$278 billion in green bonds had been issued by March."
+      },
+      "zh": {
+        "headline": "政府發布2026年基建債及綠債報告",
+        "dek": "財經事務及庫務局表示，截至今年三月已發行約2293億港元等值基建債及2780億港元等值綠債。"
+      }
+    },
+    {
+      "id": "2026-12-22-lifestyle-cuckoo-mountain-opera",
+      "published_at": "2026-12-22T14:15:00+08:00",
+      "updated_at": "2026-12-22T14:20:00+08:00",
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "opera",
+        "sha-tin",
+        "lcsd",
+        "performance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-lifestyle-cuckoo-mountain-opera.json",
+      "en": {
+        "headline": "Cantonese opera Cuckoo Mountain stages at Sha Tin Town Hall tonight",
+        "dek": "The Leisure and Cultural Services Department lists the performance by Kam Yuk Tong Cantonese Opera Troupe for 7.15pm at the auditorium, with tickets from HK$180."
+      },
+      "zh": {
+        "headline": "粵劇《杜鵃山》今晚沙田大會堂上演",
+        "dek": "康文署節目表顯示，金玉堂粵劇團的演出於晚上七時十五分在演奏廳舉行，票價由180港元起。"
+      }
+    },
     {
       "id": "2026-12-22-christmas-border-arrangements",
       "published_at": "2026-12-22T12:20:00+08:00",
@@ -1923,97 +1992,6 @@
       "zh": {
         "headline": "警方反三合會及反罪惡行動三日拘捕79人",
         "dek": "有組織罪案及三合會調查科聯同分區單位16至18日動員逾2200人次，巡查酒吧食肆及突擊非法場所，被捕者中五人未成年。"
-      }
-    },
-    {
-      "id": "2026-12-19-children-hospital-formula-mixup",
-      "published_at": "2026-12-19T12:20:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "children-hospital",
-        "medical-incident",
-        "hospital"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-children-hospital-formula-mixup.json",
-      "en": {
-        "headline": "Children's Hospital says staff failed to check labels in formula mix-up involving…",
-        "dek": "The hospital said a girl in intensive care was given another child's formula via gastrostomy tube on Thursday night; she is stable after checks showed no abnormalities."
-      },
-      "zh": {
-        "headline": "兒童醫院指職員未核對標籤 三歲女童被錯饋配方奶情況穩定",
-        "dek": "院方表示，深切治療部一名女童周四晚經胃造口被注輸另一名病童的配方奶，檢查後無異常，現時情況穩定。"
-      }
-    },
-    {
-      "id": "2026-12-19-cold-weather-warning",
-      "published_at": "2026-12-19T12:20:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "cold-weather-warning",
-        "observatory",
-        "temperature",
-        "cold-front"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-cold-weather-warning.json",
-      "en": {
-        "headline": "Observatory issues Cold Weather Warning as cold front brings sharp temperature drop",
-        "dek": "The Hong Kong Observatory issued the Cold Weather Warning at 11:45am, with urban minima expected around 10 to 11 degrees on Sunday and Monday and high ground possibly near freezing."
-      },
-      "zh": {
-        "headline": "天文台發出寒冷天氣警告 冷鋒帶來氣溫顯著下降",
-        "dek": "天文台上午11時45分發出寒冷天氣警告，預料星期日及星期一市區最低氣溫約10至11度，高地有機會接近冰點。"
-      }
-    },
-    {
-      "id": "2026-12-19-lifestyle-merry-balloon-park",
-      "published_at": "2026-12-19T12:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "merry-balloon",
-        "harbourfront",
-        "family",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-lifestyle-merry-balloon-park.json",
-      "en": {
-        "headline": "Merry Balloon Park returns to harbourfront with giant character balloons this weekend",
-        "dek": "The outdoor event featuring oversized inflatable characters runs at the Central Harbourfront from today through 27 December, with free entry for visitors."
-      },
-      "zh": {
-        "headline": "Merry Balloon Park巨型氣球角色裝置本周末重返海濱",
-        "dek": "大型充氣角色裝置今日起至12月27日在中環海濱舉行，免費入場供市民參觀。"
-      }
-    },
-    {
-      "id": "2026-12-19-mtr-christmas-new-year-services",
-      "published_at": "2026-12-19T12:20:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "mtr",
-        "transport",
-        "christmas",
-        "new-year",
-        "east-rail"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-mtr-christmas-new-year-services.json",
-      "en": {
-        "headline": "MTR increases East Rail and Island line frequencies and plans overnight runs on…",
-        "dek": "The operator said services would be enhanced from today until 3 January, with most lines running overnight on the two eves and East Rail cross-border trains extended to Lo Wu on New Year's Eve."
-      },
-      "zh": {
-        "headline": "港鐵今起加強東鐵綫及港島綫班次 平安夜除夕大部分路綫通宵行駛",
-        "dek": "港鐵表示，服務加強至明年一月三日，平安夜及除夕大部分路綫通宵行駛，除夕東鐵綫羅湖過境服務亦會延長。"
       }
     }
   ]
