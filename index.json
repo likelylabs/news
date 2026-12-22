@@ -1,8 +1,55 @@
 {
-  "generated_at": "2026-12-23T02:04:04+08:00",
+  "generated_at": "2026-12-23T04:20:12+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-23-christmas-inbound-peak-transport",
+      "published_at": "2026-12-23T04:20:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "christmas",
+        "border",
+        "mtr",
+        "cross-boundary"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-christmas-inbound-peak-transport.json",
+      "en": {
+        "headline": "Authorities boost transport ahead of Sunday Christmas inbound peak",
+        "dek": "The interdepartmental working group said land checkpoint traffic would surge from December 24 to 27, with the inbound peak expected on Sunday afternoon and evening."
+      },
+      "zh": {
+        "headline": "聖誕假期周日料成回港高峰 當局加強跨境及本地交通",
+        "dek": "節慶安排跨部門工作小組表示，12月24至27日陸路口岸人車流將明顯上升，周日下午至傍晚料為回港高峰。"
+      }
+    },
+    {
+      "id": "2026-12-23-lifestyle-fringe-hong-kong-impressions",
+      "published_at": "2026-12-23T04:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "market",
+        "central",
+        "fringe-club",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-lifestyle-fringe-hong-kong-impressions.json",
+      "en": {
+        "headline": "Hong Kong Impressions year-end market runs at Fringe Club through Saturday",
+        "dek": "The Fragment of Time Carnival is hosting a market and themed exhibition on urban lettering at the Fringe Club from December 22 to 26, with entry at HK$100 including a workshop and a drink."
+      },
+      "zh": {
+        "headline": "《香港印象》年終市集及主題展覽在藝穗會舉行至周六",
+        "dek": "年華百貨企劃於藝穗會舉辦市集及城市文字主題展覽，12月22至26日開放，入場費100元包括工作坊體驗及飲品一杯。"
+      }
+    },
     {
       "id": "2026-12-23-christmas-cold-front-forecast",
       "published_at": "2026-12-23T02:10:00+08:00",
@@ -1985,120 +2032,6 @@
       "zh": {
         "headline": "行政長官李家超今起赴北京述職三日",
         "dek": "李家超今日起至周二到北京向國家領導人匯報香港最新情況，其間由政務司司長陳國基署理行政長官。"
-      }
-    },
-    {
-      "id": "2026-12-20-lifestyle-stanley-plaza-christmas-market",
-      "published_at": "2026-12-20T03:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "stanley",
-        "christmas",
-        "market",
-        "food"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-lifestyle-stanley-plaza-christmas-market.json",
-      "en": {
-        "headline": "Stanley Plaza Christmas Market runs today with over 100 stalls by the waterfront",
-        "dek": "The Upbeat by the Sea market at Stanley Plaza continues until 9pm today, featuring music installations, food stalls and free entry across the amphitheatre and Murray House."
-      },
-      "zh": {
-        "headline": "赤柱廣場海濱節拍聖誕市集今日繼續舉行",
-        "dek": "赤柱廣場「Upbeat by the Sea」聖誕市集今日持續至晚上9時，設有逾百摊檔、音樂裝置及美食，免費入場。"
-      }
-    },
-    {
-      "id": "2026-12-20-aberdeen-wah-fu-taxi-elderly-death",
-      "published_at": "2026-12-20T03:00:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "aberdeen",
-        "wah-fu",
-        "police",
-        "death"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-aberdeen-wah-fu-taxi-elderly-death.json",
-      "en": {
-        "headline": "Elderly man dies after collapsing in taxi near Wah Fu Estate",
-        "dek": "Police are investigating after an elderly passenger collapsed in a taxi near Wah Fu Estate in Aberdeen and died later in hospital."
-      },
-      "zh": {
-        "headline": "香港仔華富邨老翁乘的士晃倒 送院後不治",
-        "dek": "警方正調查一宗香港仔華富邨附近的士內老翁乘客晃倒事件，傷者送院後不治。"
-      }
-    },
-    {
-      "id": "2026-12-20-lifestyle-cozy-cocoa-market-olympian",
-      "published_at": "2026-12-20T03:00:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "olympian-city",
-        "christmas",
-        "market",
-        "food"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-lifestyle-cozy-cocoa-market-olympian.json",
-      "en": {
-        "headline": "Cozy Cocoa Market continues at Olympian City through the weekend",
-        "dek": "The chocolate-themed Christmas market at Olympian City 2's outdoor OC Commons runs today until 9pm with stalls of cocoa drinks and crafts."
-      },
-      "zh": {
-        "headline": "奧海城暖笠笠可可市集周末繼續舉行",
-        "dek": "奧海城2期戶外OC Commons的巧克力主題聖誕市集今日持續至晚上9時，設有可可飲品及手工藝品摊位。"
-      }
-    },
-    {
-      "id": "2026-12-20-hko-urban-min-temp-10c",
-      "published_at": "2026-12-20T02:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "cold-weather-warning",
-        "observatory",
-        "temperature",
-        "monsoon"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-hko-urban-min-temp-10c.json",
-      "en": {
-        "headline": "Observatory lowers today's urban minimum to about 10 degrees",
-        "dek": "The Hong Kong Observatory said in an early-morning bulletin that urban areas would see a minimum of about 10 degrees today, with very cold conditions on high ground and in parts of the New Territories."
-      },
-      "zh": {
-        "headline": "天文台下調今日市區最低氣溫至約10度",
-        "dek": "天文台凌晨更新預報，指今日市區最低氣溫約10度，高地及新界部分地區嚴寒，寒冷天氣警告及強烈季候風信號持續生效。"
-      }
-    },
-    {
-      "id": "2026-12-20-lifestyle-westk-bounce-fest",
-      "published_at": "2026-12-20T02:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "west-kowloon",
-        "carnival",
-        "family",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-lifestyle-westk-bounce-fest.json",
-      "en": {
-        "headline": "Hong Kong Bounce Fest continues at West Kowloon Art Park this weekend",
-        "dek": "The large inflatable playground themed around local food and transport icons runs at the Great Lawn until early January, with tickets including timed play sessions."
-      },
-      "zh": {
-        "headline": "西九文化區香港彈跳嘉年華本周末繼續舉行",
-        "dek": "以本地美食及交通工具為主題的大型充氣遊樂場在藝術公園大草坪舉行，門票包括限時遊玩時段，活動至一月初。"
       }
     }
   ]
