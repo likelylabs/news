@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-22T18:09:46+08:00",
+  "generated_at": "2026-12-22T20:26:53+08:00",
   "live_window_hours": 72,
   "count": 88,
   "articles": [
+    {
+      "id": "2026-12-22-icac-rfsic-plea",
+      "published_at": "2026-12-22T20:24:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "icac",
+        "fraud",
+        "court",
+        "fire-services"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-icac-rfsic-plea.json",
+      "en": {
+        "headline": "Two men admit conspiracy to defraud Fire Services Department over contractor registration",
+        "dek": "The District Court adjourned sentencing to 6 January for social service reports after the pair pleaded guilty."
+      },
+      "zh": {
+        "headline": "兩男子承認串謀詐騙消防處以獲註冊承辦商資格",
+        "dek": "區域法院押後至明年一月六日判刑，以索取社會服務令報告。"
+      }
+    },
+    {
+      "id": "2026-12-22-phone-scam-furniture-1-5m",
+      "published_at": "2026-12-22T20:24:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "scam",
+        "privacy",
+        "fraud",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-phone-scam-furniture-1-5m.json",
+      "en": {
+        "headline": "Man loses over HK$1.5 million in targeted scam after furniture purchase",
+        "dek": "A lawmaker said the victim is exploring civil remedies under the privacy law after a caller used personal order details to extract the funds."
+      },
+      "zh": {
+        "headline": "男子家具店購物後遇精準電騙損失逾150萬元",
+        "dek": "議員表示受害人正考慮根據私隱條例提出民事索償，騙徒曾準確提供其訂單資料。"
+      }
+    },
+    {
+      "id": "2026-12-22-police-dismantle-ml-group",
+      "published_at": "2026-12-22T20:24:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "money-laundering",
+        "fraud",
+        "triad"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-police-dismantle-ml-group.json",
+      "en": {
+        "headline": "Police arrest 12 in dismantling of money-laundering group linked to 113 scam cases",
+        "dek": "The Kowloon East Regional Crime Unit said the group handled more than HK$85.6 million from mainly online investment and fake customer service frauds."
+      },
+      "zh": {
+        "headline": "警方瓦解洗黑錢集團拘捕12人 涉113宗騙案逾8500萬元",
+        "dek": "東九龍總區刑事部表示，集團主要處理網上投資及假冒客服騙案所得，總損失逾8560萬港元。"
+      }
+    },
     {
       "id": "2026-12-22-chp-3yo-girl-flu-critical",
       "published_at": "2026-12-22T18:15:00+08:00",
@@ -1936,70 +2005,6 @@
       "zh": {
         "headline": "海濱Pickle & Chill嘉年華延至周日在灣仔海濱舉行",
         "dek": "香港遊樂場協會主辦的免費三日活動至12月20日，設有水上匹克球、寵物活動、市集及表演。"
-      }
-    },
-    {
-      "id": "2026-12-19-hung-hom-man-dead",
-      "published_at": "2026-12-19T18:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "hung-hom",
-        "police",
-        "drowning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-hung-hom-man-dead.json",
-      "en": {
-        "headline": "Man pulled from sea off Hung Hom pronounced dead",
-        "dek": "Police received a report at about 2:08pm of a man floating in the water off Wan Hoi Street; divers brought him ashore where paramedics certified him dead."
-      },
-      "zh": {
-        "headline": "紅磡灣海街對開海域撈起男子證實死亡",
-        "dek": "警方下午約2時08分接報紅磡灣海街對開有男子浮在海面，潛水員將其救上岸後由救護員證實死亡。"
-      }
-    },
-    {
-      "id": "2026-12-19-strong-monsoon-signal",
-      "published_at": "2026-12-19T18:20:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "strong-monsoon",
-        "observatory",
-        "cold-front"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-strong-monsoon-signal.json",
-      "en": {
-        "headline": "Observatory issues Strong Monsoon Signal as northerly winds strengthen",
-        "dek": "The Hong Kong Observatory issued the Strong Monsoon Signal at 4:30pm, warning of mean winds exceeding 40 km/h from the north with occasional gale-force gusts."
-      },
-      "zh": {
-        "headline": "天文台發出強烈季候風信號 北風增強",
-        "dek": "天文台下午4時30分發出強烈季候風信號，預料北風平均風速超過每小時40公里，陣風間中達烈風程度。"
-      }
-    },
-    {
-      "id": "2026-12-19-temporary-cold-shelters",
-      "published_at": "2026-12-19T18:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "cold-shelters",
-        "home-affairs",
-        "cold-weather"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-19/2026-12-19-temporary-cold-shelters.json",
-      "en": {
-        "headline": "Home Affairs Department opens 18 temporary cold shelters",
-        "dek": "The 18 shelters across Hong Kong will remain open while the Cold Weather Warning is in force and provide free bedding, hot meals and hot water."
-      },
-      "zh": {
-        "headline": "民政事務總署開放18間臨時避寒中心",
-        "dek": "全港18間臨時避寒中心在寒冷天氣警告生效期間繼續開放，並免費提供墊褥、熱食及熱水。"
       }
     }
   ]
