@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-22T16:29:32+08:00",
+  "generated_at": "2026-12-22T16:30:43+08:00",
   "live_window_hours": 72,
-  "count": 87,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-22-epd-msw-disposal-2025",
+      "published_at": "2026-12-22T16:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "environment",
+        "waste",
+        "epd",
+        "recycling",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-epd-msw-disposal-2025.json",
+      "en": {
+        "headline": "Municipal solid waste disposal falls for fourth year as recovery rate rises",
+        "dek": "The Environmental Protection Department said 2025 daily disposal averaged 10,326 tonnes, down 1.8 percent, with per capita rate at 1.38 kilograms and recovery up to 35 percent."
+      },
+      "zh": {
+        "headline": "都市固體廢物處置量連續四年下跌 回收率升至35%",
+        "dek": "環保署公布2025年統計，每日平均處置量10326公噸，按年跌1.8%，人均1.38公斤，整體回收率由34%升至35%。"
+      }
+    },
+    {
+      "id": "2026-12-22-sfc-cybersecurity-circulars-brokers",
+      "published_at": "2026-12-22T16:30:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "business",
+        "cybersecurity",
+        "sfc",
+        "brokers",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-22/2026-12-22-sfc-cybersecurity-circulars-brokers.json",
+      "en": {
+        "headline": "Securities regulator orders brokers to patch systems after unauthorised trades",
+        "dek": "The SFC issued circulars requiring licensed firms to apply security updates by Thursday after reports of unauthorised transactions linked to a Microsoft vulnerability."
+      },
+      "zh": {
+        "headline": "證監會要求券商周四前修補系統 因應未經授權交易",
+        "dek": "證監會發出通函，要求持牌法團最遲周四完成安全更新，此前有券商報告客戶帳戶出現未經授權交易，部分或與微軟漏洞有關。"
+      }
+    },
     {
       "id": "2026-12-22-manpower-q1-2027-outlook",
       "published_at": "2026-12-22T16:26:00+08:00",
