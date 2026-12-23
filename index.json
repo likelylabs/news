@@ -1,29 +1,28 @@
 {
-  "generated_at": "2026-12-23T08:04:20+08:00",
+  "generated_at": "2026-12-23T08:18:43+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 89,
   "articles": [
     {
       "id": "2026-12-23-airport-tesla-crash",
       "published_at": "2026-12-23T08:05:00+08:00",
-      "updated_at": null,
+      "updated_at": "2026-12-23T08:17:00+08:00",
       "category": "crime",
       "tags": [
         "accident",
         "airport",
         "crash",
-        "police",
-        "tesla"
+        "police"
       ],
       "breaking": false,
       "path": "articles/2026-12-23/2026-12-23-airport-tesla-crash.json",
       "en": {
-        "headline": "Tesla driver injured after three-car collision at airport car park",
-        "dek": "Police said a 36-year-old non-Chinese man was conscious with leg injuries after his Tesla hit two other private cars at Hong Kong International Airport's Car Park 1 on Tuesday evening."
+        "headline": "Driver injured after three-car collision at airport car park",
+        "dek": "Police said a 36-year-old non-Chinese man was conscious with leg injuries after his private car hit two other private cars at Hong Kong International Airport's Car Park 1 on Tuesday evening."
       },
       "zh": {
-        "headline": "機場一號停車場Tesla三車相撞 司機腳傷清醒送院",
-        "dek": "警方表示，周二晚一名36歲非華裔男司機駕駛Tesla在香港國際機場一號停車場撞向兩輛私家車，腳部受傷，清醒送往瑪嘉烈醫院。"
+        "headline": "機場一號停車場三車相撞 司機腳傷清醒送院",
+        "dek": "警方表示，周二晚一名36歲非華裔男司機駕駛私家車在香港國際機場一號停車場撞向兩輛私家車，腳部受傷，清醒送往瑪嘉烈醫院。"
       }
     },
     {
@@ -2033,52 +2032,6 @@
       "zh": {
         "headline": "天文台發出黃色火災危險警告 乾燥天氣下風險頗高",
         "dek": "天文台周日早上9時發出黃色火災危險警告，指火災危險性頗高，並提醒市民防範火災，郊遊人士提高警覺。"
-      }
-    },
-    {
-      "id": "2026-12-20-diamond-hill-minibus-driver-assault",
-      "published_at": "2026-12-20T08:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "minibus",
-        "diamond-hill",
-        "police",
-        "assault"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-diamond-hill-minibus-driver-assault.json",
-      "en": {
-        "headline": "Police arrest 77-year-old minibus driver over alleged assault on passenger",
-        "dek": "Police arrested a 77-year-old green minibus driver on suspicion of common assault after a dispute over a missed stop on a route 19M vehicle near Diamond Hill on Saturday morning."
-      },
-      "zh": {
-        "headline": "警方拘捕77歲小巴司機 涉嫌襲擊乘客",
-        "dek": "警方以涉嫌普通襲擊拘捕一名77歲綠色專線小巴司機，事緣周六早上在鑽石山附近一輛19M路線小巴上，因飛站問題與乘客發生爭執。"
-      }
-    },
-    {
-      "id": "2026-12-20-hko-winter-low-10-4c",
-      "published_at": "2026-12-20T08:10:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "cold-weather-warning",
-        "observatory",
-        "temperature",
-        "monsoon"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-hko-winter-low-10-4c.json",
-      "en": {
-        "headline": "Observatory records lowest temperature of the winter at 10.4 degrees",
-        "dek": "The Hong Kong Observatory said the temperature at its headquarters fell to 10.4 degrees by 6:30am on Sunday, the lowest so far this winter, with the Cold Weather Warning and Strong Monsoon Signal still in force."
-      },
-      "zh": {
-        "headline": "天文台錄得入冬最低氣溫10.4度",
-        "dek": "天文台表示，截至周日早上6時半，總部氣溫降至10.4度，是入冬以來最低，寒冷天氣警告及強烈季候風信號持續生效。"
       }
     }
   ]
