@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-24T02:04:16+08:00",
+  "generated_at": "2026-12-24T02:07:23+08:00",
   "live_window_hours": 72,
-  "count": 95,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-24-immigration-kiosk-expansion",
+      "published_at": "2026-12-24T02:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "immigration",
+        "identity-card",
+        "passport",
+        "self-service",
+        "tseung-kwan-o"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-immigration-kiosk-expansion.json",
+      "en": {
+        "headline": "Immigration expands self-service kiosk access for identity cards and passports from today",
+        "dek": "Eligible residents aged 11 or above can now submit certain replacement applications without appointment at Tseung Kwan O headquarters kiosks, with collection rules also eased for younger applicants."
+      },
+      "zh": {
+        "headline": "入境處今日起擴展自助服務站申請及領取身份證及旅行證件範圍",
+        "dek": "年滿11歲的合資格人士可透過將軍澳總部服務站無需預約辦理部分補領申請，領取安排亦進一步放寬。"
+      }
+    },
     {
       "id": "2026-12-24-lifestyle-hk-winter-food-festival",
       "published_at": "2026-12-24T02:15:00+08:00",
@@ -18,12 +41,12 @@
       "breaking": false,
       "path": "articles/2026-12-24/2026-12-24-lifestyle-hk-winter-food-festival.json",
       "en": {
-        "headline": "24th Hong Kong Winter Food Festival opens today at Convention Centre",
-        "dek": "The five-day fair in Wan Chai Hall 3 runs from 10am to 8pm today through Saturday, with a $30 entry fee and free admission for young children and seniors."
+        "headline": "Winter Food Festival opens today at Hong Kong Convention and Exhibition Centre",
+        "dek": "The 24th edition runs from 10am to 8pm at Hall 3 until Sunday, with standard tickets at HK$30 and free entry for children under three and seniors aged 65 or above."
       },
       "zh": {
-        "headline": "第24屆香港冬日美食節今日會展開鑰",
-        "dek": "灣仔會展3號館一連5日舉行，今日至周六上午十時至晚上八時，正價門票30元，三歲以下小童及65歲或以上長者免費。"
+        "headline": "冬日美食節今日會展開鑼 一連五日灣仔舉行",
+        "dek": "第24屆香港冬日美食節於會展中心3號館舉行，今日至周日上午10時至晚上8時開放，正價門票30元，3歲或以下小童及65歲或以上長者免費入場。"
       }
     },
     {
@@ -2122,53 +2145,6 @@
       "zh": {
         "headline": "天文台展望：本周初寒冷 中段回暖 聖誕後再度轉涼",
         "dek": "天文台預料強烈冬季季候風稍為減弱，中段氣溫回升，聖誕節有冷鋒過境，其後沿岸會再逐步轉冷。"
-      }
-    },
-    {
-      "id": "2026-12-21-lifestyle-hotpot-queues-cold",
-      "published_at": "2026-12-21T02:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "hotpot",
-        "cold-weather",
-        "kowloon-city",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-lifestyle-hotpot-queues-cold.json",
-      "en": {
-        "headline": "Shoppers queue for hotpot ingredients at Kowloon City market as cold weather sets in",
-        "dek": "With the Cold Weather Warning in force and urban temperatures near 8 degrees, stalls selling beef and other hotpot ingredients at Kowloon City market reported longer queues on Sunday as residents prepared to cook at…"
-      },
-      "zh": {
-        "headline": "天氣轉冷 九龍城街市火鍋食材檔口出現人龍",
-        "dek": "寒冷天氣警告生效，市區氣溫跌至約8度，周日九龍城街市牛肉及火鍋配料檔口有市民排隊購買食材，準備在家打邊爐。"
-      }
-    },
-    {
-      "id": "2026-12-21-sham-shui-po-drug-intercept",
-      "published_at": "2026-12-21T02:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "drugs",
-        "sham-shui-po",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-sham-shui-po-drug-intercept.json",
-      "en": {
-        "headline": "Police intercept suspected drug vehicle in Sham Shui Po and arrest two men",
-        "dek": "Officers set up a roadblock on Tai Po Road near Wong Chuk Street on Sunday evening and detained a driver and passenger after finding suspected drugs including etomidate cartridges and cocaine in the car."
-      },
-      "zh": {
-        "headline": "警方深水埗大埔道截查毒品快餐車 兩男被捕",
-        "dek": "西九龍衝鋒隊周日晚上在大埔道近黃竹街設路障，截獲一輛私家車，檢獲依托咪酯煙彈、可卡因等多類懷疑毒品，車上男司機及男乘客被捕。"
       }
     }
   ]
