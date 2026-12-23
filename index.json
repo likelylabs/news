@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-23T18:11:04+08:00",
+  "generated_at": "2026-12-23T18:12:07+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-23-cathay-fuel-surcharge-cut",
+      "published_at": "2026-12-23T18:09:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "cathay",
+        "airline",
+        "fuel",
+        "surcharge",
+        "travel"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-cathay-fuel-surcharge-cut.json",
+      "en": {
+        "headline": "Cathay Pacific to cut fuel surcharges by up to 18 percent from 1 January",
+        "dek": "Long-haul surcharges fall from HK$1,191 to HK$975, short-haul from HK$257 to HK$210, while mainland China routes stay unchanged."
+      },
+      "zh": {
+        "headline": "國泰明年一月一日起下調燃油附加費最多約18%",
+        "dek": "長途航班由1191元減至975元，短途由257元減至210元，往返內地維持不變。"
+      }
+    },
+    {
+      "id": "2026-12-23-customs-endangered-turtles-parcel",
+      "published_at": "2026-12-23T18:09:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "endangered",
+        "turtles",
+        "smuggling",
+        "airport"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-customs-endangered-turtles-parcel.json",
+      "en": {
+        "headline": "Customs seize six suspected endangered live turtles in US parcel",
+        "dek": "Officers found the turtles, estimated worth about HK$17,000, inside a package declared as men’s trousers; the case has been referred to the Agriculture, Fisheries and Conservation Department."
+      },
+      "zh": {
+        "headline": "海關在美國進口包裹檢獲六隻懷疑瀕危活龜",
+        "dek": "包裹報稱載有男裝長褲，檢獲活龜估計市值約1.7萬元，案件已轉交漁農自然護理署跟進。"
+      }
+    },
     {
       "id": "2026-12-23-hang-seng-close-up",
       "published_at": "2026-12-23T18:09:00+08:00",
@@ -47,6 +93,29 @@
       "zh": {
         "headline": "港鐵明天大部分路線提供通宵服務應付平安夜",
         "dek": "除機場快線、迪士尼線及東鐵線上水至落馬洲或羅湖段外，明天將有通宵服務；中環、尖沙咀及西九明天下午二時起分階段封路。"
+      }
+    },
+    {
+      "id": "2026-12-23-ura-accelerate-urban-renewal",
+      "published_at": "2026-12-23T18:09:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "ura",
+        "urban-renewal",
+        "housing",
+        "development",
+        "shek-kip-mei"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-ura-accelerate-urban-renewal.json",
+      "en": {
+        "headline": "URA aims to speed up urban renewal and review acquisition policy next year",
+        "dek": "Managing director Victor So said reviewing acquisition compensation, as flagged by the Development Secretary, will be a main focus, while the Shek Kip Mei Tai Hang Sai Estate project proceeds as planned."
+      },
+      "zh": {
+        "headline": "市建局希望加快市區更新 明年主力檢討收購政策",
+        "dek": "行政總監蔡宏興表示，發展局局長多次提及要檢討收購補償政策，這亦是明年主要工作；石硤尾大坑西新邨重建按計劃推進。"
       }
     },
     {
