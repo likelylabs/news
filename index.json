@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-23T08:36:13+08:00",
+  "generated_at": "2026-12-23T10:14:33+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-23-jimmy-lai-hospitalised",
+      "published_at": "2026-12-23T10:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "jimmy-lai",
+        "prison",
+        "health",
+        "hospital"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-jimmy-lai-hospitalised.json",
+      "en": {
+        "headline": "Media report Jimmy Lai admitted to Queen Mary Hospital",
+        "dek": "A source told AFP that the 79-year-old was taken to the hospital on Hong Kong Island, while the Correctional Services Department declined to comment citing privacy."
+      },
+      "zh": {
+        "headline": "傳媒報道黎智英獲送入瑪麗醫院",
+        "dek": "法新社引述消息指79歲黎智英已入住港島瑪麗醫院，懲教署以私隱為由拒絕置評。"
+      }
+    },
+    {
+      "id": "2026-12-23-lifestyle-swiss-chalet-max-liechti",
+      "published_at": "2026-12-23T10:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "restaurant",
+        "tsim-sha-tsui",
+        "swiss-chalet"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-lifestyle-swiss-chalet-max-liechti.json",
+      "en": {
+        "headline": "Swiss Chalet remains open after owner Max Liechti dies",
+        "dek": "Staff at the Tsim Sha Tsui restaurant said the long-time chef and owner died on Monday morning after falling unwell, and the venue is staying open for now while family decides its future."
+      },
+      "zh": {
+        "headline": "瑞士小木屋店主馬克斯利希蒂逝世後餐廳繼續營業",
+        "dek": "尖沙咀餐廳職員表示，長期經營的主廚及店主周一早上不適送院後逝世，場地暫續開放，家人正決定未來安排。"
+      }
+    },
     {
       "id": "2026-12-23-airport-tesla-crash",
       "published_at": "2026-12-23T08:05:00+08:00",
