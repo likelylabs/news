@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-23-ha-radiology-system-outage",
+  "published_at": "2026-12-23T20:30:00+08:00",
+  "category": "health",
+  "tags": ["hospital-authority", "radiology", "system", "kowloon", "health"],
+  "breaking": false,
+  "ai_generated": true,
+  "story_key": "ha-radiology-system-outage-dec23",
+  "en": {
+    "headline": "Hospital Authority radiology system outage hits four Kowloon hospitals",
+    "dek": "A computer system managing radiology information failed for about 24 minutes this afternoon, affecting login at Kai Tak, Queen Elizabeth, Kwong Wah and Hong Kong Children's hospitals before restarting normally.",
+    "body": [
+      "The Hospital Authority said a computer system that manages radiology information experienced a temporary failure at about 4pm today, preventing staff at four hospitals in the Kowloon Central cluster from logging in.",
+      "The affected hospitals were Kai Tak Hospital, Queen Elizabeth Hospital, Kwong Wah Hospital and Hong Kong Children's Hospital. The authority said the system was restored after a restart and returned to normal operation at 4:24pm.",
+      "A spokesman stressed that the incident did not involve any third-party attack and that no patient services or patient data were affected. The authority said it continuously monitors its clinical information systems and will take immediate contingency measures if any abnormality is detected.",
+      "The brief outage lasted roughly 24 minutes. The authority reiterated that it places high importance on the operation and security of its clinical systems to protect hospital services and patient privacy."
+    ]
+  },
+  "zh": {
+    "headline": "醫管局放射科資訊系統一度故障 影響九龍中四間醫院",
+    "dek": "管理放射科資訊的電腦系統今午約四時一度故障，啟德醫院、伊利沙伯醫院、廣華醫院及香港兒童醫院未能登入，約24分鐘後重啟恢復正常。",
+    "body": [
+      "醫院管理局表示，一套管理放射科資訊的電腦系統今天下午約四時一度出現故障，九龍中醫院聯網轄下四間醫院的員工暫時無法登入系統。",
+      "受影響的醫院包括啟德醫院、伊利沙伯醫院、廣華醫院及香港兒童醫院。醫管局指系統經重新啟動後，已於下午四時二十四分恢復正常運作。",
+      "發言人強調事件不涉及第三方攻擊，亦沒有病人服務及病人資料受影響。局方表示一直高度重視各臨床資訊系統的運作及安全，會繼續全天候監察，如發現異常會即時採取應變措施。",
+      "今次故障持續約二十四分鐘。醫管局重申會確保醫院服務及保障病人私隱。"
+    ]
+  }
+}
