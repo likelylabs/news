@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-23T16:27:14+08:00",
+  "generated_at": "2026-12-23T18:11:04+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-23-hang-seng-close-up",
+      "published_at": "2026-12-23T18:09:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "market",
+        "tech",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-hang-seng-close-up.json",
+      "en": {
+        "headline": "Hang Seng Index closes up 362 points at 22593",
+        "dek": "The benchmark rose 1.63 percent on the fourth consecutive up day, with turnover near HK$182.6 billion and gains led by technology and financial stocks."
+      },
+      "zh": {
+        "headline": "恒生指數高收362點報22593",
+        "dek": "恒指連升第四日，收市升1.63%，成交近1826億元，科技及金融股帶動大市。"
+      }
+    },
+    {
+      "id": "2026-12-23-mtr-overnight-christmas-eve",
+      "published_at": "2026-12-23T18:09:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "mtr",
+        "christmas",
+        "overnight",
+        "transport",
+        "traffic"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-mtr-overnight-christmas-eve.json",
+      "en": {
+        "headline": "MTR to run overnight services on most lines tomorrow for Christmas Eve",
+        "dek": "Overnight trains will operate on most lines excluding the Airport Express, Disneyland Resort Line and part of the East Rail, with phased road closures in Central, Tsim Sha Tsui and West Kowloon from 2pm."
+      },
+      "zh": {
+        "headline": "港鐵明天大部分路線提供通宵服務應付平安夜",
+        "dek": "除機場快線、迪士尼線及東鐵線上水至落馬洲或羅湖段外，明天將有通宵服務；中環、尖沙咀及西九明天下午二時起分階段封路。"
+      }
+    },
     {
       "id": "2026-12-23-gba-data-platforms-linkage",
       "published_at": "2026-12-23T16:26:00+08:00",
@@ -1987,75 +2033,6 @@
       "zh": {
         "headline": "衛生防護中心錄得六歲女童甲型流感併發腦病變危殆個案",
         "dek": "一名過往健康良好的六歲女童確診甲型流感併發腦病變，目前於瑪嘉烈醫院兒童深切治療部留醫，情況危殆。"
-      }
-    },
-    {
-      "id": "2026-12-20-hko-frost-warning",
-      "published_at": "2026-12-20T18:08:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "frost-warning",
-        "observatory",
-        "cold-weather",
-        "new-territories"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-hko-frost-warning.json",
-      "en": {
-        "headline": "Observatory issues Frost Warning for inland New Territories and high ground",
-        "dek": "The Hong Kong Observatory issued a Frost Warning at 4:30pm, warning that ground frost may form over inland areas of the New Territories and on high ground tonight and Monday morning."
-      },
-      "zh": {
-        "headline": "天文台發出霜凍警告 新界內陸及高地今晚明早或有地面霜",
-        "dek": "天文台下午4時30分發出霜凍警告，提醒農友及有關人士，今晚及明早新界內陸或高地可能出現地面霜。"
-      }
-    },
-    {
-      "id": "2026-12-20-justice-drive-taxi-crash",
-      "published_at": "2026-12-20T18:08:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "taxi",
-        "admiralty",
-        "crash",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-justice-drive-taxi-crash.json",
-      "en": {
-        "headline": "Taxi driver escapes injury after vehicle mounts planter on Justice Drive",
-        "dek": "A 37-year-old part-time taxi driver lost control on Justice Drive in Admiralty at 1:49pm, mounting a roadside planter; he climbed out unhurt with no passengers on board."
-      },
-      "zh": {
-        "headline": "金鐘正義道的士失控撞上花槽 司機自行爬出無礙",
-        "dek": "一名37歲兼職的士司機周日下午1時49分在金鐘正義道下斜路段失控，車輚衝上路邊花槽，司機自行爬出，車內無乘客，人無受傷。"
-      }
-    },
-    {
-      "id": "2026-12-20-lifestyle-china-hk-city-christmas-market",
-      "published_at": "2026-12-20T18:08:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "market",
-        "tsim-sha-tsui",
-        "china-hong-kong-city"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-lifestyle-china-hk-city-christmas-market.json",
-      "en": {
-        "headline": "China Hong Kong City car-boot Christmas market runs today by the harbour",
-        "dek": "The free-entry market at China Hong Kong City in Tsim Sha Tsui continues today from 2pm to 9pm, with outdoor stalls at the Dolphin Pool platform garden and indoor vendors on the second floor."
-      },
-      "zh": {
-        "headline": "中港城車尾箱聖誕市集今日維港海旁繼續舉行",
-        "dek": "尖沙咀中港城車尾箱聖誕市集今日下午2時至晚上9時免費入場，戶外設於海豚池平台花園，室內則在商場2樓。"
       }
     }
   ]
