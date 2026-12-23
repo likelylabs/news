@@ -1,8 +1,55 @@
 {
-  "generated_at": "2026-12-23T22:16:18+08:00",
+  "generated_at": "2026-12-24T00:08:01+08:00",
   "live_window_hours": 72,
   "count": 94,
   "articles": [
+    {
+      "id": "2026-12-24-customs-airport-cannabis-bangkok",
+      "published_at": "2026-12-24T00:06:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "cannabis",
+        "drugs",
+        "crime"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-customs-airport-cannabis-bangkok.json",
+      "en": {
+        "headline": "Customs seize about 7kg of suspected cannabis at airport and charge passenger",
+        "dek": "A 40-year-old man arriving from Bangkok was arrested after officers found the buds in his carry-on baggage; the case is due in court today."
+      },
+      "zh": {
+        "headline": "海關在機場檢獲約7公斤懷疑大麻花 乘客被控販毒",
+        "dek": "一名從曼谷抵港的40歲男子在手提行李被發現大麻花後被捕，案件今日在西九龍裁判法院提堂。"
+      }
+    },
+    {
+      "id": "2026-12-24-lifestyle-china-hk-city-carboot-christmas-eve",
+      "published_at": "2026-12-24T00:06:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "market",
+        "tsim-sha-tsui",
+        "food",
+        "pets"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-lifestyle-china-hk-city-carboot-christmas-eve.json",
+      "en": {
+        "headline": "China Hong Kong City car-boot Christmas market opens later today with extended hours",
+        "dek": "The free, pet-friendly market at the Tsim Sha Tsui harbourfront and indoor space runs from 4pm to 11pm on Christmas Eve, with a neon tree and local brands."
+      },
+      "zh": {
+        "headline": "中港城車尾箱聖誕市集平安夜延長開放 下午四時至晚上十一時",
+        "dek": "尖沙咀海旁及室內免費寵物友善市集今日下午四時起開放至晚上十一時，設有霓虹聖誕樹及本地品牌。"
+      }
+    },
     {
       "id": "2026-12-23-fire-services-atmosphere-sticks-warning",
       "published_at": "2026-12-23T22:15:00+08:00",
@@ -2099,52 +2146,6 @@
       "zh": {
         "headline": "警方深水埗大埔道截查毒品快餐車 兩男被捕",
         "dek": "西九龍衝鋒隊周日晚上在大埔道近黃竹街設路障，截獲一輛私家車，檢獲依托咪酯煙彈、可卡因等多類懷疑毒品，車上男司機及男乘客被捕。"
-      }
-    },
-    {
-      "id": "2026-12-21-cathay-cx695-aborted-takeoff",
-      "published_at": "2026-12-21T00:03:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "airport",
-        "cathay-pacific",
-        "safety",
-        "flight"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-cathay-cx695-aborted-takeoff.json",
-      "en": {
-        "headline": "Cathay Pacific flight to New Delhi aborts takeoff at Hong Kong airport over hot brake",
-        "dek": "Police said they received a report at 6:29pm that Cathay Pacific flight CX695 could not take off because of a hot brake; no one was injured and passengers were transferred to another flight."
-      },
-      "zh": {
-        "headline": "國泰CX695飛新德里航班香港機場中止起飛 制動系統過熱無人傷",
-        "dek": "警方表示傍晚6時29分接報國泰航空CX695航班因制動系統過熱無法起飛，機上無人受傷，乘客其後轉乘其他航班。"
-      }
-    },
-    {
-      "id": "2026-12-21-tai-mo-shan-road-closed-cold",
-      "published_at": "2026-12-21T00:03:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "cold-weather",
-        "tai-mo-shan",
-        "road-closure",
-        "observatory"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-tai-mo-shan-road-closed-cold.json",
-      "en": {
-        "headline": "Transport Department closes Tai Mo Shan Road near Route Twisk amid cold weather",
-        "dek": "The Transport Department said all lanes of Tai Mo Shan Road in both directions near Route Twisk are closed because of the cold, as temperatures on the peak fell below freezing."
-      },
-      "zh": {
-        "headline": "運輸署因寒冷天氣封閉大帽山道近荃錦公路全線",
-        "dek": "運輸署表示，因應寒冷天氣，大帽山道來回方向近荃錦公路全線封閉，禁止所有車輛駛入，市民請留意最新交通消息。"
       }
     }
   ]
