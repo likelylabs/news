@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-23T18:12:07+08:00",
+  "generated_at": "2026-12-23T20:31:14+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-23-christmas-eve-road-closures",
+      "published_at": "2026-12-23T20:30:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "christmas",
+        "traffic",
+        "police",
+        "transport",
+        "central"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-christmas-eve-road-closures.json",
+      "en": {
+        "headline": "Police announce phased road closures for Christmas Eve in Central and Tsim Sha Tsui",
+        "dek": "Closures begin at 2pm tomorrow in parts of Central including Lan Kwai Fong, and from 6pm in Tsim Sha Tsui and West Kowloon, with some parking spaces suspended."
+      },
+      "zh": {
+        "headline": "警方公布平安夜中環及尖沙咀分階段封路安排",
+        "dek": "明天下午二時起中環蘭桂坊一帶部分道路封閉，尖沙咀及西九則由傍晚六時起分階段封路，部分泊車位將暫停使用。"
+      }
+    },
+    {
+      "id": "2026-12-23-ha-radiology-system-outage",
+      "published_at": "2026-12-23T20:30:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "hospital-authority",
+        "radiology",
+        "system",
+        "kowloon",
+        "health"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-ha-radiology-system-outage.json",
+      "en": {
+        "headline": "Hospital Authority radiology system outage hits four Kowloon hospitals",
+        "dek": "A computer system managing radiology information failed for about 24 minutes this afternoon, affecting login at Kai Tak, Queen Elizabeth, Kwong Wah and Hong Kong Children's hospitals before restarting normally."
+      },
+      "zh": {
+        "headline": "醫管局放射科資訊系統一度故障 影響九龍中四間醫院",
+        "dek": "管理放射科資訊的電腦系統今午約四時一度故障，啟德醫院、伊利沙伯醫院、廣華醫院及香港兒童醫院未能登入，約24分鐘後重啟恢復正常。"
+      }
+    },
+    {
+      "id": "2026-12-23-winter-flu-season-rises",
+      "published_at": "2026-12-23T20:30:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "flu",
+        "influenza",
+        "chp",
+        "health",
+        "vaccination"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-winter-flu-season-rises.json",
+      "en": {
+        "headline": "Centre for Health Protection says Hong Kong has entered winter flu season",
+        "dek": "Influenza activity has risen for four consecutive weeks, with positivity rates and hospital admissions above baseline levels; the centre urges unvaccinated high-risk groups to get the seasonal jab."
+      },
+      "zh": {
+        "headline": "衞生防護中心指本港已進入冬季流感季節",
+        "dek": "流感活躍程度連續四星期上升，檢測陽性比率及公立醫院入院率均高於基線，中心呼籲未接種的高危人士盡快接種季節性流感疫苗。"
+      }
+    },
     {
       "id": "2026-12-23-cathay-fuel-surcharge-cut",
       "published_at": "2026-12-23T18:09:00+08:00",
@@ -2056,52 +2125,6 @@
       "zh": {
         "headline": "警方觀塘放蛇拘50歲司機 涉跨境白牌車非法載客取酬",
         "dek": "東九龍交通部人員喬裝乘客預約前往惠州，對方索價1500元人民幣，警員上車後表明身份，當場拘捕本地男司機。"
-      }
-    },
-    {
-      "id": "2026-12-20-customs-airport-cannabis-bangkok",
-      "published_at": "2026-12-20T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "customs",
-        "airport",
-        "drugs",
-        "cannabis"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-customs-airport-cannabis-bangkok.json",
-      "en": {
-        "headline": "Customs seize HK$1.6 million in suspected cannabis at airport from Bangkok passenger",
-        "dek": "Hong Kong Customs arrested a 46-year-old mainland man at the airport on Sunday after finding about 7.4 kilograms of suspected cannabis flowers in his hand luggage."
-      },
-      "zh": {
-        "headline": "海關機場檢獲約一百六十萬元懷疑大麻花 拘捕內地男旅客",
-        "dek": "香港海關周日在香港國際機場檢獲約七點四公斤懷疑大麻花，估計市值約一百六十萬元，並拘捕一名從曼谷抵港的四十六歲內地男旅客。"
-      }
-    },
-    {
-      "id": "2026-12-20-six-year-old-flu-critical",
-      "published_at": "2026-12-20T20:25:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "influenza",
-        "children",
-        "chp",
-        "vaccination"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-six-year-old-flu-critical.json",
-      "en": {
-        "headline": "Centre for Health Protection reports critical flu case in unvaccinated six-year-old",
-        "dek": "A previously healthy six-year-old girl is in critical condition with influenza A complicated by encephalopathy, the Centre for Health Protection said on Sunday."
-      },
-      "zh": {
-        "headline": "衛生防護中心錄得六歲女童甲型流感併發腦病變危殆個案",
-        "dek": "一名過往健康良好的六歲女童確診甲型流感併發腦病變，目前於瑪嘉烈醫院兒童深切治療部留醫，情況危殆。"
       }
     }
   ]
