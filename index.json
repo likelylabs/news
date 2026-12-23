@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-23T04:20:45+08:00",
+  "generated_at": "2026-12-23T08:04:20+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-23-airport-tesla-crash",
+      "published_at": "2026-12-23T08:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "accident",
+        "airport",
+        "crash",
+        "police",
+        "tesla"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-airport-tesla-crash.json",
+      "en": {
+        "headline": "Tesla driver injured after three-car collision at airport car park",
+        "dek": "Police said a 36-year-old non-Chinese man was conscious with leg injuries after his Tesla hit two other private cars at Hong Kong International Airport's Car Park 1 on Tuesday evening."
+      },
+      "zh": {
+        "headline": "機場一號停車場Tesla三車相撞 司機腳傷清醒送院",
+        "dek": "警方表示，周二晚一名36歲非華裔男司機駕駛Tesla在香港國際機場一號停車場撞向兩輛私家車，腳部受傷，清醒送往瑪嘉烈醫院。"
+      }
+    },
+    {
+      "id": "2026-12-23-lifestyle-merry-balloon-kai-tak",
+      "published_at": "2026-12-23T08:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "carnival",
+        "kai-tak",
+        "christmas",
+        "events"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-lifestyle-merry-balloon-kai-tak.json",
+      "en": {
+        "headline": "Merry Balloon Park continues at Kai Tak Sports Park through 27 December",
+        "dek": "The organiser said the ten-day event at East Village features giant character balloons, a bounce area, game booths, food stalls and a market, with a free parade on the final day."
+      },
+      "zh": {
+        "headline": "Merry Balloon Park 啟德體育園東營進行至十二月二十七日",
+        "dek": "主辦單位表示，一連十日活動設巨型角色氣球、充氣彈床、攤位遊戲、美食檔及文創市集，壓軸日有免費巡遊。"
+      }
+    },
+    {
+      "id": "2026-12-23-tsuen-wan-manhole-skull",
+      "published_at": "2026-12-23T08:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "crime",
+        "tsuen-wan",
+        "investigation",
+        "remains"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-tsuen-wan-manhole-skull.json",
+      "en": {
+        "headline": "Contractor finds suspected human skull in Tuen Mun Road manhole silt",
+        "dek": "Police classified the case as discovery of human remains after a 63-year-old Highways Department contractor reported finding a skull without a lower jaw and a bone while sorting silt on Tuesday."
+      },
+      "zh": {
+        "headline": "屯門公路沙井淤泥發現懷疑人頭骨 警方列作發現人類骸骨",
+        "dek": "警方表示，周二下午一名63歲路政署承辦商工人報案，在處理淤泥時發現缺少下顎的懷疑人頭骨及一段骨頭，案件交荃灣重案組跟進。"
+      }
+    },
     {
       "id": "2026-12-23-christmas-inbound-peak-transport",
       "published_at": "2026-12-23T04:20:00+08:00",
@@ -2010,28 +2079,6 @@
       "zh": {
         "headline": "天文台錄得入冬最低氣溫10.4度",
         "dek": "天文台表示，截至周日早上6時半，總部氣溫降至10.4度，是入冬以來最低，寒冷天氣警告及強烈季候風信號持續生效。"
-      }
-    },
-    {
-      "id": "2026-12-20-john-lee-beijing-duty-visit",
-      "published_at": "2026-12-20T04:30:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "john-lee",
-        "beijing",
-        "chief-executive",
-        "duty-visit"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-john-lee-beijing-duty-visit.json",
-      "en": {
-        "headline": "Chief Executive John Lee begins three-day duty visit to Beijing",
-        "dek": "John Lee is travelling to Beijing from today until Tuesday to brief state leaders on Hong Kong’s latest developments, with Chan Kwok-ki acting as Chief Executive in his absence."
-      },
-      "zh": {
-        "headline": "行政長官李家超今起赴北京述職三日",
-        "dek": "李家超今日起至周二到北京向國家領導人匯報香港最新情況，其間由政務司司長陳國基署理行政長官。"
       }
     }
   ]
