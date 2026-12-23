@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-24T00:08:01+08:00",
+  "generated_at": "2026-12-24T02:04:16+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 95,
   "articles": [
+    {
+      "id": "2026-12-24-lifestyle-hk-winter-food-festival",
+      "published_at": "2026-12-24T02:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "christmas",
+        "wan-chai",
+        "festival"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-lifestyle-hk-winter-food-festival.json",
+      "en": {
+        "headline": "24th Hong Kong Winter Food Festival opens today at Convention Centre",
+        "dek": "The five-day fair in Wan Chai Hall 3 runs from 10am to 8pm today through Saturday, with a $30 entry fee and free admission for young children and seniors."
+      },
+      "zh": {
+        "headline": "第24屆香港冬日美食節今日會展開鑰",
+        "dek": "灣仔會展3號館一連5日舉行，今日至周六上午十時至晚上八時，正價門票30元，三歲以下小童及65歲或以上長者免費。"
+      }
+    },
     {
       "id": "2026-12-24-customs-airport-cannabis-bangkok",
       "published_at": "2026-12-24T00:06:00+08:00",
