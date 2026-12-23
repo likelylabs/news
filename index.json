@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-23T20:31:14+08:00",
+  "generated_at": "2026-12-23T22:16:18+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-23-fire-services-atmosphere-sticks-warning",
+      "published_at": "2026-12-23T22:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire-services",
+        "safety",
+        "christmas",
+        "parties"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-fire-services-atmosphere-sticks-warning.json",
+      "en": {
+        "headline": "Fire Services warn against atmosphere sticks and powder at holiday parties",
+        "dek": "The department said the popular devices reach nearly 300 degrees Celsius at the nozzle and spray sparks that can ignite flammable materials, while flour or coloured powder can cause dust explosions."
+      },
+      "zh": {
+        "headline": "消防處提醒節日派對勿用氣氛棒及撒粉 有高溫灼傷及粉塵爆炸風險",
+        "dek": "處方指氣氛棒噴口溫度接近300度，火花四濺易燃着易燃物；大量麵粉或彩粉懸浮遇火源可能引發粉塵爆炸。"
+      }
+    },
+    {
+      "id": "2026-12-23-hkcert-holiday-cyber-alert",
+      "published_at": "2026-12-23T22:15:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "cybersecurity",
+        "hkcert",
+        "holidays",
+        "phishing"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-hkcert-holiday-cyber-alert.json",
+      "en": {
+        "headline": "Cybersecurity centre urges firms to guard against holiday attacks and spear-phishing",
+        "dek": "HKCERT said fraudsters may use data from recent leaks to send highly personalised messages; organisations should keep monitoring systems and verify requests through official channels."
+      },
+      "zh": {
+        "headline": "網絡安全事故協調中心籲企業慎防長假網絡攻擊及精準釣魚",
+        "dek": "中心指騙徒或利用近期外洩資料發送高度個人化訊息，即使含真實資料亦不代表可信，應透過官方渠道核實。"
+      }
+    },
+    {
+      "id": "2026-12-23-tuen-mun-manhole-remains-update",
+      "published_at": "2026-12-23T22:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "remains",
+        "tuen-mun",
+        "investigation"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-tuen-mun-manhole-remains-update.json",
+      "en": {
+        "headline": "Police recover 55 bone fragments from Tuen Mun Road manhole silt, link to 2024 missing man",
+        "dek": "Investigators found an identity card and clothing matching a man who disappeared in September 2024; bones show no obvious injuries and cause of death awaits forensic tests."
+      },
+      "zh": {
+        "headline": "警方在屯門公路沙井淤泥檢獲55塊骸骨 相信屬2024年失蹤男子",
+        "dek": "人員在褲子內尋獲銀包及身份證，衣物與前年九月失蹤的58歲長期病患者脗合，骨骸表面未見明顯損傷，死因待法醫檢驗。"
+      }
+    },
     {
       "id": "2026-12-23-christmas-eve-road-closures",
       "published_at": "2026-12-23T20:30:00+08:00",
@@ -2079,52 +2145,6 @@
       "zh": {
         "headline": "運輸署因寒冷天氣封閉大帽山道近荃錦公路全線",
         "dek": "運輸署表示，因應寒冷天氣，大帽山道來回方向近荃錦公路全線封閉，禁止所有車輛駛入，市民請留意最新交通消息。"
-      }
-    },
-    {
-      "id": "2026-12-20-hko-forecast-revised-8c",
-      "published_at": "2026-12-20T22:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "observatory",
-        "cold-weather",
-        "forecast",
-        "temperature"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-hko-forecast-revised-8c.json",
-      "en": {
-        "headline": "Observatory revises urban minimum to around 8 degrees tonight and Monday morning",
-        "dek": "Under the intense winter monsoon the Hong Kong Observatory said temperatures will drop to about 8 degrees in urban areas overnight and on Monday morning, with severe cold in the New Territories."
-      },
-      "zh": {
-        "headline": "天文台再下調預測 今晚明早市區最低氣溫約8度",
-        "dek": "受強烈冬季季候風影響，天文台預料今晚及周一早上市區最低氣溫在8度左右，新界嚴寒，高地氣溫更低並可能結冰。"
-      }
-    },
-    {
-      "id": "2026-12-20-kwun-tong-cross-border-unlicensed-car-arrest",
-      "published_at": "2026-12-20T22:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "transport",
-        "unlicensed-vehicle",
-        "kwun-tong"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-kwun-tong-cross-border-unlicensed-car-arrest.json",
-      "en": {
-        "headline": "Police arrest 50-year-old driver in Kwun Tong over cross-border unlicensed hire",
-        "dek": "Officers posing as passengers booked a ride to Huizhou for 1,500 yuan and arrested the local driver after boarding a dual-plate seven-seater."
-      },
-      "zh": {
-        "headline": "警方觀塘放蛇拘50歲司機 涉跨境白牌車非法載客取酬",
-        "dek": "東九龍交通部人員喬裝乘客預約前往惠州，對方索價1500元人民幣，警員上車後表明身份，當場拘捕本地男司機。"
       }
     }
   ]
