@@ -1,8 +1,100 @@
 {
-  "generated_at": "2026-12-23T12:14:56+08:00",
+  "generated_at": "2026-12-23T14:15:51+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-23-customs-counterfeit-guardian",
+      "published_at": "2026-12-23T14:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "counterfeit",
+        "electronics",
+        "trade-descriptions",
+        "logistics"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-customs-counterfeit-guardian.json",
+      "en": {
+        "headline": "Customs seize HK$7.2 million in suspected counterfeit electronics",
+        "dek": "Officers detected eight cases at local logistics firms and parcel centres during a three-week operation, with the goods believed destined for overseas markets."
+      },
+      "zh": {
+        "headline": "海關「護航者」行動檢獲約720萬元懷疑冒牌電子產品",
+        "dek": "行動於十一月三十日至十二月十八日進行，海關在多間本地物流公司及快件中心偵破八宗案件，相信貨物擬轉口海外。"
+      }
+    },
+    {
+      "id": "2026-12-23-ha-christmas-clinics",
+      "published_at": "2026-12-23T14:20:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "hospital-authority",
+        "clinics",
+        "christmas",
+        "health",
+        "flu"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-ha-christmas-clinics.json",
+      "en": {
+        "headline": "Hospital Authority to open 18 family medicine clinics over Christmas",
+        "dek": "The clinics will provide services from 25 to 27 December, with appointments available by phone, eHealth or the HA Go app, as the authority advises non-emergency patients to avoid accident and emergency departments."
+      },
+      "zh": {
+        "headline": "醫管局聖誕假期18間家庭醫學診所提供門診服務",
+        "dek": "十二月二十五至二十七日有十八間診所應診，市民可透過電話、醫健通或HA Go預約，非緊急病人應避免使用急症室。"
+      }
+    },
+    {
+      "id": "2026-12-23-immigration-holiday-crossings",
+      "published_at": "2026-12-23T14:20:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "immigration",
+        "border",
+        "christmas",
+        "transport",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-immigration-holiday-crossings.json",
+      "en": {
+        "headline": "Immigration expects 10.38 million crossings over Christmas and New Year",
+        "dek": "Land border traffic is projected to peak outbound on Christmas Day and inbound on 27 December, with special overnight arrangements at Lo Wu and Shenzhen Bay on New Year's Eve."
+      },
+      "zh": {
+        "headline": "入境處料聖誕及元旦假期約1038萬人次進出香港",
+        "dek": "陸路出境高峰預計聖誕日約76.9萬人次，入境高峰為十二月二十七日約74.4萬；除夕夜羅湖及深圳灣有特別通關安排。"
+      }
+    },
+    {
+      "id": "2026-12-23-lifestyle-aia-carnival-central",
+      "published_at": "2026-12-23T14:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "carnival",
+        "central",
+        "events",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-lifestyle-aia-carnival-central.json",
+      "en": {
+        "headline": "AIA Carnival returns to Central Harbourfront with new rides",
+        "dek": "The winter season event opened on 22 December at the Central Harbourfront Event Space under a Next Gen theme and runs until 21 February, featuring new attractions and a circus show."
+      },
+      "zh": {
+        "headline": "友邦嘉年華重返中環海濱 設全新機動遊戲",
+        "dek": "活動於十二月二十二日在中環海濱活動空間開幕，以Next Gen為主題，進行至明年二月二十一日，包括三款香港首度登場的遊樂設施。"
+      }
+    },
     {
       "id": "2026-12-23-claw-machine-licensing-bill",
       "published_at": "2026-12-23T12:15:00+08:00",
@@ -1987,142 +2079,6 @@
       "zh": {
         "headline": "警方拘捕兩名司機 東涌沙田撞車涉酒測超標近三倍",
         "dek": "周六東涌及沙田先後發生私家車相撞，41歲外籍男司機及49歲本地女司機未能通過酒精呼氣測試，體內酒精比例據悉超標近三倍，涉嫌酒後駕駛被捕。"
-      }
-    },
-    {
-      "id": "2026-12-20-west-kowloon-tai-kok-tsui-walkway",
-      "published_at": "2026-12-20T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "harbourfront",
-        "west-kowloon",
-        "tai-kok-tsui",
-        "walkway",
-        "paul-chan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-west-kowloon-tai-kok-tsui-walkway.json",
-      "en": {
-        "headline": "Paul Chan says West Kowloon to Tai Kok Tsui walkway opens on 28 December",
-        "dek": "Financial Secretary Paul Chan said a nearly one-kilometre pedestrian link between the West Kowloon Cultural District and Tai Kok Tsui will open on 28 December, offering a 15-minute walk along the harbourfront."
-      },
-      "zh": {
-        "headline": "陳茂波：連接西九及大角咀行人通道12月28日開放",
-        "dek": "財政司司長陳茂波表示，連接西九文化區與大角咀、長近一公里的行人通道將於12月28日開放，步行約15分鐘。"
-      }
-    },
-    {
-      "id": "2026-12-20-workweek-weather-outlook-dec21-25",
-      "published_at": "2026-12-20T14:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "observatory",
-        "forecast",
-        "workweek",
-        "cold-weather"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-workweek-weather-outlook-dec21-25.json",
-      "en": {
-        "headline": "Observatory expects cold start then milder midweek for coming work week",
-        "dek": "The Hong Kong Observatory said the week from Monday will begin cold and dry under the winter monsoon, with temperatures rising midweek before cooling again by Christmas."
-      },
-      "zh": {
-        "headline": "天文台料新工作周初寒冷中期回暖 聖誕前再轉涼",
-        "dek": "天文台表示周一至周五工作周初受冬季季候風影響寒冷乾燥，中期氣溫回升，至聖誕前後再轉涼。"
-      }
-    },
-    {
-      "id": "2026-12-20-hko-tai-mo-shan-1-degree",
-      "published_at": "2026-12-20T12:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "cold-weather-warning",
-        "observatory",
-        "temperature",
-        "tai-mo-shan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-hko-tai-mo-shan-1-degree.json",
-      "en": {
-        "headline": "Observatory records 10.3 degrees as Tai Mo Shan falls to 1 degree",
-        "dek": "The Hong Kong Observatory said the temperature at its headquarters reached 10.3 degrees by mid-morning on Sunday, the lowest so far this winter, while Tai Mo Shan recorded 1 degree under the Cold Weather Warning."
-      },
-      "zh": {
-        "headline": "天文台錄得10.3度 大帽山低見1度",
-        "dek": "天文台表示周日早上總部氣溫降至10.3度，為入冬以來最低，大帽山錄得1度，寒冷天氣警告持續生效。"
-      }
-    },
-    {
-      "id": "2026-12-20-hkpc-cybersecurity-incidents-rising",
-      "published_at": "2026-12-20T12:15:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "cybersecurity",
-        "productivity-council",
-        "personal-data",
-        "sme"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-hkpc-cybersecurity-incidents-rising.json",
-      "en": {
-        "headline": "Productivity Council says cybersecurity incidents continue to rise",
-        "dek": "The Hong Kong Productivity Council said the city recorded 25 cybersecurity incidents last month and the figure for this month already far exceeds that, with personal data of more than 7.5 million people affected."
-      },
-      "zh": {
-        "headline": "生產力局指網安事故持續上升",
-        "dek": "生產力促進局表示上月本港有25宗網絡安全事故，本月數字已遠超上月，涉及個人資料人次超過750萬。"
-      }
-    },
-    {
-      "id": "2026-12-20-hung-hom-new-year-drone-fireworks",
-      "published_at": "2026-12-20T12:15:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "new-year",
-        "drone",
-        "fireworks",
-        "hung-hom",
-        "culture"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-hung-hom-new-year-drone-fireworks.json",
-      "en": {
-        "headline": "Financial Secretary says Hung Hom drone show will add fireworks on New Year’s Eve",
-        "dek": "Paul Chan said the New Year’s Eve performance at Hung Hom Bayfront will include fireworks elements for the first time, after an initial deployment of 5,000 drones the night before."
-      },
-      "zh": {
-        "headline": "陳茂波：紅磡海濱元旦夜無人機匯演加入煙火",
-        "dek": "財政司司長陳茂波表示，紅磡海濱元旦夜無人機表演將首次加入煙火元素，前一晚先以5000架無人機演出。"
-      }
-    },
-    {
-      "id": "2026-12-20-temporary-cold-shelters-open",
-      "published_at": "2026-12-20T12:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "weather",
-        "cold-shelters",
-        "home-affairs",
-        "elderly"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-temporary-cold-shelters-open.json",
-      "en": {
-        "headline": "Home Affairs opens 18 temporary cold shelters as warning stays in force",
-        "dek": "The Home Affairs Department said it has opened 18 temporary cold shelters across the city, offering free bedding, hot meals and water while the Cold Weather Warning remains in effect."
-      },
-      "zh": {
-        "headline": "民政事務總署開放18間臨時避寒中心",
-        "dek": "民政事務總署表示已在各區開放18間臨時避寒中心，在寒冷天氣警告生效期間提供免費墊褥、熱食及熱水。"
       }
     }
   ]
