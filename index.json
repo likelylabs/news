@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-23T14:15:51+08:00",
+  "generated_at": "2026-12-23T16:27:14+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-23-gba-data-platforms-linkage",
+      "published_at": "2026-12-23T16:26:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hkma",
+        "greater-bay-area",
+        "data",
+        "finance",
+        "cross-boundary"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-gba-data-platforms-linkage.json",
+      "en": {
+        "headline": "Shenzhen-Hong Kong and Guangdong-Macao data platforms officially linked",
+        "dek": "The Hong Kong Monetary Authority welcomed the linkage that covers all 11 Greater Bay Area cities and has already facilitated over 60,000 uses and HK$2.6 billion in loans."
+      },
+      "zh": {
+        "headline": "深港與粵澳跨境數據驗證平台正式接通",
+        "dek": "金管局歡迎平台接通，服務覆蓋大灣區全部十一個城市，深港平台至今使用逾六萬次並促成二十六億港元貸款。"
+      }
+    },
+    {
+      "id": "2026-12-23-tseung-kwan-o-crane-death",
+      "published_at": "2026-12-23T16:26:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "accident",
+        "construction",
+        "tseung-kwan-o",
+        "labour-department",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-tseung-kwan-o-crane-death.json",
+      "en": {
+        "headline": "Construction worker dies after being trapped by crane in Tseung Kwan O",
+        "dek": "Police said a male worker was certified dead at the scene after they were alerted around 1:30pm to a construction site on Pak Shing Kok Road."
+      },
+      "zh": {
+        "headline": "將軍澳地盤男工被起重機困住當場不治",
+        "dek": "警方表示，下午約一時半接報百勝角路地盤一名男工人被起重機困住，救援人員到場後證實該工人已死亡。"
+      }
+    },
     {
       "id": "2026-12-23-customs-counterfeit-guardian",
       "published_at": "2026-12-23T14:20:00+08:00",
@@ -2010,75 +2056,6 @@
       "zh": {
         "headline": "中港城車尾箱聖誕市集今日維港海旁繼續舉行",
         "dek": "尖沙咀中港城車尾箱聖誕市集今日下午2時至晚上9時免費入場，戶外設於海豚池平台花園，室內則在商場2樓。"
-      }
-    },
-    {
-      "id": "2026-12-20-fei-ngo-shan-hiker-rescued",
-      "published_at": "2026-12-20T16:24:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "hiker",
-        "fei-ngo-shan",
-        "rescue",
-        "flying-service",
-        "cold-weather"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-fei-ngo-shan-hiker-rescued.json",
-      "en": {
-        "headline": "Rescuers find 68-year-old hiker on Fei Ngo Shan after nearly 13 hours",
-        "dek": "A Government Flying Service helicopter assisted the search for a man who went missing while hiking alone on Kowloon Peak amid cold weather; he was located at a pavilion around 3am and taken to hospital."
-      },
-      "zh": {
-        "headline": "飛鵝山行山六旬漢失聯近13小時後尋回",
-        "dek": "一名68歲李姓男子周六下午獨自在飛鵝山行山後失聯，政府飛行服務隊凌晨出動直升機協助搜索，最終在扎山道涼亭發現事主，送往聯合醫院治理。"
-      }
-    },
-    {
-      "id": "2026-12-20-hko-forecast-revised-9c",
-      "published_at": "2026-12-20T16:24:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "observatory",
-        "cold-weather-warning",
-        "forecast",
-        "temperature"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-hko-forecast-revised-9c.json",
-      "en": {
-        "headline": "Observatory revises urban minimum to around 9 degrees tonight and Monday morning",
-        "dek": "Under the intense winter monsoon, the Observatory said temperatures will drop to about 9 degrees in urban areas overnight and on Monday morning, with very cold conditions over parts of the New Territories and…"
-      },
-      "zh": {
-        "headline": "天文台下調今晚及明早市區最低氣溫至約9度",
-        "dek": "受強烈冬季季候風影響，天文台預料今晚及周一早上市區最低氣溫在9度左右，新界部分地區嚴寒，高地氣溫更有機會接近冰點。寒冷天氣警告及強烈季候風信號持續生效。"
-      }
-    },
-    {
-      "id": "2026-12-20-tung-chung-sha-tin-drink-driving-arrests",
-      "published_at": "2026-12-20T16:24:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "drink-driving",
-        "tung-chung",
-        "sha-tin"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-tung-chung-sha-tin-drink-driving-arrests.json",
-      "en": {
-        "headline": "Police arrest two drivers after collisions with alcohol nearly three times the limit",
-        "dek": "A 41-year-old man and a 49-year-old woman were arrested after separate crashes in Tung Chung and Sha Tin on Saturday; both failed breath tests showing alcohol nearly three times the legal limit."
-      },
-      "zh": {
-        "headline": "警方拘捕兩名司機 東涌沙田撞車涉酒測超標近三倍",
-        "dek": "周六東涌及沙田先後發生私家車相撞，41歲外籍男司機及49歲本地女司機未能通過酒精呼氣測試，體內酒精比例據悉超標近三倍，涉嫌酒後駕駛被捕。"
       }
     }
   ]
