@@ -1,8 +1,100 @@
 {
-  "generated_at": "2026-12-23T10:14:57+08:00",
+  "generated_at": "2026-12-23T12:14:56+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-23-claw-machine-licensing-bill",
+      "published_at": "2026-12-23T12:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "claw-machines",
+        "licensing",
+        "gambling",
+        "home-affairs",
+        "regulation"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-claw-machine-licensing-bill.json",
+      "en": {
+        "headline": "Government to introduce bill regulating claw machines and prize games",
+        "dek": "The bill is set for first reading in the Legislative Council on 6 January, with operators in public places required to obtain two licences and an 18-month adaptation period after it takes effect."
+      },
+      "zh": {
+        "headline": "政府修例規管夾公仔機及有獎遊戲 草案下月六日首讀",
+        "dek": "條例草案將於一月六日提交立法會首讀，公眾地方營運的店舖須申領兩項牌照，生效後設十八個月行政適應期。"
+      }
+    },
+    {
+      "id": "2026-12-23-happy-valley-race-traffic",
+      "published_at": "2026-12-23T12:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "happy-valley",
+        "traffic",
+        "racing",
+        "police",
+        "road-closures"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-happy-valley-race-traffic.json",
+      "en": {
+        "headline": "Police implement special traffic measures for Happy Valley race meeting today",
+        "dek": "Road closures and diversions begin from noon on Wong Nai Chung Road, with further restrictions before the last race and a ban on learner drivers on specified roads."
+      },
+      "zh": {
+        "headline": "警方今日在跑馬地實施賽馬日特別交通措施",
+        "dek": "黃泥涌道南行線由中午起封閉及改道，最後一場賽事前約三十五分鐘再實施進一步封路，學車人士於指定時段禁止駛入部分道路。"
+      }
+    },
+    {
+      "id": "2026-12-23-national-security-gallery-closure",
+      "published_at": "2026-12-23T12:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "national-security",
+        "museum",
+        "tsim-sha-tsui",
+        "exhibition",
+        "education"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-national-security-gallery-closure.json",
+      "en": {
+        "headline": "National Security Exhibition Gallery to close on 28 December for expansion",
+        "dek": "The gallery at the Hong Kong Museum of History will suspend operations from 28 December and is scheduled to reopen in the second quarter of 2027 after expansion works."
+      },
+      "zh": {
+        "headline": "國家安全展覽廳十二月二十八日起暫停開放進行擴建",
+        "dek": "位於香港歷史博物館的展覽廳將於十二月二十八日起暫停開放，預計明年第二季完成擴建工程後重新開放。"
+      }
+    },
+    {
+      "id": "2026-12-23-sfc-cyber-incidents-holiday",
+      "published_at": "2026-12-23T12:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "sfc",
+        "cybersecurity",
+        "securities",
+        "brokers",
+        "holiday"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-23/2026-12-23-sfc-cyber-incidents-holiday.json",
+      "en": {
+        "headline": "SFC reports 56 cyber incidents at licensed firms this year with about HK$100 million…",
+        "dek": "The regulator urged brokers to stay vigilant over the Christmas holidays as hackers do not take breaks, and is discussing free cyber security check-ups for smaller firms."
+      },
+      "zh": {
+        "headline": "證監會：今年持牌機構網絡安全事故達五十六宗 損失約一億元",
+        "dek": "監管機構呼籲券商聖誕假期保持警覺，因黑客不會放假，並正商討為中小券商提供免費網絡安全體檢。"
+      }
+    },
     {
       "id": "2026-12-23-jimmy-lai-hospitalised",
       "published_at": "2026-12-23T10:20:00+08:00",
@@ -2031,52 +2123,6 @@
       "zh": {
         "headline": "民政事務總署開放18間臨時避寒中心",
         "dek": "民政事務總署表示已在各區開放18間臨時避寒中心，在寒冷天氣警告生效期間提供免費墊褥、熱食及熱水。"
-      }
-    },
-    {
-      "id": "2026-12-20-lifestyle-repulse-bay-christmas-market",
-      "published_at": "2026-12-20T10:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "repulse-bay",
-        "christmas",
-        "market",
-        "south-side"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-lifestyle-repulse-bay-christmas-market.json",
-      "en": {
-        "headline": "Repulse Bay Christmas Market continues today with 9-metre tree at Palm Court",
-        "dek": "The Repulse Bay’s Christmas Market runs today from 11am to 6pm at Palm Court, featuring vendors of seasonal goods around a 9-metre Christmas tree by the bay."
-      },
-      "zh": {
-        "headline": "淺水灣影灣園聖誕市集今日續辦 棕櫚庭設9米聖誕樹",
-        "dek": "淺水灣影灣園聖誕市集今日上午11時至下午6時在棕櫚庭舉行，以9米高聖誕樹為中心，設有節日商品攤檔。"
-      }
-    },
-    {
-      "id": "2026-12-20-yellow-fire-danger-warning",
-      "published_at": "2026-12-20T10:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "fire-danger-warning",
-        "observatory",
-        "hikers",
-        "dry-weather"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-20/2026-12-20-yellow-fire-danger-warning.json",
-      "en": {
-        "headline": "Observatory issues Yellow Fire Danger Warning amid dry monsoon conditions",
-        "dek": "The Hong Kong Observatory issued the Yellow Fire Danger Warning at 9am on Sunday, saying the fire risk is high, and urged people to prevent fires while hikers stay vigilant."
-      },
-      "zh": {
-        "headline": "天文台發出黃色火災危險警告 乾燥天氣下風險頗高",
-        "dek": "天文台周日早上9時發出黃色火災危險警告，指火災危險性頗高，並提醒市民防範火災，郊遊人士提高警覺。"
       }
     }
   ]
