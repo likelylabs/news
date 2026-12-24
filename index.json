@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-24T10:24:30+08:00",
+  "generated_at": "2026-12-24T12:11:56+08:00",
   "live_window_hours": 72,
-  "count": 97,
+  "count": 96,
   "articles": [
+    {
+      "id": "2026-12-24-airport-authority-skytrax-contractor",
+      "published_at": "2026-12-24T12:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "airport",
+        "airport-authority",
+        "skytrax",
+        "contractor"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-airport-authority-skytrax-contractor.json",
+      "en": {
+        "headline": "Airport Authority terminates contractor over Skytrax survey conduct",
+        "dek": "The authority said it found breaches after reports that staff collected email addresses and completed questionnaires for passengers."
+      },
+      "zh": {
+        "headline": "機管局因Skytrax問卷行為終止承辦商合約",
+        "dek": "局方指跟進報導後發現個別個案違反要求，已即時終止合約並暫停相關活動。"
+      }
+    },
+    {
+      "id": "2026-12-24-cfa-47-leave-appeal-granted",
+      "published_at": "2026-12-24T12:15:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "court",
+        "national-security",
+        "cfa",
+        "47-case"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-cfa-47-leave-appeal-granted.json",
+      "en": {
+        "headline": "Court of Final Appeal grants leave to 11 in 47 subversion case",
+        "dek": "The Appeal Committee approved four of five certified points of law, with the substantive hearing set for 7 April 2027."
+      },
+      "zh": {
+        "headline": "終審法院批准47人案11名被告就定罪提出上訴",
+        "dek": "上訴委員會就四項法律議題批出許可，正審聽訊排期明年四月七日。"
+      }
+    },
+    {
+      "id": "2026-12-24-claw-machines-licensing-bill-gazetted",
+      "published_at": "2026-12-24T12:15:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "legislation",
+        "claw-machines",
+        "licensing",
+        "home-affairs"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-claw-machines-licensing-bill-gazetted.json",
+      "en": {
+        "headline": "Bill to license claw machines and prize games gazetted today",
+        "dek": "Operators of shops with gambling elements would need two licences, with an 18-month adaptation period after passage."
+      },
+      "zh": {
+        "headline": "規管夾公仔機等有獎遊戲條例草案今日刊憲",
+        "dek": "涉博彩元素的遊戲經營者需領取兩個牌照，通過後設18個月適應期。"
+      }
+    },
     {
       "id": "2026-12-24-lifestyle-christmas-eve-supermoon",
       "published_at": "2026-12-24T10:45:00+08:00",
@@ -2125,95 +2191,6 @@
       "zh": {
         "headline": "破邊洲有人爬越水馬 漁護署警告會執法",
         "dek": "漁農自然護理署表示，有片段顯示有人爬越近西貢萬宜水庫東壩的水馬，進入非正規山徑，署方會視乎情況採取執法行動。"
-      }
-    },
-    {
-      "id": "2026-12-21-sfc-hung-sing-securities-cyber",
-      "published_at": "2026-12-21T12:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "sfc",
-        "securities",
-        "cybersecurity",
-        "hung-sing"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-sfc-hung-sing-securities-cyber.json",
-      "en": {
-        "headline": "SFC asks brokers to review trades after Hung Sing Securities cyber incident",
-        "dek": "The Securities and Futures Commission said it had contacted relevant brokers to examine and report any suspicious transactions linked to the recent unauthorised access at Hung Sing Securities."
-      },
-      "zh": {
-        "headline": "鴻昇證券遭入侵 證監會要求券商審查舉報可疑交易",
-        "dek": "證監會表示，就鴻昇證券交易系統遭未經授權第三方入侵，已迅速聯絡相關券商，要求審查及舉報可疑交易，並採取措施保障相關款項。"
-      }
-    },
-    {
-      "id": "2026-12-21-tuen-mun-highway-driver-death",
-      "published_at": "2026-12-21T12:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "accident",
-        "tuen-mun",
-        "police",
-        "road-safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-tuen-mun-highway-driver-death.json",
-      "en": {
-        "headline": "Driver dies after car hits barrier on Tuen Mun Highway near Tai Lam Kok",
-        "dek": "Police said a man in his 60s lost consciousness while driving a BYD car towards Kowloon early Monday and was later pronounced dead at Tuen Mun Hospital."
-      },
-      "zh": {
-        "headline": "屯門公路近大欖角私家車撞石壆 六旬司機送院不治",
-        "dek": "警方表示，周一清晨一輛比亞迪私家車沿屯門公路往九龍方向行駛時，司機昏迷撞向路肩，其後在屯門醫院證實不治。"
-      }
-    },
-    {
-      "id": "2026-12-21-hung-shui-kiu-slashing",
-      "published_at": "2026-12-21T10:25:00+08:00",
-      "updated_at": "2026-12-21T10:35:00+08:00",
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "hung-shui-kiu",
-        "wounding"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-hung-shui-kiu-slashing.json",
-      "en": {
-        "headline": "Police hunt four men after pair slashed outside Hung Shui Kiu convenience store",
-        "dek": "A man and woman, both about 30, were attacked by four knife-wielding men early Monday on Hung Tai Road and later treated at Tuen Mun Hospital."
-      },
-      "zh": {
-        "headline": "洪水橋便利店外一男一女遭斬傷 警方紉捕四名持刀男子",
-        "dek": "周一凌晨洪泰路一間便利店外，兩名約30歲男女遭四名持刀男子襲擊，其後轉送屯門醫院治理。"
-      }
-    },
-    {
-      "id": "2026-12-21-lifestyle-frieren-exhibition-mong-kok",
-      "published_at": "2026-12-21T10:25:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "exhibition",
-        "anime",
-        "mong-kok",
-        "culture"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-lifestyle-frieren-exhibition-mong-kok.json",
-      "en": {
-        "headline": "Frieren anime exhibition continues at Mong Kok through early January",
-        "dek": "The official Frieren: Beyond Journey’s End exhibition remains open at INCUBASE Arena in Chong Hing Square until 3 January, with five themed areas and photo props."
-      },
-      "zh": {
-        "headline": "《葬送的芙莉蓮》特展旺角展至一月初",
-        "dek": "官方授權的《葬送的芙莉蓮》特展在旺角創興廣場INCUBASE Arena展至1月3日，設五大展區及拍照道具。"
       }
     }
   ]
