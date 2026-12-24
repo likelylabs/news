@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-24T10:15:45+08:00",
+  "generated_at": "2026-12-24T10:20:12+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-24-hang-seng-half-day-open",
+      "published_at": "2026-12-24T10:30:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "christmas",
+        "half-day"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-hang-seng-half-day-open.json",
+      "en": {
+        "headline": "Hang Seng Index opens 81 points lower on Christmas Eve half-day session",
+        "dek": "The benchmark fell to 22,512 points at the open in thinner holiday trading, with some technology stocks softer and AI names providing support."
+      },
+      "zh": {
+        "headline": "恒指平安夜半日市低開81點",
+        "dek": "恒生指數開市報22512點，跌81點，假期市況較淡，科技股表現不一，AI相關股份提供支持。"
+      }
+    },
     {
       "id": "2026-12-24-mong-kok-indonesian-helper-death",
       "published_at": "2026-12-24T10:15:00+08:00",
