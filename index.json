@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-24T16:28:40+08:00",
+  "generated_at": "2026-12-24T18:09:45+08:00",
   "live_window_hours": 72,
-  "count": 101,
+  "count": 99,
   "articles": [
+    {
+      "id": "2026-12-24-lands-brownfield-sites-tender",
+      "published_at": "2026-12-24T18:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "lands-department",
+        "brownfield",
+        "tender",
+        "yuen-long",
+        "tuen-mun",
+        "north-district"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-lands-brownfield-sites-tender.json",
+      "en": {
+        "headline": "Lands Department opens tender for three brownfield sites in New Territories",
+        "dek": "Eligible operators affected by government development projects can bid for short-term tenancies in North District, Yuen Long and Tuen Mun until 25 January 2027."
+      },
+      "zh": {
+        "headline": "地政總署招標三幅新界棕地用地 供受影響營運者投得短期租約",
+        "dek": "受政府發展項目影響的合資格棕地營運者可競投北區、元朗及屯門用地的短期租約，截標日期為明年1月25日。"
+      }
+    },
     {
       "id": "2026-12-24-customs-illicit-cigarettes-seizure",
       "published_at": "2026-12-24T16:27:00+08:00",
@@ -2231,74 +2255,6 @@
       "zh": {
         "headline": "11月綜合消費物價指數按年升2.2%",
         "dek": "政府統計處公布，11月綜合消費物價指數按年升2.2%，與 10月相同；基本通脹率微升至2.1%。"
-      }
-    },
-    {
-      "id": "2026-12-21-hang-seng-close-up",
-      "published_at": "2026-12-21T16:29:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "market",
-        "tech"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-hang-seng-close-up.json",
-      "en": {
-        "headline": "Hang Seng closes up nearly 1 percent near 22205",
-        "dek": "The index finished Monday higher as technology stocks continued to lead gains after a strong midday session, with turnover remaining solid."
-      },
-      "zh": {
-        "headline": "恒指全日收升近1% 報約22205點",
-        "dek": "科技股繼續帶動，恒指周一收市上升約198點或0.9%，延續半日的升勢，成交保持活躍。"
-      }
-    },
-    {
-      "id": "2026-12-21-hkcert-christmas-scam-warning",
-      "published_at": "2026-12-21T16:29:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "cybersecurity",
-        "hkcert",
-        "scams",
-        "christmas",
-        "shopping"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-hkcert-christmas-scam-warning.json",
-      "en": {
-        "headline": "HKCERT warns of targeted scams during Christmas shopping",
-        "dek": "The centre said scammers may use personal data from recent breaches to impersonate shops, delivery firms or banks, and urged people to verify requests through official channels."
-      },
-      "zh": {
-        "headline": "HKCERT提醒聖誕購物高峰提防精準詐騙",
-        "dek": "中心指騙徒或利用近期資料外洩所得個人資料，冒充購物平台、速遞公司或銀行，呼籲市民經官方渠道核實。"
-      }
-    },
-    {
-      "id": "2026-12-21-sham-shui-po-jewellery-robbery",
-      "published_at": "2026-12-21T16:29:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "sham-shui-po",
-        "robbery",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-sham-shui-po-jewellery-robbery.json",
-      "en": {
-        "headline": "Man arrested after knife robbery at Sham Shui Po jewellery shop",
-        "dek": "Police said a man entered a shop on Tai Po Road with a knife around 14:27, took a gold chain, and was detained on the scene after two staff were slightly injured."
-      },
-      "zh": {
-        "headline": "深水埗金舖遭持刀搶劫 男子當場被捕",
-        "dek": "警方表示，下午約2時27分一名男子持刀闖入大埔道一間金舖掠去金鏈，兩名職員輕傷，疑犯在現場被制服。"
       }
     }
   ]
