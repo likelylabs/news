@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-25T02:06:13+08:00",
+  "generated_at": "2026-12-25T04:17:18+08:00",
   "live_window_hours": 72,
-  "count": 96,
+  "count": 98,
   "articles": [
+    {
+      "id": "2026-12-25-cold-front-christmas-weekend",
+      "published_at": "2026-12-25T04:20:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "cold-front",
+        "christmas",
+        "monsoon"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-cold-front-christmas-weekend.json",
+      "en": {
+        "headline": "Cold front crosses southern China as Hong Kong turns chilly over Christmas weekend",
+        "dek": "The Observatory said northerly winds will strengthen today with temperatures falling to 14-21°C, then colder and drier through Sunday when urban lows near 9°C."
+      },
+      "zh": {
+        "headline": "冷鋒圣诞节横過華南沿岸 本港周末轉冷並較乾燥",
+        "dek": "天文台表示今日北風增強、氣溫逐步下降，都市氣溫約14至21度；週日最低約9度，新界及高地厳寒。"
+      }
+    },
+    {
+      "id": "2026-12-25-lifestyle-lee-tung-avenue-snow-shows",
+      "published_at": "2026-12-25T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "wan-chai",
+        "event",
+        "snow"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-lifestyle-lee-tung-avenue-snow-shows.json",
+      "en": {
+        "headline": "Lee Tung Avenue stages free artificial snow shows on Christmas Day",
+        "dek": "The Wan Chai pedestrian street will run short Let It Snow sessions from 7pm as part of its Starry Presents display that continues until early January."
+      },
+      "zh": {
+        "headline": "湾仔利東街聖誕節舉行免費人工飄雪匯演",
+        "dek": "「Starry Presents」主題裝飾維持至明年初，今晚7時起每半小時一場約10分鐘的飄雪。"
+      }
+    },
     {
       "id": "2026-12-25-education-bureau-scope-monitoring",
       "published_at": "2026-12-25T02:05:00+08:00",
