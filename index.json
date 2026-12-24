@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-24T18:09:45+08:00",
+  "generated_at": "2026-12-24T20:26:33+08:00",
   "live_window_hours": 72,
   "count": 99,
   "articles": [
+    {
+      "id": "2026-12-24-ccl-home-prices-rise",
+      "published_at": "2026-12-24T20:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "property",
+        "ccl",
+        "centaline",
+        "home-prices"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-ccl-home-prices-rise.json",
+      "en": {
+        "headline": "Secondary home prices rise 0.21 percent for second week to 158.07",
+        "dek": "The Centa-City Leading Index reflects conditions before the latest rate hike, while agents say the short-term downward trend remains amid cautious buying."
+      },
+      "zh": {
+        "headline": "中原城市領先指數按周升0.21%報158.07 連升兩周",
+        "dek": "指數反映加息前市況，代理行指買家轉趨審慎，聖誕期間成交稀疏，短期樓價下調方向未變。"
+      }
+    },
+    {
+      "id": "2026-12-24-mpox-case-dec24",
+      "published_at": "2026-12-24T20:25:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "mpox",
+        "chp",
+        "monkeypox"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-mpox-case-dec24.json",
+      "en": {
+        "headline": "Health authorities confirm new mpox case, total reaches 130 since 2022",
+        "dek": "A 34-year-old man who had high-risk sexual contact with two strangers is in stable condition at Princess Margaret Hospital."
+      },
+      "zh": {
+        "headline": "衛生防護中心確認新增猴痘個案 累計130宗",
+        "dek": "34歲獨居男子曾與兩名陌生人有高風險性接觸，現於瑪嘉烈醫院接受隔離治療，情況穩定。"
+      }
+    },
+    {
+      "id": "2026-12-24-sai-kung-cannabis-seizure",
+      "published_at": "2026-12-24T20:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "cannabis",
+        "sai-kung",
+        "drug-seizure"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-sai-kung-cannabis-seizure.json",
+      "en": {
+        "headline": "Police seize 76kg of suspected cannabis in Sai Kung pet-food packaging",
+        "dek": "A 34-year-old man was arrested after officers found about HK$16.2 million worth of cannabis buds hidden in a metal hut used as a parcel pickup point."
+      },
+      "zh": {
+        "headline": "警西貢檢約76公斤懷疑大麻花 市值約1620萬元 拘一男子",
+        "dek": "34歲本地男子被控兩項販運危險藥物罪，毒品藏於用作包裹自提點的鐵皮屋，以寵物糧袋包裝。"
+      }
+    },
     {
       "id": "2026-12-24-lands-brownfield-sites-tender",
       "published_at": "2026-12-24T18:10:00+08:00",
@@ -2189,72 +2255,6 @@
       "zh": {
         "headline": "朗豪坊有男子大叫殺人威脅 警方縞捕中",
         "dek": "警方表示，周一下午綄4時30分，一名30多歲男子在旺角朗豪坊大叫並投擲物件，引致市民逃離，事件中無人受傷。"
-      }
-    },
-    {
-      "id": "2026-12-21-cold-weather-warning-continues",
-      "published_at": "2026-12-21T18:10:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "observatory",
-        "cold-weather",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-cold-weather-warning-continues.json",
-      "en": {
-        "headline": "Cold Weather Warning remains in force after afternoon update",
-        "dek": "The Hong Kong Observatory said the Cold Weather Warning issued on 19 December is still in force, with people advised to dress warmly and check on the elderly."
-      },
-      "zh": {
-        "headline": "寒冷天氣警告持續生效 天文台下午再確認",
-        "dek": "香港天文台表示，12月19日發出的寒冷天氣警告仍然生效，呼籲市民注意保暖並關顧長者。"
-      }
-    },
-    {
-      "id": "2026-12-21-john-lee-xi-five-year-plan",
-      "published_at": "2026-12-21T18:10:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "john-lee",
-        "xi-jinping",
-        "five-year-plan",
-        "beijing"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-john-lee-xi-five-year-plan.json",
-      "en": {
-        "headline": "Lee reports to Xi on Hong Kong’s first five-year plan",
-        "dek": "Chief Executive John Lee briefed President Xi Jinping in Beijing on the plan published in September that aligns with the national 15th Five-Year Plan."
-      },
-      "zh": {
-        "headline": "李家超向習近平述職 匯報首個五年規劃",
-        "dek": "行政長官李家超周一在北京向國家主席習近平匯報，今年九月公布的香港首個五年規劃主動對接國家十五五規劃。"
-      }
-    },
-    {
-      "id": "2026-12-21-november-inflation-2-2",
-      "published_at": "2026-12-21T18:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "inflation",
-        "cpi",
-        "economy",
-        "census-statistics"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-november-inflation-2-2.json",
-      "en": {
-        "headline": "November consumer prices rise 2.2 percent year on year",
-        "dek": "The Census and Statistics Department said the composite CPI rose 2.2 percent in November, unchanged from October, while underlying inflation edged up to 2.1 percent."
-      },
-      "zh": {
-        "headline": "11月綜合消費物價指數按年升2.2%",
-        "dek": "政府統計處公布，11月綜合消費物價指數按年升2.2%，與 10月相同；基本通脹率微升至2.1%。"
       }
     }
   ]
