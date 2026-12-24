@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-25T00:06:21+08:00",
+  "generated_at": "2026-12-25T02:06:13+08:00",
   "live_window_hours": 72,
-  "count": 98,
+  "count": 96,
   "articles": [
+    {
+      "id": "2026-12-25-education-bureau-scope-monitoring",
+      "published_at": "2026-12-25T02:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "education",
+        "cityu",
+        "continuing-education",
+        "scope"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-education-bureau-scope-monitoring.json",
+      "en": {
+        "headline": "Education Bureau monitoring CityU SCOPE closure arrangements",
+        "dek": "The bureau said it is closely watching the transition as the continuing education school stops new admissions and ceases operations on 1 January 2027."
+      },
+      "zh": {
+        "headline": "教育局密切留意城大專業進修學院停運安排",
+        "dek": "教育局表示會跟進過渡安排，學院自2024/25學年起停收新生，將於明年1月1日停止運作。"
+      }
+    },
+    {
+      "id": "2026-12-25-lifestyle-paws-at-the-pier-kai-tak",
+      "published_at": "2026-12-25T02:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "pets",
+        "kai-tak",
+        "christmas",
+        "event"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-lifestyle-paws-at-the-pier-kai-tak.json",
+      "en": {
+        "headline": "Pet Christmas carnival opens at Kai Tak Cruise Terminal",
+        "dek": "Paws at the Pier runs from 24 to 27 December with market stalls, photo spots and free pet-friendly ferry and shuttle services."
+      },
+      "zh": {
+        "headline": "啟德郵輪碼頭舉行人寵聖誕嘉年華",
+        "dek": "「毛孩專屬維港聖誕大派對」由24日至27日舉行，設市集、打卡點，並提供免費寵物友善渡輪及穿梭巴士。"
+      }
+    },
     {
       "id": "2026-12-25-christmas-eve-border-crossings",
       "published_at": "2026-12-25T00:10:00+08:00",
@@ -2138,98 +2183,6 @@
       "zh": {
         "headline": "警方油尖反非法賭博行動拘捕三人",
         "dek": "一名58歲女子涉嫌管理賭博場所被捕，另兩人涉嫌在賭博場所內賭博，警方表示。"
-      }
-    },
-    {
-      "id": "2026-12-22-lifestyle-aia-carnival-opening",
-      "published_at": "2026-12-22T02:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "carnival",
-        "central",
-        "christmas",
-        "family"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-lifestyle-aia-carnival-opening.json",
-      "en": {
-        "headline": "AIA Carnival opens this afternoon at Central Harbourfront",
-        "dek": "The two-month Next Gen edition begins at 5pm at the Central Harbourfront Event Space, with rides, games and a circus show."
-      },
-      "zh": {
-        "headline": "友邦嘉年華今午五時中環海濱開幕",
-        "dek": "以Next Gen為主題的兩個月活動今日下午五時於中環海濱活動空間開始，設有機動遊戲、攤位及馬戲團表演。"
-      }
-    },
-    {
-      "id": "2026-12-22-kwai-chung-hospital-chickenpox-cluster",
-      "published_at": "2026-12-22T00:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "hospital",
-        "kwai-chung",
-        "chickenpox",
-        "infection"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-kwai-chung-hospital-chickenpox-cluster.json",
-      "en": {
-        "headline": "Kwai Chung Hospital reports chickenpox cluster in male ward",
-        "dek": "The hospital said three patients aged 20 to 35 tested positive; the first has recovered while two remain isolated in stable condition."
-      },
-      "zh": {
-        "headline": "葵涌醫院男病房出現水痘個案組群 三人確診",
-        "dek": "醫院表示，三名介乎20至35歲病人對水痘病毒呈陽性，首名病人已康復，另兩人仍在隔離治療，情況穩定。"
-      }
-    },
-    {
-      "id": "2026-12-22-lee-1000-events-hksar-30th-anniversary",
-      "published_at": "2026-12-22T00:15:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "john-lee",
-        "hksar-anniversary",
-        "celebrations",
-        "beijing",
-        "politics"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-lee-1000-events-hksar-30th-anniversary.json",
-      "en": {
-        "headline": "Lee says over 1,000 events planned for HKSAR 30th anniversary",
-        "dek": "The Chief Executive told reporters after briefing President Xi that the unprecedented programme will run through 2027 across Hong Kong, the mainland and overseas."
-      },
-      "zh": {
-        "headline": "李家超稱回歸30周年將辦逾千項慶祝活動",
-        "dek": "行政長官在北京向習近平述職後表示，各政策局及部門已籌劃史無前例的多元化活動，貫穿2027年並遍及香港、內地及海外。"
-      }
-    },
-    {
-      "id": "2026-12-22-mpf-full-portability-phase-one",
-      "published_at": "2026-12-22T00:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "mpf",
-        "pension",
-        "finance",
-        "employees",
-        "mpfa"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-mpf-full-portability-phase-one.json",
-      "en": {
-        "headline": "First phase of MPF full portability takes effect for eligible employees",
-        "dek": "Employees who started their current job on or after 1 May 2025 can now transfer employer mandatory contributions once a calendar year, the MPFA said."
-      },
-      "zh": {
-        "headline": "強積金全自由行首階段實施 約百萬僱員可轉移僱主供款",
-        "dek": "積金局表示，2025年5月1日或之後開始現職的僱員，現可每年一次將現職僱主強制性供款產生的強積金全數轉至自選計劃個人帳戶。"
       }
     }
   ]
