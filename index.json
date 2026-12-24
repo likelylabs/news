@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-24T14:14:43+08:00",
+  "generated_at": "2026-12-24T16:28:40+08:00",
   "live_window_hours": 72,
-  "count": 99,
+  "count": 101,
   "articles": [
+    {
+      "id": "2026-12-24-customs-illicit-cigarettes-seizure",
+      "published_at": "2026-12-24T16:27:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "illicit-cigarettes",
+        "smuggling",
+        "kwai-chung"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-customs-illicit-cigarettes-seizure.json",
+      "en": {
+        "headline": "Customs seize 15 million illicit cigarettes in Kwai Chung and Tin Shui Wai",
+        "dek": "Officers raided two logistics warehouses on 18 December and found the haul with an estimated market value of HK$67.5 million, believed destined for overseas markets."
+      },
+      "zh": {
+        "headline": "海關葵涌及天水圍檢約1500萬支私煙 市值約6750萬元",
+        "dek": "人員於12月18日突擊搜查兩個物流倉庫，檢獲的懷疑私煙估計市值約6750萬元，相信準備走私往海外市場。"
+      }
+    },
+    {
+      "id": "2026-12-24-hang-seng-half-day-close",
+      "published_at": "2026-12-24T16:27:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "christmas",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-hang-seng-half-day-close.json",
+      "en": {
+        "headline": "Hang Seng Index closes 103 points higher at 22697 on Christmas Eve",
+        "dek": "The benchmark reversed an early loss to finish at its session high in the half-day trading, with turnover of HK$93.4 billion and the Tech Index up 0.8 percent."
+      },
+      "zh": {
+        "headline": "恒指平安夜半日市高收103點報22697",
+        "dek": "指數收復早段失地，以全日高位收市，主板成交額934億元，科技指數升0.8%。"
+      }
+    },
+    {
+      "id": "2026-12-24-ikea-logistics-data-breach",
+      "published_at": "2026-12-24T16:27:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "ikea",
+        "data-breach",
+        "scam",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-ikea-logistics-data-breach.json",
+      "en": {
+        "headline": "IKEA says third-party logistics breach may affect 16328 customers",
+        "dek": "The retailer confirmed unauthorised access to a delivery and fleet system of a supplier, involving order details from late November to mid-December, but not bank or card data."
+      },
+      "zh": {
+        "headline": "宜家家居指第三方物流系統遭入侵 或涉16328名顧客",
+        "dek": "公司確認供應商的送貨及車隊管理系統曾遭未經授權存取，涉及11月底至12月中旬訂單資料，但不包括銀行或信用卡資料。"
+      }
+    },
+    {
+      "id": "2026-12-24-police-fraud-arrests-dec24",
+      "published_at": "2026-12-24T16:27:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "fraud",
+        "arrest",
+        "scam"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-police-fraud-arrests-dec24.json",
+      "en": {
+        "headline": "Police arrest 119 in crackdown on 117 fraud cases worth HK$120 million",
+        "dek": "Operations from last Monday to Wednesday targeted telephone loan scams, fake customer-service calls, investment fraud and the sale of highly realistic fake concert tickets."
+      },
+      "zh": {
+        "headline": "警方破117宗騙案涉款1.2億元 拘捕119人",
+        "dek": "上周一至周三的行動針對電話低息貸款、假冒客服、投資及購物騙案，並搗破出售高仿真假演唱會門票的團伙。"
+      }
+    },
     {
       "id": "2026-12-24-cityu-scope-ceases-operations",
       "published_at": "2026-12-24T14:15:00+08:00",
@@ -2211,51 +2299,6 @@
       "zh": {
         "headline": "深水埗金舖遭持刀搶劫 男子當場被捕",
         "dek": "警方表示，下午約2時27分一名男子持刀闖入大埔道一間金舖掠去金鏈，兩名職員輕傷，疑犯在現場被制服。"
-      }
-    },
-    {
-      "id": "2026-12-21-hang-seng-midday-up",
-      "published_at": "2026-12-21T14:20:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "market",
-        "tech"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-hang-seng-midday-up.json",
-      "en": {
-        "headline": "Hang Seng rises 194 points at midday on tech gains",
-        "dek": "The index ended the morning session up 0.88 percent at 22201 as technology stocks led the advance and turnover exceeded 99 billion Hong Kong dollars."
-      },
-      "zh": {
-        "headline": "恒指半日升194點報22201 科技股帶動",
-        "dek": "恒生指數周一上午收市升194點或0.88%，報22201點，科技股領漲，半日成交逾998億元。"
-      }
-    },
-    {
-      "id": "2026-12-21-po-pin-chau-barrier-climbing",
-      "published_at": "2026-12-21T14:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "po-pin-chau",
-        "sai-kung",
-        "afcd",
-        "hiking",
-        "safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-po-pin-chau-barrier-climbing.json",
-      "en": {
-        "headline": "Authorities warn of enforcement after visitors climb barriers at Po Pin Chau",
-        "dek": "The Agriculture, Fisheries and Conservation Department said it would take action as necessary after footage showed people scaling barriers to an unofficial trail near High Island Reservoir."
-      },
-      "zh": {
-        "headline": "破邊洲有人爬越水馬 漁護署警告會執法",
-        "dek": "漁農自然護理署表示，有片段顯示有人爬越近西貢萬宜水庫東壩的水馬，進入非正規山徑，署方會視乎情況採取執法行動。"
       }
     }
   ]
