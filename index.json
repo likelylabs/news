@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-25T00:05:33+08:00",
+  "generated_at": "2026-12-25T00:06:21+08:00",
   "live_window_hours": 72,
-  "count": 96,
+  "count": 98,
   "articles": [
+    {
+      "id": "2026-12-25-christmas-eve-border-crossings",
+      "published_at": "2026-12-25T00:10:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "border",
+        "immigration",
+        "christmas",
+        "lo-wu"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-christmas-eve-border-crossings.json",
+      "en": {
+        "headline": "More than 1.07 million cross Hong Kong borders by 9pm on Christmas Eve",
+        "dek": "Immigration data showed 687,000 outbound and 388,000 inbound passengers, with Lo Wu the busiest control point."
+      },
+      "zh": {
+        "headline": "平安夜晚上9時出入境人次逾107萬",
+        "dek": "入境處數字顯示出境逾68.7萬人次，入境逾38.8萬，羅湖管制站最繁忙。"
+      }
+    },
+    {
+      "id": "2026-12-25-lifestyle-tsim-sha-tsui-christmas-crowds",
+      "published_at": "2026-12-25T00:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "tsim-sha-tsui",
+        "crowds"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-lifestyle-tsim-sha-tsui-christmas-crowds.json",
+      "en": {
+        "headline": "Tsim Sha Tsui fills with festive crowds on Christmas Eve",
+        "dek": "Residents and visitors packed the harbourfront and shopping areas, with light shows at the Cultural Centre and many choosing to stay in the city."
+      },
+      "zh": {
+        "headline": "平安夜尖沙咀人頭湧湧 市民遊客感受節日氣氛",
+        "dek": "海旁及購物區擠滿人群，文化中心有燈光匯演，不少人選擇留港消費。"
+      }
+    },
     {
       "id": "2026-12-24-hk-airlines-hx690-return",
       "published_at": "2026-12-24T22:15:00+08:00",
