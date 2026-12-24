@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-24T20:26:33+08:00",
+  "generated_at": "2026-12-24T22:12:02+08:00",
   "live_window_hours": 72,
   "count": 99,
   "articles": [
+    {
+      "id": "2026-12-24-hk-airlines-hx690-return",
+      "published_at": "2026-12-24T22:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "aviation",
+        "hong-kong-airlines",
+        "flight",
+        "sapporo"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-hk-airlines-hx690-return.json",
+      "en": {
+        "headline": "Hong Kong Airlines flight to Sapporo returns after hydraulic warning",
+        "dek": "The crew of HX690 turned back to Hong Kong International Airport as a precaution after a system alert, with no injuries reported and passengers rescheduled for Friday."
+      },
+      "zh": {
+        "headline": "港航札幌航班液壓系統警示後折返香港",
+        "dek": "HX690起飛後接獲系統警示，機組為審慎起見折返香港國際機場，事件無人受傷，受影響乘客改乘周五早班續程。"
+      }
+    },
+    {
+      "id": "2026-12-24-northern-metropolis-subsidiary-legislation",
+      "published_at": "2026-12-24T22:15:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "northern-metropolis",
+        "legislation",
+        "development",
+        "legco"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-northern-metropolis-subsidiary-legislation.json",
+      "en": {
+        "headline": "Government gazettes six subsidiary laws for Northern Metropolis",
+        "dek": "The instruments covering planning, compensation, building works, noise control and cross-boundary movement will be tabled in LegCo on 6 January."
+      },
+      "zh": {
+        "headline": "政府刊憲北部都會區發展六項附屬法例",
+        "dek": "涵蓋規劃、補償、建築工程、噪音管制及跨境人員往來的附例，將於明年1月6日提交立法會省覽。"
+      }
+    },
+    {
+      "id": "2026-12-24-pla-garrison-exhibition-appointments",
+      "published_at": "2026-12-24T22:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "pla",
+        "exhibition",
+        "sham-shui-po",
+        "anniversary"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-pla-garrison-exhibition-appointments.json",
+      "en": {
+        "headline": "PLA Hong Kong Garrison exhibition centre opens for individual bookings from New Year",
+        "dek": "The Sham Shui Po centre will accept free WeChat reservations on weekends and public holidays from 1 January, with a daily limit of 4,000 tickets."
+      },
+      "zh": {
+        "headline": "駐港部隊展覽中心明年元旦起接受個人預約",
+        "dek": "深水埗中心將於1月1日起在周末及公眾假期開放免費微信預約，每日限額4000張門票。"
+      }
+    },
     {
       "id": "2026-12-24-ccl-home-prices-rise",
       "published_at": "2026-12-24T20:25:00+08:00",
@@ -2187,74 +2253,6 @@
       "zh": {
         "headline": "警方在機場拘捕36歲男子 涉朗豪坊叫囂威脅",
         "dek": "警方表示，該名本地男子因懷疑在公眾地方作出擾亂秩序行為被捕，事發於旺角商場今午。"
-      }
-    },
-    {
-      "id": "2026-12-21-customs-airport-drug-seizures",
-      "published_at": "2026-12-21T20:28:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "customs",
-        "airport",
-        "drugs",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-customs-airport-drug-seizures.json",
-      "en": {
-        "headline": "Customs seizes HK$7.63 million in suspected drugs at airport",
-        "dek": "Hong Kong Customs said it detected four passenger trafficking cases over two days, arresting five people and seizing cocaine, cannabis and methamphetamine."
-      },
-      "zh": {
-        "headline": "海關兩日機場破四宗販毒案 擁值約763萬元毒品",
-        "dek": "香港海關表示，過去兩日在香港國際機場偵破四宗入境旅客販運毒品案件，擁捕五人，擁獲可卡因、大麻花及冰毒。"
-      }
-    },
-    {
-      "id": "2026-12-21-kai-tak-screen-fall",
-      "published_at": "2026-12-21T20:28:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "accident",
-        "kai-tak",
-        "stadium",
-        "injury",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-kai-tak-screen-fall.json",
-      "en": {
-        "headline": "Staff member injured by falling screen at Kai Tak Stadium",
-        "dek": "Police said a man in his 20s was struck by a television screen that fell from about two metres at the venue around 2pm and was taken to hospital conscious."
-      },
-      "zh": {
-        "headline": "啟德體育園顯示屏墜下擊中職員 送院治理",
-        "dek": "警方表示，周一下午綄2時許，啟德主場館一部電視或顯示屏從綄2米高處墜下，擊中一名20多歲男職員，送院時清醒。"
-      }
-    },
-    {
-      "id": "2026-12-21-langham-place-threats-incident",
-      "published_at": "2026-12-21T20:28:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "mong-kok",
-        "langham-place"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-langham-place-threats-incident.json",
-      "en": {
-        "headline": "Police search for man who shouted threats at Langham Place",
-        "dek": "Police said a man in his 30s shouted death threats and threw objects in the Mong Kok mall around 4:30pm, prompting shoppers to flee; no one was injured."
-      },
-      "zh": {
-        "headline": "朗豪坊有男子大叫殺人威脅 警方縞捕中",
-        "dek": "警方表示，周一下午綄4時30分，一名30多歲男子在旺角朗豪坊大叫並投擲物件，引致市民逃離，事件中無人受傷。"
       }
     }
   ]
