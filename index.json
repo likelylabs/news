@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T10:24:04+08:00",
+  "generated_at": "2026-12-24T10:24:30+08:00",
   "live_window_hours": 72,
-  "count": 95,
+  "count": 97,
   "articles": [
     {
       "id": "2026-12-24-lifestyle-christmas-eve-supermoon",
@@ -24,6 +24,51 @@
       "zh": {
         "headline": "平安夜超級月亮今晚升起 本年度最接近地球的滿月",
         "dek": "今年最接近地球的滿月於今日上午9時28分達到峰值，今晚約5時58分月出，看起來比平常大約8%、亮約16%。"
+      }
+    },
+    {
+      "id": "2026-12-24-christmas-eve-traffic-arrangements",
+      "published_at": "2026-12-24T10:40:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "christmas",
+        "mtr",
+        "road-closures",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-christmas-eve-traffic-arrangements.json",
+      "en": {
+        "headline": "Police announce road closures and MTR overnight services for Christmas Eve",
+        "dek": "From 2pm today, roads in Central, Tsim Sha Tsui and West Kowloon will close in phases, while most MTR lines run overnight and frequencies increase from 3pm."
+      },
+      "zh": {
+        "headline": "警方公布平安夜封路安排 港鐵大部分路線通宵行駛",
+        "dek": "今日下午2時起中環、尖沙咀及西九文化區分階段封路，港鐵本地路線下午3時起加密班次，大部分路線提供通宵服務。"
+      }
+    },
+    {
+      "id": "2026-12-24-immigration-christmas-border-estimate",
+      "published_at": "2026-12-24T10:40:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "immigration",
+        "christmas",
+        "border",
+        "travel"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-immigration-christmas-border-estimate.json",
+      "en": {
+        "headline": "Immigration Department expects 10.38 million crossings over Christmas and New Year",
+        "dek": "Land checkpoints are forecast to handle about 8.83 million of the journeys, with peaks of 769,000 outbound on Friday and 744,000 inbound on Sunday."
+      },
+      "zh": {
+        "headline": "入境處料聖誕元旦假期約1038萬人次出入境",
+        "dek": "陸路管制站預計處理約883萬人次，周五出境高峰約76.9萬，周日入境高峰約74.4萬。"
       }
     },
     {
