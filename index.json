@@ -1,8 +1,55 @@
 {
-  "generated_at": "2026-12-24T04:19:47+08:00",
+  "generated_at": "2026-12-24T08:06:54+08:00",
   "live_window_hours": 72,
-  "count": 95,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-24-lifestyle-haven-of-hope-chapel-65th",
+      "published_at": "2026-12-24T08:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "heritage",
+        "christmas",
+        "tseung-kwan-o",
+        "chapel",
+        "historic-building"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-lifestyle-haven-of-hope-chapel-65th.json",
+      "en": {
+        "headline": "Haven of Hope Chapel marks 65 years as Grade 3 historic building on Christmas Eve",
+        "dek": "The Tseung Kwan O chapel, dedicated in 1961, continues its Christmas Eve tradition of candlelight and carols for patients after receiving Grade 3 status."
+      },
+      "zh": {
+        "headline": "靈實禮拜堂獻堂65周年 獲評三級歷史建築 延續平安夜燭光傳統",
+        "dek": "將軍澳靈實禮拜堂於1961年獻堂，今年獲評為三級歷史建築，同工及義工繼續以燭光及詩歌探訪病者。"
+      }
+    },
+    {
+      "id": "2026-12-24-weekend-weather-outlook-dec25-27",
+      "published_at": "2026-12-24T08:05:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "christmas",
+        "cold-front",
+        "observatory",
+        "weekend"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-24/2026-12-24-weekend-weather-outlook-dec25-27.json",
+      "en": {
+        "headline": "Observatory forecasts sharp temperature drop over Christmas long weekend",
+        "dek": "A cold front will cross the coast on Christmas Day, bringing northerly winds, appreciably cooler conditions and urban minimums around 10 degrees over the weekend."
+      },
+      "zh": {
+        "headline": "天文台展望聖誕長周末氣溫顯著下降 市區最低約10度",
+        "dek": "冷鋒將於聖誕節橫過沿岸，北風增強，稍後氣溫明顯下降，周末市區最低氣溫約10度，高地及新界部分地區嚴寒。"
+      }
+    },
     {
       "id": "2026-12-24-lifestyle-kai-tak-paws-pier-carnival",
       "published_at": "2026-12-24T04:20:00+08:00",
@@ -2102,73 +2149,6 @@
       "zh": {
         "headline": "尖沙咀海濱咖啡攤檔今日開始試業",
         "dek": "售賣咖啡及特色飲品的攤檔今日在梳士巴利花園與藝術館之間開始試業，屬海濱輕食計劃的首個檔口。"
-      }
-    },
-    {
-      "id": "2026-12-21-lifestyle-harbourfront-stalls-trial",
-      "published_at": "2026-12-21T04:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "harbourfront",
-        "central",
-        "tsim-sha-tsui"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-lifestyle-harbourfront-stalls-trial.json",
-      "en": {
-        "headline": "First light-food stalls begin trial on Central and Tsim Sha Tsui harbourfronts",
-        "dek": "Financial Secretary Paul Chan said the first four stalls offering local snacks, coffee and drinks will open for trial operations ahead of Christmas."
-      },
-      "zh": {
-        "headline": "中環及尖沙咀海濱輕食攤檔開始試業",
-        "dek": "財政司司長陳茂波表示，首批四個供應本地小食、咖啡及飲品的攤檔在聖誕前開始試業。"
-      }
-    },
-    {
-      "id": "2026-12-21-tuen-mun-crew-collapse-death",
-      "published_at": "2026-12-21T04:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "accident",
-        "tuen-mun",
-        "cold-weather"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-tuen-mun-crew-collapse-death.json",
-      "en": {
-        "headline": "Crew member dies after collapsing on cargo vessel at Tuen Mun River Trade Terminal",
-        "dek": "Police said a 49-year-old man surnamed Ting was found unconscious after a meal on board and was later pronounced dead at Tuen Mun Hospital."
-      },
-      "zh": {
-        "headline": "屯門內河碼頭貨輪船員飯後昏迷送院不治",
-        "dek": "警方表示，49歲丁姓男子在船上用餐後休息期間被發現昏迷，送往屯門醫院後證實死亡。"
-      }
-    },
-    {
-      "id": "2026-12-21-workweek-weather-outlook-dec21",
-      "published_at": "2026-12-21T04:20:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "observatory",
-        "forecast",
-        "cold-weather"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-21/2026-12-21-workweek-weather-outlook-dec21.json",
-      "en": {
-        "headline": "Observatory outlook: cold start to the week then milder midweek before another drop",
-        "dek": "The Hong Kong Observatory expects the intense winter monsoon to ease slightly so temperatures rise through midweek, with a cold front bringing cooler conditions again from Christmas Day."
-      },
-      "zh": {
-        "headline": "天文台展望：本周初寒冷 中段回暖 聖誕後再度轉涼",
-        "dek": "天文台預料強烈冬季季候風稍為減弱，中段氣溫回升，聖誕節有冷鋒過境，其後沿岸會再逐步轉冷。"
       }
     }
   ]
