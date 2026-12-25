@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-25T08:29:03+08:00",
+  "generated_at": "2026-12-25T10:12:11+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-25-pat-heung-drink-driving-crash",
+      "published_at": "2026-12-25T10:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "drink-driving",
+        "pat-heung",
+        "traffic",
+        "christmas-eve"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-pat-heung-drink-driving-crash.json",
+      "en": {
+        "headline": "Driver arrested after Pat Heung crash injures passenger on Christmas Eve",
+        "dek": "Police detained a 37-year-old man on suspicion of drink-driving after two private cars collided on Kam Sheung Road late Thursday night."
+      },
+      "zh": {
+        "headline": "八鄉平安夜兩車相撞 司機涉嫌酒駕被捕 乘客受傷",
+        "dek": "警方在錦上路近吳家村拘捕一名37歲男子，涉嫌酒後駕駛，另一司機酒精讀數為零。"
+      }
+    },
+    {
+      "id": "2026-12-25-strong-monsoon-signal",
+      "published_at": "2026-12-25T10:30:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "monsoon",
+        "strong-monsoon",
+        "christmas",
+        "cold-front"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-strong-monsoon-signal.json",
+      "en": {
+        "headline": "Observatory issues Strong Monsoon Signal as northerly winds strengthen",
+        "dek": "The signal was raised at 10am on Christmas Day, with mean winds expected to exceed 40 kilometres per hour near sea level."
+      },
+      "zh": {
+        "headline": "天文台上午10時發出強烈季候風信號 北風增強",
+        "dek": "聖誕節上午10時發出信號，預料近海平面平均風速每小時超過40公里。"
+      }
+    },
     {
       "id": "2026-12-25-lifestyle-central-winter-town-christmas",
       "published_at": "2026-12-25T08:10:00+08:00",
