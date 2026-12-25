@@ -1,24 +1,6 @@
 {
   "covered": [
     {
-      "key": "hk-banks-prime-rate-hike-dec11",
-      "id": "2026-12-11-hk-banks-prime-rate-increase",
-      "first_seen": "2026-12-11T20:25:00+08:00",
-      "headline_en": "Major banks raise prime rates 0.125 percent after HKMA base rate hike"
-    },
-    {
-      "key": "mong-kok-unregistered-drugs-seizure-dec11",
-      "id": "2026-12-11-mong-kok-unregistered-drugs-seizure",
-      "first_seen": "2026-12-11T20:25:00+08:00",
-      "headline_en": "Department of Health seizes 250 unregistered injections at Mong Kok clinic"
-    },
-    {
-      "key": "prince-of-wales-hospital-measles-dec10",
-      "id": "2026-12-11-prince-of-wales-measles-case",
-      "first_seen": "2026-12-11T20:25:00+08:00",
-      "headline_en": "Prince of Wales Hospital ward attendant tests positive for measles"
-    },
-    {
       "key": "customs-joint-smuggling-seizure-dec11",
       "id": "2026-12-11-customs-joint-smuggling-seizure",
       "first_seen": "2026-12-11T22:09:00+08:00",
@@ -2537,7 +2519,25 @@
       "id": "2026-12-25-lion-rock-missing-man-found",
       "first_seen": "2026-12-25T18:10:00+08:00",
       "headline_en": "Missing 76-year-old man found dead on Lion Rock after eight days"
+    },
+    {
+      "key": "christmas-day-border-crossings-dec25",
+      "id": "2026-12-25-christmas-day-border-crossings",
+      "first_seen": "2026-12-25T20:25:00+08:00",
+      "headline_en": "Nearly 820,000 people cross Hong Kong borders by 4pm on Christmas Day"
+    },
+    {
+      "key": "cold-shelters-opened-dec25",
+      "id": "2026-12-25-cold-shelters-opened",
+      "first_seen": "2026-12-25T20:25:00+08:00",
+      "headline_en": "Home Affairs opens 18 temporary cold shelters as Christmas temperatures drop"
+    },
+    {
+      "key": "sha-tin-fruit-knife-threat-dec25",
+      "id": "2026-12-25-sha-tin-knife-threat-arrest",
+      "first_seen": "2026-12-25T20:25:00+08:00",
+      "headline_en": "Police arrest 66-year-old man over alleged knife threat at Sha Tin mall"
     }
   ],
-  "updated_at": "2026-12-25T18:10:18+08:00"
+  "updated_at": "2026-12-25T20:25:58+08:00"
 }

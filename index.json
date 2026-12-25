@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-25T18:10:19+08:00",
+  "generated_at": "2026-12-25T20:25:58+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-25-christmas-day-border-crossings",
+      "published_at": "2026-12-25T20:25:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "immigration",
+        "border",
+        "christmas",
+        "travel",
+        "cross-boundary"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-christmas-day-border-crossings.json",
+      "en": {
+        "headline": "Nearly 820,000 people cross Hong Kong borders by 4pm on Christmas Day",
+        "dek": "More than 600,000 journeys were outbound, with about 540,000 made by Hong Kong residents, as the holiday rush continued."
+      },
+      "zh": {
+        "headline": "聖誕日截至下午4時各口岸出入境近82萬人次",
+        "dek": "出境超過60萬人次，其中約54萬為香港居民，陸路口岸最繁忙。"
+      }
+    },
+    {
+      "id": "2026-12-25-cold-shelters-opened",
+      "published_at": "2026-12-25T20:25:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "home-affairs",
+        "cold-weather",
+        "christmas",
+        "shelters"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-cold-shelters-opened.json",
+      "en": {
+        "headline": "Home Affairs opens 18 temporary cold shelters as Christmas temperatures drop",
+        "dek": "The centres will stay open while the Cold Weather Warning remains in force, offering free bedding, hot meals and water to people in need."
+      },
+      "zh": {
+        "headline": "民政事務總署聖誕日開放18間臨時避寒中心",
+        "dek": "中心在寒冷天氣警告生效期間繼續開放，免費提供墊褥、熱食及熱水。"
+      }
+    },
+    {
+      "id": "2026-12-25-sha-tin-knife-threat-arrest",
+      "published_at": "2026-12-25T20:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "assault",
+        "sha-tin",
+        "christmas",
+        "arrest"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-sha-tin-knife-threat-arrest.json",
+      "en": {
+        "headline": "Police arrest 66-year-old man over alleged knife threat at Sha Tin mall",
+        "dek": "Officers found a 17-centimetre fruit knife after a report of a dispute inside an appliance shop on Christmas morning."
+      },
+      "zh": {
+        "headline": "沙田商場爭執 66歲男子涉嫌持刀恐嚇被捕",
+        "dek": "警方在電器店內發現一把長約17厘米的水果刀，男子因涉嫌藏有攻擊性武器被扣留。"
+      }
+    },
     {
       "id": "2026-12-25-cold-weather-warning",
       "published_at": "2026-12-25T18:10:00+08:00",
@@ -1973,121 +2041,6 @@
       "zh": {
         "headline": "東涌道致命車禍 輕型貨車司機涉危駕引致他人死亡被捕",
         "dek": "警方表示，76歲輕型貨車司機因涉嫌危險駕駛引致他人死亡被拘捕，今早車禍造成一死五傷，包括一名6歲男童。"
-      }
-    },
-    {
-      "id": "2026-12-22-icac-rfsic-plea",
-      "published_at": "2026-12-22T20:24:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "icac",
-        "fraud",
-        "court",
-        "fire-services"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-icac-rfsic-plea.json",
-      "en": {
-        "headline": "Two men admit conspiracy to defraud Fire Services Department over contractor registration",
-        "dek": "The District Court adjourned sentencing to 6 January for social service reports after the pair pleaded guilty."
-      },
-      "zh": {
-        "headline": "兩男子承認串謀詐騙消防處以獲註冊承辦商資格",
-        "dek": "區域法院押後至明年一月六日判刑，以索取社會服務令報告。"
-      }
-    },
-    {
-      "id": "2026-12-22-phone-scam-furniture-1-5m",
-      "published_at": "2026-12-22T20:24:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "scam",
-        "privacy",
-        "fraud",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-phone-scam-furniture-1-5m.json",
-      "en": {
-        "headline": "Man loses over HK$1.5 million in targeted scam after furniture purchase",
-        "dek": "A lawmaker said the victim is exploring civil remedies under the privacy law after a caller used personal order details to extract the funds."
-      },
-      "zh": {
-        "headline": "男子家具店購物後遇精準電騙損失逾150萬元",
-        "dek": "議員表示受害人正考慮根據私隱條例提出民事索償，騙徒曾準確提供其訂單資料。"
-      }
-    },
-    {
-      "id": "2026-12-22-police-dismantle-ml-group",
-      "published_at": "2026-12-22T20:24:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "money-laundering",
-        "fraud",
-        "triad"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-police-dismantle-ml-group.json",
-      "en": {
-        "headline": "Police arrest 12 in dismantling of money-laundering group linked to 113 scam cases",
-        "dek": "The Kowloon East Regional Crime Unit said the group handled more than HK$85.6 million from mainly online investment and fake customer service frauds."
-      },
-      "zh": {
-        "headline": "警方瓦解洗黑錢集團拘捕12人 涉113宗騙案逾8500萬元",
-        "dek": "東九龍總區刑事部表示，集團主要處理網上投資及假冒客服騙案所得，總損失逾8560萬港元。"
-      }
-    },
-    {
-      "id": "2026-12-22-chp-3yo-girl-flu-critical",
-      "published_at": "2026-12-22T18:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "influenza",
-        "chp",
-        "paediatric",
-        "vaccination"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-chp-3yo-girl-flu-critical.json",
-      "en": {
-        "headline": "Three-year-old girl in critical condition with influenza A complications",
-        "dek": "The Centre for Health Protection said the unvaccinated child developed acute necrotising encephalopathy and is in paediatric intensive care."
-      },
-      "zh": {
-        "headline": "三歲女童染甲流併發腦病變危殆",
-        "dek": "衛生防護中心表示，未接種疫苗的女童出現急性壞死性腦病變，現正於兒童深切治療部留醫。"
-      }
-    },
-    {
-      "id": "2026-12-22-hang-seng-closes-up-15",
-      "published_at": "2026-12-22T18:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "finance",
-        "hang-seng",
-        "stocks",
-        "tech"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-hang-seng-closes-up-15.json",
-      "en": {
-        "headline": "Hang Seng Index closes up 15 points as tech shares fall sharply",
-        "dek": "The benchmark ended at 22,230.68 points, up 0.07 percent, while the Hang Seng Tech Index dropped 2.66 percent amid US chip control concerns."
-      },
-      "zh": {
-        "headline": "恒指收升15點報22230點 科技股大跌",
-        "dek": "恒生指數收報22230.68點，升0.07%，恒生科技指數則跌2.66%，市場關注美國晶片管制。"
       }
     }
   ]
