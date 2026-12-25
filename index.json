@@ -1,8 +1,100 @@
 {
-  "generated_at": "2026-12-25T10:12:21+08:00",
+  "generated_at": "2026-12-25T12:10:19+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 95,
   "articles": [
+    {
+      "id": "2026-12-25-childhood-flu-encephalitis-cases",
+      "published_at": "2026-12-25T12:10:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "flu",
+        "children",
+        "vaccine",
+        "chp"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-childhood-flu-encephalitis-cases.json",
+      "en": {
+        "headline": "Paediatric specialist says three recent severe childhood flu cases involved encephalitis",
+        "dek": "Kwan Yat-wah said the rapid deterioration within one to two days was unusual and urged parents to vaccinate children as hospital beds remain under pressure."
+      },
+      "zh": {
+        "headline": "關日華：近期三宗兒童嚴重流感都有腦炎 病情急轉直下",
+        "dek": "亞洲兒童傳染病學會前會長指病情在一兩天內急轉不尋常，呼籲家長盡快為子女接種疫苗。"
+      }
+    },
+    {
+      "id": "2026-12-25-lifestyle-christmas-hotel-restaurant-boom",
+      "published_at": "2026-12-25T12:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "hospitality",
+        "restaurants",
+        "hotels"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-lifestyle-christmas-hotel-restaurant-boom.json",
+      "en": {
+        "headline": "Hotels and restaurants report strong Christmas bookings and higher revenue",
+        "dek": "Industry figures said hotel occupancy is expected to top 90 percent over the holiday, with Christmas Eve catering revenue estimated at HK$350 million."
+      },
+      "zh": {
+        "headline": "酒店及餐廳聖誕期間生意殷忙 住宿率料超9成",
+        "dek": "業界代表指聖誕及元旦住宿率料超過九成，平安夜餐飲收益估計3.5億元。"
+      }
+    },
+    {
+      "id": "2026-12-25-weekend-weather-outlook-dec26-27",
+      "published_at": "2026-12-25T12:10:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "weekend",
+        "cold",
+        "monsoon",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-weekend-weather-outlook-dec26-27.json",
+      "en": {
+        "headline": "Observatory forecasts cold, windy and dry Christmas weekend with Sunday lows near 9°C",
+        "dek": "Strong northerly winds and progressive cooling will bring urban minima around 9 degrees on Sunday, with very cold conditions in the New Territories and on high ground."
+      },
+      "zh": {
+        "headline": "天文台預計聖誕周末轉冷並較乾燥 星期日市區最低約9度",
+        "dek": "北風增強、氣溫逐步下降，星期日市區最低氣溫約9度，新界及高地厳寒。"
+      }
+    },
+    {
+      "id": "2026-12-25-yellow-fire-danger-warning",
+      "published_at": "2026-12-25T12:10:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "fire-danger",
+        "yellow",
+        "dry",
+        "monsoon"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-yellow-fire-danger-warning.json",
+      "en": {
+        "headline": "Observatory issues Yellow Fire Danger Warning as dry monsoon air raises fire risk",
+        "dek": "The warning was raised at 11:45am on Christmas Day, indicating a high risk of fires amid low humidity and strengthening northerly winds."
+      },
+      "zh": {
+        "headline": "天文台發出黃色火災危險警告 乾燥季候風令火災風險偏高",
+        "dek": "警告於聖誕節上午11時45分發出，表示火災危險性頗高，市民及郊遊人士應小心防火。"
+      }
+    },
     {
       "id": "2026-12-25-pat-heung-drink-driving-crash",
       "published_at": "2026-12-25T10:30:00+08:00",
@@ -2069,74 +2161,6 @@
       "zh": {
         "headline": "行政長官祝願市民冬至快樂",
         "dek": "李家超表示，冬至提醒大家放慢腳步，珍惜與親友相聚的時光，帶着好心情迎接新一年。"
-      }
-    },
-    {
-      "id": "2026-12-22-cold-weather-warning-cancelled",
-      "published_at": "2026-12-22T10:19:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "observatory",
-        "cold-weather",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-cold-weather-warning-cancelled.json",
-      "en": {
-        "headline": "Observatory cancels Cold Weather Warning as temperatures rise",
-        "dek": "The Hong Kong Observatory cancelled the Cold Weather Warning at 9:45am on Tuesday after it had been in force since 19 December."
-      },
-      "zh": {
-        "headline": "天文台取消寒冷天氣警告 氣溫回升",
-        "dek": "香港天文台於周二上午九時四十五分取消寒冷天氣警告，該警告自十二月十九日起一直生效。"
-      }
-    },
-    {
-      "id": "2026-12-22-robinson-road-tesla-plunge",
-      "published_at": "2026-12-22T10:19:00+08:00",
-      "updated_at": "2026-12-22T10:58:00+08:00",
-      "category": "transport",
-      "tags": [
-        "transport",
-        "accident",
-        "mid-levels",
-        "robinson-road",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-robinson-road-tesla-plunge.json",
-      "en": {
-        "headline": "Driver dies after car plunges from Mid-levels car park onto Robinson Road",
-        "dek": "A man was killed on Tuesday morning when his private car crashed through a car park wall on Old Peak Road and fell about 20 metres onto Robinson Road, overturning and catching fire."
-      },
-      "zh": {
-        "headline": "半山私家車墮馬路翻轉起火 司機當場不治",
-        "dek": "周二早上，一輚私家車於舊山頂道柏詩苑停車場撞塌圍牆，墮約二十米至羅便臣道，翻轉起火，司機當場死亡。"
-      }
-    },
-    {
-      "id": "2026-12-22-sha-tin-minibus-accident",
-      "published_at": "2026-12-22T10:19:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "accident",
-        "sha-tin",
-        "minibus",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-sha-tin-minibus-accident.json",
-      "en": {
-        "headline": "Fourteen injured after minibus crashes at Sha Tin roundabout",
-        "dek": "A green minibus lost control at a roundabout on Chak Cheung Street in Sha Tin at 9:14am on Tuesday, hitting a barrier; fourteen passengers were taken to hospital."
-      },
-      "zh": {
-        "headline": "沙田澤祥街小巴撞欄 十四名乘客受傷送院",
-        "dek": "周二上午九時十四分，一輚綠巴專線小巴於沙田澤祥街迴旋處失控撞欄，十四名乘客受傷送院。"
       }
     }
   ]
