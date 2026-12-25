@@ -1,8 +1,99 @@
 {
-  "generated_at": "2026-12-25T16:26:45+08:00",
+  "generated_at": "2026-12-25T18:10:19+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-25-cold-weather-warning",
+      "published_at": "2026-12-25T18:10:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "cold-weather",
+        "monsoon",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-cold-weather-warning.json",
+      "en": {
+        "headline": "Observatory issues Cold Weather Warning as temperatures fall on Christmas Day",
+        "dek": "The warning was raised at 4:20pm amid a strong winter monsoon, with urban minima forecast near 11 degrees tomorrow and 9 degrees on Sunday."
+      },
+      "zh": {
+        "headline": "天文台下午4時20分發出寒冷天氣警告 聖誕假期氣溫明顯下降",
+        "dek": "警告在強烈季候風影響下發出，明日市區最低約11度，星期日低見9度。"
+      }
+    },
+    {
+      "id": "2026-12-25-customs-airport-cannabis",
+      "published_at": "2026-12-25T18:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "drugs",
+        "cannabis",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-customs-airport-cannabis.json",
+      "en": {
+        "headline": "Customs seize 18.4 kg of cannabis from three airport passengers",
+        "dek": "Officers detected three cases over two days involving travellers from Bangkok, with a total estimated value of about HK$3.9 million."
+      },
+      "zh": {
+        "headline": "海關機場三宗入境案件檢約18.4公斤希懷大麻花",
+        "dek": "两日內偵破三宗來自曼谷的旅客案件，總估值約390萬元。"
+      }
+    },
+    {
+      "id": "2026-12-25-lifestyle-hospitals-christmas-children",
+      "published_at": "2026-12-25T18:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "hospitals",
+        "children",
+        "health"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-lifestyle-hospitals-christmas-children.json",
+      "en": {
+        "headline": "Children's hospitals hold Christmas parades and parties for young patients",
+        "dek": "Staff at Duchess of Kent Children's Hospital and Hong Kong Children's Hospital organised festive activities including Santa visits and a Christmas village."
+      },
+      "zh": {
+        "headline": "兩所兒童醫院聖誕節為病童舉辦巡遊及派對",
+        "dek": "大口環根德公爵夫人兒童醫院及香港兒童醫院醫護化身聖誕老人探訪，並設聖誕村莊。"
+      }
+    },
+    {
+      "id": "2026-12-25-lion-rock-missing-man-found",
+      "published_at": "2026-12-25T18:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "police",
+        "missing-person",
+        "lion-rock",
+        "wong-tai-sin",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-lion-rock-missing-man-found.json",
+      "en": {
+        "headline": "Missing 76-year-old man found dead on Lion Rock after eight days",
+        "dek": "Rescue teams located Lam Yui-tong on the hillside around noon on Christmas Day; he was certified dead at the scene."
+      },
+      "zh": {
+        "headline": "失蹤8日七旬翁聖誕日於獅子山尋回 證實死亡",
+        "dek": "救援人員中午時分在山坡發現林銳唐，當場證實不治。"
+      }
+    },
     {
       "id": "2026-12-25-airport-apron-minibus-accident",
       "published_at": "2026-12-25T16:30:00+08:00",
@@ -1997,52 +2088,6 @@
       "zh": {
         "headline": "恒指收升15點報22230點 科技股大跌",
         "dek": "恒生指數收報22230.68點，升0.07%，恒生科技指數則跌2.66%，市場關注美國晶片管制。"
-      }
-    },
-    {
-      "id": "2026-12-22-epd-msw-disposal-2025",
-      "published_at": "2026-12-22T16:30:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "environment",
-        "waste",
-        "epd",
-        "recycling",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-epd-msw-disposal-2025.json",
-      "en": {
-        "headline": "Municipal solid waste disposal falls for fourth year as recovery rate rises",
-        "dek": "The Environmental Protection Department said 2025 daily disposal averaged 10,326 tonnes, down 1.8 percent, with per capita rate at 1.38 kilograms and recovery up to 35 percent."
-      },
-      "zh": {
-        "headline": "都市固體廢物處置量連續四年下跌 回收率升至35%",
-        "dek": "環保署公布2025年統計，每日平均處置量10326公噸，按年跌1.8%，人均1.38公斤，整體回收率由34%升至35%。"
-      }
-    },
-    {
-      "id": "2026-12-22-sfc-cybersecurity-circulars-brokers",
-      "published_at": "2026-12-22T16:30:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "cybersecurity",
-        "sfc",
-        "brokers",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-sfc-cybersecurity-circulars-brokers.json",
-      "en": {
-        "headline": "Securities regulator orders brokers to patch systems after unauthorised trades",
-        "dek": "The SFC issued circulars requiring licensed firms to apply security updates by Thursday after reports of unauthorised transactions linked to a Microsoft vulnerability."
-      },
-      "zh": {
-        "headline": "證監會要求券商周四前修補系統 因應未經授權交易",
-        "dek": "證監會發出通函，要求持牌法團最遲周四完成安全更新，此前有券商報告客戶帳戶出現未經授權交易，部分或與微軟漏洞有關。"
       }
     }
   ]
