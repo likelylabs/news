@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-25T12:10:19+08:00",
+  "generated_at": "2026-12-25T14:15:57+08:00",
   "live_window_hours": 72,
-  "count": 95,
+  "count": 90,
   "articles": [
+    {
+      "id": "2026-12-25-east-kowloon-drink-driving-operation",
+      "published_at": "2026-12-25T14:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "drink-driving",
+        "east-kowloon",
+        "christmas",
+        "traffic"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-east-kowloon-drink-driving-operation.json",
+      "en": {
+        "headline": "East Kowloon police arrest three men in Christmas drink-driving checks",
+        "dek": "More than 1,400 drivers were breath-tested in Wong Tai Sin and Sau Mau Ping; four modified motorcycles were also seized."
+      },
+      "zh": {
+        "headline": "東九龍警方聖誕「追捕者」行動拘捕三名酒後駕駛男子",
+        "dek": "黃大仙及秀茂坪區向逾1400名司機進行酒精呼氣測試，另扣留四輛懷疑非法改裝電單車。"
+      }
+    },
+    {
+      "id": "2026-12-25-john-lee-christmas-childcare",
+      "published_at": "2026-12-25T14:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "government",
+        "childcare",
+        "christmas",
+        "john-lee"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-john-lee-christmas-childcare.json",
+      "en": {
+        "headline": "John Lee pledges stronger childcare support after Christmas gathering",
+        "dek": "The Chief Executive hosted families and youth at Government House and said the government would keep building a better support network for parents and young people."
+      },
+      "zh": {
+        "headline": "李家超禮賓府與家庭慶祝聖誕 承諾加強育兒及青少年支援",
+        "dek": "行政長官邀請幼兒中心家庭及青年到禮賓府過節，表示政府會繼續與各界構建更完善的支援網絡。"
+      }
+    },
+    {
+      "id": "2026-12-25-tsim-sha-tsui-bar-attack",
+      "published_at": "2026-12-25T14:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "assault",
+        "tsim-sha-tsui",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-tsim-sha-tsui-bar-attack.json",
+      "en": {
+        "headline": "Man injured in early-morning attack outside Tsim Sha Tsui bar",
+        "dek": "A 19-year-old was taken to hospital with head and hand injuries after being assaulted near Hau Fook Street; no arrests have been made."
+      },
+      "zh": {
+        "headline": "尖沙咀厚福街酒吧外男子遇襲受傷 警方調查中",
+        "dek": "一名19歲男子清晨離開酒吧時遭襲，頭部及右手受傷清醒送院，暫未有人被捕。"
+      }
+    },
     {
       "id": "2026-12-25-childhood-flu-encephalitis-cases",
       "published_at": "2026-12-25T12:10:00+08:00",
@@ -1977,190 +2044,6 @@
       "zh": {
         "headline": "私隱專員：資料外洩罰款會考慮規模及已採取措施",
         "dek": "鍾麗玲表示，建議修訂下的行政罰款會考慮外洩規模、機構大小及過往已採取的保障措施。"
-      }
-    },
-    {
-      "id": "2026-12-22-dh-oral-product-warning",
-      "published_at": "2026-12-22T14:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "department-of-health",
-        "medicine",
-        "sham-shui-po",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-dh-oral-product-warning.json",
-      "en": {
-        "headline": "Health Department warns against oral product containing undeclared drugs",
-        "dek": "Tests found diclofenac, phenylbutazone and prednisone acetate in a product sold in Sham Shui Po; two people were arrested on Monday."
-      },
-      "zh": {
-        "headline": "衛生署警告含未標示受管制藥物的口服產品",
-        "dek": "化驗發現深水埗售賣產品含雙氯芬酸、保泰松及醋酸潑尼松；周一拘捕兩人。"
-      }
-    },
-    {
-      "id": "2026-12-22-infrastructure-green-bond-reports",
-      "published_at": "2026-12-22T14:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "bonds",
-        "finance",
-        "green",
-        "infrastructure"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-infrastructure-green-bond-reports.json",
-      "en": {
-        "headline": "Government releases 2026 infrastructure and green bond reports",
-        "dek": "The Financial Services and the Treasury Bureau said about HK$229.3 billion in infrastructure bonds and HK$278 billion in green bonds had been issued by March."
-      },
-      "zh": {
-        "headline": "政府發布2026年基建債及綠債報告",
-        "dek": "財經事務及庫務局表示，截至今年三月已發行約2293億港元等值基建債及2780億港元等值綠債。"
-      }
-    },
-    {
-      "id": "2026-12-22-lifestyle-cuckoo-mountain-opera",
-      "published_at": "2026-12-22T14:15:00+08:00",
-      "updated_at": "2026-12-22T14:20:00+08:00",
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "opera",
-        "sha-tin",
-        "lcsd",
-        "performance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-lifestyle-cuckoo-mountain-opera.json",
-      "en": {
-        "headline": "Cantonese opera Cuckoo Mountain stages at Sha Tin Town Hall tonight",
-        "dek": "The Leisure and Cultural Services Department lists the performance by Kam Yuk Tong Cantonese Opera Troupe for 7.15pm at the auditorium, with tickets from HK$180."
-      },
-      "zh": {
-        "headline": "粵劇《杜鵃山》今晚沙田大會堂上演",
-        "dek": "康文署節目表顯示，金玉堂粵劇團的演出於晚上七時十五分在演奏廳舉行，票價由180港元起。"
-      }
-    },
-    {
-      "id": "2026-12-22-christmas-border-arrangements",
-      "published_at": "2026-12-22T12:20:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "christmas",
-        "border",
-        "mtr",
-        "travel"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-christmas-border-arrangements.json",
-      "en": {
-        "headline": "Officials urge early planning for Christmas cross-boundary travel",
-        "dek": "The festival arrangements working group said land border points will be busier before and after the holiday, with the inbound peak expected on Sunday afternoon."
-      },
-      "zh": {
-        "headline": "節慶工作小組籲聖誕前後及早計劃跨境行程",
-        "dek": "由政務司司長領導的跨部門工作小組表示，聖誕假期前後陸路口岸人車流將明顯增加，回港高峰預期在周日下午至傍晚。"
-      }
-    },
-    {
-      "id": "2026-12-22-education-primary-merger-scheme",
-      "published_at": "2026-12-22T12:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "education",
-        "schools",
-        "education-bureau",
-        "primary",
-        "merger"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-education-primary-merger-scheme.json",
-      "en": {
-        "headline": "Education Bureau details primary school merger scheme with up to HK$5 million support",
-        "dek": "Aided and Direct Subsidy Scheme primary schools may merge under the Confluence and Elevation project, with one-off grants, matching funds and possible two-campus operation."
-      },
-      "zh": {
-        "headline": "教育局公布小學滙流升級計劃 最高可獲500萬元支援",
-        "dek": "資助及直資小學可申請合併，獲一筆過津貼、配對基金，並在充分理據下考慮一校兩舍安排。"
-      }
-    },
-    {
-      "id": "2026-12-22-lantau-tung-chung-collision",
-      "published_at": "2026-12-22T12:20:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "accident",
-        "lantau",
-        "tung-chung",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-lantau-tung-chung-collision.json",
-      "en": {
-        "headline": "Woman dies and four injured in Lantau car and van collision",
-        "dek": "Police said a female passenger in a light goods vehicle died after a crash near Pak Kung Au on Tung Chung Road at about 8am on Tuesday."
-      },
-      "zh": {
-        "headline": "東涌道車禍女乘客不治 四人受傷",
-        "dek": "警方表示，周二早上約八時，東涌道近伯公坳一輛輕型貨車與私家車相撞，輕型貨車女乘客送北大嶼山醫院後不治。"
-      }
-    },
-    {
-      "id": "2026-12-22-lifestyle-stanley-christmas-market",
-      "published_at": "2026-12-22T12:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "stanley",
-        "market",
-        "festival"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-lifestyle-stanley-christmas-market.json",
-      "en": {
-        "headline": "Stanley Plaza Christmas market returns with music theme and later hours",
-        "dek": "The free Up Beat by the Sea market runs on 18 to 20 and 24 to 27 December from noon to 9pm, with more than 100 stalls and free shuttle buses."
-      },
-      "zh": {
-        "headline": "赤柱廣場聖誕市集以音樂為主題 延長至晚上九時",
-        "dek": "免費的「Up Beat by the Sea」市集於十二月十八至二十日及二十四至二十七日中午至晚上九時舉行，設逾百個攤檔及免費穿梭巴士。"
-      }
-    },
-    {
-      "id": "2026-12-22-lifestyle-john-lee-winter-solstice",
-      "published_at": "2026-12-22T12:16:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "winter-solstice",
-        "john-lee",
-        "festival",
-        "family"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-lifestyle-john-lee-winter-solstice.json",
-      "en": {
-        "headline": "Chief Executive wishes residents a happy Winter Solstice",
-        "dek": "John Lee said the day reminds people to slow down and value time with family and friends as 2026 draws to a close."
-      },
-      "zh": {
-        "headline": "行政長官祝願市民冬至快樂",
-        "dek": "李家超表示，冬至提醒大家放慢腳步，珍惜與親友相聚的時光，帶着好心情迎接新一年。"
       }
     }
   ]
