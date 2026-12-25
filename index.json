@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-25T22:11:43+08:00",
+  "generated_at": "2026-12-26T00:03:41+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-26-christmas-day-border-crossings-9pm",
+      "published_at": "2026-12-26T00:03:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "immigration",
+        "border",
+        "christmas",
+        "travel",
+        "cross-boundary"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-christmas-day-border-crossings-9pm.json",
+      "en": {
+        "headline": "Christmas Day border crossings top 1.14 million by 9pm",
+        "dek": "Immigration Department figures show more than 745,000 outbound journeys, including 627,000 by Hong Kong residents, with Luohu the busiest control point."
+      },
+      "zh": {
+        "headline": "聖誕日截至晚上9時各口岸出入境逾114萬人次",
+        "dek": "入境處數字顯示出境約74.6萬人次，其中香港居民佔逾62.6萬，羅湖最繁忙。"
+      }
+    },
+    {
+      "id": "2026-12-26-lifestyle-stanley-christmas-market-boxing-day",
+      "published_at": "2026-12-26T00:03:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "stanley",
+        "market",
+        "boxing-day"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-lifestyle-stanley-christmas-market-boxing-day.json",
+      "en": {
+        "headline": "Stanley Plaza Christmas Market continues on Boxing Day",
+        "dek": "The free seaside market runs from noon to 9pm on December 26 with more than 100 stalls, free shuttle buses from Admiralty and live music."
+      },
+      "zh": {
+        "headline": "赤柱廣場聖誕市集節禮日繼續開放",
+        "dek": "免費海濱市集12月26日中午至晚上9時舉行，設逾百個攤檔，金鐘有免費穿梭巴士及現場音樂。"
+      }
+    },
     {
       "id": "2026-12-25-catering-christmas-turnover-670m",
       "published_at": "2026-12-25T22:15:00+08:00",
@@ -1972,121 +2018,6 @@
       "zh": {
         "headline": "勞力士香港通知客戶十二月初系統遭未授權存取",
         "dek": "公司表示十二月上旬得悉系統遭未經授權存取，可能涉及個人資料，目前無跡象顯示資料被不當使用。"
-      }
-    },
-    {
-      "id": "2026-12-23-had-recruitment-email-privacy",
-      "published_at": "2026-12-23T00:03:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "privacy",
-        "home-affairs",
-        "data-breach",
-        "government",
-        "pcpd"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-had-recruitment-email-privacy.json",
-      "en": {
-        "headline": "Home Affairs Department apologises after recruitment emails show other applicants'…",
-        "dek": "The department said some confirmation emails sent on Tuesday morning for non-civil service contract posts improperly displayed other recipients' email addresses and has reported the matter to the privacy commissioner."
-      },
-      "zh": {
-        "headline": "民政總署招聘電郵誤顯其他申請人地址 已致歉並通報私隱公署",
-        "dek": "署方表示，周二早上就非公務員合約行政助理職位發出的部分確認電郵不當地顯示其他收件人電郵地址，已即日致歉並通報個人資料私隱專員公署。"
-      }
-    },
-    {
-      "id": "2026-12-23-lifestyle-aia-carnival-opening",
-      "published_at": "2026-12-23T00:03:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "carnival",
-        "central",
-        "christmas",
-        "events"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-lifestyle-aia-carnival-opening.json",
-      "en": {
-        "headline": "AIA Carnival opens at Central Harbourfront with later hours after shipping delays",
-        "dek": "The organiser said the event opened at 5pm on Tuesday and will open at 3pm on Wednesday and noon on Thursday while final safety checks on rides continue."
-      },
-      "zh": {
-        "headline": "友邦嘉年華中環海濱開幕 因運輸延誤調整開放時間",
-        "dek": "主辦單位表示，嘉年華周二下午五時開放，周三下午三時、周四中午十二時才開放，以便完成機動遊戲安全檢查。"
-      }
-    },
-    {
-      "id": "2026-12-23-mid-levels-car-park-plunge",
-      "published_at": "2026-12-23T00:03:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "accident",
-        "crash",
-        "mid-levels",
-        "police",
-        "fire"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-mid-levels-car-park-plunge.json",
-      "en": {
-        "headline": "Driver dies after car plunges from Mid-Levels car park onto Robinson Road",
-        "dek": "Police said a private car crashed through a wall at Pacific Heights on Old Peak Road at about 7.45am on Tuesday, overturned and caught fire, killing the driver."
-      },
-      "zh": {
-        "headline": "半山停車場私家車墮羅便臣道 司機死亡",
-        "dek": "警方表示，周二早上約七時四十五分，舊山頂道柏詩苑停車場一輛私家車撞穿圍牆墮下羅便臣道，翻側起火，司機不治。"
-      }
-    },
-    {
-      "id": "2026-12-22-fehd-nam-shan-poultry",
-      "published_at": "2026-12-22T22:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "food",
-        "health",
-        "sham-shui-po",
-        "fehd",
-        "poultry"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-fehd-nam-shan-poultry.json",
-      "en": {
-        "headline": "Food hygiene officers seize 19 live chickens kept overnight in Sham Shui Po",
-        "dek": "The Food and Environmental Hygiene Department arrested a 67-year-old licensee after finding the birds at a Nam Shan Estate shop in breach of overnight storage rules."
-      },
-      "zh": {
-        "headline": "食環署南山邨新鮮糧食店搜獲19隻過夜活雞 持牌人被捕",
-        "dek": "食物環境衞生署在石砢尾南山商場一間持牌店突擊行動，拘捕67歲持牌人，案件明年一月六日西九龍裁判法院審理。"
-      }
-    },
-    {
-      "id": "2026-12-22-tung-chung-driver-arrest",
-      "published_at": "2026-12-22T22:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "accident",
-        "arrest",
-        "crash",
-        "lantau",
-        "tung-chung"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-tung-chung-driver-arrest.json",
-      "en": {
-        "headline": "Driver arrested after fatal Tung Chung Road crash that killed woman",
-        "dek": "Police said the 76-year-old light goods vehicle driver was held on suspicion of dangerous driving causing death following the morning collision that left one dead and five injured."
-      },
-      "zh": {
-        "headline": "東涌道致命車禍 輕型貨車司機涉危駕引致他人死亡被捕",
-        "dek": "警方表示，76歲輕型貨車司機因涉嫌危險駕駛引致他人死亡被拘捕，今早車禍造成一死五傷，包括一名6歲男童。"
       }
     }
   ]
