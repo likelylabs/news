@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-25T04:19:11+08:00",
+  "generated_at": "2026-12-25T08:06:50+08:00",
   "live_window_hours": 72,
-  "count": 98,
+  "count": 92,
   "articles": [
+    {
+      "id": "2026-12-25-lifestyle-central-winter-town-christmas",
+      "published_at": "2026-12-25T08:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "central",
+        "event",
+        "statue-square"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-25/2026-12-25-lifestyle-central-winter-town-christmas.json",
+      "en": {
+        "headline": "Central Christmas Town opens with extended hours on Christmas Day",
+        "dek": "The free WinterFest attraction at Statue Square Gardens runs from 11am to 1:30am, centred on a 22-metre tree with evening light shows on surrounding buildings."
+      },
+      "zh": {
+        "headline": "中環聖誕天地聖誕節延長開放時間至凌晨",
+        "dek": "旅發局皇后像廣場聖誕天地今日上午11時開放至凌晨1時30分，免費入場，以高22米聖誕樹為主，晚間有周辺大廈光影表演。"
+      }
+    },
     {
       "id": "2026-12-25-cold-front-christmas-weekend",
       "published_at": "2026-12-25T04:20:00+08:00",
@@ -2068,166 +2091,6 @@
       "zh": {
         "headline": "沙田澤祥街小巴撞欄 十四名乘客受傷送院",
         "dek": "周二上午九時十四分，一輚綠巴專線小巴於沙田澤祥街迴旋處失控撞欄，十四名乘客受傷送院。"
-      }
-    },
-    {
-      "id": "2026-12-22-cold-weather-warning-morning-update",
-      "published_at": "2026-12-22T08:05:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "observatory",
-        "cold-weather",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-cold-weather-warning-morning-update.json",
-      "en": {
-        "headline": "Cold Weather Warning continues as New Territories temperatures fall below 12C",
-        "dek": "The Observatory said the warning issued on 19 December remains in force, with this morning's readings in the New Territories generally under 12 degrees."
-      },
-      "zh": {
-        "headline": "寒冷天氣警告持續生效 今早新界氣溫普遍降至12度以下",
-        "dek": "天文台表示12月19日發出的寒冷天氣警告仍然生效，今早新界氣溫普遍下降至12度以下。"
-      }
-    },
-    {
-      "id": "2026-12-22-cpi-november-2-2-percent",
-      "published_at": "2026-12-22T08:05:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "business",
-        "cpi",
-        "inflation",
-        "statistics",
-        "census"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-cpi-november-2-2-percent.json",
-      "en": {
-        "headline": "Consumer prices rise 2.2 percent in November, underlying inflation 2.1 percent",
-        "dek": "The Census and Statistics Department said the composite CPI increase matched October's rate, while underlying inflation edged up slightly after excluding one-off relief measures."
-      },
-      "zh": {
-        "headline": "11月綜合消費物價指數按年升2.2% 基本通脹率2.1%",
-        "dek": "政府統計處公布，綜合消費物價指數升幅與10月相同，剔除一次性紓困措施後基本通脹率略高於上月。"
-      }
-    },
-    {
-      "id": "2026-12-22-tsim-sha-tsui-fake-id-arrest",
-      "published_at": "2026-12-22T08:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "tsim-sha-tsui",
-        "arrest",
-        "fake-id"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-tsim-sha-tsui-fake-id-arrest.json",
-      "en": {
-        "headline": "Police arrest mainland man over suspected fake ID at Tsim Sha Tsui bank",
-        "dek": "Officers detained a 29-year-old man on suspicion of using a false instrument after bank staff reported him at a Fubon branch on Cameron Road."
-      },
-      "zh": {
-        "headline": "警方尖沙咀銀行拘捕內地男子 涉嫌行使虛假文書",
-        "dek": "銀行職員發現男子出示懷疑虛假文件後報警，警方在金馬倫道富邦銀行分行拘捕一名29歲男子。"
-      }
-    },
-    {
-      "id": "2026-12-22-tuen-mun-restaurant-dispute",
-      "published_at": "2026-12-22T08:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "community",
-        "tuen-mun",
-        "police",
-        "dispute",
-        "restaurant"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-tuen-mun-restaurant-dispute.json",
-      "en": {
-        "headline": "Police classify Tuen Mun restaurant incident as dispute after video circulates",
-        "dek": "Officers said no one was injured after a diner and staff filed reports following a confrontation outside a Fu Tai Estate shopping centre restaurant on Monday evening."
-      },
-      "zh": {
-        "headline": "屯門富泰商場酒樓爭執 警方列作糾紛案處理",
-        "dek": "警方表示，周一晚上接獲食客及職員雙方報案，到場後確認無人受傷，案件列作糾紛處理。"
-      }
-    },
-    {
-      "id": "2026-12-22-lifestyle-aia-carnival-hours",
-      "published_at": "2026-12-22T04:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "carnival",
-        "central",
-        "christmas",
-        "family"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-lifestyle-aia-carnival-hours.json",
-      "en": {
-        "headline": "AIA Carnival delays midweek openings for extra safety tests",
-        "dek": "The Central Harbourfront event opens as planned at 5pm today, but Wednesday and Thursday start later so more rides can clear inspections after shipping delays."
-      },
-      "zh": {
-        "headline": "友邦嘉年華周三周四延遲開放 以便完成額外安全測試",
-        "dek": "中環海濱活動今日下午五時如期開幕，但周三及周四開場時間押後，讓更多機動遊戲完成檢查。"
-      }
-    },
-    {
-      "id": "2026-12-22-tai-po-sheung-shui-vice-arrests",
-      "published_at": "2026-12-22T04:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "tai-po",
-        "sheung-shui",
-        "immigration"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-tai-po-sheung-shui-vice-arrests.json",
-      "en": {
-        "headline": "Police and Immigration arrest 12 mainland women in Tai Po and Sheung Shui",
-        "dek": "The women, aged 19 to 46 and holding two-way permits, were detained on suspicion of breaching conditions of stay during an anti-vice operation."
-      },
-      "zh": {
-        "headline": "警方聯同入境處大埔上水掃黃拘捕12名內地女子",
-        "dek": "12名持雙程證、年齡介乎19至46歲的女子涉嫌違反逗留條件被捕，行動代號燴石。"
-      }
-    },
-    {
-      "id": "2026-12-22-yau-tsim-gambling-arrests",
-      "published_at": "2026-12-22T04:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "yau-tsim",
-        "gambling",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-22/2026-12-22-yau-tsim-gambling-arrests.json",
-      "en": {
-        "headline": "Police arrest three in Yau Tsim illegal gambling operation",
-        "dek": "A 58-year-old woman was held on suspicion of managing a gambling establishment, police said, with two others arrested for gambling."
-      },
-      "zh": {
-        "headline": "警方油尖反非法賭博行動拘捕三人",
-        "dek": "一名58歲女子涉嫌管理賭博場所被捕，另兩人涉嫌在賭博場所內賭博，警方表示。"
       }
     }
   ]
