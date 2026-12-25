@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-26T02:03:19+08:00",
+  "generated_at": "2026-12-26T04:17:36+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 89,
   "articles": [
+    {
+      "id": "2026-12-26-lifestyle-kai-tak-paws-pier",
+      "published_at": "2026-12-26T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "pets",
+        "christmas",
+        "kai-tak",
+        "market"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-lifestyle-kai-tak-paws-pier.json",
+      "en": {
+        "headline": "Pet Christmas carnival opens restricted apron at Kai Tak Cruise Terminal",
+        "dek": "The four-day PAWS AT THE PIER event runs noon to 10pm through December 27 with free pet-friendly ferry and shuttle services."
+      },
+      "zh": {
+        "headline": "啟德郵輪碼頭人寵聖誕嘉年華開放平日禁區",
+        "dek": "「PAWS AT THE PIER」一連四日中午至晚上十時舉行，設免費寵物友善渡輪及穿梭巴士。"
+      }
+    },
     {
       "id": "2026-12-26-yau-ma-tei-fruit-market-water-main",
       "published_at": "2026-12-26T02:02:00+08:00",
@@ -1995,52 +2018,6 @@
       "zh": {
         "headline": "《香港印象》年終市集及主題展覽在藝穗會舉行至周六",
         "dek": "年華百貨企劃於藝穗會舉辦市集及城市文字主題展覽，12月22至26日開放，入場費100元包括工作坊體驗及飲品一杯。"
-      }
-    },
-    {
-      "id": "2026-12-23-christmas-cold-front-forecast",
-      "published_at": "2026-12-23T02:10:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "christmas",
-        "cold-front",
-        "forecast"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-christmas-cold-front-forecast.json",
-      "en": {
-        "headline": "Observatory expects cold front on Christmas Day with weekend chill",
-        "dek": "Temperatures will rise to around 23 degrees on Christmas Eve before falling appreciably after a cold front crosses southern China, with urban lows near 10 degrees on Sunday."
-      },
-      "zh": {
-        "headline": "天文台預計聖誕節冷鋒橫過華南 週末氣溫顯著下降",
-        "dek": "天文台表示，平安夜氣溫可回升至約23度，聖誕節冷鋒橫過後氣溫顯著下降，週日市區最低約10度。"
-      }
-    },
-    {
-      "id": "2026-12-23-rolex-hk-data-notice",
-      "published_at": "2026-12-23T02:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "privacy",
-        "data-breach",
-        "business",
-        "rolex",
-        "cybersecurity"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-rolex-hk-data-notice.json",
-      "en": {
-        "headline": "Rolex Hong Kong notifies customers of early December system access",
-        "dek": "The company said it learned of unauthorised access in early December that may involve personal data, with no sign of misuse so far."
-      },
-      "zh": {
-        "headline": "勞力士香港通知客戶十二月初系統遭未授權存取",
-        "dek": "公司表示十二月上旬得悉系統遭未經授權存取，可能涉及個人資料，目前無跡象顯示資料被不當使用。"
       }
     }
   ]
