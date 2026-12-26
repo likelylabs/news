@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-26T14:13:31+08:00",
+  "generated_at": "2026-12-26T16:27:06+08:00",
   "live_window_hours": 72,
-  "count": 85,
+  "count": 81,
   "articles": [
+    {
+      "id": "2026-12-26-christmas-visitors-first-two-days",
+      "published_at": "2026-12-26T16:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "tourism",
+        "immigration",
+        "christmas",
+        "visitors",
+        "border"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-christmas-visitors-first-two-days.json",
+      "en": {
+        "headline": "Hong Kong welcomes over 331,000 visitors in first two days of Christmas holiday",
+        "dek": "Immigration figures show arrivals rose 18 per cent from last year, with mainland Chinese visitors up 22 per cent, while outbound trips by residents were slightly lower."
+      },
+      "zh": {
+        "headline": "聖誕假期首兩日訪港旅客逾33.1萬人次 按年升18%",
+        "dek": "入境處數字顯示，首兩日訪港人次較去年同期上升18%，其中內地旅客增22%；本港居民出境人次則略減。"
+      }
+    },
+    {
+      "id": "2026-12-26-yuen-long-village-house-burglary",
+      "published_at": "2026-12-26T16:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "burglary",
+        "yuen-long",
+        "christmas",
+        "crime"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-yuen-long-village-house-burglary.json",
+      "en": {
+        "headline": "Thieves prise open door of Yuen Long village house on Christmas night",
+        "dek": "Police said a 20-year-old woman reported the burglary at about 10pm after finding jewellery, cash and foreign currency worth about HK$130,000 missing."
+      },
+      "zh": {
+        "headline": "元朗大樹下村屋聖誕夜遭攪門爆竊 失珠寶現金約8幣13萬",
+        "dek": "警方指一名20歲女住戶晚上約10時報案，發現大門被攪開，屋內有搜掠痕跡，失總值約13萬元珠寶首飾、現金及外幣。"
+      }
+    },
     {
       "id": "2026-12-26-customs-lo-wu-endangered-turtles",
       "published_at": "2026-12-26T14:25:00+08:00",
@@ -1787,144 +1833,6 @@
       "zh": {
         "headline": "市建局希望加快市區更新 明年主力檢討收購政策",
         "dek": "行政總監蔡宏興表示，發展局局長多次提及要檢討收購補償政策，這亦是明年主要工作；石硤尾大坑西新邨重建按計劃推進。"
-      }
-    },
-    {
-      "id": "2026-12-23-gba-data-platforms-linkage",
-      "published_at": "2026-12-23T16:26:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hkma",
-        "greater-bay-area",
-        "data",
-        "finance",
-        "cross-boundary"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-gba-data-platforms-linkage.json",
-      "en": {
-        "headline": "Shenzhen-Hong Kong and Guangdong-Macao data platforms officially linked",
-        "dek": "The Hong Kong Monetary Authority welcomed the linkage that covers all 11 Greater Bay Area cities and has already facilitated over 60,000 uses and HK$2.6 billion in loans."
-      },
-      "zh": {
-        "headline": "深港與粵澳跨境數據驗證平台正式接通",
-        "dek": "金管局歡迎平台接通，服務覆蓋大灣區全部十一個城市，深港平台至今使用逾六萬次並促成二十六億港元貸款。"
-      }
-    },
-    {
-      "id": "2026-12-23-tseung-kwan-o-crane-death",
-      "published_at": "2026-12-23T16:26:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "accident",
-        "construction",
-        "tseung-kwan-o",
-        "labour-department",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-tseung-kwan-o-crane-death.json",
-      "en": {
-        "headline": "Construction worker dies after being trapped by crane in Tseung Kwan O",
-        "dek": "Police said a male worker was certified dead at the scene after they were alerted around 1:30pm to a construction site on Pak Shing Kok Road."
-      },
-      "zh": {
-        "headline": "將軍澳地盤男工被起重機困住當場不治",
-        "dek": "警方表示，下午約一時半接報百勝角路地盤一名男工人被起重機困住，救援人員到場後證實該工人已死亡。"
-      }
-    },
-    {
-      "id": "2026-12-23-customs-counterfeit-guardian",
-      "published_at": "2026-12-23T14:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "counterfeit",
-        "electronics",
-        "trade-descriptions",
-        "logistics"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-customs-counterfeit-guardian.json",
-      "en": {
-        "headline": "Customs seize HK$7.2 million in suspected counterfeit electronics",
-        "dek": "Officers detected eight cases at local logistics firms and parcel centres during a three-week operation, with the goods believed destined for overseas markets."
-      },
-      "zh": {
-        "headline": "海關「護航者」行動檢獲約720萬元懷疑冒牌電子產品",
-        "dek": "行動於十一月三十日至十二月十八日進行，海關在多間本地物流公司及快件中心偵破八宗案件，相信貨物擬轉口海外。"
-      }
-    },
-    {
-      "id": "2026-12-23-ha-christmas-clinics",
-      "published_at": "2026-12-23T14:20:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "hospital-authority",
-        "clinics",
-        "christmas",
-        "health",
-        "flu"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-ha-christmas-clinics.json",
-      "en": {
-        "headline": "Hospital Authority to open 18 family medicine clinics over Christmas",
-        "dek": "The clinics will provide services from 25 to 27 December, with appointments available by phone, eHealth or the HA Go app, as the authority advises non-emergency patients to avoid accident and emergency departments."
-      },
-      "zh": {
-        "headline": "醫管局聖誕假期18間家庭醫學診所提供門診服務",
-        "dek": "十二月二十五至二十七日有十八間診所應診，市民可透過電話、醫健通或HA Go預約，非緊急病人應避免使用急症室。"
-      }
-    },
-    {
-      "id": "2026-12-23-immigration-holiday-crossings",
-      "published_at": "2026-12-23T14:20:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "immigration",
-        "border",
-        "christmas",
-        "transport",
-        "new-year"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-immigration-holiday-crossings.json",
-      "en": {
-        "headline": "Immigration expects 10.38 million crossings over Christmas and New Year",
-        "dek": "Land border traffic is projected to peak outbound on Christmas Day and inbound on 27 December, with special overnight arrangements at Lo Wu and Shenzhen Bay on New Year's Eve."
-      },
-      "zh": {
-        "headline": "入境處料聖誕及元旦假期約1038萬人次進出香港",
-        "dek": "陸路出境高峰預計聖誕日約76.9萬人次，入境高峰為十二月二十七日約74.4萬；除夕夜羅湖及深圳灣有特別通關安排。"
-      }
-    },
-    {
-      "id": "2026-12-23-lifestyle-aia-carnival-central",
-      "published_at": "2026-12-23T14:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "carnival",
-        "central",
-        "events",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-lifestyle-aia-carnival-central.json",
-      "en": {
-        "headline": "AIA Carnival returns to Central Harbourfront with new rides",
-        "dek": "The winter season event opened on 22 December at the Central Harbourfront Event Space under a Next Gen theme and runs until 21 February, featuring new attractions and a circus show."
-      },
-      "zh": {
-        "headline": "友邦嘉年華重返中環海濱 設全新機動遊戲",
-        "dek": "活動於十二月二十二日在中環海濱活動空間開幕，以Next Gen為主題，進行至明年二月二十一日，包括三款香港首度登場的遊樂設施。"
       }
     }
   ]
