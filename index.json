@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-26T18:08:44+08:00",
+  "generated_at": "2026-12-26T20:27:15+08:00",
   "live_window_hours": 72,
-  "count": 83,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-12-26-frost-warning-issued",
+      "published_at": "2026-12-26T20:30:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "frost",
+        "cold-weather",
+        "monsoon"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-frost-warning-issued.json",
+      "en": {
+        "headline": "Observatory issues Frost Warning for high ground and inland New Territories",
+        "dek": "The Hong Kong Observatory said ground frost is likely tomorrow morning on high ground or inland New Territories, with urban temperatures around 9°C under the intense winter monsoon."
+      },
+      "zh": {
+        "headline": "天文台發出霜凍警告 高地及新界內陸明早可能結霜",
+        "dek": "天文台表示受強烈冬季季候風影響，周日早上高地或新界內陸可能出現地面霜，市區最低氣溫約9度。"
+      }
+    },
+    {
+      "id": "2026-12-26-to-kwa-wan-building-fire",
+      "published_at": "2026-12-26T20:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire-services",
+        "to-kwa-wan",
+        "fire",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-to-kwa-wan-building-fire.json",
+      "en": {
+        "headline": "Firefighters extinguish blaze on upper floor of To Kwa Wan building",
+        "dek": "Fire Services said no one was injured after a unit on the top floor of a building on To Kwa Wan Road caught fire around 6pm, with the blaze put out in about half an hour."
+      },
+      "zh": {
+        "headline": "土瓜灣道大廈高層起火 消防約半小時救熄無人傷",
+        "dek": "消防處指傍晚約6時土瓜灣道唯一大廈頂樓單位起火，有報案人指懷疑垃圾桶起火，火勢約半小時撲滅。"
+      }
+    },
+    {
+      "id": "2026-12-26-tsim-sha-tsui-salisbury-road-collision",
+      "published_at": "2026-12-26T20:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "police",
+        "traffic-accident",
+        "tsim-sha-tsui",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-tsim-sha-tsui-salisbury-road-collision.json",
+      "en": {
+        "headline": "Four people injured after two private cars collide on Salisbury Road in Tsim Sha Tsui",
+        "dek": "Police said the vehicles were travelling westbound near a shopping centre around 2:49pm on Boxing Day when one stopped for a light and the following car hit it."
+      },
+      "zh": {
+        "headline": "尖沙咀梳士巴利道兩私家車相撞 四人受傷送院",
+        "dek": "警方指節禮日下午約2時49分，兩車沿梳士巴利道西行至商場對開時，前車因交通燈停下，後車撞上。"
+      }
+    },
+    {
+      "id": "2026-12-26-yuen-long-kam-tin-estate-burglary",
+      "published_at": "2026-12-26T20:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "burglary",
+        "yuen-long",
+        "christmas"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-yuen-long-kam-tin-estate-burglary.json",
+      "en": {
+        "headline": "Thieves prise open door and safe at Yuen Long estate flat, take goods worth about HK$1…",
+        "dek": "Police said a woman reported the burglary at a Kam Tin flat on Boxing Day after finding the lock and an internal safe damaged, with cash, a watch and jewellery missing."
+      },
+      "zh": {
+        "headline": "元朗錦田屋苑單位遭撬門爆竈 夾萬被撬失約百萬元財物",
+        "dek": "警方指一名女子於節禮日報案，發現胞弟位於錦河路單位門鎖及房間夾萬被撬毀，現金、名錶及首飾失竊。"
+      }
+    },
     {
       "id": "2026-12-26-sunday-return-peak-transport",
       "published_at": "2026-12-26T18:10:00+08:00",
@@ -1763,121 +1851,6 @@
       "zh": {
         "headline": "衞生防護中心指本港已進入冬季流感季節",
         "dek": "流感活躍程度連續四星期上升，檢測陽性比率及公立醫院入院率均高於基線，中心呼籲未接種的高危人士盡快接種季節性流感疫苗。"
-      }
-    },
-    {
-      "id": "2026-12-23-cathay-fuel-surcharge-cut",
-      "published_at": "2026-12-23T18:09:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "cathay",
-        "airline",
-        "fuel",
-        "surcharge",
-        "travel"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-cathay-fuel-surcharge-cut.json",
-      "en": {
-        "headline": "Cathay Pacific to cut fuel surcharges by up to 18 percent from 1 January",
-        "dek": "Long-haul surcharges fall from HK$1,191 to HK$975, short-haul from HK$257 to HK$210, while mainland China routes stay unchanged."
-      },
-      "zh": {
-        "headline": "國泰明年一月一日起下調燃油附加費最多約18%",
-        "dek": "長途航班由1191元減至975元，短途由257元減至210元，往返內地維持不變。"
-      }
-    },
-    {
-      "id": "2026-12-23-customs-endangered-turtles-parcel",
-      "published_at": "2026-12-23T18:09:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "endangered",
-        "turtles",
-        "smuggling",
-        "airport"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-customs-endangered-turtles-parcel.json",
-      "en": {
-        "headline": "Customs seize six suspected endangered live turtles in US parcel",
-        "dek": "Officers found the turtles, estimated worth about HK$17,000, inside a package declared as men’s trousers; the case has been referred to the Agriculture, Fisheries and Conservation Department."
-      },
-      "zh": {
-        "headline": "海關在美國進口包裹檢獲六隻懷疑瀕危活龜",
-        "dek": "包裹報稱載有男裝長褲，檢獲活龜估計市值約1.7萬元，案件已轉交漁農自然護理署跟進。"
-      }
-    },
-    {
-      "id": "2026-12-23-hang-seng-close-up",
-      "published_at": "2026-12-23T18:09:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "market",
-        "tech",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-hang-seng-close-up.json",
-      "en": {
-        "headline": "Hang Seng Index closes up 362 points at 22593",
-        "dek": "The benchmark rose 1.63 percent on the fourth consecutive up day, with turnover near HK$182.6 billion and gains led by technology and financial stocks."
-      },
-      "zh": {
-        "headline": "恒生指數高收362點報22593",
-        "dek": "恒指連升第四日，收市升1.63%，成交近1826億元，科技及金融股帶動大市。"
-      }
-    },
-    {
-      "id": "2026-12-23-mtr-overnight-christmas-eve",
-      "published_at": "2026-12-23T18:09:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "mtr",
-        "christmas",
-        "overnight",
-        "transport",
-        "traffic"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-mtr-overnight-christmas-eve.json",
-      "en": {
-        "headline": "MTR to run overnight services on most lines tomorrow for Christmas Eve",
-        "dek": "Overnight trains will operate on most lines excluding the Airport Express, Disneyland Resort Line and part of the East Rail, with phased road closures in Central, Tsim Sha Tsui and West Kowloon from 2pm."
-      },
-      "zh": {
-        "headline": "港鐵明天大部分路線提供通宵服務應付平安夜",
-        "dek": "除機場快線、迪士尼線及東鐵線上水至落馬洲或羅湖段外，明天將有通宵服務；中環、尖沙咀及西九明天下午二時起分階段封路。"
-      }
-    },
-    {
-      "id": "2026-12-23-ura-accelerate-urban-renewal",
-      "published_at": "2026-12-23T18:09:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "ura",
-        "urban-renewal",
-        "housing",
-        "development",
-        "shek-kip-mei"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-ura-accelerate-urban-renewal.json",
-      "en": {
-        "headline": "URA aims to speed up urban renewal and review acquisition policy next year",
-        "dek": "Managing director Victor So said reviewing acquisition compensation, as flagged by the Development Secretary, will be a main focus, while the Shek Kip Mei Tai Hang Sai Estate project proceeds as planned."
-      },
-      "zh": {
-        "headline": "市建局希望加快市區更新 明年主力檢討收購政策",
-        "dek": "行政總監蔡宏興表示，發展局局長多次提及要檢討收購補償政策，這亦是明年主要工作；石硤尾大坑西新邨重建按計劃推進。"
       }
     }
   ]
