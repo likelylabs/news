@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-26T10:12:44+08:00",
+  "generated_at": "2026-12-26T12:10:49+08:00",
   "live_window_hours": 72,
-  "count": 88,
+  "count": 87,
   "articles": [
+    {
+      "id": "2026-12-26-sau-mau-ping-taxi-pedestrian",
+      "published_at": "2026-12-26T12:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "police",
+        "traffic-accident",
+        "sau-mau-ping",
+        "kwun-tong",
+        "boxing-day"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-sau-mau-ping-taxi-pedestrian.json",
+      "en": {
+        "headline": "Taxi driver arrested after striking 72-year-old pedestrian in Sau Mau Ping",
+        "dek": "Police said the man was hit while crossing near Po Tat Estate at about 6am on Boxing Day and remains unconscious at Queen Elizabeth Hospital."
+      },
+      "zh": {
+        "headline": "秀茂坪的士撞倒72歲途人 司機涉危險駕駛被捕",
+        "dek": "警方指節禮日清晨約6時，男子在寶達邨附近橫過馬路時被的士撞倒，昏迷送伊利沙伯醫院。"
+      }
+    },
     {
       "id": "2026-12-26-lifestyle-westk-christmas-boxing-day",
       "published_at": "2026-12-26T10:15:00+08:00",
@@ -1949,51 +1972,6 @@
       "zh": {
         "headline": "證監會：今年持牌機構網絡安全事故達五十六宗 損失約一億元",
         "dek": "監管機構呼籲券商聖誕假期保持警覺，因黑客不會放假，並正商討為中小券商提供免費網絡安全體檢。"
-      }
-    },
-    {
-      "id": "2026-12-23-jimmy-lai-hospitalised",
-      "published_at": "2026-12-23T10:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "jimmy-lai",
-        "prison",
-        "health",
-        "hospital"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-jimmy-lai-hospitalised.json",
-      "en": {
-        "headline": "Media report Jimmy Lai admitted to Queen Mary Hospital",
-        "dek": "A source told AFP that the 79-year-old was taken to the hospital on Hong Kong Island, while the Correctional Services Department declined to comment citing privacy."
-      },
-      "zh": {
-        "headline": "傳媒報道黎智英獲送入瑪麗醫院",
-        "dek": "法新社引述消息指79歲黎智英已入住港島瑪麗醫院，懲教署以私隱為由拒絕置評。"
-      }
-    },
-    {
-      "id": "2026-12-23-lifestyle-swiss-chalet-max-liechti",
-      "published_at": "2026-12-23T10:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "restaurant",
-        "tsim-sha-tsui",
-        "swiss-chalet"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-lifestyle-swiss-chalet-max-liechti.json",
-      "en": {
-        "headline": "Swiss Chalet remains open after owner Max Liechti dies",
-        "dek": "Staff at the Tsim Sha Tsui restaurant said the long-time chef and owner died on Monday morning after falling unwell, and the venue is staying open for now while family decides its future."
-      },
-      "zh": {
-        "headline": "瑞士小木屋店主馬克斯利希蒂逝世後餐廳繼續營業",
-        "dek": "尖沙咀餐廳職員表示，長期經營的主廚及店主周一早上不適送院後逝世，場地暫續開放，家人正決定未來安排。"
       }
     }
   ]
