@@ -2,27 +2,32 @@
   "id": "2026-12-26-red-fire-danger-warning",
   "published_at": "2026-12-26T08:10:00+08:00",
   "category": "weather",
-  "tags": ["weather", "fire-danger", "cold-weather", "monsoon"],
+  "tags": [
+    "weather",
+    "fire-danger",
+    "cold-weather",
+    "monsoon"
+  ],
   "ai_generated": true,
   "story_key": "red-fire-danger-warning-dec26",
   "en": {
-    "headline": "Observatory issues Red Fire Danger Warning as temperatures fall below 12\u00b0C",
-    "dek": "The extreme fire risk warning was raised at 6am alongside the ongoing Cold Weather Warning and Strong Monsoon Signal, with urban lows near 11\u00b0C.",
+    "headline": "Observatory issues Red Fire Danger Warning as temperatures fall below 12°C",
+    "dek": "The extreme fire risk warning was raised at 6am alongside the ongoing Cold Weather Warning and Strong Monsoon Signal, with urban lows near 11°C.",
     "body": [
       "The Hong Kong Observatory issued a Red Fire Danger Warning at 6am on Saturday, indicating extreme fire risk, as cold and dry conditions gripped the city.",
-      "The Cold Weather Warning issued on Friday afternoon and the Strong Monsoon Signal from Friday morning remain in force. The Observatory said temperatures across districts this morning generally fell to 12\u00b0C or below, with urban minima forecast around 11\u00b0C in the morning and evening.",
+      "The Cold Weather Warning issued on Friday afternoon and the Strong Monsoon Signal from Friday morning remain in force. The Observatory said temperatures across districts this morning generally fell to 12°C or below, with urban minima forecast around 11°C in the morning and evening.",
       "Parts of the New Territories are expected to be very cold, and icing is possible on high ground. The Observatory advised the public to keep warm, take care with heaters, and be aware of the wind-chill effect in exposed areas. Strong northerly winds with gusts to gale force continue offshore.",
-      "Conditions are forecast to turn fine and dry during the day with a maximum of about 14\u00b0C. On Sunday, the urban minimum is expected to fall to around 9\u00b0C, with very cold conditions in the New Territories and on high ground."
+      "Conditions are forecast to turn fine and dry during the day with a maximum of about 14°C. On Sunday, the urban minimum is expected to fall to around 9°C, with very cold conditions in the New Territories and on high ground."
     ]
   },
   "zh": {
-    "headline": "\u5929\u6587\u53f0\u4eca\u65e9\u767c\u51fa\u7d05\u8272\u706b\u707d\u5371\u96aa\u8b66\u544a \u5404\u5340\u6c23\u6eab\u666e\u904d\u964d\u81f312\u5ea6\u6216\u4ee5\u4e0b",
-    "dek": "\u7d05\u8272\u706b\u707d\u5371\u96aa\u8b66\u544a\u65bc\u4e0a\u53486\u6642\u767c\u51fa\uff0c\u5bd2\u51b7\u5929\u6c23\u8b66\u544a\u53ca\u5f37\u70c8\u5b63\u5019\u98a8\u4fe1\u865f\u6301\u7e8c\u751f\u6548\uff0c\u5e02\u5340\u65e9\u665a\u6700\u4f4e\u7d0411\u5ea6\u3002",
+    "headline": "天文台今早發出紅色火災危險警告 各區氣溫普遍降至12度或以下",
+    "dek": "紅色火災危險警告於上午6時發出，寒冷天氣警告及強烈季候風信號持續生效，市區早晚最低約11度。",
     "body": [
-      "\u9999\u6e2f\u5929\u6587\u53f0\u661f\u671f\u516d\u4e0a\u53486\u6642\u767c\u51fa\u7d05\u8272\u706b\u707d\u5371\u96aa\u8b66\u544a\uff0c\u8868\u793a\u706b\u707d\u5371\u96aa\u6027\u6975\u9ad8\u3002\u5bd2\u51b7\u53ca\u4e7e\u71e5\u5929\u6c23\u6301\u7e8c\u5f71\u97ff\u672c\u6e2f\u3002",
-      "\u661f\u671f\u4e94\u4e0b\u5348\u767c\u51fa\u7684\u5bd2\u51b7\u5929\u6c23\u8b66\u544a\uff0c\u4ee5\u53ca\u661f\u671f\u4e94\u4e0a\u5348\u767c\u51fa\u7684\u5f37\u70c8\u5b63\u5019\u98a8\u4fe1\u865f\u4ecd\u7136\u751f\u6548\u3002\u5929\u6587\u53f0\u8868\u793a\uff0c\u4eca\u65e9\u5404\u5340\u6c23\u6eab\u666e\u904d\u4e0b\u964d\u81f312\u5ea6\u6216\u4ee5\u4e0b\uff0c\u5e02\u5340\u65e9\u665a\u6700\u4f4e\u6c23\u6eab\u9810\u6599\u7d0411\u5ea6\u3002",
-      "\u65b0\u754c\u90e8\u5206\u5730\u5340\u5c07\u6703\u56b4\u5bd2\uff0c\u9ad8\u5730\u6709\u53ef\u80fd\u7d50\u51b0\u3002\u5929\u6587\u53f0\u63d0\u9192\u5e02\u6c11\u6ce8\u610f\u4fdd\u6696\uff0c\u4f7f\u7528\u6696\u7210\u6642\u5c0f\u5fc3\uff0c\u4e26\u7559\u610f\u7a7a\u66e0\u5730\u65b9\u53ca\u9ad8\u5730\u7684\u98a8\u5bd2\u6548\u61c9\u3002\u96e2\u5cb8\u53ca\u9ad8\u5730\u4ecd\u5439\u5f37\u98a8\u81f3\u70c8\u98a8\u3002",
-      "\u65e5\u9593\u9810\u6599\u6f38\u8f49\u5929\u6674\u4e7e\u71e5\uff0c\u6700\u9ad8\u6c23\u6eab\u7d0414\u5ea6\u3002\u661f\u671f\u65e5\u5e02\u5340\u6700\u4f4e\u6c23\u6eab\u9810\u6599\u7d049\u5ea6\uff0c\u65b0\u754c\u53ca\u9ad8\u5730\u56b4\u5bd2\u3002"
+      "香港天文台星期六上午6時發出紅色火災危險警告，表示火災危險性極高。寒冷及乾燥天氣持續影響本港。",
+      "星期五下午發出的寒冷天氣警告，以及星期五上午發出的強烈季候風信號仍然生效。天文台表示，今早各區氣溫普遍下降至12度或以下，市區早晚最低氣溫預料約11度。",
+      "新界部分地區將會嚴寒，高地有可能結冰。天文台提醒市民注意保暖，使用暖爐時小心，並留意空曠地方及高地的風寒效應。離岸及高地仍吹強風至烈風。",
+      "日間預料漸轉天晴乾燥，最高氣溫約14度。星期日市區最低氣溫預料約9度，新界及高地嚴寒。"
     ]
   }
 }
