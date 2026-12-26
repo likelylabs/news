@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-27T00:04:52+08:00",
+  "generated_at": "2026-12-27T02:04:10+08:00",
   "live_window_hours": 72,
-  "count": 81,
+  "count": 80,
   "articles": [
+    {
+      "id": "2026-12-27-lifestyle-merry-balloon-parade-kai-tak",
+      "published_at": "2026-12-27T02:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "kai-tak",
+        "parade",
+        "christmas",
+        "family"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-lifestyle-merry-balloon-parade-kai-tak.json",
+      "en": {
+        "headline": "Merry Balloon Parade holds free display and march at Kai Tak today",
+        "dek": "Giant character balloons go on show from 11am and parade from 2:30pm at the Dining Cove of Kai Tak Sports Park, according to organisers."
+      },
+      "zh": {
+        "headline": "啟德體育園美食海灣今日舉行免費Merry Balloon氣球巡遊",
+        "dek": "主辦單位安排巨型角色氣球上午11時至下午1時展示，下午2時半至4時巡遊，入場免費。"
+      }
+    },
     {
       "id": "2026-12-26-boxing-day-border-crossings-over-1m",
       "published_at": "2026-12-26T23:55:00+08:00",
@@ -1782,53 +1805,6 @@
       "zh": {
         "headline": "冬日美食節今日會展開鑼 一連五日灣仔舉行",
         "dek": "第24屆香港冬日美食節於會展中心3號館舉行，今日至周日上午10時至晚上8時開放，正價門票30元，3歲或以下小童及65歲或以上長者免費入場。"
-      }
-    },
-    {
-      "id": "2026-12-24-customs-airport-cannabis-bangkok",
-      "published_at": "2026-12-24T00:06:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "airport",
-        "cannabis",
-        "drugs",
-        "crime"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-customs-airport-cannabis-bangkok.json",
-      "en": {
-        "headline": "Customs seize about 7kg of suspected cannabis at airport and charge passenger",
-        "dek": "A 40-year-old man arriving from Bangkok was arrested after officers found the buds in his carry-on baggage; the case is due in court today."
-      },
-      "zh": {
-        "headline": "海關在機場檢獲約7公斤懷疑大麻花 乘客被控販毒",
-        "dek": "一名從曼谷抵港的40歲男子在手提行李被發現大麻花後被捕，案件今日在西九龍裁判法院提堂。"
-      }
-    },
-    {
-      "id": "2026-12-24-lifestyle-china-hk-city-carboot-christmas-eve",
-      "published_at": "2026-12-24T00:06:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "market",
-        "tsim-sha-tsui",
-        "food",
-        "pets"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-lifestyle-china-hk-city-carboot-christmas-eve.json",
-      "en": {
-        "headline": "China Hong Kong City car-boot Christmas market opens later today with extended hours",
-        "dek": "The free, pet-friendly market at the Tsim Sha Tsui harbourfront and indoor space runs from 4pm to 11pm on Christmas Eve, with a neon tree and local brands."
-      },
-      "zh": {
-        "headline": "中港城車尾箱聖誕市集平安夜延長開放 下午四時至晚上十一時",
-        "dek": "尖沙咀海旁及室內免費寵物友善市集今日下午四時起開放至晚上十一時，設有霓虹聖誕樹及本地品牌。"
       }
     }
   ]
