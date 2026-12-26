@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-26T04:17:36+08:00",
+  "generated_at": "2026-12-26T08:05:09+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 86,
   "articles": [
+    {
+      "id": "2026-12-26-lifestyle-china-hong-kong-city-car-boot-market",
+      "published_at": "2026-12-26T08:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "market",
+        "tsim-sha-tsui",
+        "pet-friendly"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-lifestyle-china-hong-kong-city-car-boot-market.json",
+      "en": {
+        "headline": "China Hong Kong City car boot Christmas market opens on Boxing Day",
+        "dek": "The free waterfront market at the Dolphin Pool Podium Garden runs from 2pm to 9pm with more than 200 brands and a six-metre neon tree."
+      },
+      "zh": {
+        "headline": "中港城車尾箱聖誕市集節禮日繼續開放",
+        "dek": "免費海濱市集下午2時至晚上9時舉行，海豚池平台花園設逾200品牌及6米霓虹聖誕樹。"
+      }
+    },
+    {
+      "id": "2026-12-26-red-fire-danger-warning",
+      "published_at": "2026-12-26T08:10:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "fire-danger",
+        "cold-weather",
+        "monsoon"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-red-fire-danger-warning.json",
+      "en": {
+        "headline": "Observatory issues Red Fire Danger Warning as temperatures fall below 12°C",
+        "dek": "The extreme fire risk warning was raised at 6am alongside the ongoing Cold Weather Warning and Strong Monsoon Signal, with urban lows near 11°C."
+      },
+      "zh": {
+        "headline": "天文台今早發出紅色火災危險警告 各區氣溫普遍降至12度或以下",
+        "dek": "紅色火災危險警告於上午6時發出，寒冷天氣警告及強烈季候風信號持續生效，市區早晚最低約11度。"
+      }
+    },
     {
       "id": "2026-12-26-lifestyle-kai-tak-paws-pier",
       "published_at": "2026-12-26T04:20:00+08:00",
@@ -1903,121 +1948,6 @@
       "zh": {
         "headline": "瑞士小木屋店主馬克斯利希蒂逝世後餐廳繼續營業",
         "dek": "尖沙咀餐廳職員表示，長期經營的主廚及店主周一早上不適送院後逝世，場地暫續開放，家人正決定未來安排。"
-      }
-    },
-    {
-      "id": "2026-12-23-airport-tesla-crash",
-      "published_at": "2026-12-23T08:05:00+08:00",
-      "updated_at": "2026-12-23T08:17:00+08:00",
-      "category": "crime",
-      "tags": [
-        "accident",
-        "airport",
-        "crash",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-airport-tesla-crash.json",
-      "en": {
-        "headline": "Driver injured after three-car collision at airport car park",
-        "dek": "Police said a 36-year-old non-Chinese man was conscious with leg injuries after his private car hit two other private cars at Hong Kong International Airport's Car Park 1 on Tuesday evening."
-      },
-      "zh": {
-        "headline": "機場一號停車場三車相撞 司機腳傷清醒送院",
-        "dek": "警方表示，周二晚一名36歲非華裔男司機駕駛私家車在香港國際機場一號停車場撞向兩輛私家車，腳部受傷，清醒送往瑪嘉烈醫院。"
-      }
-    },
-    {
-      "id": "2026-12-23-lifestyle-merry-balloon-kai-tak",
-      "published_at": "2026-12-23T08:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "carnival",
-        "kai-tak",
-        "christmas",
-        "events"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-lifestyle-merry-balloon-kai-tak.json",
-      "en": {
-        "headline": "Merry Balloon Park continues at Kai Tak Sports Park through 27 December",
-        "dek": "The organiser said the ten-day event at East Village features giant character balloons, a bounce area, game booths, food stalls and a market, with a free parade on the final day."
-      },
-      "zh": {
-        "headline": "Merry Balloon Park 啟德體育園東營進行至十二月二十七日",
-        "dek": "主辦單位表示，一連十日活動設巨型角色氣球、充氣彈床、攤位遊戲、美食檔及文創市集，壓軸日有免費巡遊。"
-      }
-    },
-    {
-      "id": "2026-12-23-tsuen-wan-manhole-skull",
-      "published_at": "2026-12-23T08:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "crime",
-        "tsuen-wan",
-        "investigation",
-        "remains"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-tsuen-wan-manhole-skull.json",
-      "en": {
-        "headline": "Contractor finds suspected human skull in Tuen Mun Road manhole silt",
-        "dek": "Police classified the case as discovery of human remains after a 63-year-old Highways Department contractor reported finding a skull without a lower jaw and a bone while sorting silt on Tuesday."
-      },
-      "zh": {
-        "headline": "屯門公路沙井淤泥發現懷疑人頭骨 警方列作發現人類骸骨",
-        "dek": "警方表示，周二下午一名63歲路政署承辦商工人報案，在處理淤泥時發現缺少下顎的懷疑人頭骨及一段骨頭，案件交荃灣重案組跟進。"
-      }
-    },
-    {
-      "id": "2026-12-23-christmas-inbound-peak-transport",
-      "published_at": "2026-12-23T04:20:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "christmas",
-        "border",
-        "mtr",
-        "cross-boundary"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-christmas-inbound-peak-transport.json",
-      "en": {
-        "headline": "Authorities boost transport ahead of Sunday Christmas inbound peak",
-        "dek": "The interdepartmental working group said land checkpoint traffic would surge from December 24 to 27, with the inbound peak expected on Sunday afternoon and evening."
-      },
-      "zh": {
-        "headline": "聖誕假期周日料成回港高峰 當局加強跨境及本地交通",
-        "dek": "節慶安排跨部門工作小組表示，12月24至27日陸路口岸人車流將明顯上升，周日下午至傍晚料為回港高峰。"
-      }
-    },
-    {
-      "id": "2026-12-23-lifestyle-fringe-hong-kong-impressions",
-      "published_at": "2026-12-23T04:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "exhibition",
-        "market",
-        "central",
-        "fringe-club",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-lifestyle-fringe-hong-kong-impressions.json",
-      "en": {
-        "headline": "Hong Kong Impressions year-end market runs at Fringe Club through Saturday",
-        "dek": "The Fragment of Time Carnival is hosting a market and themed exhibition on urban lettering at the Fringe Club from December 22 to 26, with entry at HK$100 including a workshop and a drink."
-      },
-      "zh": {
-        "headline": "《香港印象》年終市集及主題展覽在藝穗會舉行至周六",
-        "dek": "年華百貨企劃於藝穗會舉辦市集及城市文字主題展覽，12月22至26日開放，入場費100元包括工作坊體驗及飲品一杯。"
       }
     }
   ]
