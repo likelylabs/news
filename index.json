@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-26T08:21:12+08:00",
+  "generated_at": "2026-12-26T10:12:44+08:00",
   "live_window_hours": 72,
-  "count": 86,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-26-lifestyle-westk-christmas-boxing-day",
+      "published_at": "2026-12-26T10:15:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "christmas",
+        "west-kowloon",
+        "market",
+        "boxing-day"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-lifestyle-westk-christmas-boxing-day.json",
+      "en": {
+        "headline": "WestK Christmas Town and market stay open late on Boxing Day",
+        "dek": "The free waterfront programme at the Art Park features a 12-metre tree and extended hours until 1am, with a themed Pop and City Lights night."
+      },
+      "zh": {
+        "headline": "西九聖誕小鎮及市集節禮日延長開放至凌晨",
+        "dek": "藝術公園海濱免費活動以12米聖誕樹為中心，今日開放至翌日凌晨1時，並設流行星光夜主題活動。"
+      }
+    },
+    {
+      "id": "2026-12-26-tsuen-wan-tsing-lung-road-fatal-crash",
+      "published_at": "2026-12-26T10:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "police",
+        "traffic-accident",
+        "tsuen-wan",
+        "christmas",
+        "road-safety"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-tsuen-wan-tsing-lung-road-fatal-crash.json",
+      "en": {
+        "headline": "Driver dies after private car hits barrier on Tsing Lung Road in Tsuen Wan",
+        "dek": "Police said the 52-year-old man was pronounced dead at Yan Chai Hospital after the Christmas night incident on the road towards Yuen Long."
+      },
+      "zh": {
+        "headline": "荃灣青朗公路私家車撞壆 52歲司機送院不治",
+        "dek": "警方指聖誕夜約晚上8時22分，姓梁男子駕車往元朗方向期間疑失控撞壆，昏迷送仁濟醫院，晚上9時33分證實死亡。"
+      }
+    },
     {
       "id": "2026-12-26-lifestyle-china-hong-kong-city-car-boot-market",
       "published_at": "2026-12-26T08:15:00+08:00",
