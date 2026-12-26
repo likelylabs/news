@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-26T20:28:03+08:00",
+  "generated_at": "2026-12-26T22:14:23+08:00",
   "live_window_hours": 72,
-  "count": 82,
+  "count": 81,
   "articles": [
+    {
+      "id": "2026-12-26-citybus-65-pin-injury",
+      "published_at": "2026-12-26T22:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "citybus",
+        "aberdeen",
+        "public-transport",
+        "injury"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-citybus-65-pin-injury.json",
+      "en": {
+        "headline": "Man injured after pin found on Citybus 65 seat near Wong Chuk Hang",
+        "dek": "Police said a passenger in his 50s reported being pricked by a needle on a seat while travelling towards Stanley around 7pm, and was taken to Ruttonjee Hospital."
+      },
+      "zh": {
+        "headline": "城巴65號座位疑藏針 中年男乘客臀部受傷送院",
+        "dek": "警方指晚上約7時09分，一輛往赤柱方向的城巴65號在黃竹坑道附近，一名50多歲男乘客報稱被座位上的針刺中臀部，已送律敦治醫院。"
+      }
+    },
+    {
+      "id": "2026-12-26-po-pin-chau-no-shows",
+      "published_at": "2026-12-26T22:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "afcd",
+        "sai-kung",
+        "hiking",
+        "reservation",
+        "tourism"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-po-pin-chau-no-shows.json",
+      "en": {
+        "headline": "About 740 people fail to show for Po Pin Chau reservations on Boxing Day",
+        "dek": "The Agriculture, Fisheries and Conservation Department said roughly 2,150 people booked the East Dam section on Saturday, with about 1,420 actually visiting under the second-phase system."
+      },
+      "zh": {
+        "headline": "破邊洲段節禮日約740人爽約 漁護署指人數較試行期減少",
+        "dek": "漁護署表示星期六約2150人預約到訪萬宜水庫東壩破邊洲段，實際約1420人到訪，約740人未有出現。"
+      }
+    },
     {
       "id": "2026-12-26-frost-warning-issued",
       "published_at": "2026-12-26T20:30:00+08:00",
@@ -1782,75 +1828,6 @@
       "zh": {
         "headline": "警方在屯門公路沙井淤泥檢獲55塊骸骨 相信屬2024年失蹤男子",
         "dek": "人員在褲子內尋獲銀包及身份證，衣物與前年九月失蹤的58歲長期病患者脗合，骨骸表面未見明顯損傷，死因待法醫檢驗。"
-      }
-    },
-    {
-      "id": "2026-12-23-christmas-eve-road-closures",
-      "published_at": "2026-12-23T20:30:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "christmas",
-        "traffic",
-        "police",
-        "transport",
-        "central"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-christmas-eve-road-closures.json",
-      "en": {
-        "headline": "Police announce phased road closures for Christmas Eve in Central and Tsim Sha Tsui",
-        "dek": "Closures begin at 2pm tomorrow in parts of Central including Lan Kwai Fong, and from 6pm in Tsim Sha Tsui and West Kowloon, with some parking spaces suspended."
-      },
-      "zh": {
-        "headline": "警方公布平安夜中環及尖沙咀分階段封路安排",
-        "dek": "明天下午二時起中環蘭桂坊一帶部分道路封閉，尖沙咀及西九則由傍晚六時起分階段封路，部分泊車位將暫停使用。"
-      }
-    },
-    {
-      "id": "2026-12-23-ha-radiology-system-outage",
-      "published_at": "2026-12-23T20:30:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "hospital-authority",
-        "radiology",
-        "system",
-        "kowloon",
-        "health"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-ha-radiology-system-outage.json",
-      "en": {
-        "headline": "Hospital Authority radiology system outage hits four Kowloon hospitals",
-        "dek": "A computer system managing radiology information failed for about 24 minutes this afternoon, affecting login at Kai Tak, Queen Elizabeth, Kwong Wah and Hong Kong Children's hospitals before restarting normally."
-      },
-      "zh": {
-        "headline": "醫管局放射科資訊系統一度故障 影響九龍中四間醫院",
-        "dek": "管理放射科資訊的電腦系統今午約四時一度故障，啟德醫院、伊利沙伯醫院、廣華醫院及香港兒童醫院未能登入，約24分鐘後重啟恢復正常。"
-      }
-    },
-    {
-      "id": "2026-12-23-winter-flu-season-rises",
-      "published_at": "2026-12-23T20:30:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "flu",
-        "influenza",
-        "chp",
-        "health",
-        "vaccination"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-winter-flu-season-rises.json",
-      "en": {
-        "headline": "Centre for Health Protection says Hong Kong has entered winter flu season",
-        "dek": "Influenza activity has risen for four consecutive weeks, with positivity rates and hospital admissions above baseline levels; the centre urges unvaccinated high-risk groups to get the seasonal jab."
-      },
-      "zh": {
-        "headline": "衞生防護中心指本港已進入冬季流感季節",
-        "dek": "流感活躍程度連續四星期上升，檢測陽性比率及公立醫院入院率均高於基線，中心呼籲未接種的高危人士盡快接種季節性流感疫苗。"
       }
     }
   ]
