@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-27T02:04:10+08:00",
+  "generated_at": "2026-12-27T04:16:46+08:00",
   "live_window_hours": 72,
   "count": 80,
   "articles": [
+    {
+      "id": "2026-12-27-lifestyle-hk-ballet-nutcracker-final",
+      "published_at": "2026-12-27T04:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "ballet",
+        "tsim-sha-tsui",
+        "culture"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-lifestyle-hk-ballet-nutcracker-final.json",
+      "en": {
+        "headline": "Hong Kong Ballet stages final performance of The Nutcracker today",
+        "dek": "The company presents the last matinee of its Hong Kong-set production at 2:30pm at the Cultural Centre Grand Theatre, with live music by the Hong Kong Sinfonietta."
+      },
+      "zh": {
+        "headline": "香港芭蕾舞團今日上演《胡桃夾子》最後一場",
+        "dek": "港芭今日下午2時30分在文化中心大劇院上演以香港為背景的製作最後一場日場，由香港小交響樂團現場伴奏。"
+      }
+    },
+    {
+      "id": "2026-12-27-tai-mo-shan-subzero",
+      "published_at": "2026-12-27T04:20:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "cold-weather",
+        "frost",
+        "tai-mo-shan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-tai-mo-shan-subzero.json",
+      "en": {
+        "headline": "Observatory records sub-zero temperature on Tai Mo Shan under cold snap",
+        "dek": "The Hong Kong Observatory said Tai Mo Shan fell to minus 0.2 degrees early Sunday, with Cold Weather and Frost Warnings still in force and urban lows around 9 degrees."
+      },
+      "zh": {
+        "headline": "天文台錄得大帽山氣溫跌至零下 寒冷天氣及霜凍警告持續",
+        "dek": "天文台表示周日凌晨大帽山氣溫低至零下0.2度，寒冷天氣警告及霜凍警告仍然生效，市區最低氣溫約9度。"
+      }
+    },
     {
       "id": "2026-12-27-lifestyle-merry-balloon-parade-kai-tak",
       "published_at": "2026-12-27T02:05:00+08:00",
@@ -1759,52 +1803,6 @@
       "zh": {
         "headline": "啟德郵輪碼頭人寵聖誕嘉年華今日開鑼 一連四日",
         "dek": "「PAWS AT THE PIER」由平安夜中午12時至晚上10時舉行，設逾50個攤位、8米彩虹許願樹，今晚有1200架無人機匯演。"
-      }
-    },
-    {
-      "id": "2026-12-24-immigration-kiosk-expansion",
-      "published_at": "2026-12-24T02:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "immigration",
-        "identity-card",
-        "passport",
-        "self-service",
-        "tseung-kwan-o"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-immigration-kiosk-expansion.json",
-      "en": {
-        "headline": "Immigration expands self-service kiosk access for identity cards and passports from today",
-        "dek": "Eligible residents aged 11 or above can now submit certain replacement applications without appointment at Tseung Kwan O headquarters kiosks, with collection rules also eased for younger applicants."
-      },
-      "zh": {
-        "headline": "入境處今日起擴展自助服務站申請及領取身份證及旅行證件範圍",
-        "dek": "年滿11歲的合資格人士可透過將軍澳總部服務站無需預約辦理部分補領申請，領取安排亦進一步放寬。"
-      }
-    },
-    {
-      "id": "2026-12-24-lifestyle-hk-winter-food-festival",
-      "published_at": "2026-12-24T02:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "christmas",
-        "wan-chai",
-        "festival"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-lifestyle-hk-winter-food-festival.json",
-      "en": {
-        "headline": "Winter Food Festival opens today at Hong Kong Convention and Exhibition Centre",
-        "dek": "The 24th edition runs from 10am to 8pm at Hall 3 until Sunday, with standard tickets at HK$30 and free entry for children under three and seniors aged 65 or above."
-      },
-      "zh": {
-        "headline": "冬日美食節今日會展開鑼 一連五日灣仔舉行",
-        "dek": "第24屆香港冬日美食節於會展中心3號館舉行，今日至周日上午10時至晚上8時開放，正價門票30元，3歲或以下小童及65歲或以上長者免費入場。"
       }
     }
   ]
