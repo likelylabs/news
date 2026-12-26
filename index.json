@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-26T12:11:19+08:00",
+  "generated_at": "2026-12-26T14:13:31+08:00",
   "live_window_hours": 72,
-  "count": 87,
+  "count": 85,
   "articles": [
+    {
+      "id": "2026-12-26-customs-lo-wu-endangered-turtles",
+      "published_at": "2026-12-26T14:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "endangered-species",
+        "lo-wu",
+        "wildlife"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-customs-lo-wu-endangered-turtles.json",
+      "en": {
+        "headline": "Customs seize four suspected endangered turtles from passenger at Lo Wu",
+        "dek": "Officers intercepted a 32-year-old local man at the departure hall on Christmas Day and found the live turtles, valued at about HK$12,000, on his person."
+      },
+      "zh": {
+        "headline": "海關在羅湖截查本地男旅客 檢獲四隻疑受管制瀕危活龜",
+        "dek": "海關人員於聖誕日在羅湖管制站出境大堂截查32歲本地男子，在其身上檢獲四隻活龜，估計市值約1.2萬元。"
+      }
+    },
+    {
+      "id": "2026-12-26-lifestyle-winter-food-festival-boxing-day",
+      "published_at": "2026-12-26T14:25:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "hkcec",
+        "christmas",
+        "wan-chai"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-lifestyle-winter-food-festival-boxing-day.json",
+      "en": {
+        "headline": "Winter Food Festival draws crowds at Convention Centre on Boxing Day",
+        "dek": "The five-day fair in Hall 3 runs until 28 December, with themed zones including Lunar New Year foods as visitors stock up on dried seafood."
+      },
+      "zh": {
+        "headline": "冬日美食節節禮日會展舉行 市民選購賀年海味",
+        "dek": "一連五日至28日的美食節在會展3號館舉行，設六大主題展區，有市民趁節禮日購買乾貨海味預備農曆新年。"
+      }
+    },
     {
       "id": "2026-12-26-sau-mau-ping-taxi-pedestrian",
       "published_at": "2026-12-26T12:10:00+08:00",
@@ -1880,98 +1925,6 @@
       "zh": {
         "headline": "友邦嘉年華重返中環海濱 設全新機動遊戲",
         "dek": "活動於十二月二十二日在中環海濱活動空間開幕，以Next Gen為主題，進行至明年二月二十一日，包括三款香港首度登場的遊樂設施。"
-      }
-    },
-    {
-      "id": "2026-12-23-claw-machine-licensing-bill",
-      "published_at": "2026-12-23T12:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "claw-machines",
-        "licensing",
-        "gambling",
-        "home-affairs",
-        "regulation"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-claw-machine-licensing-bill.json",
-      "en": {
-        "headline": "Government to introduce bill regulating claw machines and prize games",
-        "dek": "The bill is set for first reading in the Legislative Council on 6 January, with operators in public places required to obtain two licences and an 18-month adaptation period after it takes effect."
-      },
-      "zh": {
-        "headline": "政府修例規管夾公仔機及有獎遊戲 草案下月六日首讀",
-        "dek": "條例草案將於一月六日提交立法會首讀，公眾地方營運的店舖須申領兩項牌照，生效後設十八個月行政適應期。"
-      }
-    },
-    {
-      "id": "2026-12-23-happy-valley-race-traffic",
-      "published_at": "2026-12-23T12:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "happy-valley",
-        "traffic",
-        "racing",
-        "police",
-        "road-closures"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-happy-valley-race-traffic.json",
-      "en": {
-        "headline": "Police implement special traffic measures for Happy Valley race meeting today",
-        "dek": "Road closures and diversions begin from noon on Wong Nai Chung Road, with further restrictions before the last race and a ban on learner drivers on specified roads."
-      },
-      "zh": {
-        "headline": "警方今日在跑馬地實施賽馬日特別交通措施",
-        "dek": "黃泥涌道南行線由中午起封閉及改道，最後一場賽事前約三十五分鐘再實施進一步封路，學車人士於指定時段禁止駛入部分道路。"
-      }
-    },
-    {
-      "id": "2026-12-23-national-security-gallery-closure",
-      "published_at": "2026-12-23T12:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "national-security",
-        "museum",
-        "tsim-sha-tsui",
-        "exhibition",
-        "education"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-national-security-gallery-closure.json",
-      "en": {
-        "headline": "National Security Exhibition Gallery to close on 28 December for expansion",
-        "dek": "The gallery at the Hong Kong Museum of History will suspend operations from 28 December and is scheduled to reopen in the second quarter of 2027 after expansion works."
-      },
-      "zh": {
-        "headline": "國家安全展覽廳十二月二十八日起暫停開放進行擴建",
-        "dek": "位於香港歷史博物館的展覽廳將於十二月二十八日起暫停開放，預計明年第二季完成擴建工程後重新開放。"
-      }
-    },
-    {
-      "id": "2026-12-23-sfc-cyber-incidents-holiday",
-      "published_at": "2026-12-23T12:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "sfc",
-        "cybersecurity",
-        "securities",
-        "brokers",
-        "holiday"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-23/2026-12-23-sfc-cyber-incidents-holiday.json",
-      "en": {
-        "headline": "SFC reports 56 cyber incidents at licensed firms this year with about HK$100 million…",
-        "dek": "The regulator urged brokers to stay vigilant over the Christmas holidays as hackers do not take breaks, and is discussing free cyber security check-ups for smaller firms."
-      },
-      "zh": {
-        "headline": "證監會：今年持牌機構網絡安全事故達五十六宗 損失約一億元",
-        "dek": "監管機構呼籲券商聖誕假期保持警覺，因黑客不會放假，並正商討為中小券商提供免費網絡安全體檢。"
       }
     }
   ]
