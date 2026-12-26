@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-26T16:30:10+08:00",
+  "generated_at": "2026-12-26T18:08:44+08:00",
   "live_window_hours": 72,
-  "count": 82,
+  "count": 83,
   "articles": [
+    {
+      "id": "2026-12-26-sunday-return-peak-transport",
+      "published_at": "2026-12-26T18:10:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "mtr",
+        "border",
+        "christmas",
+        "cross-boundary"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-26/2026-12-26-sunday-return-peak-transport.json",
+      "en": {
+        "headline": "Transport Department orders service boosts ahead of Sunday return peak",
+        "dek": "The MTR will strengthen East Rail services to Lo Wu and Lok Ma Chau, while high-speed rail, the Golden Bus and cross-boundary buses will run more frequently as travellers return after Christmas."
+      },
+      "zh": {
+        "headline": "運輸署要求周日回港高峰前加強公共交通服務",
+        "dek": "港鐵將加強東鐵綫來往金鐘至羅湖及落馬洲服務，高鐵、金巴及跨境巴士亦會加密班次，應付聖誕假期後回港人流。"
+      }
+    },
     {
       "id": "2026-12-26-sunday-cold-forecast-icing",
       "published_at": "2026-12-26T16:30:00+08:00",
