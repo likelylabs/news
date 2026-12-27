@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-28T00:03:30+08:00",
+  "generated_at": "2026-12-28T02:05:57+08:00",
   "live_window_hours": 72,
-  "count": 79,
+  "count": 77,
   "articles": [
+    {
+      "id": "2026-12-28-tsz-hong-estate-hot-water-bag-fire",
+      "published_at": "2026-12-28T02:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire",
+        "wong-tai-sin",
+        "housing",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-tsz-hong-estate-hot-water-bag-fire.json",
+      "en": {
+        "headline": "Elderly couple taken to hospital after electric hot-water bag fire at Tsz Hong Estate",
+        "dek": "Police received a report at 7:52 p.m. on Sunday of a blaze in a flat at Hong Kin House; about 100 residents self-evacuated and the couple remained conscious."
+      },
+      "zh": {
+        "headline": "慈康邨康健樓疑電熱水袋起火 一對長者送院約百人疏散",
+        "dek": "警方周日晚上7時52分接報黃大仙慈康邨康健樓單位火警，約100名居民自行疏散，一對長者清醒送院。"
+      }
+    },
+    {
+      "id": "2026-12-28-wan-chai-ticket-scalping-summons",
+      "published_at": "2026-12-28T02:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "wan-chai",
+        "tickets",
+        "crime",
+        "concert"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-wan-chai-ticket-scalping-summons.json",
+      "en": {
+        "headline": "Police issue summons to pair over ticket scalping near Academy for Performing Arts",
+        "dek": "A 32-year-old man and a 51-year-old woman were stopped in Wan Chai after offering an event ticket above face value; seven tickets for different dates were found on the man."
+      },
+      "zh": {
+        "headline": "警方灣仔演藝學院一帶票控一對男女涉非法兜售門票",
+        "dek": "32歲男子及51歲女子在灣仔被截查，涉嫌以高於面值出售活動門票，男子身上檢獲7張不同日子門票。"
+      }
+    },
     {
       "id": "2026-12-28-lifestyle-merry-balloon-parade-kai-tak",
       "published_at": "2026-12-28T00:10:00+08:00",
@@ -1691,95 +1736,6 @@
       "zh": {
         "headline": "灣仔利東街聖誕節舉行免費人工飄雪匯演",
         "dek": "「Starry Presents」主題裝飾維持至明年初，今晚7時起每半小時一場約10分鐘的飄雪。"
-      }
-    },
-    {
-      "id": "2026-12-25-education-bureau-scope-monitoring",
-      "published_at": "2026-12-25T02:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "education",
-        "cityu",
-        "continuing-education",
-        "scope"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-education-bureau-scope-monitoring.json",
-      "en": {
-        "headline": "Education Bureau monitoring CityU SCOPE closure arrangements",
-        "dek": "The bureau said it is closely watching the transition as the continuing education school stops new admissions and ceases operations on 1 January 2027."
-      },
-      "zh": {
-        "headline": "教育局密切留意城大專業進修學院停運安排",
-        "dek": "教育局表示會跟進過渡安排，學院自2024/25學年起停收新生，將於明年1月1日停止運作。"
-      }
-    },
-    {
-      "id": "2026-12-25-lifestyle-paws-at-the-pier-kai-tak",
-      "published_at": "2026-12-25T02:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "pets",
-        "kai-tak",
-        "christmas",
-        "event"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-lifestyle-paws-at-the-pier-kai-tak.json",
-      "en": {
-        "headline": "Pet Christmas carnival opens at Kai Tak Cruise Terminal",
-        "dek": "Paws at the Pier runs from 24 to 27 December with market stalls, photo spots and free pet-friendly ferry and shuttle services."
-      },
-      "zh": {
-        "headline": "啟德郵輪碼頭舉行人寵聖誕嘉年華",
-        "dek": "「毛孩專屬維港聖誕大派對」由24日至27日舉行，設市集、打卡點，並提供免費寵物友善渡輪及穿梭巴士。"
-      }
-    },
-    {
-      "id": "2026-12-25-christmas-eve-border-crossings",
-      "published_at": "2026-12-25T00:10:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "border",
-        "immigration",
-        "christmas",
-        "lo-wu"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-christmas-eve-border-crossings.json",
-      "en": {
-        "headline": "More than 1.07 million cross Hong Kong borders by 9pm on Christmas Eve",
-        "dek": "Immigration data showed 687,000 outbound and 388,000 inbound passengers, with Lo Wu the busiest control point."
-      },
-      "zh": {
-        "headline": "平安夜晚上9時出入境人次逾107萬",
-        "dek": "入境處數字顯示出境逾68.7萬人次，入境逾38.8萬，羅湖管制站最繁忙。"
-      }
-    },
-    {
-      "id": "2026-12-25-lifestyle-tsim-sha-tsui-christmas-crowds",
-      "published_at": "2026-12-25T00:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "tsim-sha-tsui",
-        "crowds"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-lifestyle-tsim-sha-tsui-christmas-crowds.json",
-      "en": {
-        "headline": "Tsim Sha Tsui fills with festive crowds on Christmas Eve",
-        "dek": "Residents and visitors packed the harbourfront and shopping areas, with light shows at the Cultural Centre and many choosing to stay in the city."
-      },
-      "zh": {
-        "headline": "平安夜尖沙咀人頭湧湧 市民遊客感受節日氣氛",
-        "dek": "海旁及購物區擠滿人群，文化中心有燈光匯演，不少人選擇留港消費。"
       }
     }
   ]
