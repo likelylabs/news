@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-27T16:27:45+08:00",
+  "generated_at": "2026-12-27T18:09:49+08:00",
   "live_window_hours": 72,
-  "count": 77,
+  "count": 80,
   "articles": [
+    {
+      "id": "2026-12-27-central-club-cigar-burglary-arrest",
+      "published_at": "2026-12-27T18:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "central",
+        "burglary",
+        "crime"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-central-club-cigar-burglary-arrest.json",
+      "en": {
+        "headline": "Police arrest man after HK$10 million cigar burglary at Central club",
+        "dek": "A 38-year-old Nepalese man was detained on Sunday after staff reported the theft of 11 boxes of cigars from a club on Duddell Street that was undergoing renovation."
+      },
+      "zh": {
+        "headline": "中環都爹利街會所失千萬元雪茄 警方拘捕一名男子",
+        "dek": "周日凌晨警方在西區拘捕一名38歲尼泊爾籍男子，涉中環都爹利街一會所遭爆竊，損失11箱價值約1000萬港元雪茄。"
+      }
+    },
+    {
+      "id": "2026-12-27-hung-shui-kiu-garage-fire-illegal-station",
+      "published_at": "2026-12-27T18:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire",
+        "hung-shui-kiu",
+        "yuen-long",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-hung-shui-kiu-garage-fire-illegal-station.json",
+      "en": {
+        "headline": "Firefighters find oil tanks at Hung Shui Kiu garage fire, suspect illegal petrol station",
+        "dek": "The Fire Services Department said six tanks holding about 3,500 litres of suspected petrol were found in a container beside the blaze on Hung Leong Road; a man with burns was located nearby."
+      },
+      "zh": {
+        "headline": "洪水橋車庫起火後發現油缸 消防懷疑非法加油站",
+        "dek": "消防處指在洪亮路火場旁邊貨櫃發現六個油缸，盛載約3500公升懷疑電油，另有一名身體多處燒傷的男子在附近被發現。"
+      }
+    },
+    {
+      "id": "2026-12-27-tsim-sha-tsui-man-rescued-sea",
+      "published_at": "2026-12-27T18:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "police",
+        "fire",
+        "tsim-sha-tsui",
+        "rescue"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-tsim-sha-tsui-man-rescued-sea.json",
+      "en": {
+        "headline": "Man rescued after falling into sea off Harbour City in Tsim Sha Tsui",
+        "dek": "Fire Services divers and marine police pulled a man from the water shortly after 1:30 p.m. on Sunday; he was conscious and taken to Kwong Wah Hospital."
+      },
+      "zh": {
+        "headline": "尖沙咀海港城對開男子墮海 水警消防合力救起",
+        "dek": "周日下午1時許，消防蛙人及水警將一名男子從海港城對開海面救起，事主清醒，送往廣華醫院治理。"
+      }
+    },
     {
       "id": "2026-12-27-ai-efficacy-30-projects",
       "published_at": "2026-12-27T16:40:00+08:00",
