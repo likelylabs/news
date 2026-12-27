@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-12-27T12:08:23+08:00",
+  "generated_at": "2026-12-27T14:14:17+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 81,
   "articles": [
+    {
+      "id": "2026-12-27-border-crossings-180k-morning",
+      "published_at": "2026-12-27T14:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "immigration",
+        "border",
+        "cross-boundary",
+        "christmas",
+        "transport"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-border-crossings-180k-morning.json",
+      "en": {
+        "headline": "More than 180,000 crossings recorded by 10am on Christmas weekend final day",
+        "dek": "The Immigration Department said outbound trips outnumbered arrivals by mid-morning on Sunday, with the airport, Huanggang and the Hong Kong-Zhuhai-Macao Bridge the busiest checkpoints."
+      },
+      "zh": {
+        "headline": "聖誕長周末最後一日上午10時出入境逾18萬人次",
+        "dek": "入境處指周日上午10時已錄得超過18萬人次出入境，出境略多於入境，機場、皇崗及港珠澳大橋最繁忙。"
+      }
+    },
+    {
+      "id": "2026-12-27-hui-shu-cheung-flu-cny",
+      "published_at": "2026-12-27T14:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "flu",
+        "vaccine",
+        "children",
+        "chp"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-hui-shu-cheung-flu-cny.json",
+      "en": {
+        "headline": "Expert says flu outbreak may last until Lunar New Year amid low H1N1 immunity",
+        "dek": "Professor Hui Shu-cheung of Chinese University said the current influenza season has already run for seven months and could continue to the Lunar New Year, urging parents to vaccinate children after 33 serious…"
+      },
+      "zh": {
+        "headline": "許樹昌料流感或持續至農曆新年 籲家長儘快為子女接種疫苗",
+        "dek": "中大呼吸系統科講座教授許樹昌指本季流感已持續七個月，呼吸道樣本陽性比例仍上升，今年已有33宗兒童嚴重個案，較去年多，呼籲家長帶子女打針。"
+      }
+    },
+    {
+      "id": "2026-12-27-strong-monsoon-signal-cancelled",
+      "published_at": "2026-12-27T14:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "monsoon",
+        "strong-monsoon",
+        "cold-weather"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-strong-monsoon-signal-cancelled.json",
+      "en": {
+        "headline": "Observatory cancels Strong Monsoon Signal after morning winds ease",
+        "dek": "The Hong Kong Observatory cancelled the Strong Monsoon Signal at 11:45 a.m. on Sunday as winds moderated, while the Cold Weather Warning and Red Fire Danger Warning remain in force."
+      },
+      "zh": {
+        "headline": "天文台上午11時45分取消強烈季候風信號",
+        "dek": "天文台於周日上午11時45分取消強烈季候風信號，風勢減弱，寒冷天氣警告及紅色火災危險警告仍然生效。"
+      }
+    },
+    {
+      "id": "2026-12-27-workweek-weather-outlook-dec28-jan1",
+      "published_at": "2026-12-27T14:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "forecast",
+        "cold-weather",
+        "monsoon"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-workweek-weather-outlook-dec28-jan1.json",
+      "en": {
+        "headline": "Observatory expects cold Monday morning then rising temperatures through New Year's Eve",
+        "dek": "The Hong Kong Observatory forecasts a chilly start to the work week under residual monsoon influence, with daytime highs climbing to around 24 degrees by Thursday before cooling again on New Year's Day."
+      },
+      "zh": {
+        "headline": "天文台料周一早上仍然寒冷 除夕回暖至約24度",
+        "dek": "天文台預測工作周初仍受季候風影響，市區周一最低約12度，隨後氣溫逐步回升，除夕日間溫暖，元旦再轉涼。"
+      }
+    },
     {
       "id": "2026-12-27-community-pharmacy-600-matched",
       "published_at": "2026-12-27T12:10:00+08:00",
@@ -1732,72 +1822,6 @@
       "zh": {
         "headline": "海洋公園摩天塔完成調查重開 無機械故障 收緊停運風速",
         "dek": "園方將停運風速由每小時64公里收緊至41公里，並將五款設施與登山纜車掛鈎，上月事件中41人曾被困。"
-      }
-    },
-    {
-      "id": "2026-12-24-airport-authority-skytrax-contractor",
-      "published_at": "2026-12-24T12:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "airport",
-        "airport-authority",
-        "skytrax",
-        "contractor"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-airport-authority-skytrax-contractor.json",
-      "en": {
-        "headline": "Airport Authority terminates contractor over Skytrax survey conduct",
-        "dek": "The authority said it found breaches after reports that staff collected email addresses and completed questionnaires for passengers."
-      },
-      "zh": {
-        "headline": "機管局因Skytrax問卷行為終止承辦商合約",
-        "dek": "局方指跟進報導後發現個別個案違反要求，已即時終止合約並暫停相關活動。"
-      }
-    },
-    {
-      "id": "2026-12-24-cfa-47-leave-appeal-granted",
-      "published_at": "2026-12-24T12:15:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "court",
-        "national-security",
-        "cfa",
-        "47-case"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-cfa-47-leave-appeal-granted.json",
-      "en": {
-        "headline": "Court of Final Appeal grants leave to 11 in 47 subversion case",
-        "dek": "The Appeal Committee approved four of five certified points of law, with the substantive hearing set for 7 April 2027."
-      },
-      "zh": {
-        "headline": "終審法院批准47人案11名被告就定罪提出上訴",
-        "dek": "上訴委員會就四項法律議題批出許可，正審聽訊排期明年四月七日。"
-      }
-    },
-    {
-      "id": "2026-12-24-claw-machines-licensing-bill-gazetted",
-      "published_at": "2026-12-24T12:15:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "legislation",
-        "claw-machines",
-        "licensing",
-        "home-affairs"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-claw-machines-licensing-bill-gazetted.json",
-      "en": {
-        "headline": "Bill to license claw machines and prize games gazetted today",
-        "dek": "Operators of shops with gambling elements would need two licences, with an 18-month adaptation period after passage."
-      },
-      "zh": {
-        "headline": "規管夾公仔機等有獎遊戲條例草案今日刊憲",
-        "dek": "涉博彩元素的遊戲經營者需領取兩個牌照，通過後設18個月適應期。"
       }
     }
   ]
