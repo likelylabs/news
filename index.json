@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-27T20:26:33+08:00",
+  "generated_at": "2026-12-27T22:12:19+08:00",
   "live_window_hours": 72,
-  "count": 78,
+  "count": 80,
   "articles": [
+    {
+      "id": "2026-12-27-cathay-cx257-divert-chengdu",
+      "published_at": "2026-12-27T22:11:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "cathay",
+        "aviation",
+        "flight",
+        "transport"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-cathay-cx257-divert-chengdu.json",
+      "en": {
+        "headline": "Cathay Pacific flight to London diverts to Chengdu after technical issue",
+        "dek": "The airline said flight CX257 landed safely at Chengdu Shuangliu on Sunday as a precaution; all passengers and crew are safe and a replacement aircraft is being arranged to return them to Hong Kong."
+      },
+      "zh": {
+        "headline": "國泰CX257飛倫敦航班因技術問題備降成都 全員安全",
+        "dek": "國泰指周日CX257航班按程序採取預防措施轉飛成都雙流機場安全降落，所有乘客及機組人員安全，正安排替代客機接載乘客返港。"
+      }
+    },
+    {
+      "id": "2026-12-27-po-pin-chau-no-shows-dec27",
+      "published_at": "2026-12-27T22:11:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "afcd",
+        "sai-kung",
+        "hiking",
+        "po-pin-chau",
+        "booking"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-po-pin-chau-no-shows-dec27.json",
+      "en": {
+        "headline": "About 610 no-shows at Po Pin Chau on third day of booking system",
+        "dek": "The Agriculture, Fisheries and Conservation Department said roughly 1,570 people visited the section on Sunday after about 2,180 bookings, making it the busiest day of the Christmas long weekend."
+      },
+      "zh": {
+        "headline": "破邊洲預約制第三日約610人爽約 日均約1400人到訪",
+        "dek": "漁護署指周日約2180人預約到訪破邊洲段，實際約1570人到場，約610人爽約，是聖誕長週末到訪高峰。"
+      }
+    },
     {
       "id": "2026-12-27-frost-warning-reissued",
       "published_at": "2026-12-27T20:26:00+08:00",
