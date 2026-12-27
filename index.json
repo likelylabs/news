@@ -1,8 +1,97 @@
 {
-  "generated_at": "2026-12-27T10:14:13+08:00",
+  "generated_at": "2026-12-27T12:08:23+08:00",
   "live_window_hours": 72,
-  "count": 82,
+  "count": 80,
   "articles": [
+    {
+      "id": "2026-12-27-community-pharmacy-600-matched",
+      "published_at": "2026-12-27T12:10:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "pharmacy",
+        "primary-care",
+        "government"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-community-pharmacy-600-matched.json",
+      "en": {
+        "headline": "More than 600 patients matched under community pharmacy pilot",
+        "dek": "The Health Bureau said over 600 patients have been paired with community pharmacies in the four-district pilot since late October, with the first refills expected in the first quarter of next year."
+      },
+      "zh": {
+        "headline": "社區藥房先導計劃逾600名病人完成配對",
+        "dek": "醫務衞生局指由10月底啟動至今已有逾600名病人完成配對，預計明年首季有首批病人到社區藥房覆配藥物。"
+      }
+    },
+    {
+      "id": "2026-12-27-kwai-chung-road-teen-crash",
+      "published_at": "2026-12-27T12:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "kwai-chung",
+        "traffic",
+        "injury"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-kwai-chung-road-teen-crash.json",
+      "en": {
+        "headline": "15-year-old left semi-conscious after Kwai Chung Road crash, driver arrested",
+        "dek": "Police arrested a 34-year-old man on suspicion of dangerous driving after a private car struck a teenager near Kwai Fong Terrace early on Sunday, leaving him with head and waist injuries."
+      },
+      "zh": {
+        "headline": "葵涌道私家車撞倒15歲少年 司機涉危駕被捕",
+        "dek": "警方逮捕一名34歲男司機，涉嫌危險駕駛引致他人身體嚴重傷害，少年頭部及腰部受傷，送往瑪嘉烈醫院治理。"
+      }
+    },
+    {
+      "id": "2026-12-27-lifestyle-stanley-plaza-christmas-market",
+      "published_at": "2026-12-27T12:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "stanley",
+        "christmas",
+        "market",
+        "southern"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-lifestyle-stanley-plaza-christmas-market.json",
+      "en": {
+        "headline": "Stanley Plaza Christmas market holds final day by the waterfront",
+        "dek": "The Upbeat by the Sea market at Stanley Plaza runs until 9pm on Sunday with more than 100 stalls, DJ sets and a vinyl exhibition, marking the last day of its Christmas block."
+      },
+      "zh": {
+        "headline": "赤柱廣場海濱聖誕市集今日最後一天",
+        "dek": "「海濱節拍」市集在赤柱廣場海旁舉行至晚上9時，逾100個攤位、DJ表演及黑膠唱片展覽，為聖誕檔期最後一天。"
+      }
+    },
+    {
+      "id": "2026-12-27-paul-chan-economy-review",
+      "published_at": "2026-12-27T12:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "economy",
+        "paul-chan",
+        "gdp",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-paul-chan-economy-review.json",
+      "en": {
+        "headline": "Financial Secretary says 2026 economy beat expectations",
+        "dek": "Paul Chan said real GDP grew 5.1 percent in the first three quarters, the fastest for the period in five years, with the full-year forecast revised up to 4.8 percent amid central support and local efforts."
+      },
+      "zh": {
+        "headline": "陳茂波：今年經濟表現勝於預期 明年外圍仍充滿變數",
+        "dek": "財政司長指首三季實質本地生產總值按年增5.1%，為五年來同期最快，全年增長預測上調至4.8%，屬中央支持與各界努力成果。"
+      }
+    },
     {
       "id": "2026-12-27-frost-warning-cancelled",
       "published_at": "2026-12-27T10:15:00+08:00",
@@ -1709,140 +1798,6 @@
       "zh": {
         "headline": "規管夾公仔機等有獎遊戲條例草案今日刊憲",
         "dek": "涉博彩元素的遊戲經營者需領取兩個牌照，通過後設18個月適應期。"
-      }
-    },
-    {
-      "id": "2026-12-24-lifestyle-christmas-eve-supermoon",
-      "published_at": "2026-12-24T10:45:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "moon",
-        "stargazing",
-        "tsim-sha-tsui"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-lifestyle-christmas-eve-supermoon.json",
-      "en": {
-        "headline": "Christmas Eve supermoon rises over Hong Kong this evening",
-        "dek": "The year’s closest full moon peaks at 9:28am today and rises around 5:58pm, appearing about 8 percent larger and 16 percent brighter than average."
-      },
-      "zh": {
-        "headline": "平安夜超級月亮今晚升起 本年度最接近地球的滿月",
-        "dek": "今年最接近地球的滿月於今日上午9時28分達到峰值，今晚約5時58分月出，看起來比平常大約8%、亮約16%。"
-      }
-    },
-    {
-      "id": "2026-12-24-christmas-eve-traffic-arrangements",
-      "published_at": "2026-12-24T10:40:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "christmas",
-        "mtr",
-        "road-closures",
-        "police"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-christmas-eve-traffic-arrangements.json",
-      "en": {
-        "headline": "Police announce road closures and MTR overnight services for Christmas Eve",
-        "dek": "From 2pm today, roads in Central, Tsim Sha Tsui and West Kowloon will close in phases, while most MTR lines run overnight and frequencies increase from 3pm."
-      },
-      "zh": {
-        "headline": "警方公布平安夜封路安排 港鐵大部分路線通宵行駛",
-        "dek": "今日下午2時起中環、尖沙咀及西九文化區分階段封路，港鐵本地路線下午3時起加密班次，大部分路線提供通宵服務。"
-      }
-    },
-    {
-      "id": "2026-12-24-immigration-christmas-border-estimate",
-      "published_at": "2026-12-24T10:40:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "immigration",
-        "christmas",
-        "border",
-        "travel"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-immigration-christmas-border-estimate.json",
-      "en": {
-        "headline": "Immigration Department expects 10.38 million crossings over Christmas and New Year",
-        "dek": "Land checkpoints are forecast to handle about 8.83 million of the journeys, with peaks of 769,000 outbound on Friday and 744,000 inbound on Sunday."
-      },
-      "zh": {
-        "headline": "入境處料聖誕元旦假期約1038萬人次出入境",
-        "dek": "陸路管制站預計處理約883萬人次，周五出境高峰約76.9萬，周日入境高峰約74.4萬。"
-      }
-    },
-    {
-      "id": "2026-12-24-hang-seng-half-day-open",
-      "published_at": "2026-12-24T10:30:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "christmas",
-        "half-day"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-hang-seng-half-day-open.json",
-      "en": {
-        "headline": "Hang Seng Index opens 81 points lower on Christmas Eve half-day session",
-        "dek": "The benchmark fell to 22,512 points at the open in thinner holiday trading, with some technology stocks softer and AI names providing support."
-      },
-      "zh": {
-        "headline": "恒指平安夜半日市低開81點",
-        "dek": "恒生指數開市報22512點，跌81點，假期市況較淡，科技股表現不一，AI相關股份提供支持。"
-      }
-    },
-    {
-      "id": "2026-12-24-mong-kok-indonesian-helper-death",
-      "published_at": "2026-12-24T10:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "police",
-        "mong-kok",
-        "domestic-helper",
-        "death"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-mong-kok-indonesian-helper-death.json",
-      "en": {
-        "headline": "Indonesian domestic helper dies after collapsing in Mong Kok flat",
-        "dek": "A 51-year-old woman was pronounced dead at the scene shortly after midnight on Christmas Eve; police said an autopsy will determine the cause."
-      },
-      "zh": {
-        "headline": "印尼傭工旺角單位內暈倒不治",
-        "dek": "一名51歲印尼籍家庭傭工於平安夜凌晨在旺角單位內暈倒，救護員證實當場不治，警方指死因有待剖屍確定。"
-      }
-    },
-    {
-      "id": "2026-12-24-yuen-long-vice-raid",
-      "published_at": "2026-12-24T10:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "immigration",
-        "yuen-long",
-        "vice"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-yuen-long-vice-raid.json",
-      "en": {
-        "headline": "Police and Immigration arrest 16 mainland women in Yuen Long vice raid",
-        "dek": "Officers detained the women, aged 16 to 58 and holding two-way permits, on suspicion of breaching conditions of stay during an operation on Wednesday."
-      },
-      "zh": {
-        "headline": "警方聯同入境處元朗掃黃拘捕16名內地女子",
-        "dek": "執法人員於周三展開代號「火石」行動，拘捕16名持雙程證、年齡介乎16至58歲的內地女子，涉嫌違反逗留條件。"
       }
     }
   ]
