@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-27T07:51:17+08:00",
+  "generated_at": "2026-12-27T08:04:37+08:00",
   "live_window_hours": 72,
-  "count": 79,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-12-27-lifestyle-winter-food-festival",
+      "published_at": "2026-12-27T08:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "wan-chai",
+        "festival",
+        "hkcec"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-lifestyle-winter-food-festival.json",
+      "en": {
+        "headline": "Winter Food Festival continues at Convention Centre through Monday",
+        "dek": "The 24th Hong Kong Winter Food Festival runs until Monday at Hall 3 of the Hong Kong Convention and Exhibition Centre, with HK$30 admission and free entry for young children and seniors."
+      },
+      "zh": {
+        "headline": "冬日美食節會展繼續舉行至周一 小童長者免費",
+        "dek": "第24屆香港冬日美食節於灣仔會展3號館舉行至周一，門票30元，3歲以下小童及65歲以上長者免費入場。"
+      }
+    },
+    {
+      "id": "2026-12-27-strong-monsoon-signal-reissued",
+      "published_at": "2026-12-27T08:20:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "monsoon",
+        "cold-weather",
+        "warning"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-strong-monsoon-signal-reissued.json",
+      "en": {
+        "headline": "Observatory reissues Strong Monsoon Signal as cold snap continues",
+        "dek": "The Hong Kong Observatory issued the Strong Monsoon Signal at 7:15 a.m. on Sunday, expecting strong northerly winds, with Cold Weather and Frost Warnings still in force."
+      },
+      "zh": {
+        "headline": "天文台今早再發強烈季候風信號 寒冷天氣及霜凍警告持續",
+        "dek": "天文台於周日早上7時15分發出強烈季候風信號，預料吹偏北強風，寒冷天氣警告及霜凍警告仍然生效。"
+      }
+    },
+    {
+      "id": "2026-12-27-tsim-sha-tsui-hotel-fall-death",
+      "published_at": "2026-12-27T08:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "tsim-sha-tsui",
+        "death",
+        "investigation"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-tsim-sha-tsui-hotel-fall-death.json",
+      "en": {
+        "headline": "Man dies after falling from height at Tsim Sha Tsui hotel",
+        "dek": "Police said a man fell to a poolside area at a hotel on Salisbury Road around 7pm on Saturday and later died in hospital, with the cause under investigation."
+      },
+      "zh": {
+        "headline": "尖沙咀酒店男子墮樓送院後不治 警方調查原因",
+        "dek": "警方指周六晚上約7時，一名男子在梳士巴利道酒店墮至泳池邊，送往伊利沙伯醫院後不治，死因調查中。"
+      }
+    },
     {
       "id": "2026-12-27-lifestyle-hk-ballet-nutcracker-final",
       "published_at": "2026-12-27T04:20:00+08:00",
