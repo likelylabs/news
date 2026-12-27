@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-27T14:14:17+08:00",
+  "generated_at": "2026-12-27T16:27:45+08:00",
   "live_window_hours": 72,
-  "count": 81,
+  "count": 77,
   "articles": [
+    {
+      "id": "2026-12-27-ai-efficacy-30-projects",
+      "published_at": "2026-12-27T16:40:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "ai",
+        "government",
+        "digital-policy",
+        "transport"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-ai-efficacy-30-projects.json",
+      "en": {
+        "headline": "AI Efficacy Enhancement Team facilitates 30 projects across 13 departments",
+        "dek": "The Digital Policy Office said nearly 20 of the first-batch projects have launched, including Transport Department licence renewal notices cut from 10 days to one day."
+      },
+      "zh": {
+        "headline": "人工智能效能提升組促成13部門30個項目 近半已推出",
+        "dek": "數字政策辦公室指首批項目涉運輸牌照、食物業牌照等，運輸署續領通知書時間由最長10個工作天縮短至一天。"
+      }
+    },
+    {
+      "id": "2026-12-27-hung-shui-kiu-garage-fire",
+      "published_at": "2026-12-27T16:40:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire",
+        "hung-shui-kiu",
+        "yuen-long",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-hung-shui-kiu-garage-fire.json",
+      "en": {
+        "headline": "Fire at Hung Shui Kiu garage damages two cars, ten people evacuate unharmed",
+        "dek": "Firefighters extinguished a blaze at a garage on Hung Leong Road shortly after 9 a.m. on Sunday; at least two vehicles were severely damaged and the cause remains under investigation."
+      },
+      "zh": {
+        "headline": "洪水橋車庫起火波及兩車 10人疏散無人傷",
+        "dek": "消防於周日早上9時許接報洪亮路一車庫起火，至少兩軀汽車受波及嚴重燔煙，10人自行疏散，無人受傷。"
+      }
+    },
+    {
+      "id": "2026-12-27-lo-wu-remand-death",
+      "published_at": "2026-12-27T16:40:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "correctional-services",
+        "police",
+        "death",
+        "lo-wu"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-lo-wu-remand-death.json",
+      "en": {
+        "headline": "Remand prisoner dies in hospital after illness at Lo Wu Correctional Institution",
+        "dek": "The Correctional Services Department said a 37-year-old woman remanded on a dangerous drugs trafficking charge died at 9:03 a.m. on Sunday after being admitted on 16 December; an inquest will be held."
+      },
+      "zh": {
+        "headline": "羅湖懲教所還押女子送院後不治 將進行死因研訊",
+        "dek": "懲教署指一名37歲女還押在囚人士周日早上9時03分在公立醫院不治，她於12月16日因身體不適送院，今年因販運危險藥物罪被還押。"
+      }
+    },
     {
       "id": "2026-12-27-border-crossings-180k-morning",
       "published_at": "2026-12-27T14:15:00+08:00",
@@ -1669,159 +1735,6 @@
       "zh": {
         "headline": "地政總署招標三幅新界棕地用地 供受影響營運者投得短期租約",
         "dek": "受政府發展項目影響的合資格棕地營運者可競投北區、元朗及屯門用地的短期租約，截標日期為明年1月25日。"
-      }
-    },
-    {
-      "id": "2026-12-24-customs-illicit-cigarettes-seizure",
-      "published_at": "2026-12-24T16:27:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "illicit-cigarettes",
-        "smuggling",
-        "kwai-chung"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-customs-illicit-cigarettes-seizure.json",
-      "en": {
-        "headline": "Customs seize 15 million illicit cigarettes in Kwai Chung and Tin Shui Wai",
-        "dek": "Officers raided two logistics warehouses on 18 December and found the haul with an estimated market value of HK$67.5 million, believed destined for overseas markets."
-      },
-      "zh": {
-        "headline": "海關葵涌及天水圍檢約1500萬支私煙 市值約6750萬元",
-        "dek": "人員於12月18日突擊搜查兩個物流倉庫，檢獲的懷疑私煙估計市值約6750萬元，相信準備走私往海外市場。"
-      }
-    },
-    {
-      "id": "2026-12-24-hang-seng-half-day-close",
-      "published_at": "2026-12-24T16:27:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "christmas",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-hang-seng-half-day-close.json",
-      "en": {
-        "headline": "Hang Seng Index closes 103 points higher at 22697 on Christmas Eve",
-        "dek": "The benchmark reversed an early loss to finish at its session high in the half-day trading, with turnover of HK$93.4 billion and the Tech Index up 0.8 percent."
-      },
-      "zh": {
-        "headline": "恒指平安夜半日市高收103點報22697",
-        "dek": "指數收復早段失地，以全日高位收市，主板成交額934億元，科技指數升0.8%。"
-      }
-    },
-    {
-      "id": "2026-12-24-ikea-logistics-data-breach",
-      "published_at": "2026-12-24T16:27:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "ikea",
-        "data-breach",
-        "scam",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-ikea-logistics-data-breach.json",
-      "en": {
-        "headline": "IKEA says third-party logistics breach may affect 16328 customers",
-        "dek": "The retailer confirmed unauthorised access to a delivery and fleet system of a supplier, involving order details from late November to mid-December, but not bank or card data."
-      },
-      "zh": {
-        "headline": "宜家家居指第三方物流系統遭入侵 或涉16328名顧客",
-        "dek": "公司確認供應商的送貨及車隊管理系統曾遭未經授權存取，涉及11月底至12月中旬訂單資料，但不包括銀行或信用卡資料。"
-      }
-    },
-    {
-      "id": "2026-12-24-police-fraud-arrests-dec24",
-      "published_at": "2026-12-24T16:27:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "fraud",
-        "arrest",
-        "scam"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-police-fraud-arrests-dec24.json",
-      "en": {
-        "headline": "Police arrest 119 in crackdown on 117 fraud cases worth HK$120 million",
-        "dek": "Operations from last Monday to Wednesday targeted telephone loan scams, fake customer-service calls, investment fraud and the sale of highly realistic fake concert tickets."
-      },
-      "zh": {
-        "headline": "警方破117宗騙案涉款1.2億元 拘捕119人",
-        "dek": "上周一至周三的行動針對電話低息貸款、假冒客服、投資及購物騙案，並搗破出售高仿真假演唱會門票的團伙。"
-      }
-    },
-    {
-      "id": "2026-12-24-cityu-scope-ceases-operations",
-      "published_at": "2026-12-24T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "education",
-        "cityu",
-        "continuing-education"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-cityu-scope-ceases-operations.json",
-      "en": {
-        "headline": "City University’s SCOPE to cease operations from 1 January 2027",
-        "dek": "Existing programmes have been transferred to academic units within the university so enrolled students can complete their studies, the institution said."
-      },
-      "zh": {
-        "headline": "城大專業進修學院明年1月1日正式停運",
-        "dek": "相關課程已轉由城大轄下學術單位統籌，在讀學生可繼續學業直至完成課程，校方稱已制定過渡安排。"
-      }
-    },
-    {
-      "id": "2026-12-24-customs-slimming-injections-arrests",
-      "published_at": "2026-12-24T14:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "health",
-        "arrest",
-        "slimming"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-customs-slimming-injections-arrests.json",
-      "en": {
-        "headline": "Customs arrest seven over smuggled slimming injections worth HK$2.3 million",
-        "dek": "Officers seized about 1,124 suspected controlled injections in five cases involving online sales and air and land smuggling this month."
-      },
-      "zh": {
-        "headline": "海關檢約千支走私減肥針劑值逾230萬元 拘七人",
-        "dek": "人員本月破五宗案件，涉及網上銷售及空運陸路入口，檢獲約1124支懷疑受管制針劑。"
-      }
-    },
-    {
-      "id": "2026-12-24-ocean-park-tower-reopens",
-      "published_at": "2026-12-24T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "ocean-park",
-        "safety",
-        "attractions",
-        "tourism"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-ocean-park-tower-reopens.json",
-      "en": {
-        "headline": "Ocean Park Tower reopens after wind triggered safety system, no mechanical faults found",
-        "dek": "The park has lowered the wind-speed threshold for suspension and linked five rides with the cable car system following a November stoppage that stranded 41 visitors."
-      },
-      "zh": {
-        "headline": "海洋公園摩天塔完成調查重開 無機械故障 收緊停運風速",
-        "dek": "園方將停運風速由每小時64公里收緊至41公里，並將五款設施與登山纜車掛鈎，上月事件中41人曾被困。"
       }
     }
   ]
