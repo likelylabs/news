@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-27T22:12:19+08:00",
+  "generated_at": "2026-12-28T00:03:30+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 79,
   "articles": [
+    {
+      "id": "2026-12-28-lifestyle-merry-balloon-parade-kai-tak",
+      "published_at": "2026-12-28T00:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "kai-tak",
+        "parade",
+        "balloon",
+        "events"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-lifestyle-merry-balloon-parade-kai-tak.json",
+      "en": {
+        "headline": "Merry Balloon Parade draws crowds with 17 giant figures at Kai Tak",
+        "dek": "Organisers staged a free parade on Sunday featuring nearly 20 local and international IP characters, and extended the balloon market into the New Year period."
+      },
+      "zh": {
+        "headline": "啟德Merry Balloon Parade巨型氣球巡遊吸引大批市民",
+        "dek": "主辦單位周日舉辦免費巡遊，展示近20個本地及國際IP角色的17個巨型氣球，並因反應熱烈將市集延長至跨年期間。"
+      }
+    },
+    {
+      "id": "2026-12-28-paul-chan-gdp-4-8-forecast",
+      "published_at": "2026-12-28T00:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "economy",
+        "gdp",
+        "finance",
+        "fireworks",
+        "anniversary"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-paul-chan-gdp-4-8-forecast.json",
+      "en": {
+        "headline": "Financial Secretary raises 2026 growth forecast to 4.8 percent",
+        "dek": "Paul Chan said real GDP rose 5.1 percent in the first three quarters, the fastest pace in five years, while previewing the largest New Year's Eve fireworks for the SAR's 30th anniversary."
+      },
+      "zh": {
+        "headline": "財政司長上調2026年經濟增長預測至4.8%",
+        "dek": "陳茂波指首三季實質本地生產總值按年增長5.1%，為五年來同期最快，並預告除夕維港煙花匯演將是歷年最大規模，以慶祝特區成立30周年。"
+      }
+    },
     {
       "id": "2026-12-27-cathay-cx257-divert-chengdu",
       "published_at": "2026-12-27T22:11:00+08:00",
@@ -1734,72 +1780,6 @@
       "zh": {
         "headline": "平安夜尖沙咀人頭湧湧 市民遊客感受節日氣氛",
         "dek": "海旁及購物區擠滿人群，文化中心有燈光匯演，不少人選擇留港消費。"
-      }
-    },
-    {
-      "id": "2026-12-24-hk-airlines-hx690-return",
-      "published_at": "2026-12-24T22:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "aviation",
-        "hong-kong-airlines",
-        "flight",
-        "sapporo"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-hk-airlines-hx690-return.json",
-      "en": {
-        "headline": "Hong Kong Airlines flight to Sapporo returns after hydraulic warning",
-        "dek": "The crew of HX690 turned back to Hong Kong International Airport as a precaution after a system alert, with no injuries reported and passengers rescheduled for Friday."
-      },
-      "zh": {
-        "headline": "港航札幌航班液壓系統警示後折返香港",
-        "dek": "HX690起飛後接獲系統警示，機組為審慎起見折返香港國際機場，事件無人受傷，受影響乘客改乘周五早班續程。"
-      }
-    },
-    {
-      "id": "2026-12-24-northern-metropolis-subsidiary-legislation",
-      "published_at": "2026-12-24T22:15:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "northern-metropolis",
-        "legislation",
-        "development",
-        "legco"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-northern-metropolis-subsidiary-legislation.json",
-      "en": {
-        "headline": "Government gazettes six subsidiary laws for Northern Metropolis",
-        "dek": "The instruments covering planning, compensation, building works, noise control and cross-boundary movement will be tabled in LegCo on 6 January."
-      },
-      "zh": {
-        "headline": "政府刊憲北部都會區發展六項附屬法例",
-        "dek": "涵蓋規劃、補償、建築工程、噪音管制及跨境人員往來的附例，將於明年1月6日提交立法會省覽。"
-      }
-    },
-    {
-      "id": "2026-12-24-pla-garrison-exhibition-appointments",
-      "published_at": "2026-12-24T22:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "pla",
-        "exhibition",
-        "sham-shui-po",
-        "anniversary"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-pla-garrison-exhibition-appointments.json",
-      "en": {
-        "headline": "PLA Hong Kong Garrison exhibition centre opens for individual bookings from New Year",
-        "dek": "The Sham Shui Po centre will accept free WeChat reservations on weekends and public holidays from 1 January, with a daily limit of 4,000 tickets."
-      },
-      "zh": {
-        "headline": "駐港部隊展覽中心明年元旦起接受個人預約",
-        "dek": "深水埗中心將於1月1日起在周末及公眾假期開放免費微信預約，每日限額4000張門票。"
       }
     }
   ]
