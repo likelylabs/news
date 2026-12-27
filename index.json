@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-27T08:04:37+08:00",
+  "generated_at": "2026-12-27T10:14:13+08:00",
   "live_window_hours": 72,
   "count": 82,
   "articles": [
+    {
+      "id": "2026-12-27-frost-warning-cancelled",
+      "published_at": "2026-12-27T10:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "frost",
+        "cold-weather",
+        "monsoon"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-frost-warning-cancelled.json",
+      "en": {
+        "headline": "Observatory cancels Frost Warning as cold snap and strong monsoon continue",
+        "dek": "The Hong Kong Observatory cancelled the Frost Warning at 7:45 a.m. on Sunday while the Cold Weather Warning and Strong Monsoon Signal remain in force under the intense winter monsoon."
+      },
+      "zh": {
+        "headline": "天文台取消霜凍警告 寒冷天氣及強烈季候風持續",
+        "dek": "天文台周日早上7時45分取消霜凍警告，寒冷天氣警告及強烈季候風信號仍然生效，受強烈冬季季候風影響。"
+      }
+    },
+    {
+      "id": "2026-12-27-lifestyle-hong-kong-bounce-fest",
+      "published_at": "2026-12-27T10:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "west-kowloon",
+        "family",
+        "event"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-lifestyle-hong-kong-bounce-fest.json",
+      "en": {
+        "headline": "Hong Kong Bounce Fest continues at WestK Art Park through early January",
+        "dek": "The 100,000-square-foot outdoor inflatable carnival themed on local snacks and transport runs at the Great Lawn until 3 January, with timed 90-minute sessions."
+      },
+      "zh": {
+        "headline": "西九藝術公園「香港地」巨型充氣嘉年華持續至一月初",
+        "dek": "佔地約10萬平方呎、以本地小食及交通為主題的戶外充氣嘉年華於大草坪舉行至1月3日，設90分鐘時段門票。"
+      }
+    },
     {
       "id": "2026-12-27-lifestyle-winter-food-festival",
       "published_at": "2026-12-27T08:20:00+08:00",
@@ -1799,53 +1843,6 @@
       "zh": {
         "headline": "警方聯同入境處元朗掃黃拘捕16名內地女子",
         "dek": "執法人員於周三展開代號「火石」行動，拘捕16名持雙程證、年齡介乎16至58歲的內地女子，涉嫌違反逗留條件。"
-      }
-    },
-    {
-      "id": "2026-12-24-lifestyle-haven-of-hope-chapel-65th",
-      "published_at": "2026-12-24T08:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "heritage",
-        "christmas",
-        "tseung-kwan-o",
-        "chapel",
-        "historic-building"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-lifestyle-haven-of-hope-chapel-65th.json",
-      "en": {
-        "headline": "Haven of Hope Chapel marks 65 years as Grade 3 historic building on Christmas Eve",
-        "dek": "The Tseung Kwan O chapel, dedicated in 1961, continues its Christmas Eve tradition of candlelight and carols for patients after receiving Grade 3 status."
-      },
-      "zh": {
-        "headline": "靈實禮拜堂獻堂65周年 獲評三級歷史建築 延續平安夜燭光傳統",
-        "dek": "將軍澳靈實禮拜堂於1961年獻堂，今年獲評為三級歷史建築，同工及義工繼續以燭光及詩歌探訪病者。"
-      }
-    },
-    {
-      "id": "2026-12-24-weekend-weather-outlook-dec25-27",
-      "published_at": "2026-12-24T08:05:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "christmas",
-        "cold-front",
-        "observatory",
-        "weekend"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-weekend-weather-outlook-dec25-27.json",
-      "en": {
-        "headline": "Observatory forecasts sharp temperature drop over Christmas long weekend",
-        "dek": "A cold front will cross the coast on Christmas Day, bringing northerly winds, appreciably cooler conditions and urban minimums around 10 degrees over the weekend."
-      },
-      "zh": {
-        "headline": "天文台展望聖誕長周末氣溫顯著下降 市區最低約10度",
-        "dek": "冷鋒將於聖誕節橫過沿岸，北風增強，稍後氣溫明顯下降，周末市區最低氣溫約10度，高地及新界部分地區嚴寒。"
       }
     }
   ]
