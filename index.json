@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-27T18:09:49+08:00",
+  "generated_at": "2026-12-27T20:26:33+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 78,
   "articles": [
+    {
+      "id": "2026-12-27-frost-warning-reissued",
+      "published_at": "2026-12-27T20:26:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "frost",
+        "cold-weather",
+        "observatory"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-frost-warning-reissued.json",
+      "en": {
+        "headline": "Observatory reissues Frost Warning for inland New Territories",
+        "dek": "The Hong Kong Observatory issued a Frost Warning at 4:30 p.m. on Sunday, saying ground frost is likely tomorrow morning in parts of the inland New Territories."
+      },
+      "zh": {
+        "headline": "天文台下午4時30分再發霜凍警告 新界內陸明早可能結霜",
+        "dek": "天文台於周日下午4時30分發出霜凍警告，提醒農友及有關人士，新界內陸部分地區明早可能出現地面霜。"
+      }
+    },
+    {
+      "id": "2026-12-27-temporary-cold-shelters-open",
+      "published_at": "2026-12-27T20:26:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "cold-weather",
+        "shelters",
+        "home-affairs",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-27/2026-12-27-temporary-cold-shelters-open.json",
+      "en": {
+        "headline": "Home Affairs Department opens 18 temporary cold shelters",
+        "dek": "The Home Affairs Department has opened 18 temporary cold shelters across the districts while the Cold Weather Warning remains in force, providing free bedding, hot meals and hot water."
+      },
+      "zh": {
+        "headline": "民政事務總署開放18間臨時避寒中心",
+        "dek": "民政事務總署已在各區開放18間臨時避寒中心，供有需要市民避寒，並免費提供墊褥、熱食及熱水，中心會於寒冷天氣警告生效期間繼續開放。"
+      }
+    },
     {
       "id": "2026-12-27-central-club-cigar-burglary-arrest",
       "published_at": "2026-12-27T18:10:00+08:00",
@@ -1711,96 +1755,6 @@
       "zh": {
         "headline": "駐港部隊展覽中心明年元旦起接受個人預約",
         "dek": "深水埗中心將於1月1日起在周末及公眾假期開放免費微信預約，每日限額4000張門票。"
-      }
-    },
-    {
-      "id": "2026-12-24-ccl-home-prices-rise",
-      "published_at": "2026-12-24T20:25:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "property",
-        "ccl",
-        "centaline",
-        "home-prices"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-ccl-home-prices-rise.json",
-      "en": {
-        "headline": "Secondary home prices rise 0.21 percent for second week to 158.07",
-        "dek": "The Centa-City Leading Index reflects conditions before the latest rate hike, while agents say the short-term downward trend remains amid cautious buying."
-      },
-      "zh": {
-        "headline": "中原城市領先指數按周升0.21%報158.07 連升兩周",
-        "dek": "指數反映加息前市況，代理行指買家轉趨審慎，聖誕期間成交稀疏，短期樓價下調方向未變。"
-      }
-    },
-    {
-      "id": "2026-12-24-mpox-case-dec24",
-      "published_at": "2026-12-24T20:25:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "mpox",
-        "chp",
-        "monkeypox"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-mpox-case-dec24.json",
-      "en": {
-        "headline": "Health authorities confirm new mpox case, total reaches 130 since 2022",
-        "dek": "A 34-year-old man who had high-risk sexual contact with two strangers is in stable condition at Princess Margaret Hospital."
-      },
-      "zh": {
-        "headline": "衛生防護中心確認新增猴痘個案 累計130宗",
-        "dek": "34歲獨居男子曾與兩名陌生人有高風險性接觸，現於瑪嘉烈醫院接受隔離治療，情況穩定。"
-      }
-    },
-    {
-      "id": "2026-12-24-sai-kung-cannabis-seizure",
-      "published_at": "2026-12-24T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "cannabis",
-        "sai-kung",
-        "drug-seizure"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-sai-kung-cannabis-seizure.json",
-      "en": {
-        "headline": "Police seize 76kg of suspected cannabis in Sai Kung pet-food packaging",
-        "dek": "A 34-year-old man was arrested after officers found about HK$16.2 million worth of cannabis buds hidden in a metal hut used as a parcel pickup point."
-      },
-      "zh": {
-        "headline": "警西貢檢約76公斤懷疑大麻花 市值約1620萬元 拘一男子",
-        "dek": "34歲本地男子被控兩項販運危險藥物罪，毒品藏於用作包裹自提點的鐵皮屋，以寵物糧袋包裝。"
-      }
-    },
-    {
-      "id": "2026-12-24-lands-brownfield-sites-tender",
-      "published_at": "2026-12-24T18:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "lands-department",
-        "brownfield",
-        "tender",
-        "yuen-long",
-        "tuen-mun",
-        "north-district"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-24/2026-12-24-lands-brownfield-sites-tender.json",
-      "en": {
-        "headline": "Lands Department opens tender for three brownfield sites in New Territories",
-        "dek": "Eligible operators affected by government development projects can bid for short-term tenancies in North District, Yuen Long and Tuen Mun until 25 January 2027."
-      },
-      "zh": {
-        "headline": "地政總署招標三幅新界棕地用地 供受影響營運者投得短期租約",
-        "dek": "受政府發展項目影響的合資格棕地營運者可競投北區、元朗及屯門用地的短期租約，截標日期為明年1月25日。"
       }
     }
   ]
