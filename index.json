@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-28T12:11:26+08:00",
+  "generated_at": "2026-12-28T12:11:59+08:00",
   "live_window_hours": 72,
-  "count": 78,
+  "count": 79,
   "articles": [
+    {
+      "id": "2026-12-28-livi-bank-fps-restored",
+      "published_at": "2026-12-28T12:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "livi-bank",
+        "fps",
+        "banking",
+        "cybersecurity"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-livi-bank-fps-restored.json",
+      "en": {
+        "headline": "Livi Bank restores FPS services on app after cybersecurity checks",
+        "dek": "The virtual bank said it completed comprehensive checks and implemented additional measures, with no unauthorised fund transfers identified."
+      },
+      "zh": {
+        "headline": "理慧銀行App轉數快服務恢復正常 未發現未經授權資金轉帳",
+        "dek": "數字銀行完成全面網絡安全檢查並實施額外保安措施，調查顯示並無未經授權資金轉帳。"
+      }
+    },
     {
       "id": "2026-12-28-ttps-university-list-update",
       "published_at": "2026-12-28T12:15:00+08:00",
