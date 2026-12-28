@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-28T22:23:33+08:00",
+  "generated_at": "2026-12-29T00:17:31+08:00",
   "live_window_hours": 72,
   "count": 86,
   "articles": [
+    {
+      "id": "2026-12-29-red-fire-danger-warning-in-force",
+      "published_at": "2026-12-29T00:16:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "fire-danger",
+        "hko",
+        "observatory",
+        "warning"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-red-fire-danger-warning-in-force.json",
+      "en": {
+        "headline": "Red Fire Danger Warning remains in force across Hong Kong",
+        "dek": "The Hong Kong Observatory said the red signal, issued at 6am on 26 December, indicates extreme fire risk and urged extra caution especially in rural areas."
+      },
+      "zh": {
+        "headline": "紅色火災危險警告持續生效 天文台指火警風險極高",
+        "dek": "天文台表示紅色火災危險警告於十二月二十六日上午六時發出，現時仍然生效，火警危險性極高，市民尤其前往郊野時須格外小心。"
+      }
+    },
+    {
+      "id": "2026-12-29-standard-chartered-online-banking-disruption",
+      "published_at": "2026-12-29T00:16:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "standard-chartered",
+        "banking",
+        "online-banking",
+        "technology",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-standard-chartered-online-banking-disruption.json",
+      "en": {
+        "headline": "Standard Chartered apologises for online banking disruption in Hong Kong",
+        "dek": "The bank said technical difficulties affected some online and mobile services earlier on Monday across several markets including Hong Kong, and that investigations so far found no cybersecurity link."
+      },
+      "zh": {
+        "headline": "渣打因技術問題影響部分網上及手機銀行服務 強調與網絡安全無關",
+        "dek": "渣打表示周一較早時因技術問題，包括香港在內的多個市場部分網上及手機銀行服務暫時受影響，目前調查顯示事件與網絡安全無關，並已向客戶致歉。"
+      }
+    },
     {
       "id": "2026-12-28-lifestyle-gashapon-xmas-megabox",
       "published_at": "2026-12-28T22:45:00+08:00",
@@ -1896,52 +1942,6 @@
       "zh": {
         "headline": "油麻地果欄聖誕夜鹹水管爆裂 黃泥水浸貨物",
         "dek": "水務署指一條450毫米鹹水管在果欄附近爆裂，有檔主估計損失約兩萬元鮮果。"
-      }
-    },
-    {
-      "id": "2026-12-26-christmas-day-border-crossings-9pm",
-      "published_at": "2026-12-26T00:03:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "immigration",
-        "border",
-        "christmas",
-        "travel",
-        "cross-boundary"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-christmas-day-border-crossings-9pm.json",
-      "en": {
-        "headline": "Christmas Day border crossings top 1.14 million by 9pm",
-        "dek": "Immigration Department figures show more than 745,000 outbound journeys, including 627,000 by Hong Kong residents, with Luohu the busiest control point."
-      },
-      "zh": {
-        "headline": "聖誕日截至晚上9時各口岸出入境逾114萬人次",
-        "dek": "入境處數字顯示出境約74.6萬人次，其中香港居民佔逾62.6萬，羅湖最繁忙。"
-      }
-    },
-    {
-      "id": "2026-12-26-lifestyle-stanley-christmas-market-boxing-day",
-      "published_at": "2026-12-26T00:03:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "stanley",
-        "market",
-        "boxing-day"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-lifestyle-stanley-christmas-market-boxing-day.json",
-      "en": {
-        "headline": "Stanley Plaza Christmas Market continues on Boxing Day",
-        "dek": "The free seaside market runs from noon to 9pm on December 26 with more than 100 stalls, free shuttle buses from Admiralty and live music."
-      },
-      "zh": {
-        "headline": "赤柱廣場聖誕市集節禮日繼續開放",
-        "dek": "免費海濱市集12月26日中午至晚上9時舉行，設逾百個攤檔，金鐘有免費穿梭巴士及現場音樂。"
       }
     }
   ]
