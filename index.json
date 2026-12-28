@@ -1,8 +1,102 @@
 {
-  "generated_at": "2026-12-29T02:05:26+08:00",
+  "generated_at": "2026-12-29T04:23:16+08:00",
   "live_window_hours": 72,
-  "count": 88,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-29-fehd-square-operation-parcels",
+      "published_at": "2026-12-29T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fehd",
+        "parcels",
+        "enforcement",
+        "kowloon-city",
+        "hygiene",
+        "e-commerce"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-fehd-square-operation-parcels.json",
+      "en": {
+        "headline": "FEHD launches citywide Square Operation against parcel street blockages from January 1",
+        "dek": "The Food and Environmental Hygiene Department said it will issue fixed penalties without further warning for e-commerce parcels obstructing public places, after a Kowloon City pilot issued eight notices."
+      },
+      "zh": {
+        "headline": "食環署元旦起全港展開方圓行動 打擊網購包裹阻街不再警告",
+        "dek": "食物環境衞生署表示，明年1月1日起對違規阻街的網購包裹將直接發出定額罰款或檢控，九龍城先導計劃已發出八張告票。"
+      }
+    },
+    {
+      "id": "2026-12-29-lifestyle-merry-balloon-extension",
+      "published_at": "2026-12-29T04:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "kai-tak",
+        "balloon",
+        "ip",
+        "event",
+        "kai-tak-sports-park"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-lifestyle-merry-balloon-extension.json",
+      "en": {
+        "headline": "Merry Balloon Park at Kai Tak adds four extra days through 3 January",
+        "dek": "Organisers of the IP balloon market at Kai Tak Sports Park said the strong response led them to extend opening hours from 31 December to 3 January, after the free parade on 27 December."
+      },
+      "zh": {
+        "headline": "啟德Merry Balloon Park市集加開四日 至1月3日",
+        "dek": "主辦單位表示市民反應熱烈，Merry Balloon Park市集將於12月31日至明年1月3日加開，早前27日免費巡遊已吸引大批人潮。"
+      }
+    },
+    {
+      "id": "2026-12-29-sham-shui-po-vice-arrests",
+      "published_at": "2026-12-29T04:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "immigration",
+        "sham-shui-po",
+        "vice"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-sham-shui-po-vice-arrests.json",
+      "en": {
+        "headline": "Police and Immigration arrest 17 mainland women in Sham Shui Po vice operation",
+        "dek": "Officers detained 17 women aged 33 to 64 on suspicion of breaching conditions of stay during a joint raid codenamed Crossbank on Monday."
+      },
+      "zh": {
+        "headline": "深水埗掃黃行動 警方聯同入境處拘捕17名內地女子",
+        "dek": "深水埗警區特別職務隊聯同入境處周一展開代號「跨行」行動，拘捕17名33至64歲內地女子，涉嫌違反逗留條件。"
+      }
+    },
+    {
+      "id": "2026-12-29-tuen-mun-boat-fire",
+      "published_at": "2026-12-29T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire",
+        "tuen-mun",
+        "boat",
+        "fire-services",
+        "accident"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-tuen-mun-boat-fire.json",
+      "en": {
+        "headline": "Firefighters extinguish cargo boat blaze at Tuen Mun Sam Shing typhoon shelter",
+        "dek": "Fire Services crews put out a fire on a roughly 20-metre cargo vessel near the Sam Shing shelter on Monday night after about an hour, with no injuries reported and an electrical fault suspected."
+      },
+      "zh": {
+        "headline": "屯門三聖避風塘貨船起火 消防約一小時救熄無人傷",
+        "dek": "消防處周一晚於屯門三聖避風塘撲滅一艘約20米貨船火警，約一小時後火勢受控，暫無傷亡報告，初步懷疑電力裝置故障。"
+      }
+    },
     {
       "id": "2026-12-29-fei-ngo-shan-illegal-workers-arrests",
       "published_at": "2026-12-29T02:20:00+08:00",
@@ -1964,29 +2058,6 @@
       "zh": {
         "headline": "天文台今早發出紅色火災危險警告 各區氣溫普遍降至12度或以下",
         "dek": "紅色火災危險警告於上午6時發出，寒冷天氣警告及強烈季候風信號持續生效，市區早晚最低約11度。"
-      }
-    },
-    {
-      "id": "2026-12-26-lifestyle-kai-tak-paws-pier",
-      "published_at": "2026-12-26T04:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "pets",
-        "christmas",
-        "kai-tak",
-        "market"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-lifestyle-kai-tak-paws-pier.json",
-      "en": {
-        "headline": "Pet Christmas carnival opens restricted apron at Kai Tak Cruise Terminal",
-        "dek": "The four-day PAWS AT THE PIER event runs noon to 10pm through December 27 with free pet-friendly ferry and shuttle services."
-      },
-      "zh": {
-        "headline": "啟德郵輪碼頭人寵聖誕嘉年華開放平日禁區",
-        "dek": "「PAWS AT THE PIER」一連四日中午至晚上十時舉行，設免費寵物友善渡輪及穿梭巴士。"
       }
     }
   ]
