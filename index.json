@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-28T12:10:31+08:00",
+  "generated_at": "2026-12-28T12:11:12+08:00",
   "live_window_hours": 72,
-  "count": 77,
+  "count": 78,
   "articles": [
+    {
+      "id": "2026-12-28-ttps-university-list-update",
+      "published_at": "2026-12-28T12:15:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "talent",
+        "immigration",
+        "ttps",
+        "government"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-ttps-university-list-update.json",
+      "en": {
+        "headline": "Government updates Top Talent Pass Scheme university list to 197 institutions",
+        "dek": "The revised aggregate list takes effect on 1 January 2027, reflecting 2026 ranking changes and adding Xiamen University under a new criterion."
+      },
+      "zh": {
+        "headline": "高才通計劃合資格大學名單更新至197間 元旦日起生效",
+        "dek": "經年度更新的綜合名單將於2027年1月1日生效，反映2026年排名變動，並按新準則納入召門大學。"
+      }
+    },
     {
       "id": "2026-12-28-cold-weather-warning-dec28",
       "published_at": "2026-12-28T10:12:00+08:00",
