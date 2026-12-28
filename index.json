@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-28T12:14:06+08:00",
+  "generated_at": "2026-12-28T12:14:14+08:00",
   "live_window_hours": 72,
-  "count": 82,
+  "count": 83,
   "articles": [
+    {
+      "id": "2026-12-28-cold-weather-warning-cancelled",
+      "published_at": "2026-12-28T12:20:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "cold-weather",
+        "observatory",
+        "warning"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-cold-weather-warning-cancelled.json",
+      "en": {
+        "headline": "Observatory cancels Cold Weather Warning as Monday temperatures rise",
+        "dek": "The Hong Kong Observatory lifted the Cold Weather Warning at 11:45 a.m. on Monday after temperatures climbed from the morning low, with the Red Fire Danger Warning remaining in force."
+      },
+      "zh": {
+        "headline": "天文台取消寒冷天氣警告 周一氣溫回升",
+        "dek": "天文台於上午11時45分取消寒冷天氣警告，早上氣溫回升，紅色火災危險警告仍然生效。"
+      }
+    },
     {
       "id": "2026-12-28-mainland-talent-endorsement-nationwide",
       "published_at": "2026-12-28T12:20:00+08:00",
