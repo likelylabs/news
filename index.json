@@ -1,8 +1,122 @@
 {
-  "generated_at": "2026-12-28T12:14:20+08:00",
+  "generated_at": "2026-12-28T14:15:58+08:00",
   "live_window_hours": 72,
-  "count": 83,
+  "count": 85,
   "articles": [
+    {
+      "id": "2026-12-28-customs-lo-wu-live-birds",
+      "published_at": "2026-12-28T14:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "lo-wu",
+        "illegal-import",
+        "wildlife",
+        "afcd"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-customs-lo-wu-live-birds.json",
+      "en": {
+        "headline": "Customs seize 80 suspected illegal live birds at Lo Wu and arrest passenger",
+        "dek": "A 31-year-old mainland man was arrested after officers found the birds in cages in his luggage at the Lo Wu arrival hall; the case was handed to the AFCD."
+      },
+      "zh": {
+        "headline": "海關羅湖管制站檢獲八十隻懷疑非法進口活雀鳥",
+        "dek": "三十一歲內地男客在入境大堂被截查，行李鳥籠內檢獲活雀鳥，随即被捕，案件轉交漁農自然護理署跟進。"
+      }
+    },
+    {
+      "id": "2026-12-28-marine-nye-fireworks-controls",
+      "published_at": "2026-12-28T14:20:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "marine",
+        "fireworks",
+        "new-year",
+        "victoria-harbour",
+        "safety"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-marine-nye-fireworks-controls.json",
+      "en": {
+        "headline": "Marine Department sets exclusion zones and restricted area for New Year's Eve fireworks",
+        "dek": "Closed areas will be established off Wan Chai and Tsim Sha Tsui, with a restricted area in central Victoria Harbour, and children on spectator vessels must wear life jackets."
+      },
+      "zh": {
+        "headline": "海事處設立除夕熱火匯演海上禁區及限制區",
+        "dek": "灣仔及尖沙咀將設立禁區，維港中部設限制區，觀賞船隻上兒童須穿著救生衣。"
+      }
+    },
+    {
+      "id": "2026-12-28-msec-m-mark-four-events",
+      "published_at": "2026-12-28T14:20:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "sport",
+        "m-mark",
+        "tennis",
+        "marathon",
+        "sailing",
+        "equestrian"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-msec-m-mark-four-events.json",
+      "en": {
+        "headline": "Major Sports Events Committee awards M Mark status to four international events",
+        "dek": "The Bank of China Hong Kong Tennis Open, Standard Chartered Hong Kong Marathon, Hong Kong Sail Grand Prix and Longines Hong Kong International Horse Show will receive recognition for January 2027."
+      },
+      "zh": {
+        "headline": "大型體育活動事務委員會向四項國際賽事頒授M品牌認可",
+        "dek": "中銀香港網球公開賽、渣打香港馬拉松、香港帆船大獎賽及浪琴香港國際馬術盛典獲認可，於二零二七年一月舉行。"
+      }
+    },
+    {
+      "id": "2026-12-28-myanmar-president-visit-hong-kong",
+      "published_at": "2026-12-28T14:20:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "myanmar",
+        "john-lee",
+        "diplomacy",
+        "government"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-myanmar-president-visit-hong-kong.json",
+      "en": {
+        "headline": "Myanmar President Min Aung Hlaing to visit Hong Kong for two days",
+        "dek": "President U Min Aung Hlaing will arrive on December 29 and meet Chief Executive John Lee at Government House on December 30, the government said."
+      },
+      "zh": {
+        "headline": "編甸總統敏昂萊明日起訪港兩天",
+        "dek": "編甸總統敏昂萊將於十二月二十九日抵港，十二月三十日與行政長官李家超在禮賓府會面，政府表示。"
+      }
+    },
+    {
+      "id": "2026-12-28-white-form-secondary-market-approvals",
+      "published_at": "2026-12-28T14:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "housing",
+        "white-form",
+        "housing-authority",
+        "home-ownership"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-white-form-secondary-market-approvals.json",
+      "en": {
+        "headline": "Housing Authority issues approval letters for White Form Secondary Market Scheme 2025",
+        "dek": "Successful applicants who passed vetting received approval and confirmation letters today, allowing them to apply for certificates to buy unsold premium flats in the secondary market."
+      },
+      "zh": {
+        "headline": "房委會發出白表居二2025批准信及確認書",
+        "dek": "通過詳細資格審核的成功申請人今日獲發批准信和確認書，可在六星期內申請購買資格證明書購買尚未繳付補價的第二市場單位。"
+      }
+    },
     {
       "id": "2026-12-28-cold-weather-warning-cancelled",
       "published_at": "2026-12-28T12:20:00+08:00",
@@ -1803,73 +1917,6 @@
       "zh": {
         "headline": "衞生防護中心錄得11歲男童流感併發腦病變嚴重個案",
         "dek": "過往健康良好並已接種本季流感疫苗的男童，目前在瑪嘉烈醫院兒童深切治療部情況嚴重。"
-      }
-    },
-    {
-      "id": "2026-12-25-east-kowloon-drink-driving-operation",
-      "published_at": "2026-12-25T14:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "drink-driving",
-        "east-kowloon",
-        "christmas",
-        "traffic"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-east-kowloon-drink-driving-operation.json",
-      "en": {
-        "headline": "East Kowloon police arrest three men in Christmas drink-driving checks",
-        "dek": "More than 1,400 drivers were breath-tested in Wong Tai Sin and Sau Mau Ping; four modified motorcycles were also seized."
-      },
-      "zh": {
-        "headline": "東九龍警方聖誕「追捕者」行動拘捕三名酒後駕駛男子",
-        "dek": "黃大仙及秀茂坪區向逾1400名司機進行酒精呼氣測試，另扣留四輛懷疑非法改裝電單車。"
-      }
-    },
-    {
-      "id": "2026-12-25-john-lee-christmas-childcare",
-      "published_at": "2026-12-25T14:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "government",
-        "childcare",
-        "christmas",
-        "john-lee"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-john-lee-christmas-childcare.json",
-      "en": {
-        "headline": "John Lee pledges stronger childcare support after Christmas gathering",
-        "dek": "The Chief Executive hosted families and youth at Government House and said the government would keep building a better support network for parents and young people."
-      },
-      "zh": {
-        "headline": "李家超禮賓府與家庭慶祝聖誕 承諾加強育兒及青少年支援",
-        "dek": "行政長官邀請幼兒中心家庭及青年到禮賓府過節，表示政府會繼續與各界構建更完善的支援網絡。"
-      }
-    },
-    {
-      "id": "2026-12-25-tsim-sha-tsui-bar-attack",
-      "published_at": "2026-12-25T14:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "assault",
-        "tsim-sha-tsui",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-tsim-sha-tsui-bar-attack.json",
-      "en": {
-        "headline": "Man injured in early-morning attack outside Tsim Sha Tsui bar",
-        "dek": "A 19-year-old was taken to hospital with head and hand injuries after being assaulted near Hau Fook Street; no arrests have been made."
-      },
-      "zh": {
-        "headline": "尖沙咀厚福街酒吧外男子遇襲受傷 警方調查中",
-        "dek": "一名19歲男子清晨離開酒吧時遭襲，頭部及右手受傷清醒送院，暫未有人被捕。"
       }
     }
   ]
