@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-28T12:12:34+08:00",
+  "generated_at": "2026-12-28T12:14:06+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 82,
   "articles": [
+    {
+      "id": "2026-12-28-mainland-talent-endorsement-nationwide",
+      "published_at": "2026-12-28T12:20:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "talent",
+        "immigration",
+        "mainland",
+        "government",
+        "cross-border"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-mainland-talent-endorsement-nationwide.json",
+      "en": {
+        "headline": "China expands talent endorsement scheme for Hong Kong and Macau to nationwide coverage",
+        "dek": "From today, six categories of mainland professionals can apply for multiple-entry endorsements valid for up to five years, with each stay limited to 30 days."
+      },
+      "zh": {
+        "headline": "往來港澳人才簽注政策即日起擴大至全國",
+        "dek": "內地6類人才可申請最長5年多次簽注，每次在港澳停留不超過30日，便利兩地人員往來。"
+      }
+    },
+    {
+      "id": "2026-12-28-tsing-yi-cargo-ship-crew-death",
+      "published_at": "2026-12-28T12:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "police",
+        "tsing-yi",
+        "death",
+        "maritime",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-tsing-yi-cargo-ship-crew-death.json",
+      "en": {
+        "headline": "41-year-old mainland crew member dies after collapsing on cargo ship at Tsing Yi",
+        "dek": "Police said the man was found unconscious on a vessel at Kellett Anchorage early on Monday and was certified dead at Ruttonjee Hospital; the cause is pending autopsy."
+      },
+      "zh": {
+        "headline": "青衣奇力碇泊處41歲內地男船員暈倒 送院不治",
+        "dek": "警方指該名男子凌晨在貨船上被發現昏迷，送往律敦治醫院後證實死亡，死因有待驗屍確定。"
+      }
+    },
     {
       "id": "2026-12-28-livi-bank-fps-restored",
       "published_at": "2026-12-28T12:15:00+08:00",
