@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-28T18:09:13+08:00",
+  "generated_at": "2026-12-28T20:29:44+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 85,
   "articles": [
+    {
+      "id": "2026-12-28-fei-ngo-shan-retaining-wall-collapse",
+      "published_at": "2026-12-28T20:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "accident",
+        "construction",
+        "sha-tin",
+        "workplace",
+        "fei-ngo-shan"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-fei-ngo-shan-retaining-wall-collapse.json",
+      "en": {
+        "headline": "Man in his 40s dies after retaining wall collapses at Fei Ngo Shan",
+        "dek": "Police said five workers were carrying out retaining wall works at Fu Yung Pei Village when mud and rocks gave way, trapping one man who was certified dead at the scene."
+      },
+      "zh": {
+        "headline": "飛鵝山道芙蓉泌村護土牆倒塌 約四十歲工人當場不治",
+        "dek": "警方表示，五名工人在沙田飛鵝山道芙蓉泌村進行護土牆工程時，泥石突然塌下壓住其中一人，救出後證實死亡。"
+      }
+    },
     {
       "id": "2026-12-28-hk-exports-nov-43-percent-ai",
       "published_at": "2026-12-28T18:15:00+08:00",
@@ -1896,165 +1919,6 @@
       "zh": {
         "headline": "聖誕日破邊洲預約新罰則生效 登山人士大致接受",
         "dek": "西貢破邊洲路段第二階段預約制今日啟動，缺席者六個月內不得再預約，約300人到場，有人建議惡劣天氣可有彈性。"
-      }
-    },
-    {
-      "id": "2026-12-25-christmas-day-border-crossings",
-      "published_at": "2026-12-25T20:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "immigration",
-        "border",
-        "christmas",
-        "travel",
-        "cross-boundary"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-christmas-day-border-crossings.json",
-      "en": {
-        "headline": "Nearly 820,000 people cross Hong Kong borders by 4pm on Christmas Day",
-        "dek": "More than 600,000 journeys were outbound, with about 540,000 made by Hong Kong residents, as the holiday rush continued."
-      },
-      "zh": {
-        "headline": "聖誕日截至下午4時各口岸出入境近82萬人次",
-        "dek": "出境超過60萬人次，其中約54萬為香港居民，陸路口岸最繁忙。"
-      }
-    },
-    {
-      "id": "2026-12-25-cold-shelters-opened",
-      "published_at": "2026-12-25T20:25:00+08:00",
-      "updated_at": "2026-12-25T20:30:00+08:00",
-      "category": "community",
-      "tags": [
-        "home-affairs",
-        "cold-weather",
-        "christmas",
-        "shelters"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-cold-shelters-opened.json",
-      "en": {
-        "headline": "Home Affairs opens 18 temporary cold shelters as Christmas temperatures drop",
-        "dek": "The centres will stay open while the Cold Weather Warning remains in force, offering free bedding, hot meals and water to people in need."
-      },
-      "zh": {
-        "headline": "民政事務總署聖誕日開放18間臨時避寒中心",
-        "dek": "中心在寒冷天氣警告生效期間繼續開放，免費提供墊褥、熱食及熱水。"
-      }
-    },
-    {
-      "id": "2026-12-25-sha-tin-knife-threat-arrest",
-      "published_at": "2026-12-25T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "assault",
-        "sha-tin",
-        "christmas",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-sha-tin-knife-threat-arrest.json",
-      "en": {
-        "headline": "Police arrest 66-year-old man over alleged knife threat at Sha Tin mall",
-        "dek": "Officers found a 17-centimetre fruit knife after a report of a dispute inside an appliance shop on Christmas morning."
-      },
-      "zh": {
-        "headline": "沙田商場爭執 66歲男子涉嫌持刀恐嚇被捕",
-        "dek": "警方在電器店內發現一把長約17厘米的水果刀，男子因涉嫌藏有攻擊性武器被扣留。"
-      }
-    },
-    {
-      "id": "2026-12-25-cold-weather-warning",
-      "published_at": "2026-12-25T18:10:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "cold-weather",
-        "monsoon",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-cold-weather-warning.json",
-      "en": {
-        "headline": "Observatory issues Cold Weather Warning as temperatures fall on Christmas Day",
-        "dek": "The warning was raised at 4:20pm amid a strong winter monsoon, with urban minima forecast near 11 degrees tomorrow and 9 degrees on Sunday."
-      },
-      "zh": {
-        "headline": "天文台下午4時20分發出寒冷天氣警告 聖誕假期氣溫明顯下降",
-        "dek": "警告在強烈季候風影響下發出，明日市區最低約11度，星期日低見9度。"
-      }
-    },
-    {
-      "id": "2026-12-25-customs-airport-cannabis",
-      "published_at": "2026-12-25T18:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "airport",
-        "drugs",
-        "cannabis",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-customs-airport-cannabis.json",
-      "en": {
-        "headline": "Customs seize 18.4 kg of cannabis from three airport passengers",
-        "dek": "Officers detected three cases over two days involving travellers from Bangkok, with a total estimated value of about HK$3.9 million."
-      },
-      "zh": {
-        "headline": "海關機場三宗入境案件檢約18.4公斤希懷大麻花",
-        "dek": "两日內偵破三宗來自曼谷的旅客案件，總估值約390萬元。"
-      }
-    },
-    {
-      "id": "2026-12-25-lifestyle-hospitals-christmas-children",
-      "published_at": "2026-12-25T18:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "hospitals",
-        "children",
-        "health"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-lifestyle-hospitals-christmas-children.json",
-      "en": {
-        "headline": "Children's hospitals hold Christmas parades and parties for young patients",
-        "dek": "Staff at Duchess of Kent Children's Hospital and Hong Kong Children's Hospital organised festive activities including Santa visits and a Christmas village."
-      },
-      "zh": {
-        "headline": "兩所兒童醫院聖誕節為病童舉辦巡遊及派對",
-        "dek": "大口環根德公爵夫人兒童醫院及香港兒童醫院醫護化身聖誕老人探訪，並設聖誕村莊。"
-      }
-    },
-    {
-      "id": "2026-12-25-lion-rock-missing-man-found",
-      "published_at": "2026-12-25T18:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "police",
-        "missing-person",
-        "lion-rock",
-        "wong-tai-sin",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-lion-rock-missing-man-found.json",
-      "en": {
-        "headline": "Missing 76-year-old man found dead on Lion Rock after eight days",
-        "dek": "Rescue teams located Lam Yui-tong on the hillside around noon on Christmas Day; he was certified dead at the scene."
-      },
-      "zh": {
-        "headline": "失蹤8日七旬翁聖誕日於獅子山尋回 證實死亡",
-        "dek": "救援人員中午時分在山坡發現林銳唐，當場證實不治。"
       }
     }
   ]
