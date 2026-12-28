@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-28T08:06:56+08:00",
+  "generated_at": "2026-12-28T10:13:41+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 81,
   "articles": [
+    {
+      "id": "2026-12-28-cold-weather-warning-dec28",
+      "published_at": "2026-12-28T10:12:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "cold-weather",
+        "observatory",
+        "warning"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-cold-weather-warning-dec28.json",
+      "en": {
+        "headline": "Observatory keeps Cold Weather Warning in force on cold Monday morning",
+        "dek": "The Hong Kong Observatory said the Cold Weather Warning remained in force as temperatures stayed low, with a minimum of 12.1 degrees recorded at the Observatory."
+      },
+      "zh": {
+        "headline": "寒冷天氣警告持續生效 周一早上本港仍寒冷",
+        "dek": "天文台指寒冷天氣警告現正生效，今早氣溫偏低，天文台錄得最低氣溫12.1度。"
+      }
+    },
+    {
+      "id": "2026-12-28-red-fire-danger-warning-dec28",
+      "published_at": "2026-12-28T10:12:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "fire-danger",
+        "observatory",
+        "warning",
+        "dry"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-red-fire-danger-warning-dec28.json",
+      "en": {
+        "headline": "Observatory maintains Red Fire Danger Warning amid very dry conditions",
+        "dek": "The Hong Kong Observatory said the Red Fire Danger Warning remained in force on Monday, indicating extreme fire risk as humidity stayed low."
+      },
+      "zh": {
+        "headline": "紅色火災危險警告持續生效 火警危險性極高",
+        "dek": "天文台指紅色火災危險警告現正生效，表示火災危險性極高，相對濕度偏低。"
+      }
+    },
     {
       "id": "2026-12-28-ngau-tau-kok-heater-fire",
       "published_at": "2026-12-28T08:10:00+08:00",
@@ -1783,29 +1828,6 @@
       "zh": {
         "headline": "天文台上午10時發出強烈季候風信號 北風增強",
         "dek": "聖誕節上午10時發出信號，預料近海平面平均風速每小時超過40公里。"
-      }
-    },
-    {
-      "id": "2026-12-25-lifestyle-central-winter-town-christmas",
-      "published_at": "2026-12-25T08:10:00+08:00",
-      "updated_at": "2026-12-25T08:20:00+08:00",
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "central",
-        "event",
-        "statue-square"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-lifestyle-central-winter-town-christmas.json",
-      "en": {
-        "headline": "Central Christmas Town opens with extended hours on Christmas Day",
-        "dek": "The free WinterFest attraction at Statue Square Gardens runs from 11am to 1:30am, centred on a 22-metre tree with evening light shows on surrounding buildings."
-      },
-      "zh": {
-        "headline": "中環聖誕天地聖誕節延長開放時間至凌晨",
-        "dek": "旅發局皇后像廣場聖誕天地今日上午11時開放至凌晨1時30分，免費入場，以高22米聖誕樹為主，晚間有周邊大廈光影表演。"
       }
     }
   ]
