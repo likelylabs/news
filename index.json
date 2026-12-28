@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:13:41+08:00",
+  "generated_at": "2026-12-28T11:38:02+08:00",
   "live_window_hours": 72,
   "count": 81,
   "articles": [
@@ -23,6 +23,51 @@
       "zh": {
         "headline": "寒冷天氣警告持續生效 周一早上本港仍寒冷",
         "dek": "天文台指寒冷天氣警告現正生效，今早氣溫偏低，天文台錄得最低氣溫12.1度。"
+      }
+    },
+    {
+      "id": "2026-12-28-hang-seng-opens-lower-dec28",
+      "published_at": "2026-12-28T10:12:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stock-market",
+        "business",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-hang-seng-opens-lower-dec28.json",
+      "en": {
+        "headline": "Hang Seng Index opens 43 points lower at 22653",
+        "dek": "The Hang Seng Index opened at 22,653 points on Monday, down 43 points or 0.19 percent, as trading resumed after the Christmas holiday."
+      },
+      "zh": {
+        "headline": "恒生指數開市報22653點 跌43點",
+        "dek": "港股聖誕假期後周一復市，恒生指數競價時段報22653點，下跌43點或0.19%。"
+      }
+    },
+    {
+      "id": "2026-12-28-lifestyle-hk-food-festival-final-day",
+      "published_at": "2026-12-28T10:12:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "food",
+        "exhibition",
+        "wan-chai",
+        "hkcec"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-lifestyle-hk-food-festival-final-day.json",
+      "en": {
+        "headline": "Hong Kong Food Festival holds final day at Convention Centre",
+        "dek": "The 24th Hong Kong Food Festival runs its last day on Monday at the Hong Kong Convention and Exhibition Centre, open from 10 a.m. to 7 p.m."
+      },
+      "zh": {
+        "headline": "第24屆香港冬日美食節今最後一日在會展舉行",
+        "dek": "第24屆香港冬日美食節周一為最後一日，在灣仔會議展覽中心3號館舉行，開放時間上午10時至晚上7時。"
       }
     },
     {
@@ -1782,52 +1827,6 @@
       "zh": {
         "headline": "天文台發出黃色火災危險警告 乾燥季候風令火災風險偏高",
         "dek": "警告於聖誕節上午11時45分發出，表示火災危險性頗高，市民及郊遊人士應小心防火。"
-      }
-    },
-    {
-      "id": "2026-12-25-pat-heung-drink-driving-crash",
-      "published_at": "2026-12-25T10:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "drink-driving",
-        "pat-heung",
-        "traffic",
-        "christmas-eve"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-pat-heung-drink-driving-crash.json",
-      "en": {
-        "headline": "Driver arrested after Pat Heung crash injures passenger on Christmas Eve",
-        "dek": "Police detained a 37-year-old man on suspicion of drink-driving after two private cars collided on Kam Sheung Road late Thursday night."
-      },
-      "zh": {
-        "headline": "八鄉平安夜兩車相撞 司機涉嫌酒駕被捕 乘客受傷",
-        "dek": "警方在錦上路近吳家村拘捕一名37歲男子，涉嫌酒後駕駛，另一司機酒精讀數為零。"
-      }
-    },
-    {
-      "id": "2026-12-25-strong-monsoon-signal",
-      "published_at": "2026-12-25T10:30:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "monsoon",
-        "strong-monsoon",
-        "christmas",
-        "cold-front"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-strong-monsoon-signal.json",
-      "en": {
-        "headline": "Observatory issues Strong Monsoon Signal as northerly winds strengthen",
-        "dek": "The signal was raised at 10am on Christmas Day, with mean winds expected to exceed 40 kilometres per hour near sea level."
-      },
-      "zh": {
-        "headline": "天文台上午10時發出強烈季候風信號 北風增強",
-        "dek": "聖誕節上午10時發出信號，預料近海平面平均風速每小時超過40公里。"
       }
     }
   ]
