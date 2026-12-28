@@ -226,13 +226,44 @@ def repair_missing_open_quotes(text):
     return repaired if count else None
 
 
+# Characters JSON allows after a backslash. The writer sometimes escapes
+# others the way a shell or regex would (2026-12-28: "HK\$790"), which is
+# invalid JSON; dropping that backslash gives the text it meant.
+JSON_ESCAPABLE = set('"\\/bfnrtu')
+
+
+def repair_invalid_escapes(text):
+    """Drop a backslash that precedes a character JSON cannot escape.
+
+    Valid escapes, \\ included, are copied unchanged. Returns the repaired
+    text, or None if nothing was changed.
+    """
+    out = []
+    changed = False
+    i, n = 0, len(text)
+    while i < n:
+        ch = text[i]
+        if ch == "\\" and i + 1 < n:
+            if text[i + 1] in JSON_ESCAPABLE:
+                out.append(text[i:i + 2])
+            else:
+                out.append(text[i + 1])
+                changed = True
+            i += 2
+            continue
+        out.append(ch)
+        i += 1
+    return "".join(out) if changed else None
+
+
 def load_article(path):
     """Parse an article, repairing known writer slips if that is the only fault.
 
-    The repairs are mechanical and keep every character of the text: bare
-    inner double quotes get escaped, and a value opened with 「 instead of
-    `"` gets its missing quotes. Returns (art, note). note is None for clean
-    files and a description of the repair otherwise. Raises
+    The repairs are mechanical and keep the text the writer meant: a
+    backslash before a character JSON cannot escape is dropped (HK\\$5 ->
+    HK$5), bare inner double quotes get escaped, and a value opened with 「
+    instead of `"` gets its missing quotes. Returns (art, note). note is None
+    for clean files and a description of the repair otherwise. Raises
     json.JSONDecodeError (the original error) when no repair produces valid
     JSON.
     """
@@ -240,13 +271,22 @@ def load_article(path):
     try:
         return json.loads(text), None
     except json.JSONDecodeError as original:
-        opened = repair_missing_open_quotes(text)
-        candidates = [(opened, "added missing quotes around a value starting with 「")]
-        candidates.append((repair_unescaped_quotes(text), "escaped unescaped double quotes"))
+        unescaped = repair_invalid_escapes(text)
+        base, prefix = (unescaped, "dropped invalid backslash escapes") if unescaped else (text, "")
+
+        def label(what):
+            return f"{prefix} and {what}" if prefix and what else (prefix or what)
+
+        opened = repair_missing_open_quotes(base)
+        candidates = []
+        if unescaped is not None:
+            candidates.append((base, label("")))
+        candidates.append((opened, label("added missing quotes around a value starting with 「")))
+        candidates.append((repair_unescaped_quotes(base), label("escaped unescaped double quotes")))
         if opened is not None:
             candidates.append((repair_unescaped_quotes(opened),
-                               "added missing quotes around a value starting with 「 "
-                               "and escaped unescaped double quotes"))
+                               label("added missing quotes around a value starting with 「 "
+                                     "and escaped unescaped double quotes")))
         for repaired, what in candidates:
             if repaired is None:
                 continue

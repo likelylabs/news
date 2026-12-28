@@ -319,6 +319,36 @@ class BuildIndexTests(unittest.TestCase):
                 self.assertEqual(self.run_build()[0], 1)
                 path.unlink()
 
+    def test_invalid_backslash_escapes_are_dropped_and_written_back(self):
+        # 2026-12-28: the writer typed HK\$790 in a body paragraph.
+        art = article("dollar-escape")
+        art["en"]["body"][0] = "Turnover was HK$790 million."
+        art["zh"]["body"][0] = '入場費為HK$30，"免費"入場時段。'
+        path = self.write_article(art)
+        raw = json.dumps(art, ensure_ascii=False, indent=2).replace("HK$", "HK\\$")
+        path.write_text(raw, encoding="utf-8")
+        with self.assertRaises(json.JSONDecodeError):
+            json.loads(raw)
+
+        status, stdout, stderr = self.run_build()
+        self.assertEqual(status, 0, stderr)
+        self.assertIn("dropped invalid backslash escapes", stdout)
+        self.assertEqual(json.loads(path.read_text(encoding="utf-8")), art)
+
+    def test_invalid_escape_repair_keeps_valid_escapes(self):
+        text = r'{"a": "q \" bs \\ nl \n u \u4e2d slash \/ dollar \\$"}'
+        self.assertIsNone(build_index.repair_invalid_escapes(text))
+        self.assertEqual(build_index.repair_invalid_escapes(r'"HK\$5 \% \("'), '"HK$5 % ("')
+
+    def test_invalid_escapes_still_reported_by_check(self):
+        art = article()
+        art["en"]["body"][0] = "Turnover was HK$790 million."
+        path = self.write_article(art)
+        path.write_text(path.read_text(encoding="utf-8").replace("HK$", "HK\\$"), encoding="utf-8")
+        status, _, stderr = self.run_build("--check")
+        self.assertEqual(status, 1)
+        self.assertIn("build would repair", stderr)
+
     def test_unescaped_quotes_in_body_are_repaired_and_written_back(self):
         art = article("quoted-speech")
         art["en"]["body"][0] = 'He said "we will explore ways for cooperation," then left.'
