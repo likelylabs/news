@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-29-housing-society-copa-ai",
+  "published_at": "2026-12-29T04:25:00+08:00",
+  "category": "technology",
+  "tags": ["housing-society", "ai", "public-housing", "smart-city", "technology", "community"],
+  "ai_generated": true,
+  "story_key": "housing-society-copa-ai-platform-dec29",
+  "en": {
+    "headline": "Housing Society rolls out AI platform for estate management across public housing",
+    "dek": "The Hong Kong Housing Society said its COPA system, after a six-month trial on six estates, will cover all 23 estates and about 75,000 residents by the end of next year.",
+    "body": [
+      "The Hong Kong Housing Society has introduced the Centralized Operations and Property Analytics platform, or COPA, as the first centralised AI system for managing its public housing estates.",
+      "Assistant Director of Property Management Yeung Chin-pang said the platform brings data from separate estates into one system. It uses CCTV linked to AI to detect falls, open fire doors and small flames, and IoT sensors to monitor water levels and other facilities. At Cho Yiu Chuen, which has outdoor lifts on a hillside, the system can spot ponding in real time.",
+      "The society said the system does not replace frontline staff. Daily operations remain with estate teams, while the central centre provides monitoring and support. It also aims to free staff for more resident visits. A related GeoAI tool developed with a university predicts mosquito risks using weather and past records so teams can act earlier.",
+      "General Manager of Maintenance Cheung Yan-kwai said COPA handles only building and facility data, not residents' personal information, and follows the Personal Data (Privacy) Ordinance. It runs on a private cloud with encryption and two-factor authentication. CCTV footage is kept for 30 days. The system has completed cybersecurity assessments. During the trial only one or two backend staff are needed; permanent staff will be added once all estates are connected, with a long-term goal of 24-hour operations."
+    ]
+  },
+  "zh": {
+    "headline": "房協推出AI物管平台 料明年覆蓋全數23條屋邨",
+    "dek": "香港房屋協會表示，物業及資產綜合平台COPA經過六個月試行連接六條屋邨後，預計明年年底覆蓋全部23條屋邨，服務約7.5萬名居民。",
+    "body": [
+      "香港房屋協會推出本港公營房屋首個中央營運及物業分析平台（COPA），作為屋邨管理的人工智能系統。",
+      "物業管理助理總監楊展鵬表示，平台將各屋邨分散的數據整合至單一系統，打破系統孤島。閉路電視結合人工智能可偵測長者跌倒、防火門未關妥及小火，物聯網感測器則監察設施狀況。例如依山而建、設有戶外升降機的祖堯邨，系統能即時偵測積水。",
+      "房協強調系統並非取代前線員工，日常運作仍由各邨同事負責，中央控制中心僅作監察與支援，讓員工有更多時間探訪居民。平台亦與大學合作研發GeoAI智能滅蚊工具，結合天氣及過往紀錄預判蚊患風險，方便前線提前處理。",
+      "維修總經理張仁貴表示，COPA只處理大廈及設施數據，不涉及居民個人資料，並遵守個人資料（私隱）條例。系統在私有雲運作，設有加密及雙重認證，閉路電視畫面只保留30日，並已完成網絡安全風險評估。試行階段只需一至兩名後勤人員，待明年年底全數屋邨連接後將增配正式人手，長遠目標是24小時運作。"
+    ]
+  }
+}
