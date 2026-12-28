@@ -1,8 +1,122 @@
 {
-  "generated_at": "2026-12-28T14:16:31+08:00",
+  "generated_at": "2026-12-28T16:35:17+08:00",
   "live_window_hours": 72,
-  "count": 85,
+  "count": 88,
   "articles": [
+    {
+      "id": "2026-12-28-christmas-visitors-540k-chan-kwok-ki",
+      "published_at": "2026-12-28T16:32:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "tourism",
+        "immigration",
+        "christmas",
+        "chan-kwok-ki",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-christmas-visitors-540k-chan-kwok-ki.json",
+      "en": {
+        "headline": "Chief Secretary says about 540,000 visitors arrived over Christmas holiday, up 20 percent",
+        "dek": "Chan Kwok-ki said ports operated smoothly, with New Year's Eve expected to be busy; Shenzhen Bay will run overnight and Lo Wu until 3 a.m."
+      },
+      "zh": {
+        "headline": "陳國基：聖誕三日假期約54萬旅客訪港 按年升20%",
+        "dek": "政務司司長表示各口岸運作暢順，預料除夕口岸非常繁忙，深圳灣通宵運作，羅湖延長至凌晨3時。"
+      }
+    },
+    {
+      "id": "2026-12-28-customs-airport-cannabis-two-men",
+      "published_at": "2026-12-28T16:32:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "drugs",
+        "cannabis",
+        "crime"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-customs-airport-cannabis-two-men.json",
+      "en": {
+        "headline": "Customs seize 6.7 kg of suspected cannabis at airport and arrest two mainland men",
+        "dek": "Officers found the drugs in the hand luggage of two passengers arriving separately from Bangkok on Monday; the estimated market value is HK$1.44 million."
+      },
+      "zh": {
+        "headline": "海關機場檢獲約6.7公斤懷疑大麻花 拘捕兩名內地男旅客",
+        "dek": "兩名分別從曼谷抵港的旅客手提行李內被發現毒品，估計市值約144萬元，兩人已被拘捕。"
+      }
+    },
+    {
+      "id": "2026-12-28-hang-seng-closes-lower-dec28",
+      "published_at": "2026-12-28T16:32:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stock-market",
+        "business",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-hang-seng-closes-lower-dec28.json",
+      "en": {
+        "headline": "Hang Seng Index closes 314 points lower at 22384",
+        "dek": "The benchmark fell 1.38 percent to end the day at 22,383.55 points after a five-day rally, with the technology index dropping 3.48 percent."
+      },
+      "zh": {
+        "headline": "恒生指數收市報22384點 跌314點",
+        "dek": "恒指全日下跌1.38%至22383.55點，結束連升五日走勢，科技指數跌3.48%。"
+      }
+    },
+    {
+      "id": "2026-12-28-hk-electric-january-tariff-cut",
+      "published_at": "2026-12-28T16:32:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hk-electric",
+        "electricity",
+        "tariff",
+        "utilities",
+        "business"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-hk-electric-january-tariff-cut.json",
+      "en": {
+        "headline": "HK Electric sets January average net tariff at 176.2 cents, down 2.2 percent from December",
+        "dek": "The company said a three-person household using 275 units a month would pay about HK$388 in January, HK$11 less than this month, mainly due to lower fuel costs."
+      },
+      "zh": {
+        "headline": "港燈明年1月平均淨電費每度電176.2仙 較本月下調2.2%",
+        "dek": "公司以每月用電275度的三人住戶為例，明年1月淨電費約388元，較本月少11元，主要因燃料成本回落。"
+      }
+    },
+    {
+      "id": "2026-12-28-smart-pass-hzmb-private-cars",
+      "published_at": "2026-12-28T16:32:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "immigration",
+        "hzmb",
+        "facial-recognition",
+        "smart-pass",
+        "cross-border"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-28/2026-12-28-smart-pass-hzmb-private-cars.json",
+      "en": {
+        "headline": "Immigration launches Smart Pass pilot for private cars at HZMB from January 4",
+        "dek": "Registered Hong Kong permanent residents in eligible private cars can clear immigration without alighting or showing documents, using facial recognition in about 20 seconds."
+      },
+      "zh": {
+        "headline": "入境處港珠澳大橋推「智通行」 私家車1月4日起司機乘客毋須下車過關",
+        "dek": "已登記的香港永久性居民駕駛合資格私家車，可透過人面識別約20秒完成通關，毋須下車或出示證件。"
+      }
+    },
     {
       "id": "2026-12-28-customs-lo-wu-live-birds",
       "published_at": "2026-12-28T14:20:00+08:00",
@@ -1872,51 +1986,6 @@
       "zh": {
         "headline": "失蹤8日七旬翁聖誕日於獅子山尋回 證實死亡",
         "dek": "救援人員中午時分在山坡發現林銳唐，當場證實不治。"
-      }
-    },
-    {
-      "id": "2026-12-25-airport-apron-minibus-accident",
-      "published_at": "2026-12-25T16:30:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "airport",
-        "accident",
-        "minibus",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-airport-apron-minibus-accident.json",
-      "en": {
-        "headline": "Nine airport staff injured after apron minibus incident at Hong Kong International Airport",
-        "dek": "A shuttle minibus carrying maintenance workers was involved in a collision or sharp brake on the south apron around 1:15pm; one person had a head injury."
-      },
-      "zh": {
-        "headline": "香港國際機場停機坪接駁小巴意外 九名職員受傷",
-        "dek": "下午約1時15分，載維修工人的接駁小巴在南停機坪發生碰撞或急煞，其中一人頭部受傷。"
-      }
-    },
-    {
-      "id": "2026-12-25-chp-11yo-boy-flu-encephalopathy",
-      "published_at": "2026-12-25T16:30:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "flu",
-        "children",
-        "chp",
-        "vaccine"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-25/2026-12-25-chp-11yo-boy-flu-encephalopathy.json",
-      "en": {
-        "headline": "Centre for Health Protection reports 11-year-old boy with severe influenza encephalopathy",
-        "dek": "The previously healthy boy, who had received this season's flu vaccine, is in serious condition in the paediatric intensive care unit at Princess Margaret Hospital."
-      },
-      "zh": {
-        "headline": "衞生防護中心錄得11歲男童流感併發腦病變嚴重個案",
-        "dek": "過往健康良好並已接種本季流感疫苗的男童，目前在瑪嘉烈醫院兒童深切治療部情況嚴重。"
       }
     }
   ]
