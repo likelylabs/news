@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-30T00:05:16+08:00",
+  "generated_at": "2026-12-30T02:04:38+08:00",
   "live_window_hours": 72,
-  "count": 97,
+  "count": 99,
   "articles": [
+    {
+      "id": "2026-12-30-admiralty-mtr-false-alert",
+      "published_at": "2026-12-30T02:10:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "mtr",
+        "admiralty",
+        "false-alarm",
+        "island-line"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-admiralty-mtr-false-alert.json",
+      "en": {
+        "headline": "Admiralty MTR shows station closed and fire alert but trains run normally",
+        "dek": "Platform screens and announcements at Admiralty station urged passengers to leave late on Tuesday night, yet no alarm sounded and services continued without disruption."
+      },
+      "zh": {
+        "headline": "金鐘港鐵站顯示關站及火警提示 列車照常行駛",
+        "dek": "周二深夜金鐘站月台屏幕及廣播催促乘客離開，但未有響起警號，亦無疏散，列車服務未受影響。"
+      }
+    },
+    {
+      "id": "2026-12-30-lifestyle-nye-road-closures",
+      "published_at": "2026-12-30T02:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "new-year",
+        "fireworks",
+        "traffic",
+        "victoria-harbour"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-lifestyle-nye-road-closures.json",
+      "en": {
+        "headline": "Phased road closures start from 6pm Thursday for New Year countdown fireworks",
+        "dek": "Police will close roads in stages around Tsim Sha Tsui, West Kowloon and Central waterfront from Thursday evening to manage crowds for the 15-minute harbour fireworks."
+      },
+      "zh": {
+        "headline": "除夕跨年煙花倒數周四下午6時起分階段封路",
+        "dek": "警方周四晚起在尖沙咀、西九龍及中環海濱分階段實施封路，以配合維港15分鐘煙花匯演及疏導人潮。"
+      }
+    },
     {
       "id": "2026-12-30-fehd-operation-compass-e-commerce-parcels",
       "published_at": "2026-12-30T00:05:00+08:00",
