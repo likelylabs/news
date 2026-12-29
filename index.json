@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-29T18:10:55+08:00",
+  "generated_at": "2026-12-29T20:25:22+08:00",
   "live_window_hours": 72,
-  "count": 98,
+  "count": 101,
   "articles": [
+    {
+      "id": "2026-12-29-fei-ngo-shan-slope-collapse-17-arrests",
+      "published_at": "2026-12-29T20:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "manslaughter",
+        "fei-ngo-shan",
+        "illegal-workers"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-fei-ngo-shan-slope-collapse-17-arrests.json",
+      "en": {
+        "headline": "Police arrest 17 including company director over Fei Ngo Shan slope collapse",
+        "dek": "A 49-year-old director was detained on suspicion of manslaughter after a 50-year-old worker died in the unauthorised works on Monday."
+      },
+      "zh": {
+        "headline": "飛鵝山斜坡倒塌事故 警方拘捕17人包括公司董事涉誤殺",
+        "dek": "49歲公司董事因涉嫌誤殺被拘，事發周一有一名50歲工人在未獲批准的工程中死亡。"
+      }
+    },
+    {
+      "id": "2026-12-29-ha-public-healthcare-fee-reform-results",
+      "published_at": "2026-12-29T20:25:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "hospital-authority",
+        "fee-reform",
+        "medical-waiver",
+        "ae"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-ha-public-healthcare-fee-reform-results.json",
+      "en": {
+        "headline": "Hospital Authority reports strong results from fee reform after one year",
+        "dek": "Nearly 300,000 people received full fee waivers and non-urgent A&E cases fell sharply in the first 11 months of the reform."
+      },
+      "zh": {
+        "headline": "醫管局公布公營醫療收費改革一年成效顯著",
+        "dek": "近30萬人獲全額減免，首11個月非緊急急症個案明顯減少，全年收費上限亦受惠近3萬人。"
+      }
+    },
+    {
+      "id": "2026-12-29-hang-seng-closes-higher",
+      "published_at": "2026-12-29T20:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "markets",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-hang-seng-closes-higher.json",
+      "en": {
+        "headline": "Hang Seng Index closes 112 points higher at 22496",
+        "dek": "The benchmark ended Tuesday up 0.5 percent after an early rally faded, with financial stocks supporting the market while tech lagged."
+      },
+      "zh": {
+        "headline": "恒生指數收市升112點至22496點",
+        "dek": "基準指數周二收升0.5%，早段升幅收窄，金融股支撐大市，科網股跑輸。"
+      }
+    },
     {
       "id": "2026-12-29-hkma-rd-wallet-fine",
       "published_at": "2026-12-29T18:10:00+08:00",
