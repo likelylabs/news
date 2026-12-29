@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-29T20:25:22+08:00",
+  "generated_at": "2026-12-29T22:10:50+08:00",
   "live_window_hours": 72,
-  "count": 101,
+  "count": 99,
   "articles": [
+    {
+      "id": "2026-12-29-low-altitude-economy-heavy-drone-demo",
+      "published_at": "2026-12-29T22:15:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "low-altitude-economy",
+        "drone",
+        "mui-wo",
+        "government"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-low-altitude-economy-heavy-drone-demo.json",
+      "en": {
+        "headline": "Heavy-lift drones demonstrated in Mui Wo under low-altitude economy sandbox",
+        "dek": "The Development Bureau and partners tested a two-tonne eVTOL cargo aircraft and a high-payload drone for sludge transport, cutting journey times significantly."
+      },
+      "zh": {
+        "headline": "低空經濟監管沙盒X梅窩示範重型無人機 可載重400公斤",
+        "dek": "發展局聯同夥伴在梅窩測試兩噸級電動垂直起降貨運航空器及高載荷無人機，跨海吊運淤泥大幅縮短運輸時間。"
+      }
+    },
+    {
+      "id": "2026-12-29-wang-fuk-false-relief-claim-sentencing",
+      "published_at": "2026-12-29T22:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "court",
+        "wang-fuk-court",
+        "fraud"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-wang-fuk-false-relief-claim-sentencing.json",
+      "en": {
+        "headline": "Man jailed 10 weeks for posing as Wang Fuk Court resident to claim relief",
+        "dek": "A 38-year-old unemployed man pleaded guilty to attempted fraud after seeking a HK$10,000 government handout meant for those affected by last year’s Tai Po fire."
+      },
+      "zh": {
+        "headline": "無業漢冒充宏福苑居民騙援助金 判囚10星期",
+        "dek": "38歲無業男子承認企圖欺詐，向民政署訛稱曾居宏泰閣以申領去年大埔火災一萬元援助金。"
+      }
+    },
     {
       "id": "2026-12-29-fei-ngo-shan-slope-collapse-17-arrests",
       "published_at": "2026-12-29T20:25:00+08:00",
@@ -2200,94 +2245,6 @@
       "zh": {
         "headline": "破邊洲段節禮日約740人爽約 漁護署指人數較試行期減少",
         "dek": "漁護署表示星期六約2150人預約到訪萬宜水庫東壩破邊洲段，實際約1420人到訪，約740人未有出現。"
-      }
-    },
-    {
-      "id": "2026-12-26-frost-warning-issued",
-      "published_at": "2026-12-26T20:30:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "frost",
-        "cold-weather",
-        "monsoon"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-frost-warning-issued.json",
-      "en": {
-        "headline": "Observatory issues Frost Warning for high ground and inland New Territories",
-        "dek": "The Hong Kong Observatory said ground frost is likely tomorrow morning on high ground or inland New Territories, with urban temperatures around 9°C under the intense winter monsoon."
-      },
-      "zh": {
-        "headline": "天文台發出霜凍警告 高地及新界內陸明早可能結霜",
-        "dek": "天文台表示受強烈冬季季候風影響，周日早上高地或新界內陸可能出現地面霜，市區最低氣溫約9度。"
-      }
-    },
-    {
-      "id": "2026-12-26-to-kwa-wan-building-fire",
-      "published_at": "2026-12-26T20:30:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fire-services",
-        "to-kwa-wan",
-        "fire",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-to-kwa-wan-building-fire.json",
-      "en": {
-        "headline": "Firefighters extinguish blaze on upper floor of To Kwa Wan building",
-        "dek": "Fire Services said no one was injured after a unit on the top floor of a building on To Kwa Wan Road caught fire around 6pm, with the blaze put out in about half an hour."
-      },
-      "zh": {
-        "headline": "土瓜灣道大廈高層起火 消防約半小時救熄無人傷",
-        "dek": "消防處指傍晚約6時土瓜灣道唯一大廈頂樓單位起火，有報案人指懷疑垃圾桶起火，火勢約半小時撲滅。"
-      }
-    },
-    {
-      "id": "2026-12-26-tsim-sha-tsui-salisbury-road-collision",
-      "published_at": "2026-12-26T20:30:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "police",
-        "traffic-accident",
-        "tsim-sha-tsui",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-tsim-sha-tsui-salisbury-road-collision.json",
-      "en": {
-        "headline": "Four people injured after two private cars collide on Salisbury Road in Tsim Sha Tsui",
-        "dek": "Police said the vehicles were travelling westbound near a shopping centre around 2:49pm on Boxing Day when one stopped for a light and the following car hit it."
-      },
-      "zh": {
-        "headline": "尖沙咀梳士巴利道兩私家車相撞 四人受傷送院",
-        "dek": "警方指節禮日下午約2時49分，兩車沿梳士巴利道西行至商場對開時，前車因交通燈停下，後車撞上。"
-      }
-    },
-    {
-      "id": "2026-12-26-yuen-long-kam-tin-estate-burglary",
-      "published_at": "2026-12-26T20:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "burglary",
-        "yuen-long",
-        "christmas"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-yuen-long-kam-tin-estate-burglary.json",
-      "en": {
-        "headline": "Thieves prise open door and safe at Yuen Long estate flat, take goods worth about HK$1…",
-        "dek": "Police said a woman reported the burglary at a Kam Tin flat on Boxing Day after finding the lock and an internal safe damaged, with cash, a watch and jewellery missing."
-      },
-      "zh": {
-        "headline": "元朗錦田屋苑單位遭撬門爆竊 夾萬被撬失約百萬元財物",
-        "dek": "警方指一名女子於節禮日報案，發現胞弟位於錦河路單位門鎖及房間夾萬被撬毀，現金、名錶及首飾失竊。"
       }
     }
   ]
