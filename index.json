@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-29T08:06:48+08:00",
+  "generated_at": "2026-12-29T10:21:54+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 91,
   "articles": [
+    {
+      "id": "2026-12-29-lifestyle-happy-valley-night-race",
+      "published_at": "2026-12-29T10:25:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "lifestyle",
+        "happy-valley",
+        "racing",
+        "jockey-club",
+        "traffic"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-lifestyle-happy-valley-night-race.json",
+      "en": {
+        "headline": "Happy Valley hosts night race meeting with special traffic arrangements",
+        "dek": "Police will implement road closures and diversions from 6pm for tonight's nine-race fixture starting at 6:40pm at the Happy Valley Racecourse."
+      },
+      "zh": {
+        "headline": "跑馬地晚間賽馬日實施特別交通安排",
+        "dek": "警方表示，今晚跑馬地賽馬日將於晚上六時起實施封路及改道，九場賽事於晚上六時四十分開始。"
+      }
+    },
     {
       "id": "2026-12-29-customs-airport-cannabis-seizure",
       "published_at": "2026-12-29T08:10:00+08:00",
@@ -2037,97 +2060,6 @@
       "zh": {
         "headline": "秀茂坪的士撞倒72歲途人 司機涉危險駕駛被捕",
         "dek": "警方指節禮日清晨約6時，男子在寶達邨附近橫過馬路時被的士撞倒，昏迷送伊利沙伯醫院。"
-      }
-    },
-    {
-      "id": "2026-12-26-lifestyle-westk-christmas-boxing-day",
-      "published_at": "2026-12-26T10:15:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "west-kowloon",
-        "market",
-        "boxing-day"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-lifestyle-westk-christmas-boxing-day.json",
-      "en": {
-        "headline": "WestK Christmas Town and market stay open late on Boxing Day",
-        "dek": "The free waterfront programme at the Art Park features a 12-metre tree and extended hours until 1am, with a themed Pop and City Lights night."
-      },
-      "zh": {
-        "headline": "西九聖誕小鎮及市集節禮日延長開放至凌晨",
-        "dek": "藝術公園海濱免費活動以12米聖誕樹為中心，今日開放至翌日凌晨1時，並設流行星光夜主題活動。"
-      }
-    },
-    {
-      "id": "2026-12-26-tsuen-wan-tsing-lung-road-fatal-crash",
-      "published_at": "2026-12-26T10:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "police",
-        "traffic-accident",
-        "tsuen-wan",
-        "christmas",
-        "road-safety"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-tsuen-wan-tsing-lung-road-fatal-crash.json",
-      "en": {
-        "headline": "Driver dies after private car hits barrier on Tsing Lung Road in Tsuen Wan",
-        "dek": "Police said the 52-year-old man was pronounced dead at Yan Chai Hospital after the Christmas night incident on the road towards Yuen Long."
-      },
-      "zh": {
-        "headline": "荃灣青朗公路私家車撞壆 52歲司機送院不治",
-        "dek": "警方指聖誕夜約晚上8時22分，姓梁男子駕車往元朗方向期間疑失控撞壆，昏迷送仁濟醫院，晚上9時33分證實死亡。"
-      }
-    },
-    {
-      "id": "2026-12-26-lifestyle-china-hong-kong-city-car-boot-market",
-      "published_at": "2026-12-26T08:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "christmas",
-        "market",
-        "tsim-sha-tsui",
-        "pet-friendly"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-lifestyle-china-hong-kong-city-car-boot-market.json",
-      "en": {
-        "headline": "China Hong Kong City car boot Christmas market opens on Boxing Day",
-        "dek": "The free waterfront market at the Dolphin Pool Podium Garden runs from 2pm to 9pm with more than 200 brands and a six-metre neon tree."
-      },
-      "zh": {
-        "headline": "中港城車尾箱聖誕市集節禮日繼續開放",
-        "dek": "免費海濱市集下午2時至晚上9時舉行，海豚池平台花園設逾200品牌及6米霓虹聖誕樹。"
-      }
-    },
-    {
-      "id": "2026-12-26-red-fire-danger-warning",
-      "published_at": "2026-12-26T08:10:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "fire-danger",
-        "cold-weather",
-        "monsoon"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-red-fire-danger-warning.json",
-      "en": {
-        "headline": "Observatory issues Red Fire Danger Warning as temperatures fall below 12°C",
-        "dek": "The extreme fire risk warning was raised at 6am alongside the ongoing Cold Weather Warning and Strong Monsoon Signal, with urban lows near 11°C."
-      },
-      "zh": {
-        "headline": "天文台今早發出紅色火災危險警告 各區氣溫普遍降至12度或以下",
-        "dek": "紅色火災危險警告於上午6時發出，寒冷天氣警告及強烈季候風信號持續生效，市區早晚最低約11度。"
       }
     }
   ]
