@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-29T12:11:06+08:00",
+  "generated_at": "2026-12-29T14:14:56+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 96,
   "articles": [
+    {
+      "id": "2026-12-29-cartier-bracelet-theft-arcade-arrest",
+      "published_at": "2026-12-29T14:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "theft",
+        "tsim-sha-tsui",
+        "arrest"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-cartier-bracelet-theft-arcade-arrest.json",
+      "en": {
+        "headline": "Police arrest couple over alleged theft of Cartier bracelet at Tsim Sha Tsui arcade",
+        "dek": "Officers detained a 40-year-old man and woman in Tsuen Wan after a mainland visitor reported her bracelet missing at a Harbour City indoor playground."
+      },
+      "zh": {
+        "headline": "警方拘捕夫婦 涉尖沙咀遊樂場盜取卡地亞手鏈",
+        "dek": "一名內地女子在海港城室內遊樂場報稱失去約21萬元卡地亞鑽石手鏈後，警方在荃灣拘捕一對40歲夫婦並起回失物。"
+      }
+    },
+    {
+      "id": "2026-12-29-private-home-prices-fall-november",
+      "published_at": "2026-12-29T14:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "property",
+        "housing",
+        "rents",
+        "rating-valuation",
+        "markets"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-private-home-prices-fall-november.json",
+      "en": {
+        "headline": "Private home prices fall 0.7 percent in November as rents hit record",
+        "dek": "The Rating and Valuation Department said the private residential price index dropped to 315.9 in November, while the rental index reached a new high of 213.8."
+      },
+      "zh": {
+        "headline": "11月私人住宅樓價跌逾0.7% 租金指數再創新高",
+        "dek": "差餵物業估價署表示，11月私人住宅樓價指數報315.9，按月下跌，租金指數則升至213.8的新高。"
+      }
+    },
+    {
+      "id": "2026-12-29-red-fire-danger-warning-issued",
+      "published_at": "2026-12-29T14:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "fire-danger",
+        "warning"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-red-fire-danger-warning-issued.json",
+      "en": {
+        "headline": "Observatory issues Red Fire Danger Warning as dry conditions return",
+        "dek": "The Hong Kong Observatory raised the Red Fire Danger Warning at noon on Tuesday, indicating extreme fire risk amid low humidity."
+      },
+      "zh": {
+        "headline": "天文台發出紅色火災危險警告 天氣乾燥火險極高",
+        "dek": "香港天文台周二中午發出紅色火災危險警告，表示火災危險性極高，相對濕度偏低。"
+      }
+    },
     {
       "id": "2026-12-29-alkaidsemi-debut-double",
       "published_at": "2026-12-29T12:10:00+08:00",
