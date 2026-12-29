@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-29T14:15:35+08:00",
+  "generated_at": "2026-12-29T16:28:55+08:00",
   "live_window_hours": 72,
-  "count": 96,
+  "count": 95,
   "articles": [
+    {
+      "id": "2026-12-29-bank-staff-bribery-sentencing",
+      "published_at": "2026-12-29T16:30:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "icac",
+        "court",
+        "bribery",
+        "banking"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-bank-staff-bribery-sentencing.json",
+      "en": {
+        "headline": "Former bank staff given suspended sentence over bribery for account openings",
+        "dek": "A 30-year-old former Standard Chartered employee who admitted accepting RMB8,000 to help open 16 accounts was sentenced to three months in prison, suspended for two years."
+      },
+      "zh": {
+        "headline": "前銀行職員收賄助開戶 判囚三個月緩刑兩年",
+        "dek": "一名30歲前渣打銀行職員承認收受共八千元人民幣以協助開設16個戶口，東區裁判法院判她監禁三個月、緩刑兩年，並須向銀行賠償。"
+      }
+    },
+    {
+      "id": "2026-12-29-healthy-mind-pilot-expansion",
+      "published_at": "2026-12-29T16:30:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "mental-health",
+        "district-health-centres",
+        "government"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-healthy-mind-pilot-expansion.json",
+      "en": {
+        "headline": "Healthy Mind pilot expands free mental health checks to nine centres",
+        "dek": "The government extended the programme from three to nine District Health Centres starting today, offering free initial assessments for members."
+      },
+      "zh": {
+        "headline": "健康心靈先導計劃即日起擴至九間地區康健中心",
+        "dek": "政府宣布計劃由即日起由三間擴展至九間地區康健中心，為會員提供免費精神健康初步評估。"
+      }
+    },
+    {
+      "id": "2026-12-29-lifestyle-tai-kwun-circus-plays",
+      "published_at": "2026-12-29T16:30:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "tai-kwun",
+        "circus",
+        "central",
+        "event"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-lifestyle-tai-kwun-circus-plays.json",
+      "en": {
+        "headline": "Tai Kwun Circus Plays continues free outdoor shows through 1 January",
+        "dek": "The contemporary circus programme at the Central heritage site runs site-wide until early next month as part of the Simple Gifts of Joy festival, with free admission for most performances."
+      },
+      "zh": {
+        "headline": "大館馬戲演藝持續至明年一月一日 多場戶外表演免費",
+        "dek": "中環大館的當代馬戲節目作為「小心意・大眾樂」節慶一部分，於場地各處進行至明年一月一日，大部分表演免費入場。"
+      }
+    },
     {
       "id": "2026-12-29-cartier-bracelet-theft-arcade-arrest",
       "published_at": "2026-12-29T14:15:00+08:00",
@@ -2082,97 +2150,6 @@
       "zh": {
         "headline": "天文台料周日市區最低9度 高地或結冰",
         "dek": "天文台表示受強烈冬季季候風影響，周日市區最低氣溫約9度，新界部分地區更寒冷，高地有可能結冰。"
-      }
-    },
-    {
-      "id": "2026-12-26-christmas-visitors-first-two-days",
-      "published_at": "2026-12-26T16:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "tourism",
-        "immigration",
-        "christmas",
-        "visitors",
-        "border"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-christmas-visitors-first-two-days.json",
-      "en": {
-        "headline": "Hong Kong welcomes over 331,000 visitors in first two days of Christmas holiday",
-        "dek": "Immigration figures show arrivals rose 18 per cent from last year, with mainland Chinese visitors up 22 per cent, while outbound trips by residents were slightly lower."
-      },
-      "zh": {
-        "headline": "聖誕假期首兩日訪港旅客逾33.1萬人次 按年升18%",
-        "dek": "入境處數字顯示，首兩日訪港人次較去年同期上升18%，其中內地旅客增22%；本港居民出境人次則略減。"
-      }
-    },
-    {
-      "id": "2026-12-26-yuen-long-village-house-burglary",
-      "published_at": "2026-12-26T16:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "burglary",
-        "yuen-long",
-        "christmas",
-        "crime"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-yuen-long-village-house-burglary.json",
-      "en": {
-        "headline": "Thieves prise open door of Yuen Long village house on Christmas night",
-        "dek": "Police said a 20-year-old woman reported the burglary at about 10pm after finding jewellery, cash and foreign currency worth about HK$130,000 missing."
-      },
-      "zh": {
-        "headline": "元朗大樹下村屋聖誕夜遭攪門爆竊 失珠寶現金約13萬元",
-        "dek": "警方指一名20歲女住戶晚上約10時報案，發現大門被攪開，屋內有搜掠痕跡，失總值約13萬元珠寶首飾、現金及外幣。"
-      }
-    },
-    {
-      "id": "2026-12-26-customs-lo-wu-endangered-turtles",
-      "published_at": "2026-12-26T14:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "customs",
-        "endangered-species",
-        "lo-wu",
-        "wildlife"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-customs-lo-wu-endangered-turtles.json",
-      "en": {
-        "headline": "Customs seize four suspected endangered turtles from passenger at Lo Wu",
-        "dek": "Officers intercepted a 32-year-old local man at the departure hall on Christmas Day and found the live turtles, valued at about HK$12,000, on his person."
-      },
-      "zh": {
-        "headline": "海關在羅湖截查本地男旅客 檢獲四隻疑受管制瀕危活龜",
-        "dek": "海關人員於聖誕日在羅湖管制站出境大堂截查32歲本地男子，在其身上檢獲四隻活龜，估計市值約1.2萬元。"
-      }
-    },
-    {
-      "id": "2026-12-26-lifestyle-winter-food-festival-boxing-day",
-      "published_at": "2026-12-26T14:25:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "hkcec",
-        "christmas",
-        "wan-chai"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-lifestyle-winter-food-festival-boxing-day.json",
-      "en": {
-        "headline": "Winter Food Festival draws crowds at Convention Centre on Boxing Day",
-        "dek": "The five-day fair in Hall 3 runs until 28 December, with themed zones including Lunar New Year foods as visitors stock up on dried seafood."
-      },
-      "zh": {
-        "headline": "冬日美食節節禮日會展舉行 市民選購賀年海味",
-        "dek": "一連五日至28日的美食節在會展3號館舉行，設六大主題展區，有市民趁節禮日購買乾貨海味預備農曆新年。"
       }
     }
   ]
