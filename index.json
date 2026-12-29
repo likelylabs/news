@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-29T04:26:08+08:00",
+  "generated_at": "2026-12-29T08:06:48+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 94,
   "articles": [
+    {
+      "id": "2026-12-29-customs-airport-cannabis-seizure",
+      "published_at": "2026-12-29T08:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "drugs",
+        "cannabis",
+        "enforcement"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-customs-airport-cannabis-seizure.json",
+      "en": {
+        "headline": "Customs seize 6.7 kg of suspected cannabis from two men at airport",
+        "dek": "Hong Kong Customs arrested a 40-year-old and a 36-year-old mainland man after finding the drugs in their hand luggage on arrival from Bangkok."
+      },
+      "zh": {
+        "headline": "海關機場檢獲約6.7公斤懷疑大麻花 拘捕兩名內地男子",
+        "dek": "香港海關周一在機場偵破兩宗販毒案件，檢獲總值約144萬元的懷疑大麻花，並拘捕兩名從曼谷抵港的內地男旅客。"
+      }
+    },
+    {
+      "id": "2026-12-29-lifestyle-mplus-design-ah",
+      "published_at": "2026-12-29T08:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "mplus",
+        "exhibition",
+        "west-kowloon",
+        "design"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-lifestyle-mplus-design-ah.json",
+      "en": {
+        "headline": "Interactive Design Ah! exhibition at M+ continues until 10 January",
+        "dek": "The family-friendly show at the Main Hall Gallery features 21 stations exploring everyday design actions, with free admission included in general museum tickets."
+      },
+      "zh": {
+        "headline": "M+「設計啊！」互動展覽持續至1月10日",
+        "dek": "西九文化區M+地下大堂展廳的家庭友善展覽設有21個站點，探索日常設計行為，入場費已包含在博物館一般門票內。"
+      }
+    },
     {
       "id": "2026-12-29-housing-society-copa-ai",
       "published_at": "2026-12-29T04:25:00+08:00",
