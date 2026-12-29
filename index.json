@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-30T02:04:38+08:00",
+  "generated_at": "2026-12-30T04:19:11+08:00",
   "live_window_hours": 72,
   "count": 99,
   "articles": [
+    {
+      "id": "2026-12-30-lifestyle-winterfest-continues-jan2027",
+      "published_at": "2026-12-30T04:18:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "winterfest",
+        "christmas",
+        "central",
+        "statue-square"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-lifestyle-winterfest-continues-jan2027.json",
+      "en": {
+        "headline": "Hong Kong WinterFest continues through early January with light shows and Christmas Town",
+        "dek": "The Tourism Board’s seasonal programme runs until 5 January, with a 22-metre tree and immersive shows at Statue Square Gardens in Central."
+      },
+      "zh": {
+        "headline": "香港冬日節慶活動延續至一月初 中環聖誕小鎮及燈飾表演持續",
+        "dek": "旅發局季節性活動持續至1月5日，中環皇后像廣場花園設有22米高聖誕樹及沉浸式表演。"
+      }
+    },
     {
       "id": "2026-12-30-admiralty-mtr-false-alert",
       "published_at": "2026-12-30T02:10:00+08:00",
@@ -2223,29 +2246,6 @@
       "zh": {
         "headline": "天文台錄得大帽山氣溫跌至零下 寒冷天氣及霜凍警告持續",
         "dek": "天文台表示周日凌晨大帽山氣溫低至零下0.2度，寒冷天氣警告及霜凍警告仍然生效，市區最低氣溫約9度。"
-      }
-    },
-    {
-      "id": "2026-12-27-lifestyle-merry-balloon-parade-kai-tak",
-      "published_at": "2026-12-27T02:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "kai-tak",
-        "parade",
-        "christmas",
-        "family"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-27/2026-12-27-lifestyle-merry-balloon-parade-kai-tak.json",
-      "en": {
-        "headline": "Merry Balloon Parade holds free display and march at Kai Tak today",
-        "dek": "Giant character balloons go on show from 11am and parade from 2:30pm at the Dining Cove of Kai Tak Sports Park, according to organisers."
-      },
-      "zh": {
-        "headline": "啟德體育園美食海灣今日舉行免費Merry Balloon氣球巡遊",
-        "dek": "主辦單位安排巨型角色氣球上午11時至下午1時展示，下午2時半至4時巡遊，入場免費。"
       }
     }
   ]
