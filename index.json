@@ -1,8 +1,76 @@
 {
-  "generated_at": "2026-12-29T11:06:10+08:00",
+  "generated_at": "2026-12-29T12:10:38+08:00",
   "live_window_hours": 72,
-  "count": 91,
+  "count": 93,
   "articles": [
+    {
+      "id": "2026-12-29-alkaidsemi-debut-double",
+      "published_at": "2026-12-29T12:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "ipo",
+        "semiconductor",
+        "stocks",
+        "alkaidsemi",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-alkaidsemi-debut-double.json",
+      "en": {
+        "headline": "Alkaidsemi shares double on Hong Kong trading debut",
+        "dek": "The chip designer opened at HK$52.80, twice its IPO price of HK$26.40, while battery materials maker Kunlun also listed on Tuesday."
+      },
+      "zh": {
+        "headline": "阿爾凱迪半導體上市首日股價開市翻倍",
+        "dek": "晶片設計商以招股價一倍的52.80港元開市，電池材料生產商崑崙新能源同日掛牌。"
+      }
+    },
+    {
+      "id": "2026-12-29-hang-seng-opens-higher",
+      "published_at": "2026-12-29T12:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "markets",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-hang-seng-opens-higher.json",
+      "en": {
+        "headline": "Hang Seng Index opens 168 points higher at 22552",
+        "dek": "The benchmark started Tuesday trading up 0.75 percent as regional markets rose on hopes a US military action in Cuba would remain contained."
+      },
+      "zh": {
+        "headline": "恒生指數開市升168點至22552點",
+        "dek": "基準指數周二開市上升0.75%，因市場期望美國對古巴軍事行動不會擴大，帶動區域股市回升。"
+      }
+    },
+    {
+      "id": "2026-12-29-lifestyle-hkphil-amour-adieu",
+      "published_at": "2026-12-29T12:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "concert",
+        "hong-kong-philharmonic",
+        "cultural-centre",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-lifestyle-hkphil-amour-adieu.json",
+      "en": {
+        "headline": "Hong Kong Philharmonic performs New Year concerts Amour and Adieu",
+        "dek": "The orchestra holds two performances of the festive programme at the Hong Kong Cultural Centre Concert Hall on 29 and 30 December at 7:30pm."
+      },
+      "zh": {
+        "headline": "香港管弦樂團呈獻新年音樂會「Amour and Adieu」",
+        "dek": "樂團於十二月二十九日及三十日晚上七時三十分，在香港文化中心音樂廳舉行兩場節日音樂會。"
+      }
+    },
     {
       "id": "2026-12-29-lifestyle-happy-valley-night-race",
       "published_at": "2026-12-29T10:25:00+08:00",
@@ -2037,29 +2105,6 @@
       "zh": {
         "headline": "冬日美食節節禮日會展舉行 市民選購賀年海味",
         "dek": "一連五日至28日的美食節在會展3號館舉行，設六大主題展區，有市民趁節禮日購買乾貨海味預備農曆新年。"
-      }
-    },
-    {
-      "id": "2026-12-26-sau-mau-ping-taxi-pedestrian",
-      "published_at": "2026-12-26T12:10:00+08:00",
-      "updated_at": "2026-12-26T12:15:00+08:00",
-      "category": "community",
-      "tags": [
-        "police",
-        "traffic-accident",
-        "sau-mau-ping",
-        "kwun-tong",
-        "boxing-day"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-sau-mau-ping-taxi-pedestrian.json",
-      "en": {
-        "headline": "Taxi driver arrested after striking 72-year-old pedestrian in Sau Mau Ping",
-        "dek": "Police said the man was hit while crossing near Po Tat Estate at about 6am on Boxing Day and remains unconscious at Queen Elizabeth Hospital."
-      },
-      "zh": {
-        "headline": "秀茂坪的士撞倒72歲途人 司機涉危險駕駛被捕",
-        "dek": "警方指節禮日清晨約6時，男子在寶達邨附近橫過馬路時被的士撞倒，昏迷送伊利沙伯醫院。"
       }
     }
   ]
