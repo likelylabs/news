@@ -1,8 +1,123 @@
 {
-  "generated_at": "2026-12-29T16:28:55+08:00",
+  "generated_at": "2026-12-29T18:10:55+08:00",
   "live_window_hours": 72,
-  "count": 95,
+  "count": 98,
   "articles": [
+    {
+      "id": "2026-12-29-hkma-rd-wallet-fine",
+      "published_at": "2026-12-29T18:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hkma",
+        "aml",
+        "fintech",
+        "stored-value-facility",
+        "penalty"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-hkma-rd-wallet-fine.json",
+      "en": {
+        "headline": "HKMA fines RD Wallet Technologies HK$1.4 million over anti-money laundering deficiencies",
+        "dek": "The Monetary Authority found the stored-value facility licensee failed to maintain adequate controls between November 2023 and March 2025."
+      },
+      "zh": {
+        "headline": "金管局向圓幣錢包科技罰款140萬元 涉反洗錢管控缺失",
+        "dek": "金融管理專員指該儲值支付工具持牌人在2023年11月至2025年3月期間未能維持足夠管控制度。"
+      }
+    },
+    {
+      "id": "2026-12-29-lifestyle-tai-kwun-equine-exhibition",
+      "published_at": "2026-12-29T18:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "tai-kwun",
+        "exhibition",
+        "central",
+        "year-of-the-horse"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-lifestyle-tai-kwun-equine-exhibition.json",
+      "en": {
+        "headline": "Sino-French equine exhibition continues free at Tai Kwun until late January",
+        "dek": "Riding into Reflection runs daily from 11am to 7pm at the Duplex Studio with free admission and no booking required, marking the Year of the Horse."
+      },
+      "zh": {
+        "headline": "中法馬主題展覽於大館持續至一月底 免費入場",
+        "dek": "「馭．鑒」展覽每日上午11時至晚上7時於複式展室舉行，免費入場無需預約，以馬年為主題。"
+      }
+    },
+    {
+      "id": "2026-12-29-matilda-hospital-data-breach",
+      "published_at": "2026-12-29T18:10:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "matilda-hospital",
+        "data-breach",
+        "department-of-health",
+        "cybersecurity",
+        "privacy"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-matilda-hospital-data-breach.json",
+      "en": {
+        "headline": "Department of Health probes Matilda Hospital over unauthorised access to patient data",
+        "dek": "The hospital notified authorities on Monday that personal details including names, identity card numbers and telephone numbers were accessed without authorisation on 27 December."
+      },
+      "zh": {
+        "headline": "衞生署跟進明德醫院網絡安全事件 病人個人資料遭未經授權存取",
+        "dek": "院方周一通報指12月27日有人未經授權存取包括姓名、身份證號碼及電話等資料。"
+      }
+    },
+    {
+      "id": "2026-12-29-queen-mary-lifts-restored",
+      "published_at": "2026-12-29T18:10:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "queen-mary-hospital",
+        "lifts",
+        "hospital-authority",
+        "health",
+        "pok-fu-lam"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-queen-mary-lifts-restored.json",
+      "en": {
+        "headline": "Queen Mary Hospital says all 28 lifts in new clinical block now in service",
+        "dek": "The hospital told a briefing on Tuesday that repairs are complete, operations are broadly smooth, and a 24-hour technical team remains on site."
+      },
+      "zh": {
+        "headline": "瑪麗醫院稱新臨床大樓28部升降機已全部修復投入服務",
+        "dek": "院方周二簡報會表示執修完成，整體運作大致暢順，並有24小時技術團隊駐院。"
+      }
+    },
+    {
+      "id": "2026-12-29-rural-dog-management-working-group",
+      "published_at": "2026-12-29T18:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "afcd",
+        "dogs",
+        "rural",
+        "heung-yee-kuk",
+        "animal-welfare"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-29/2026-12-29-rural-dog-management-working-group.json",
+      "en": {
+        "headline": "Rural dog management working group holds first meeting focusing on high-risk areas",
+        "dek": "The Agriculture, Fisheries and Conservation Department and Heung Yee Kuk co-chaired the inaugural session on Tuesday to strengthen outreach on vaccination, licensing and control."
+      },
+      "zh": {
+        "headline": "鄉郊狗隻管理專責小組舉行首次會議 聚焦高風險地區",
+        "dek": "漁農自然護理署與鄉議局周二共同主持首場會議，加強疫苗接種、領牌及管束外展工作。"
+      }
+    },
     {
       "id": "2026-12-29-bank-staff-bribery-sentencing",
       "published_at": "2026-12-29T16:30:00+08:00",
@@ -2105,51 +2220,6 @@
       "zh": {
         "headline": "元朗錦田屋苑單位遭撬門爆竊 夾萬被撬失約百萬元財物",
         "dek": "警方指一名女子於節禮日報案，發現胞弟位於錦河路單位門鎖及房間夾萬被撬毀，現金、名錶及首飾失竊。"
-      }
-    },
-    {
-      "id": "2026-12-26-sunday-return-peak-transport",
-      "published_at": "2026-12-26T18:10:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "transport",
-        "mtr",
-        "border",
-        "christmas",
-        "cross-boundary"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-sunday-return-peak-transport.json",
-      "en": {
-        "headline": "Transport Department orders service boosts ahead of Sunday return peak",
-        "dek": "The MTR will strengthen East Rail services to Lo Wu and Lok Ma Chau, while high-speed rail, the Golden Bus and cross-boundary buses will run more frequently as travellers return after Christmas."
-      },
-      "zh": {
-        "headline": "運輸署要求周日回港高峰前加強公共交通服務",
-        "dek": "港鐵將加強東鐵綫來往金鐘至羅湖及落馬洲服務，高鐵、金巴及跨境巴士亦會加密班次，應付聖誕假期後回港人流。"
-      }
-    },
-    {
-      "id": "2026-12-26-sunday-cold-forecast-icing",
-      "published_at": "2026-12-26T16:30:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "cold-weather",
-        "monsoon",
-        "forecast"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-26/2026-12-26-sunday-cold-forecast-icing.json",
-      "en": {
-        "headline": "Observatory forecasts urban low of 9°C on Sunday with icing risk on high ground",
-        "dek": "The Hong Kong Observatory said temperatures in urban areas could fall to around 9 degrees Celsius tomorrow under the intense winter monsoon, with parts of the New Territories much colder and possible icing on high…"
-      },
-      "zh": {
-        "headline": "天文台料周日市區最低9度 高地或結冰",
-        "dek": "天文台表示受強烈冬季季候風影響，周日市區最低氣溫約9度，新界部分地區更寒冷，高地有可能結冰。"
       }
     }
   ]
