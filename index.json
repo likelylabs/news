@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-30T09:25:30+08:00",
+  "generated_at": "2026-12-30T10:12:42+08:00",
   "live_window_hours": 72,
-  "count": 98,
+  "count": 100,
   "articles": [
+    {
+      "id": "2026-12-30-food-preservatives-regulation-full-effect",
+      "published_at": "2026-12-30T10:15:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "food-safety",
+        "cfs",
+        "regulations",
+        "preservatives"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-food-preservatives-regulation-full-effect.json",
+      "en": {
+        "headline": "Updated food preservative rules take full effect from today",
+        "dek": "The Centre for Food Safety said the two-year transition ended yesterday, and all food must now meet the amended standards or face fines up to HK$50,000."
+      },
+      "zh": {
+        "headline": "食物防腐劑修訂規例今日起全面生效",
+        "dek": "食物安全中心表示兩年過渡期已於昨日結束，所有食品由今日起須符合更新標準，違者最高可罰五萬元。"
+      }
+    },
+    {
+      "id": "2026-12-30-power-bank-fires-surge",
+      "published_at": "2026-12-30T10:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire-services",
+        "power-bank",
+        "safety",
+        "customs"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-power-bank-fires-surge.json",
+      "en": {
+        "headline": "Fire Services report 84 power bank fires in first 11 months, up 42 percent",
+        "dek": "The Fire Services Department said the incidents rose sharply compared with last year, with battery faults the main cause, as Customs found non-compliant products in tests."
+      },
+      "zh": {
+        "headline": "消防處指今年首11個月84宗外置充電器火警較去年增42%",
+        "dek": "消防處表示事故較去年顯著上升，主要成因是電池故障；海關測試亦發現部分產品不合規格。"
+      }
+    },
     {
       "id": "2026-12-30-high-junk-peak-body-found",
       "published_at": "2026-12-30T08:10:00+08:00",
