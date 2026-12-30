@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-30T20:29:34+08:00",
+  "generated_at": "2026-12-30T22:15:46+08:00",
   "live_window_hours": 72,
   "count": 105,
   "articles": [
+    {
+      "id": "2026-12-30-security-bureau-helicopter-rescue-warning",
+      "published_at": "2026-12-30T22:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "security-bureau",
+        "emergency",
+        "hiking",
+        "gfs"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-security-bureau-helicopter-rescue-warning.json",
+      "en": {
+        "headline": "Security Bureau warns helicopter rescue is not an on-demand free service",
+        "dek": "The bureau said deployment depends on professional assessment after a viral Rednote post advised hikers with sprained ankles to call 999 for an airlift."
+      },
+      "zh": {
+        "headline": "保安局澄清直升機救援並非隨傳隨到免費服務",
+        "dek": "局方指出動與否須由專業人員評估，回應小紅書流傳行山扭傷腳可打999召喚直升機的帖文。"
+      }
+    },
+    {
+      "id": "2026-12-30-tuen-mun-hong-king-garden-power-bank-fire",
+      "published_at": "2026-12-30T22:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire",
+        "tuen-mun",
+        "power-bank",
+        "fire-services"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-tuen-mun-hong-king-garden-power-bank-fire.json",
+      "en": {
+        "headline": "Power bank short-circuits and catches fire in Tuen Mun flat, no injuries",
+        "dek": "A resident found a swollen power bank that later exploded and ignited at Hong King Garden; firefighters arrived after the blaze was out."
+      },
+      "zh": {
+        "headline": "屯門康景花園外置充電器短路起火 無人受傷",
+        "dek": "女住客發現充電器發脹後離開，返回時見充電器爆開着火；消防員到場時火已救熄。"
+      }
+    },
     {
       "id": "2026-12-30-fehd-columbarium-niches-increase",
       "published_at": "2026-12-30T20:40:00+08:00",
@@ -2336,51 +2380,6 @@
       "zh": {
         "headline": "財政司長上調2026年經濟增長預測至4.8%",
         "dek": "陳茂波指首三季實質本地生產總值按年增長5.1%，為五年來同期最快，並預告除夕維港煙花匯演將是歷年最大規模，以慶祝特區成立30周年。"
-      }
-    },
-    {
-      "id": "2026-12-27-cathay-cx257-divert-chengdu",
-      "published_at": "2026-12-27T22:11:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "cathay",
-        "aviation",
-        "flight",
-        "transport"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-27/2026-12-27-cathay-cx257-divert-chengdu.json",
-      "en": {
-        "headline": "Cathay Pacific flight to London diverts to Chengdu after technical issue",
-        "dek": "The airline said flight CX257 landed safely at Chengdu Shuangliu on Sunday as a precaution; all passengers and crew are safe and a replacement aircraft is being arranged to return them to Hong Kong."
-      },
-      "zh": {
-        "headline": "國泰CX257飛倫敦航班因技術問題備降成都 全員安全",
-        "dek": "國泰指周日CX257航班按程序採取預防措施轉飛成都雙流機場安全降落，所有乘客及機組人員安全，正安排替代客機接載乘客返港。"
-      }
-    },
-    {
-      "id": "2026-12-27-po-pin-chau-no-shows-dec27",
-      "published_at": "2026-12-27T22:11:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "afcd",
-        "sai-kung",
-        "hiking",
-        "po-pin-chau",
-        "booking"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-27/2026-12-27-po-pin-chau-no-shows-dec27.json",
-      "en": {
-        "headline": "About 610 no-shows at Po Pin Chau on third day of booking system",
-        "dek": "The Agriculture, Fisheries and Conservation Department said roughly 1,570 people visited the section on Sunday after about 2,180 bookings, making it the busiest day of the Christmas long weekend."
-      },
-      "zh": {
-        "headline": "破邊洲預約制第三日約610人爽約 日均約1400人到訪",
-        "dek": "漁護署指周日約2180人預約到訪破邊洲段，實際約1570人到場，約610人爽約，是聖誕長週末到訪高峰。"
       }
     }
   ]
