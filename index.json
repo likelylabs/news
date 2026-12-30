@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-31T04:17:26+08:00",
+  "generated_at": "2026-12-31T04:18:31+08:00",
   "live_window_hours": 72,
-  "count": 110,
+  "count": 113,
   "articles": [
+    {
+      "id": "2026-12-31-customs-electronic-parts-vessel-seizure",
+      "published_at": "2026-12-31T04:35:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "smuggling",
+        "electronics",
+        "kwai-chung"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-customs-electronic-parts-vessel-seizure.json",
+      "en": {
+        "headline": "Customs seize HK$51 million electronic parts from vessel bound for Shanghai",
+        "dek": "Officers found large quantities of thermistors concealed in a container declared as carrying LCD screens at Kwai Chung terminals."
+      },
+      "zh": {
+        "headline": "海關擔往上海遠洋船貨櫃 檢越五千萬元電子零件",
+        "dek": "關員在葵涌貨櫃碼頭查獲報稱載有液晶顯示屏的貨櫃內，藏有大量熱敏電阻。"
+      }
+    },
+    {
+      "id": "2026-12-31-italy-working-holiday-scheme-opens",
+      "published_at": "2026-12-31T04:35:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "labour-department",
+        "working-holiday",
+        "italy",
+        "youth"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-italy-working-holiday-scheme-opens.json",
+      "en": {
+        "headline": "Applications for Hong Kong-Italy working holiday scheme open on 1 January",
+        "dek": "Young people aged 18 to 30 from both places may stay up to 12 months, take short-term work and enrol in courses, with 500 places a year on each side."
+      },
+      "zh": {
+        "headline": "香港意大利工作假期計劃元旦起接受申請",
+        "dek": "18至30歲青年可逗留對方經濟體最多12個月，從事短暫工作及修讀短期課程，雙方每年各設500名額。"
+      }
+    },
+    {
+      "id": "2026-12-31-police-wine-theft-syndicate-arrests",
+      "published_at": "2026-12-31T04:35:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "theft",
+        "wine",
+        "kwai-chung"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-police-wine-theft-syndicate-arrests.json",
+      "en": {
+        "headline": "Police arrest eight over theft of 85 bottles of expensive wine",
+        "dek": "A local syndicate targeted chain supermarkets across Hong Kong from mid-December, stealing wine, champagne and other drinks worth about HK$40,000."
+      },
+      "zh": {
+        "headline": "警方掰盜貴價酒集團 拘八人涉九宗案八十五支酒",
+        "dek": "集團自十二月中起專門在全港大型連鎖超市盜紅酒、白酒及香檳，總值逾四萬元。"
+      }
+    },
     {
       "id": "2026-12-31-customs-cocaine-airport-seizure",
       "published_at": "2026-12-31T04:30:00+08:00",
