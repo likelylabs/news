@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-31T00:06:49+08:00",
+  "generated_at": "2026-12-31T02:03:47+08:00",
   "live_window_hours": 72,
-  "count": 108,
+  "count": 109,
   "articles": [
+    {
+      "id": "2026-12-31-aviation-college-designated-training",
+      "published_at": "2026-12-31T02:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "aviation",
+        "training",
+        "visa",
+        "education"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-aviation-college-designated-training.json",
+      "en": {
+        "headline": "Aviation College plans to open pilot and engineering courses to non-local trainees",
+        "dek": "The Hong Kong International Aviation College intends to apply for the government’s Designated Training Scheme so non-local students can take full-time programmes for up to 12 months."
+      },
+      "zh": {
+        "headline": "航空學院擬申請指定培訓計劃 開放見習機師及航空工程課程予非本地學員",
+        "dek": "香港國際航空學院打算向運輸及物流局申請，將現有培訓納入政府下季推出的簽證類別，讓非本地學員最多留港12個月修讀全日制課程。"
+      }
+    },
+    {
+      "id": "2026-12-31-kowloon-tong-mtr-bomb-hoax-arrest",
+      "published_at": "2026-12-31T02:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "mtr",
+        "kowloon-tong",
+        "bomb-hoax"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-kowloon-tong-mtr-bomb-hoax-arrest.json",
+      "en": {
+        "headline": "Police arrest Japanese student over Kowloon Tong MTR suspicious luggage",
+        "dek": "A 28-year-old Japanese university student was arrested in Sham Shui Po after CCTV showed him placing a suitcase containing two large lithium batteries near an exit."
+      },
+      "zh": {
+        "headline": "九龍塘站可疑行李案 日籍留學生涉炸彈嚇詐被捕",
+        "dek": "28歲持日本護照的大學留學生在深水埗被捕，閉路電視顯示他早前將藏有兩組大型鋰電池的行李箱放置在出口附近。"
+      }
+    },
+    {
+      "id": "2026-12-31-lifestyle-aaron-kwok-kai-tak-nye",
+      "published_at": "2026-12-31T02:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "concert",
+        "kai-tak",
+        "aaron-kwok",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-lifestyle-aaron-kwok-kai-tak-nye.json",
+      "en": {
+        "headline": "Aaron Kwok to headline New Year countdown concerts at Kai Tak Stadium",
+        "dek": "The singer performs for the first time at the Main Stadium on 31 December at 9.30pm and again on 1 January at 7.30pm, with special transport advice for ticket holders."
+      },
+      "zh": {
+        "headline": "郭富城首度登陸啟德主場館 舉行跨年倒數演唱會",
+        "dek": "歌手將於12月31日晚上9時30分及1月1日晚上7時30分演出，主辦方呼籲觀眾使用公共交通工具前往。"
+      }
+    },
     {
       "id": "2026-12-31-fake-hr-intermediary-visa-scam-arrests",
       "published_at": "2026-12-31T00:05:00+08:00",
@@ -2401,52 +2468,6 @@
       "zh": {
         "headline": "警方灣仔演藝學院一帶票控一對男女涉非法兜售門票",
         "dek": "32歲男子及51歲女子在灣仔被截查，涉嫌以高於面值出售活動門票，男子身上檢獲7張不同日子門票。"
-      }
-    },
-    {
-      "id": "2026-12-28-lifestyle-merry-balloon-parade-kai-tak",
-      "published_at": "2026-12-28T00:10:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "kai-tak",
-        "parade",
-        "balloon",
-        "events"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-lifestyle-merry-balloon-parade-kai-tak.json",
-      "en": {
-        "headline": "Merry Balloon Parade draws crowds with 17 giant figures at Kai Tak",
-        "dek": "Organisers staged a free parade on Sunday featuring nearly 20 local and international IP characters, and extended the balloon market into the New Year period."
-      },
-      "zh": {
-        "headline": "啟德Merry Balloon Parade巨型氣球巡遊吸引大批市民",
-        "dek": "主辦單位周日舉辦免費巡遊，展示近20個本地及國際IP角色的17個巨型氣球，並因反應熱烈將市集延長至跨年期間。"
-      }
-    },
-    {
-      "id": "2026-12-28-paul-chan-gdp-4-8-forecast",
-      "published_at": "2026-12-28T00:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "economy",
-        "gdp",
-        "finance",
-        "fireworks",
-        "anniversary"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-paul-chan-gdp-4-8-forecast.json",
-      "en": {
-        "headline": "Financial Secretary raises 2026 growth forecast to 4.8 percent",
-        "dek": "Paul Chan said real GDP rose 5.1 percent in the first three quarters, the fastest pace in five years, while previewing the largest New Year's Eve fireworks for the SAR's 30th anniversary."
-      },
-      "zh": {
-        "headline": "財政司長上調2026年經濟增長預測至4.8%",
-        "dek": "陳茂波指首三季實質本地生產總值按年增長5.1%，為五年來同期最快，並預告除夕維港煙花匯演將是歷年最大規模，以慶祝特區成立30周年。"
       }
     }
   ]
