@@ -1,8 +1,144 @@
 {
-  "generated_at": "2026-12-30T18:10:06+08:00",
+  "generated_at": "2026-12-30T20:27:38+08:00",
   "live_window_hours": 72,
-  "count": 99,
+  "count": 103,
   "articles": [
+    {
+      "id": "2026-12-30-child-flu-critical",
+      "published_at": "2026-12-30T20:35:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "influenza",
+        "chp",
+        "paediatric",
+        "vaccination"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-child-flu-critical.json",
+      "en": {
+        "headline": "Six-year-old boy critical with influenza A complicated by encephalopathy",
+        "dek": "The Centre for Health Protection said the unvaccinated child, who had no underlying conditions, is in intensive care at Queen Elizabeth Hospital."
+      },
+      "zh": {
+        "headline": "六歲男童感染甲型流感併發腦病變 情況危殆",
+        "dek": "衛生防護中心表示，這名過往健康良好且未接種流感疫苗的男童，正於伊利沙伯醫院兒童深切治療部留醫。"
+      }
+    },
+    {
+      "id": "2026-12-30-fehd-operation-jade",
+      "published_at": "2026-12-30T20:35:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fehd",
+        "food-safety",
+        "hygiene",
+        "inspections",
+        "operation-jade"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-fehd-operation-jade.json",
+      "en": {
+        "headline": "FEHD completes second phase of Operation Jade food premises inspections",
+        "dek": "Health inspectors examined 120 higher-risk food premises across the territory and initiated eight prosecutions, mainly for unclean food rooms or equipment."
+      },
+      "zh": {
+        "headline": "食環署完成「翡翠行動」第二階段食物業處所巡查",
+        "dek": "衛生督察巡查全港120間較高風險食物業處所，並提出八宗檢控，主要涉及食物房或不潔設備。"
+      }
+    },
+    {
+      "id": "2026-12-30-italy-working-holiday",
+      "published_at": "2026-12-30T20:35:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "working-holiday",
+        "italy",
+        "labour-department",
+        "youth",
+        "visa"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-italy-working-holiday.json",
+      "en": {
+        "headline": "Hong Kong-Italy working holiday scheme applications open Friday",
+        "dek": "The Labour Department said the bilateral scheme will accept applications from 1 January 2027, offering 500 places each way for people aged 18 to 30."
+      },
+      "zh": {
+        "headline": "港意工作假期計劃周五起接受申請",
+        "dek": "勞工處表示，雙邊計劃將於2027年1月1日開始接受申請，雙方每年各設500個名額，對象為18至30歲青年。"
+      }
+    },
+    {
+      "id": "2026-12-30-lifestyle-philharmonic-new-year",
+      "published_at": "2026-12-30T20:35:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "philharmonic",
+        "concert",
+        "cultural-centre",
+        "classical"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-lifestyle-philharmonic-new-year.json",
+      "en": {
+        "headline": "Hong Kong Philharmonic performs New Year programme at Cultural Centre tonight",
+        "dek": "The concert titled Amour and Adieu is conducted by Emmanuel Tjeknavorian and features mezzo-soprano Fleur Barron."
+      },
+      "zh": {
+        "headline": "香港管弦樂團今晚於文化中心演出新年節目",
+        "dek": "音樂會名為《愛與別離》，由Emmanuel Tjeknavorian指揮，女中音Fleur Barron擔任獨奏。"
+      }
+    },
+    {
+      "id": "2026-12-30-taxi-luggage-airport",
+      "published_at": "2026-12-30T20:35:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "taxi",
+        "airport",
+        "transport-department",
+        "service-quality"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-taxi-luggage-airport.json",
+      "en": {
+        "headline": "Transport Department condemns taxi driver for rough handling of luggage at airport",
+        "dek": "The fleet operator has terminated its relationship with the driver after a video showed him dropping suitcases onto the road at Terminal 1."
+      },
+      "zh": {
+        "headline": "運輸署譴責的士司機在機場粗魯處理行李",
+        "dek": "車隊營辦商已與涉事司機終止關係，片段顯示司機在一號客運大樓將行李丟到路面。"
+      }
+    },
+    {
+      "id": "2026-12-30-to-kwa-wan-fire",
+      "published_at": "2026-12-30T20:35:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire",
+        "to-kwa-wan",
+        "fire-services",
+        "evacuation"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-to-kwa-wan-fire.json",
+      "en": {
+        "headline": "Firefighters tackle blaze at To Kwa Wan building, about 20 residents evacuate",
+        "dek": "The Fire Services Department was called to a unit at Lap Kei Building on Pau Cheung Street at about 6.41pm; no injuries were reported."
+      },
+      "zh": {
+        "headline": "土瓜灣炮仗街大廈單位起火 約20人自行疎散",
+        "dek": "消防處傍晚約6時41分接報炮仗街立基大廈單位起火，暫未接獲受傷報告。"
+      }
+    },
     {
       "id": "2026-12-30-alcohol-theft-syndicate-arrests",
       "published_at": "2026-12-30T18:15:00+08:00",
@@ -2201,50 +2337,6 @@
       "zh": {
         "headline": "破邊洲預約制第三日約610人爽約 日均約1400人到訪",
         "dek": "漁護署指周日約2180人預約到訪破邊洲段，實際約1570人到場，約610人爽約，是聖誕長週末到訪高峰。"
-      }
-    },
-    {
-      "id": "2026-12-27-frost-warning-reissued",
-      "published_at": "2026-12-27T20:26:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "frost",
-        "cold-weather",
-        "observatory"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-27/2026-12-27-frost-warning-reissued.json",
-      "en": {
-        "headline": "Observatory reissues Frost Warning for inland New Territories",
-        "dek": "The Hong Kong Observatory issued a Frost Warning at 4:30 p.m. on Sunday, saying ground frost is likely tomorrow morning in parts of the inland New Territories."
-      },
-      "zh": {
-        "headline": "天文台下午4時30分再發霜凍警告 新界內陸明早可能結霜",
-        "dek": "天文台於周日下午4時30分發出霜凍警告，提醒農友及有關人士，新界內陸部分地區明早可能出現地面霜。"
-      }
-    },
-    {
-      "id": "2026-12-27-temporary-cold-shelters-open",
-      "published_at": "2026-12-27T20:26:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "cold-weather",
-        "shelters",
-        "home-affairs",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-27/2026-12-27-temporary-cold-shelters-open.json",
-      "en": {
-        "headline": "Home Affairs Department opens 18 temporary cold shelters",
-        "dek": "The Home Affairs Department has opened 18 temporary cold shelters across the districts while the Cold Weather Warning remains in force, providing free bedding, hot meals and hot water."
-      },
-      "zh": {
-        "headline": "民政事務總署開放18間臨時避寒中心",
-        "dek": "民政事務總署已在各區開放18間臨時避寒中心，供有需要市民避寒，並免費提供墊褥、熱食及熱水，中心會於寒冷天氣警告生效期間繼續開放。"
       }
     }
   ]
