@@ -1,8 +1,140 @@
 {
-  "generated_at": "2026-12-30T14:13:02+08:00",
+  "generated_at": "2026-12-30T16:27:43+08:00",
   "live_window_hours": 72,
-  "count": 99,
+  "count": 101,
   "articles": [
+    {
+      "id": "2026-12-30-community-drug-formulary-launch",
+      "published_at": "2026-12-30T16:25:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health-bureau",
+        "primary-healthcare",
+        "drugs",
+        "co-care"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-community-drug-formulary-launch.json",
+      "en": {
+        "headline": "Community Drug Formulary with 151 medicines takes effect today",
+        "dek": "Co-care Network patients can access the expanded list at subsidised prices of HK$2 or HK$30 per item per week, with an annual HK$200 subsidy for Tier 1 medicines."
+      },
+      "zh": {
+        "headline": "社區藥物名冊今日起生效 涵蓋151項藥物",
+        "dek": "共同治理網絡病人可以每項每周2元或30元的補貼價格使用擴大名冊，第一層藥物另有每年200元資助。"
+      }
+    },
+    {
+      "id": "2026-12-30-customs-airport-cocaine-seizure",
+      "published_at": "2026-12-30T16:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "drugs",
+        "cocaine"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-customs-airport-cocaine-seizure.json",
+      "en": {
+        "headline": "Customs seize 5.4kg cocaine worth HK$3.7 million at airport, arrest man",
+        "dek": "A 20-year-old local man arriving from Kuala Lumpur was arrested after officers found the suspected drugs in his hand-carry luggage."
+      },
+      "zh": {
+        "headline": "海關機場檢獲約5.4公斤懷疑可卡因值370萬元 拘20歲男子",
+        "dek": "一名從吉隆坡抵港的20歲本地男旅客，海關人員在其手提行李發現懷疑毒品後將其拘捕。"
+      }
+    },
+    {
+      "id": "2026-12-30-gba-mediator-panel-2026",
+      "published_at": "2026-12-30T16:25:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "gba",
+        "mediation",
+        "department-of-justice",
+        "dispute-resolution"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-gba-mediator-panel-2026.json",
+      "en": {
+        "headline": "Greater Bay Area names 282-mediator panel for 2026",
+        "dek": "The legal departments of Guangdong, Hong Kong and Macao released the list, which works with revised accreditation standards and model rules published the same day."
+      },
+      "zh": {
+        "headline": "粵港澳大灣區公布2026年調解員名冊 共282人",
+        "dek": "粵港澳三地法律部門今日發布名冊，並同步公布修訂的資歷評審標準、操守準則及跨境爭議調解示範規則。"
+      }
+    },
+    {
+      "id": "2026-12-30-hang-seng-closes-higher",
+      "published_at": "2026-12-30T16:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "market",
+        "hkex"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-hang-seng-closes-higher.json",
+      "en": {
+        "headline": "Hang Seng Index closes more than 220 points higher",
+        "dek": "The benchmark finished the session around 22720 after reversing an early decline, with auto and battery stocks among the gainers."
+      },
+      "zh": {
+        "headline": "恒生指數收市升逾220點",
+        "dek": "大市低開後倒升，收市報約22720點，汽車及電池股表現較好。"
+      }
+    },
+    {
+      "id": "2026-12-30-hkma-ai-cyber-resources",
+      "published_at": "2026-12-30T16:25:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hkma",
+        "ai",
+        "cybersecurity",
+        "finance"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-hkma-ai-cyber-resources.json",
+      "en": {
+        "headline": "HKMA task force releases AI cyber defence guides for financial sector",
+        "dek": "The Joint Task Force published a practice guide and a catalogue of use cases, with promising applications to be considered for testing in a dedicated cyber track of the GenAI Sandbox++ in 2027."
+      },
+      "zh": {
+        "headline": "金管局人工智能網絡風險專責小組發布兩份指引",
+        "dek": "專責小組公布實務指引及網絡防衛用例集，高潛力用例將考慮納入GenAI沙盒++網絡專用通道，於2027年進行實測。"
+      }
+    },
+    {
+      "id": "2026-12-30-yuen-long-village-drugs-seizure",
+      "published_at": "2026-12-30T16:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "yuen-long",
+        "drugs",
+        "etomidate"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-30/2026-12-30-yuen-long-village-drugs-seizure.json",
+      "en": {
+        "headline": "Police seize drugs worth HK$2 million from Yuen Long village houses, arrest five",
+        "dek": "Officers found etomidate powder, vape cartridges, liquid etomidate and crack cocaine along with manufacturing tools in two houses in Muk Kiu Tau Tsuen."
+      },
+      "zh": {
+        "headline": "元朗村屋檢獲約200萬元毒品及製毒工具 警拘5人",
+        "dek": "警方在木橋頭村兩間村屋搜出依托咪酯粉末、煙彈、液態依托咪酯及霹霰可卡因，並檢獲製造及包裝工具。"
+      }
+    },
     {
       "id": "2026-12-30-cristina-bucsa-qmas-settles",
       "published_at": "2026-12-30T14:13:00+08:00",
@@ -2157,96 +2289,6 @@
       "zh": {
         "headline": "羅湖懲教所還押女子送院後不治 將進行死因研訊",
         "dek": "懲教署指一名37歲女還押在囚人士周日早上9時03分在公立醫院不治，她於12月16日因身體不適送院，今年因販運危險藥物罪被還押。"
-      }
-    },
-    {
-      "id": "2026-12-27-border-crossings-180k-morning",
-      "published_at": "2026-12-27T14:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "immigration",
-        "border",
-        "cross-boundary",
-        "christmas",
-        "transport"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-27/2026-12-27-border-crossings-180k-morning.json",
-      "en": {
-        "headline": "More than 180,000 crossings recorded by 10am on Christmas weekend final day",
-        "dek": "The Immigration Department said outbound trips outnumbered arrivals by mid-morning on Sunday, with the airport, Huanggang and the Hong Kong-Zhuhai-Macao Bridge the busiest checkpoints."
-      },
-      "zh": {
-        "headline": "聖誕長周末最後一日上午10時出入境逾18萬人次",
-        "dek": "入境處指周日上午10時已錄得超過18萬人次出入境，出境略多於入境，機場、皇崗及港珠澳大橋最繁忙。"
-      }
-    },
-    {
-      "id": "2026-12-27-hui-shu-cheung-flu-cny",
-      "published_at": "2026-12-27T14:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "flu",
-        "vaccine",
-        "children",
-        "chp"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-27/2026-12-27-hui-shu-cheung-flu-cny.json",
-      "en": {
-        "headline": "Expert says flu outbreak may last until Lunar New Year amid low H1N1 immunity",
-        "dek": "Professor Hui Shu-cheung of Chinese University said the current influenza season has already run for seven months and could continue to the Lunar New Year, urging parents to vaccinate children after 33 serious…"
-      },
-      "zh": {
-        "headline": "許樹昌料流感或持續至農曆新年 籲家長儘快為子女接種疫苗",
-        "dek": "中大呼吸系統科講座教授許樹昌指本季流感已持續七個月，呼吸道樣本陽性比例仍上升，今年已有33宗兒童嚴重個案，較去年多，呼籲家長帶子女打針。"
-      }
-    },
-    {
-      "id": "2026-12-27-strong-monsoon-signal-cancelled",
-      "published_at": "2026-12-27T14:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "monsoon",
-        "strong-monsoon",
-        "cold-weather"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-27/2026-12-27-strong-monsoon-signal-cancelled.json",
-      "en": {
-        "headline": "Observatory cancels Strong Monsoon Signal after morning winds ease",
-        "dek": "The Hong Kong Observatory cancelled the Strong Monsoon Signal at 11:45 a.m. on Sunday as winds moderated, while the Cold Weather Warning and Red Fire Danger Warning remain in force."
-      },
-      "zh": {
-        "headline": "天文台上午11時45分取消強烈季候風信號",
-        "dek": "天文台於周日上午11時45分取消強烈季候風信號，風勢減弱，寒冷天氣警告及紅色火災危險警告仍然生效。"
-      }
-    },
-    {
-      "id": "2026-12-27-workweek-weather-outlook-dec28-jan1",
-      "published_at": "2026-12-27T14:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "forecast",
-        "cold-weather",
-        "monsoon"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-27/2026-12-27-workweek-weather-outlook-dec28-jan1.json",
-      "en": {
-        "headline": "Observatory expects cold Monday morning then rising temperatures through New Year's Eve",
-        "dek": "The Hong Kong Observatory forecasts a chilly start to the work week under residual monsoon influence, with daytime highs climbing to around 24 degrees by Thursday before cooling again on New Year's Day."
-      },
-      "zh": {
-        "headline": "天文台料周一早上仍然寒冷 除夕回暖至約24度",
-        "dek": "天文台預測工作周初仍受季候風影響，市區周一最低約12度，隨後氣溫逐步回升，除夕日間溫暖，元旦再轉涼。"
       }
     }
   ]
