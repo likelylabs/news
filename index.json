@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-31T09:11:21+08:00",
+  "generated_at": "2026-12-31T10:12:21+08:00",
   "live_window_hours": 72,
-  "count": 112,
+  "count": 109,
   "articles": [
+    {
+      "id": "2026-12-31-weekend-weather-outlook-jan1-3",
+      "published_at": "2026-12-31T10:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "observatory",
+        "new-year",
+        "cold-front"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-weekend-weather-outlook-jan1-3.json",
+      "en": {
+        "headline": "Observatory forecasts cooler long weekend as cold front crosses overnight",
+        "dek": "Temperatures will fall appreciably from New Year's Day, with urban lows around 13 degrees on Sunday morning and cooler conditions in the New Territories."
+      },
+      "zh": {
+        "headline": "天文台料冷鋒橫過 元旦長周末氣溫顯著下降",
+        "dek": "冷鋒今晚至元旦初時橫過華南沿岸，市區周日早上最低約13度，新界更涼。"
+      }
+    },
     {
       "id": "2026-12-31-fanling-illegal-gambling-den-arrests",
       "published_at": "2026-12-31T08:05:00+08:00",
@@ -2441,96 +2463,6 @@
       "zh": {
         "headline": "高才通計劃合資格大學名單更新至197間 元旦日起生效",
         "dek": "經年度更新的綜合名單將於2027年1月1日生效，反映2026年排名變動，並按新準則納入廈門大學。"
-      }
-    },
-    {
-      "id": "2026-12-28-cold-weather-warning-dec28",
-      "published_at": "2026-12-28T10:12:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "cold-weather",
-        "observatory",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-cold-weather-warning-dec28.json",
-      "en": {
-        "headline": "Observatory keeps Cold Weather Warning in force on cold Monday morning",
-        "dek": "The Hong Kong Observatory said the Cold Weather Warning remained in force as temperatures stayed low, with a minimum of 12.1 degrees recorded at the Observatory."
-      },
-      "zh": {
-        "headline": "寒冷天氣警告持續生效 周一早上本港仍寒冷",
-        "dek": "天文台指寒冷天氣警告現正生效，今早氣溫偏低，天文台錄得最低氣溫12.1度。"
-      }
-    },
-    {
-      "id": "2026-12-28-hang-seng-opens-lower-dec28",
-      "published_at": "2026-12-28T10:12:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stock-market",
-        "business",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-hang-seng-opens-lower-dec28.json",
-      "en": {
-        "headline": "Hang Seng Index opens 43 points lower at 22653",
-        "dek": "The Hang Seng Index opened at 22,653 points on Monday, down 43 points or 0.19 percent, as trading resumed after the Christmas holiday."
-      },
-      "zh": {
-        "headline": "恒生指數開市報22653點 跌43點",
-        "dek": "港股聖誕假期後周一復市，恒生指數競價時段報22653點，下跌43點或0.19%。"
-      }
-    },
-    {
-      "id": "2026-12-28-lifestyle-hk-food-festival-final-day",
-      "published_at": "2026-12-28T10:12:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "food",
-        "exhibition",
-        "wan-chai",
-        "hkcec"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-lifestyle-hk-food-festival-final-day.json",
-      "en": {
-        "headline": "Hong Kong Food Festival holds final day at Convention Centre",
-        "dek": "The 24th Hong Kong Food Festival runs its last day on Monday at the Hong Kong Convention and Exhibition Centre, open from 10 a.m. to 7 p.m."
-      },
-      "zh": {
-        "headline": "第24屆香港冬日美食節今最後一日在會展舉行",
-        "dek": "第24屆香港冬日美食節周一為最後一日，在灣仔會議展覽中心3號館舉行，開放時間上午10時至晚上7時。"
-      }
-    },
-    {
-      "id": "2026-12-28-red-fire-danger-warning-dec28",
-      "published_at": "2026-12-28T10:12:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "fire-danger",
-        "observatory",
-        "warning",
-        "dry"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-red-fire-danger-warning-dec28.json",
-      "en": {
-        "headline": "Observatory maintains Red Fire Danger Warning amid very dry conditions",
-        "dek": "The Hong Kong Observatory said the Red Fire Danger Warning remained in force on Monday, indicating extreme fire risk as humidity stayed low."
-      },
-      "zh": {
-        "headline": "紅色火災危險警告持續生效 火警危險性極高",
-        "dek": "天文台指紅色火災危險警告現正生效，表示火災危險性極高，相對濕度偏低。"
       }
     }
   ]
