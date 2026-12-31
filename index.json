@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-12-31T04:18:31+08:00",
+  "generated_at": "2026-12-31T08:04:57+08:00",
   "live_window_hours": 72,
-  "count": 113,
+  "count": 115,
   "articles": [
+    {
+      "id": "2026-12-31-fanling-illegal-gambling-den-arrests",
+      "published_at": "2026-12-31T08:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "gambling",
+        "fanling",
+        "tai-po"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-fanling-illegal-gambling-den-arrests.json",
+      "en": {
+        "headline": "Police arrest 16 in Fanling raid on suspected illegal gambling den",
+        "dek": "Officers seized three electric mahjong tables and about HK$3,000 in cash from a residential unit on Wo Tai Street after an intelligence-led operation."
+      },
+      "zh": {
+        "headline": "粉嶺住宅單位疑非法賭檔 警拘16人最老73歲",
+        "dek": "大埔警區特別職務隊突擊搜查和泰街單位，檢獲三張電動麻雀柁及約三千元現金。"
+      }
+    },
+    {
+      "id": "2026-12-31-fu-yung-pei-lands-cancels-squatter",
+      "published_at": "2026-12-31T08:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lands-department",
+        "planning",
+        "kowloon-peak",
+        "slope-collapse"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-fu-yung-pei-lands-cancels-squatter.json",
+      "en": {
+        "headline": "Lands Department cancels squatter registration after fatal Kowloon Peak collapse",
+        "dek": "Authorities issued a warning letter and cancelled the registration of the unauthorised structure at Fu Yung Pit Village, without ruling out repossession of the lot."
+      },
+      "zh": {
+        "headline": "飛鵝山芙蓉泌村斜坡倒塌後 地政總署取消寮屋登記",
+        "dek": "發展局指規劃署及地政總署已巡查現場，地政總署發警告信並取消違規寮屋登記編號，不排除重收地段。"
+      }
+    },
+    {
+      "id": "2026-12-31-lifestyle-cold-front-new-year",
+      "published_at": "2026-12-31T08:05:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "lifestyle",
+        "weather",
+        "cold-front",
+        "new-year",
+        "observatory"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-lifestyle-cold-front-new-year.json",
+      "en": {
+        "headline": "Cold front to bring cooler New Year after mild New Year's Eve",
+        "dek": "The Observatory forecasts a temperature drop overnight into 1 January, with winds strengthening and urban lows around 16 degrees on New Year's Day."
+      },
+      "zh": {
+        "headline": "除夕夜冷鋒橫過 元旦氣溫顯著下降",
+        "dek": "天文台預計今晚至元旦初時冷鋒橫過華南沿岸，市區元旦最低約16度，周日早上約13度。"
+      }
+    },
+    {
+      "id": "2026-12-31-nye-traffic-arrangements",
+      "published_at": "2026-12-31T08:05:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport-department",
+        "police",
+        "new-year",
+        "fireworks",
+        "mtr"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-nye-traffic-arrangements.json",
+      "en": {
+        "headline": "Special traffic arrangements in force for New Year's Eve fireworks display",
+        "dek": "Road closures begin from 2pm on Hong Kong Island and about 6pm in Kowloon, with MTR overnight services and adjusted ferries to manage crowds at Victoria Harbour."
+      },
+      "zh": {
+        "headline": "除夕煙花匯演特別交通安排今起實施 港島下午二時起封路",
+        "dek": "運輸署及警方提醒市民，尖沙咀、西九及紅磡一帶約下午六時起分階段封路，港鐵多線通宵服務。"
+      }
+    },
     {
       "id": "2026-12-31-customs-electronic-parts-vessel-seizure",
       "published_at": "2026-12-31T04:35:00+08:00",
@@ -2510,52 +2600,6 @@
       "zh": {
         "headline": "大埔廣福邨男子寓所内晕倒送院前死亡",
         "dek": "周日晚上約6時7分，一名58歲男子在大埔廣福邨廣智樓寓所內突然晕倒，經抢救後證實死亡，他有長期病患紀錄。"
-      }
-    },
-    {
-      "id": "2026-12-28-kowloon-city-drink-driving-collision",
-      "published_at": "2026-12-28T04:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "drink-driving",
-        "traffic-accident",
-        "kowloon",
-        "crime"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-kowloon-city-drink-driving-collision.json",
-      "en": {
-        "headline": "Driver arrested after Kowloon City collision leaves three injured",
-        "dek": "Police said a 32-year-old man failed a breathalyser test following a two-car crash on Sunday night near Mok Cheong Street and To Kwa Wan Road."
-      },
-      "zh": {
-        "headline": "九龍城兩私家車相撞三人受傷 32歲男司機涉酒駕被捕",
-        "dek": "警方指周日晚上約10時木廠街與土瓜灣道交界發生兩車相撞，32歲男司機未能通過酒精呼氣測試，涉嫌酒後駕駛被捕。"
-      }
-    },
-    {
-      "id": "2026-12-28-lifestyle-singing-bowl-festival-record",
-      "published_at": "2026-12-28T04:20:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "festival",
-        "culture",
-        "community",
-        "charity"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-lifestyle-singing-bowl-festival-record.json",
-      "en": {
-        "headline": "Singing bowl festival at Tamar Park sets world record with 836 players",
-        "dek": "The inaugural World Singing Bowl Festival organised by the Love Kids Charity Foundation drew 836 participants who played together under Guinness supervision."
-      },
-      "zh": {
-        "headline": "首屆世界頌鉢節添馬公園836人合奏打破健力士世界紀錄",
-        "dek": "愛孩子慈善基金主辦的世界頌鉢節周日在金鐘添馬公園舉行，836名參加者在健力士監督下齊奏，成功打破舊有紀錄。"
       }
     }
   ]
