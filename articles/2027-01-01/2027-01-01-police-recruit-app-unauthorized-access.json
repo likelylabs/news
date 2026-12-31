@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-01-police-recruit-app-unauthorized-access",
+  "published_at": "2027-01-01T00:05:00+08:00",
+  "category": "crime",
+  "tags": ["police", "cybersecurity", "recruitment", "app", "data-security"],
+  "breaking": false,
+  "ai_generated": true,
+  "story_key": "police-recruit-app-unauthorized-access",
+  "en": {
+    "headline": "Police suspend Recruit App after unauthorised access to about 540 accounts",
+    "dek": "The Force discovered the issue on Wednesday afternoon, is contacting affected users to verify data, and says other systems appear unaffected while applications continue via the Civil Service Bureau site.",
+    "body": [
+      "The Hong Kong Police Force said it discovered on the afternoon of 30 December that accounts on the HKPF Recruit mobile application had been accessed without authorisation. An initial investigation indicated the incident involved about 540 accounts.",
+      "Officers are contacting the affected account holders individually to verify whether the personal data in the accounts is genuine and to remind them to stay alert to suspicious calls or messages. As a precaution the app was suspended immediately the same day.",
+      "The Force said it had not found any other systems affected. People wishing to join the police can still submit applications through the Civil Service Bureau website, and existing selection processes will continue as normal. Enquiries can be directed to recruit@police.gov.hk.",
+      "The Cyber Security and Technology Crime Bureau is conducting a full investigation into the cause and is reviewing the system's security measures."
+    ]
+  },
+  "zh": {
+    "headline": "警察招募App暫停運作 約540個帳戶遭未經授權登入",
+    "dek": "警方週三下午發現事件，正逐一聯絡用戶核實資料，並指其他系統暫未受影響，投考人士仍可透過公務員事務局網站申請。",
+    "body": [
+      "警務處表示，昨日下午發現「香港警察招募App」（HKPF Recruit）有帳戶遭未經授權登入，已即時展開調查及采取跟進措施。初步調查顯示，事故涉及約540個帳戶。",
+      "警方正逐一聯絡有關帳戶用家，以核實帳戶內個人資料是否真實，並提醒他們提高警覺，慎防可疑電話或訊息。為審慎起見，警方昨日已即時暫停該App運作。",
+      "警方指目前未發現其他系統受到影響。有意投考警隊的人士仍可透過公務員事務局互聯網站遞交申請，現有遴選程序亦會如常進行。市民如有查詢，可電郵 recruit@police.gov.hk 與警察招募組聯絡。",
+      "網絡安全及科技罪案調查科正就事件展開全面調查，包括追查起因及持續檢視系統的保安措施。"
+    ]
+  }
+}

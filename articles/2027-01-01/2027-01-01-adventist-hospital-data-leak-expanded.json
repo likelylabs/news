@@ -1,0 +1,29 @@
+{
+  "id": "2027-01-01-adventist-hospital-data-leak-expanded",
+  "published_at": "2027-01-01T00:05:00+08:00",
+  "category": "health",
+  "tags": ["health", "cybersecurity", "data-breach", "adventist-hospital", "ehealth"],
+  "breaking": false,
+  "ai_generated": true,
+  "story_key": "adventist-hospital-data-leak-expanded",
+  "en": {
+    "headline": "Adventist Hospital data breach expands to 1.61 million people across two branches",
+    "dek": "The Health Bureau suspended all eHealth connections for the hospital group after independent experts confirmed unauthorised access at Stubbs Road and Tsuen Wan affected 646,600 and 965,000 individuals.",
+    "body": [
+      "The Health Bureau said it was highly concerned after Hong Kong Adventist Hospital notified authorities on Thursday that an earlier cybersecurity incident was far broader than first reported. Independent experts found unauthorised access to patient record systems at both the Stubbs Road and Tsuen Wan branches, leaking personal data and medical records.",
+      "At the Stubbs Road branch the compromised system held data on about 646,600 people, including clinical records, medical reports, names, dates of birth, identity card numbers, passport numbers and the last four digits of credit cards for those treated before 18 November. The Tsuen Wan diagnostic imaging system affected roughly 965,000 people, with imaging reports, names, dates of birth, gender and identity numbers for patients seen before 30 December.",
+      "As a precaution the Electronic Health Record Office immediately suspended eHealth links for all remaining Adventist institutions, including the Tsuen Wan branch and Adventist Medical Center. The bureau said the overall eHealth system continued to operate normally and there was no indication that leaked data involved eHealth records. The hospital has been asked to isolate systems, fix vulnerabilities and submit a further detailed report while progressively notifying affected people.",
+      "The bureau also noted that Adventist had applied for a one-off AI security scan under measures announced earlier this month, and assistance would be provided as soon as possible. It urged healthcare providers to review risks and strengthen defences."
+    ]
+  },
+  "zh": {
+    "headline": "港安醫院資料外洩範圍擴大 兩分院涉越161萬人",
+    "dek": "醫衛局接獲通報後即時暫停該院所有醫療機構與醫健通連接，司徒拔道分院涉64萬6000人、荃灣分院涉96萬5000人資料外洩。",
+    "body": [
+      "醫務衞生局表示，高度關注香港港安醫院網絡安全事故。電子健康紀錄統籌處今日接獲通報，指司徒拔道分院病人紀錄系統及荃灣分院診斷影像部病人紀錄系統曾遭未經授權存取，分別導致約64萬6600名及96萬5000名人士的個人資料及病歷紀錄外洩。",
+      "司徒拔道分院涉及的資料包括臨床紀錄、醫學報告、姓名、出生日期、香港身份證號碼、護照號碼及信用卡最後四位數字；荃灣分院則涉及影像診斷報告、姓名、出生日期、性別及身份證號碼。院方表示正逐步通知受影響人士。",
+      "統籌處為審慎起見，已即時暫停港安醫院所有醫療機構（包括荃灣分院及港安醫療中心）與醫健通系統的連接，直至確認風險受控。醫健通整體運作一直正常，現階段未有資料顯示外洩資料涉及醫健通系統。當局已要求院方徹底隔離受影響系統、堵塞漏洞，並提交進一步詳細跟進報告。",
+      "醫衛局指，港安醫院昨日已申請參與早前推出的一次性AI保安掃描，當局會儘快提供協助。局方呼籲醫療機構主動檢視系統風險，及早堵塞漏洞。"
+    ]
+  }
+}
