@@ -1,8 +1,31 @@
 {
-  "generated_at": "2027-01-01T02:04:18+08:00",
+  "generated_at": "2027-01-01T04:18:19+08:00",
   "live_window_hours": 72,
-  "count": 105,
+  "count": 103,
   "articles": [
+    {
+      "id": "2027-01-01-strong-monsoon-signal-jan1",
+      "published_at": "2027-01-01T04:20:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "monsoon",
+        "new-year",
+        "cold-front"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-strong-monsoon-signal-jan1.json",
+      "en": {
+        "headline": "Observatory issues Strong Monsoon Signal as northerly winds strengthen",
+        "dek": "The Hong Kong Observatory raised the signal at 3:45am on New Year's Day, with mean winds expected to exceed 40 kilometres per hour from the north and gusts reaching gale force."
+      },
+      "zh": {
+        "headline": "天文台發出強烈季候風信號 偏北風增強",
+        "dek": "天文台於元旦凌晨三時四十五分發出信號，預料偏北強風平均風速每小時超過四十公里，陣風間中達烈風程度。"
+      }
+    },
     {
       "id": "2027-01-01-first-new-year-baby-cuhk",
       "published_at": "2027-01-01T02:05:00+08:00",
@@ -2291,74 +2314,6 @@
       "zh": {
         "headline": "屯門三聖避風塘貨船起火 消防約一小時救熄無人傷",
         "dek": "消防處周一晚於屯門三聖避風塘撲滅一艘約20米貨船火警，約一小時後火勢受控，暫無傷亡報告，初步懷疑電力裝置故障。"
-      }
-    },
-    {
-      "id": "2026-12-29-fei-ngo-shan-illegal-workers-arrests",
-      "published_at": "2026-12-29T02:20:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "accident",
-        "sha-tin",
-        "illegal-workers",
-        "buildings-department"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-fei-ngo-shan-illegal-workers-arrests.json",
-      "en": {
-        "headline": "Police arrest five over Fei Ngo Shan slope collapse that killed worker",
-        "dek": "Authorities said five workers were detained as suspected illegal labourers after a private retaining wall collapsed on Monday, and the Buildings Department confirmed the works were unauthorised."
-      },
-      "zh": {
-        "headline": "飛鵝山斜坡倒塌後警方拘捕五名懷疑非法勞工",
-        "dek": "當局表示周一私人護土牆倒塌致一名工人死亡後，五名工人因涉嫌非法勞工被扣留，屋宇署確認工程未經批准。"
-      }
-    },
-    {
-      "id": "2026-12-29-myanmar-president-arrives-hong-kong",
-      "published_at": "2026-12-29T02:20:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "politics",
-        "myanmar",
-        "john-lee",
-        "diplomacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-myanmar-president-arrives-hong-kong.json",
-      "en": {
-        "headline": "Myanmar president arrives in Hong Kong for two-day official visit",
-        "dek": "Min Aung Hlaing is due in the city today and will meet Chief Executive John Lee at Government House on Wednesday, the government said."
-      },
-      "zh": {
-        "headline": "緬甸總統抵港進行兩日正式訪問",
-        "dek": "政府表示，敏昂萊今日抵港，將於星期三在禮賓府與行政長官李家超會面。"
-      }
-    },
-    {
-      "id": "2026-12-29-red-fire-danger-warning-cancelled",
-      "published_at": "2026-12-29T02:20:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "fire-danger",
-        "hko",
-        "observatory",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-red-fire-danger-warning-cancelled.json",
-      "en": {
-        "headline": "Observatory cancels Red Fire Danger Warning after three days",
-        "dek": "The Hong Kong Observatory cancelled the red signal at 12:15am on Tuesday, ending a period of extreme fire risk that began on 26 December."
-      },
-      "zh": {
-        "headline": "天文台取消紅色火災危險警告",
-        "dek": "天文台於星期二凌晨十二時十五分取消紅色火災危險警告，結束自十二月二十六日開始的極高火警風險期。"
       }
     }
   ]
