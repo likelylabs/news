@@ -1,8 +1,76 @@
 {
-  "generated_at": "2027-01-01T00:03:38+08:00",
+  "generated_at": "2027-01-01T02:04:18+08:00",
   "live_window_hours": 72,
-  "count": 104,
+  "count": 105,
   "articles": [
+    {
+      "id": "2027-01-01-first-new-year-baby-cuhk",
+      "published_at": "2027-01-01T02:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "health",
+        "new-year",
+        "cuhk-medical-centre",
+        "birth"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-first-new-year-baby-cuhk.json",
+      "en": {
+        "headline": "First 2027 New Year's Day baby born at midnight at CUHK Medical Centre",
+        "dek": "A boy weighing 3.04 kilograms was delivered naturally at exactly midnight on 1 January, becoming Hong Kong's first baby of the year."
+      },
+      "zh": {
+        "headline": "2027年元旦首名嬰兒中大醫院零時順產出世",
+        "dek": "一名男嬰於一月一日凌晨零時正於中大醫院順產出生，體重3.040公斤，成為本港2027年首名元旦嬰兒。"
+      }
+    },
+    {
+      "id": "2027-01-01-kwun-tong-boat-fire-rescue",
+      "published_at": "2027-01-01T02:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire-services",
+        "kwun-tong",
+        "marine",
+        "rescue",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-kwun-tong-boat-fire-rescue.json",
+      "en": {
+        "headline": "Marine police and firefighters rescue 14 from burning boat off Kwun Tong",
+        "dek": "All 14 people on board were evacuated safely after the vessel's engine overheated and caught fire near Kwun Tong Public Pier shortly before midnight on New Year's Eve."
+      },
+      "zh": {
+        "headline": "觀塘對開海面船隻起火 14人全獲救",
+        "dek": "除夕晚上約11時半，觀塘公眾碼頭對開一艘船隻引擎過熱起火，水警及消防趕至，船上14人全部安全疏散上岸。"
+      }
+    },
+    {
+      "id": "2027-01-01-lifestyle-new-year-fireworks-2027",
+      "published_at": "2027-01-01T02:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "fireworks",
+        "victoria-harbour",
+        "tourism",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-lifestyle-new-year-fireworks-2027.json",
+      "en": {
+        "headline": "Hong Kong marks 2027 with largest-ever 15-minute fireworks display",
+        "dek": "More than 50,000 fireworks launched from 23 vessels lit up Victoria Harbour for 15 minutes at midnight, featuring bauhinia motifs and preceded by dancing robots."
+      },
+      "zh": {
+        "headline": "香港以歷來最大規模15分鐘煙花匯演迎接2027年",
+        "dek": "午夜起超過5萬枚煙花從23艘船隻在維港上空綻放15分鐘，以洋紫荊等本地圖案為主題，並有機械人舞蹈表演開場。"
+      }
+    },
     {
       "id": "2027-01-01-adventist-hospital-data-leak-expanded",
       "published_at": "2027-01-01T00:05:00+08:00",
@@ -2291,52 +2359,6 @@
       "zh": {
         "headline": "天文台取消紅色火災危險警告",
         "dek": "天文台於星期二凌晨十二時十五分取消紅色火災危險警告，結束自十二月二十六日開始的極高火警風險期。"
-      }
-    },
-    {
-      "id": "2026-12-29-red-fire-danger-warning-in-force",
-      "published_at": "2026-12-29T00:16:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "fire-danger",
-        "hko",
-        "observatory",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-red-fire-danger-warning-in-force.json",
-      "en": {
-        "headline": "Red Fire Danger Warning remains in force across Hong Kong",
-        "dek": "The Hong Kong Observatory said the red signal, issued at 6am on 26 December, indicates extreme fire risk and urged extra caution especially in rural areas."
-      },
-      "zh": {
-        "headline": "紅色火災危險警告持續生效 天文台指火警風險極高",
-        "dek": "天文台表示紅色火災危險警告於十二月二十六日上午六時發出，現時仍然生效，火警危險性極高，市民尤其前往郊野時須格外小心。"
-      }
-    },
-    {
-      "id": "2026-12-29-standard-chartered-online-banking-disruption",
-      "published_at": "2026-12-29T00:16:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "standard-chartered",
-        "banking",
-        "online-banking",
-        "technology",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-standard-chartered-online-banking-disruption.json",
-      "en": {
-        "headline": "Standard Chartered apologises for online banking disruption in Hong Kong",
-        "dek": "The bank said technical difficulties affected some online and mobile services earlier on Monday across several markets including Hong Kong, and that investigations so far found no cybersecurity link."
-      },
-      "zh": {
-        "headline": "渣打因技術問題影響部分網上及手機銀行服務 強調與網絡安全無關",
-        "dek": "渣打表示周一較早時因技術問題，包括香港在內的多個市場部分網上及手機銀行服務暫時受影響，目前調查顯示事件與網絡安全無關，並已向客戶致歉。"
       }
     }
   ]
