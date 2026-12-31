@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-31T12:10:47+08:00",
+  "generated_at": "2026-12-31T14:14:19+08:00",
   "live_window_hours": 72,
-  "count": 112,
+  "count": 110,
   "articles": [
+    {
+      "id": "2026-12-31-fanling-warehouse-fire",
+      "published_at": "2026-12-31T14:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "fire-services",
+        "fanling",
+        "north-district",
+        "evacuation"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-fanling-warehouse-fire.json",
+      "en": {
+        "headline": "Firefighters extinguish Fanling warehouse blaze after evacuating 20 nearby residents",
+        "dek": "The Fire Services Department put out the fire at a Kwan Tei North Village warehouse at 12:17pm after reports of thick smoke and explosion-like sounds; preliminary findings point to a short circuit."
+      },
+      "zh": {
+        "headline": "粉嶺軍地北村倉庫火警撲熄 約20名附近居民疏散",
+        "dek": "消防處今早10時58分接報軍地北村倉庫起火，冒出濃煙並傳爆炸聲，下午12時17分撲熄，初步調查指由短路引起。"
+      }
+    },
+    {
+      "id": "2026-12-31-hang-seng-year-close",
+      "published_at": "2026-12-31T14:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "hang-seng",
+        "stocks",
+        "markets",
+        "year-end"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-hang-seng-year-close.json",
+      "en": {
+        "headline": "Hang Seng Index ends 2026 more than 11 percent lower after modest New Year's Eve gain",
+        "dek": "The index closed up 49 points at 22,773 on a shortened session, but finished the year down about 11 percent amid tech weakness and geopolitical concerns."
+      },
+      "zh": {
+        "headline": "恒生指數除夕半日市微升 全年跌逾百分之十一",
+        "dek": "恒指收市報22773點，升49點，但全年累計下跌逾百分之十一，科技股表現疲弱。"
+      }
+    },
+    {
+      "id": "2026-12-31-niigata-hk-tourists-crash",
+      "published_at": "2026-12-31T14:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "accident",
+        "japan",
+        "niigata",
+        "tourists"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-niigata-hk-tourists-crash.json",
+      "en": {
+        "headline": "Three Hong Kong tourists die in three-vehicle crash on icy road in Niigata",
+        "dek": "The Chinese Consulate General in Niigata said four Hong Kong tourists were involved; three died and one was seriously injured after a collision on Wednesday night."
+      },
+      "zh": {
+        "headline": "日本新潟三車相撞 三名香港遊客身亡一人重傷",
+        "dek": "中國駐新潟總領事館表示，四名香港遊客涉及周三晚間事故，三人死亡、一人重傷入院，現場路面結冰。"
+      }
+    },
+    {
+      "id": "2026-12-31-tutor-guilty-plea",
+      "published_at": "2026-12-31T14:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "court",
+        "indecent-assault",
+        "tutor",
+        "tin-shui-wai"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-tutor-guilty-plea.json",
+      "en": {
+        "headline": "Tutor pleads guilty to 11 counts of indecent assault on primary pupils in Tin Shui Wai",
+        "dek": "Lew Ho-tin, 26, admitted the offences committed at a tutorial centre between January and March 2025; prosecutors dropped four other charges."
+      },
+      "zh": {
+        "headline": "補習導師承認天水圍非禮三名小學生 共十一項控罪",
+        "dek": "26歲劉浩天承認2025年1月至3月在補習中心犯案，控方撤銷另外四項控罪。"
+      }
+    },
     {
       "id": "2026-12-31-ipcc-new-vice-chairmen",
       "published_at": "2026-12-31T12:10:00+08:00",
@@ -2395,141 +2483,6 @@
       "zh": {
         "headline": "房委會發出白表居二2025批准信及確認書",
         "dek": "通過詳細資格審核的成功申請人今日獲發批准信和確認書，可在六星期內申請購買資格證明書購買尚未繳付補價的第二市場單位。"
-      }
-    },
-    {
-      "id": "2026-12-28-cold-weather-warning-cancelled",
-      "published_at": "2026-12-28T12:20:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "cold-weather",
-        "observatory",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-cold-weather-warning-cancelled.json",
-      "en": {
-        "headline": "Observatory cancels Cold Weather Warning as Monday temperatures rise",
-        "dek": "The Hong Kong Observatory lifted the Cold Weather Warning at 11:45 a.m. on Monday after temperatures climbed from the morning low, with the Red Fire Danger Warning remaining in force."
-      },
-      "zh": {
-        "headline": "天文台取消寒冷天氣警告 周一氣溫回升",
-        "dek": "天文台於上午11時45分取消寒冷天氣警告，早上氣溫回升，紅色火災危險警告仍然生效。"
-      }
-    },
-    {
-      "id": "2026-12-28-mainland-talent-endorsement-nationwide",
-      "published_at": "2026-12-28T12:20:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "talent",
-        "immigration",
-        "mainland",
-        "government",
-        "cross-border"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-mainland-talent-endorsement-nationwide.json",
-      "en": {
-        "headline": "China expands talent endorsement scheme for Hong Kong and Macau to nationwide coverage",
-        "dek": "From today, six categories of mainland professionals can apply for multiple-entry endorsements valid for up to five years, with each stay limited to 30 days."
-      },
-      "zh": {
-        "headline": "往來港澳人才簽注政策即日起擴大至全國",
-        "dek": "內地6類人才可申請最長5年多次簽注，每次在港澳停留不超過30日，便利兩地人員往來。"
-      }
-    },
-    {
-      "id": "2026-12-28-tsing-yi-cargo-ship-crew-death",
-      "published_at": "2026-12-28T12:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "police",
-        "tsing-yi",
-        "death",
-        "maritime",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-tsing-yi-cargo-ship-crew-death.json",
-      "en": {
-        "headline": "41-year-old mainland crew member dies after collapsing on cargo ship at Tsing Yi",
-        "dek": "Police said the man was found unconscious on a vessel at Kellett Anchorage early on Monday and was certified dead at Ruttonjee Hospital; the cause is pending autopsy."
-      },
-      "zh": {
-        "headline": "青衣奇力碇泊處41歲內地男船員暈倒 送院不治",
-        "dek": "警方指該名男子凌晨在貨船上被發現昏迷，送往律敦治醫院後證實死亡，死因有待驗屍確定。"
-      }
-    },
-    {
-      "id": "2026-12-28-livi-bank-fps-restored",
-      "published_at": "2026-12-28T12:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "livi-bank",
-        "fps",
-        "banking",
-        "cybersecurity"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-livi-bank-fps-restored.json",
-      "en": {
-        "headline": "Livi Bank restores FPS services on app after cybersecurity checks",
-        "dek": "The virtual bank said it completed comprehensive checks and implemented additional measures, with no unauthorised fund transfers identified."
-      },
-      "zh": {
-        "headline": "理慧銀行App轉數快服務恢復正常 未發現未經授權資金轉帳",
-        "dek": "數字銀行完成全面網絡安全檢查並實施額外保安措施，調查顯示並無未經授權資金轉帳。"
-      }
-    },
-    {
-      "id": "2026-12-28-nye-road-closures-tst",
-      "published_at": "2026-12-28T12:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "traffic",
-        "new-year",
-        "tsim-sha-tsui",
-        "police",
-        "road-closures"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-nye-road-closures-tst.json",
-      "en": {
-        "headline": "Police to implement phased road closures in Tsim Sha Tsui from 6pm on New Year's Eve",
-        "dek": "Authorities expect large crowds for the harbour fireworks display and will close roads in stages in Tsim Sha Tsui, with additional measures in Lan Kwai Fong if needed."
-      },
-      "zh": {
-        "headline": "除夕夜尖沙咀傍晚6時起分階段封路 蘭桂坊按需要額外封路",
-        "dek": "警方預料大批市民觀賞維港煙花匯演，將於尖沙咀分階段封路，並視乎人流在蘭桂坊等地實施額外措施。"
-      }
-    },
-    {
-      "id": "2026-12-28-ttps-university-list-update",
-      "published_at": "2026-12-28T12:15:00+08:00",
-      "updated_at": null,
-      "category": "politics",
-      "tags": [
-        "talent",
-        "immigration",
-        "ttps",
-        "government"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-ttps-university-list-update.json",
-      "en": {
-        "headline": "Government updates Top Talent Pass Scheme university list to 197 institutions",
-        "dek": "The revised aggregate list takes effect on 1 January 2027, reflecting 2026 ranking changes and adding Xiamen University under a new criterion."
-      },
-      "zh": {
-        "headline": "高才通計劃合資格大學名單更新至197間 元旦日起生效",
-        "dek": "經年度更新的綜合名單將於2027年1月1日生效，反映2026年排名變動，並按新準則納入廈門大學。"
       }
     }
   ]
