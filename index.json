@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-31T10:12:21+08:00",
+  "generated_at": "2026-12-31T12:10:47+08:00",
   "live_window_hours": 72,
-  "count": 109,
+  "count": 112,
   "articles": [
+    {
+      "id": "2026-12-31-ipcc-new-vice-chairmen",
+      "published_at": "2026-12-31T12:10:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "ipcc",
+        "police",
+        "government",
+        "appointments"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-ipcc-new-vice-chairmen.json",
+      "en": {
+        "headline": "Government appoints new vice-chairmen to Independent Police Complaints Council",
+        "dek": "Legislators Chan Cho-hung and Carmen Kan will serve as vice-chairmen from 1 January 2027, with four new members also appointed for two-year terms."
+      },
+      "zh": {
+        "headline": "政府委任陳祖恒及簡慧敏為監警會副主席",
+        "dek": "立法會議員陳祖恒和簡慧敏將由2027年1月1日起出任副主席，任期兩年，同時委任四名新成員。"
+      }
+    },
+    {
+      "id": "2026-12-31-lifestyle-afcd-agri-fishery-routes",
+      "published_at": "2026-12-31T12:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "afcd",
+        "tourism",
+        "rural",
+        "agri-fishery"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-lifestyle-afcd-agri-fishery-routes.json",
+      "en": {
+        "headline": "AFCD launches 10 signature agri-fishery routes across Hong Kong",
+        "dek": "The routes, themed around culture, scenery and seasonal activities, link local farms, fisheries and rural sites, with a design competition running until March 2027."
+      },
+      "zh": {
+        "headline": "漁護署推出十條漁農特色路線 鼓勵市民上山下海",
+        "dek": "路線涵蓋文化美食、自然景致及季節專線，串連本地漁農活動與鄉郊景點，並舉辦設計創作比賽至2027年3月。"
+      }
+    },
+    {
+      "id": "2026-12-31-tseung-kwan-o-drug-seizure",
+      "published_at": "2026-12-31T12:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "drugs",
+        "tseung-kwan-o",
+        "methamphetamine"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-tseung-kwan-o-drug-seizure.json",
+      "en": {
+        "headline": "Police seize HK$4.76 million in drugs from Tseung Kwan O flat",
+        "dek": "A 32-year-old man was arrested after officers found about 10 kilograms of methamphetamine and a small quantity of crack cocaine in his residential unit."
+      },
+      "zh": {
+        "headline": "警在將軍澳單位檢約476萬元毒品 拘32歲男子",
+        "dek": "荃灣警區特別職務隊根據情報分析，在將軍澳住宅大廈拘捕一名32歲本地男子，並在其單位搜獲約10公斤甲基安非他明及少量霹靈可卡因。"
+      }
+    },
     {
       "id": "2026-12-31-weekend-weather-outlook-jan1-3",
       "published_at": "2026-12-31T10:15:00+08:00",
