@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-31T22:11:53+08:00",
+  "generated_at": "2027-01-01T00:03:38+08:00",
   "live_window_hours": 72,
-  "count": 105,
+  "count": 104,
   "articles": [
+    {
+      "id": "2027-01-01-adventist-hospital-data-leak-expanded",
+      "published_at": "2027-01-01T00:05:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "cybersecurity",
+        "data-breach",
+        "adventist-hospital",
+        "ehealth"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-adventist-hospital-data-leak-expanded.json",
+      "en": {
+        "headline": "Adventist Hospital data breach expands to 1.61 million people across two branches",
+        "dek": "The Health Bureau suspended all eHealth connections for the hospital group after independent experts confirmed unauthorised access at Stubbs Road and Tsuen Wan affected 646,600 and 965,000 individuals."
+      },
+      "zh": {
+        "headline": "港安醫院資料外洩範圍擴大 兩分院涉越161萬人",
+        "dek": "醫衛局接獲通報後即時暫停該院所有醫療機構與醫健通連接，司徒拔道分院涉64萬6000人、荃灣分院涉96萬5000人資料外洩。"
+      }
+    },
+    {
+      "id": "2027-01-01-police-recruit-app-unauthorized-access",
+      "published_at": "2027-01-01T00:05:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "cybersecurity",
+        "recruitment",
+        "app",
+        "data-security"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-police-recruit-app-unauthorized-access.json",
+      "en": {
+        "headline": "Police suspend Recruit App after unauthorised access to about 540 accounts",
+        "dek": "The Force discovered the issue on Wednesday afternoon, is contacting affected users to verify data, and says other systems appear unaffected while applications continue via the Civil Service Bureau site."
+      },
+      "zh": {
+        "headline": "警察招募App暫停運作 約540個帳戶遭未經授權登入",
+        "dek": "警方週三下午發現事件，正逐一聯絡用戶核實資料，並指其他系統暫未受影響，投考人士仍可透過公務員事務局網站申請。"
+      }
+    },
     {
       "id": "2026-12-31-colorectal-screening-eligibility",
       "published_at": "2026-12-31T22:10:00+08:00",
@@ -2291,75 +2337,6 @@
       "zh": {
         "headline": "渣打因技術問題影響部分網上及手機銀行服務 強調與網絡安全無關",
         "dek": "渣打表示周一較早時因技術問題，包括香港在內的多個市場部分網上及手機銀行服務暫時受影響，目前調查顯示事件與網絡安全無關，並已向客戶致歉。"
-      }
-    },
-    {
-      "id": "2026-12-28-lifestyle-gashapon-xmas-megabox",
-      "published_at": "2026-12-28T22:45:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "megabox",
-        "gashapon",
-        "christmas",
-        "kowloon-bay"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-lifestyle-gashapon-xmas-megabox.json",
-      "en": {
-        "headline": "Bandai Gashapon Christmas pop-up continues at MegaBox until early January",
-        "dek": "Over 250 capsule-toy machines fill the ground-floor atrium at MegaBox in Kowloon Bay, offering limited festive gifts until 4 January."
-      },
-      "zh": {
-        "headline": "Bandai扭蛋聖誕快閃活動於MegaBox持續至一月初",
-        "dek": "九龍灣MegaBox地下中庭設有超過250部扭蛋機，提供限量節日禮品，活動至一月四日止。"
-      }
-    },
-    {
-      "id": "2026-12-28-taxi-journey-recording-system-effective",
-      "published_at": "2026-12-28T22:20:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "taxi",
-        "transport-department",
-        "journey-recording",
-        "safety",
-        "regulation"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-taxi-journey-recording-system-effective.json",
-      "en": {
-        "headline": "Taxi Journey Recording System requirement takes effect today",
-        "dek": "From December 28, existing taxis must have a Transport Department-approved system installed for annual licence renewal inspections, with all vehicles to comply by the end of 2027."
-      },
-      "zh": {
-        "headline": "的士強制安裝行車記錄系統今日生效",
-        "dek": "由十二月二十八日起，現有的士續牌年檢須已裝有運輸署認可系統，所有的士須於二零二七年年底前按各自年檢日期裝妥。"
-      }
-    },
-    {
-      "id": "2026-12-28-voltage-dip-kwai-tsing-tsuen-wan",
-      "published_at": "2026-12-28T22:20:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "clp",
-        "electricity",
-        "kwai-tsing",
-        "tsuen-wan",
-        "lifts"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-voltage-dip-kwai-tsing-tsuen-wan.json",
-      "en": {
-        "headline": "Voltage dip traps 21 in lifts across Kwai Tsing and Tsuen Wan",
-        "dek": "Fire Services said it received 21 lift entrapment reports and four fire alarm activations after a brief dip around 4:15pm; CLP attributed it to third-party works on a 132kV line, with no power outage."
-      },
-      "zh": {
-        "headline": "葵青荃灣電壓驟降 消防接21宗困升降機及4宗火警鐘鳴響",
-        "dek": "消防處表示下午約4時15分後接獲21宗被困升降機及4宗火警鐘鳴響報告；中電指葵涌區一組132千伏輸電線路受第三方工程干擾，供電未有中斷。"
       }
     }
   ]
