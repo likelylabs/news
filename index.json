@@ -1,8 +1,51 @@
 {
-  "generated_at": "2026-12-31T20:25:50+08:00",
+  "generated_at": "2026-12-31T20:26:29+08:00",
   "live_window_hours": 72,
-  "count": 101,
+  "count": 103,
   "articles": [
+    {
+      "id": "2026-12-31-immd-28-arrests",
+      "published_at": "2026-12-31T20:25:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "immigration",
+        "police",
+        "illegal-workers"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-immd-28-arrests.json",
+      "en": {
+        "headline": "Immigration officers arrest 28 in week-long anti-illegal worker operations",
+        "dek": "The department said 21 suspected illegal workers, four employers and three overstayers were detained in raids on restaurants, renovation flats and industrial buildings between 24 and 30 December."
+      },
+      "zh": {
+        "headline": "入境處反非法勞工行動拘捕28人 包括四名僱主",
+        "dek": "入境處表示，十二月二十四日至三十日聯同警方在全港多區行動，搜查餐廳、裝修單位及工業大廈，共拘捕廿一名懷疑非法勞工、四名僱主及三名逾期逗留人士。"
+      }
+    },
+    {
+      "id": "2026-12-31-lo-wai-kwok-bmssc-chair",
+      "published_at": "2026-12-31T20:25:00+08:00",
+      "updated_at": null,
+      "category": "politics",
+      "tags": [
+        "government",
+        "development",
+        "building-maintenance",
+        "appointments"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-lo-wai-kwok-bmssc-chair.json",
+      "en": {
+        "headline": "Lo Wai-kwok appointed chair of Building Maintenance Support and Services Council",
+        "dek": "The former lawmaker will lead the board from 1 January for a three-year term as the government body begins work to assist owners with major repairs and reduce bid-rigging risks."
+      },
+      "zh": {
+        "headline": "盧偉國獲委任為樓宇維修支援及服務局董事局主席",
+        "dek": "前立法會議員盧偉國將由一月一日起出任主席，任期三年。局方將協助業主處理大型維修招標，減低圍標風險。"
+      }
+    },
     {
       "id": "2026-12-31-hung-shui-kiu-university-town-bids",
       "published_at": "2026-12-31T18:15:00+08:00",
