@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-31T20:26:29+08:00",
+  "generated_at": "2026-12-31T22:11:53+08:00",
   "live_window_hours": 72,
-  "count": 103,
+  "count": 105,
   "articles": [
+    {
+      "id": "2026-12-31-colorectal-screening-eligibility",
+      "published_at": "2026-12-31T22:10:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "screening",
+        "colorectal-cancer",
+        "department-of-health"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-colorectal-screening-eligibility.json",
+      "en": {
+        "headline": "Hong Kong residents born 1951-1977 eligible for colorectal screening from tomorrow",
+        "dek": "The Centre for Health Protection said those born between 1951 and 1977 can join the government-subsidised programme starting 1 January, with about 640,000 people already enrolled so far."
+      },
+      "zh": {
+        "headline": "1951至1977年出生香港居民明日起合資格參加大腸癌篩查計劃",
+        "dek": "衛生防護中心宣布，1951至1977年出生的香港居民由一月一日起可參加政府資助的大腸癌篩查計劃，至今已有約64萬人參與。"
+      }
+    },
+    {
+      "id": "2026-12-31-fiscal-surplus-november",
+      "published_at": "2026-12-31T22:10:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "government",
+        "finance",
+        "fiscal",
+        "surplus"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-fiscal-surplus-november.json",
+      "en": {
+        "headline": "Government reports HK$8.2 billion surplus for first eight months of fiscal year",
+        "dek": "Expenditure reached HK$504 billion and revenue HK$422.4 billion through November, with the surplus after bond proceeds and repayments; reserves stood at HK$673.7 billion."
+      },
+      "zh": {
+        "headline": "政府公布本財年首八個月錄得82億港元盈餘",
+        "dek": "截至十一月底，開支5040億元、收入4224億元，計入發債所得及償還本金後錄得盈餘，財政儲備為6737億元。"
+      }
+    },
+    {
+      "id": "2026-12-31-gro-death-registration-hours",
+      "published_at": "2026-12-31T22:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "immigration",
+        "government",
+        "death-registration",
+        "services"
+      ],
+      "breaking": false,
+      "path": "articles/2026-12-31/2026-12-31-gro-death-registration-hours.json",
+      "en": {
+        "headline": "Births and Deaths office to end Sunday death registration from January 2027",
+        "dek": "The Immigration Department said the change from 17 January 2027 follows the longer 14-day registration deadline and expanded online options, while weekday hours remain unchanged."
+      },
+      "zh": {
+        "headline": "生死登記總處明年一月十七日起星期日及公眾假期停止死亡登記服務",
+        "dek": "入境處宣布由2027年1月17日起調整服務時間，因應法定期限延長至十四日及網上辦理安排，平日服務時間維持不變。"
+      }
+    },
     {
       "id": "2026-12-31-immd-28-arrests",
       "published_at": "2026-12-31T20:25:00+08:00",
@@ -2294,29 +2360,6 @@
       "zh": {
         "headline": "葵青荃灣電壓驟降 消防接21宗困升降機及4宗火警鐘鳴響",
         "dek": "消防處表示下午約4時15分後接獲21宗被困升降機及4宗火警鐘鳴響報告；中電指葵涌區一組132千伏輸電線路受第三方工程干擾，供電未有中斷。"
-      }
-    },
-    {
-      "id": "2026-12-28-fei-ngo-shan-retaining-wall-collapse",
-      "published_at": "2026-12-28T20:30:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "accident",
-        "construction",
-        "sha-tin",
-        "workplace",
-        "fei-ngo-shan"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-28/2026-12-28-fei-ngo-shan-retaining-wall-collapse.json",
-      "en": {
-        "headline": "Man in his 40s dies after retaining wall collapses at Fei Ngo Shan",
-        "dek": "Police said five workers were carrying out retaining wall works at Fu Yung Pei Village when mud and rocks gave way, trapping one man who was certified dead at the scene."
-      },
-      "zh": {
-        "headline": "飛鵝山道芙蓉泌村護土牆倒塌 約四十歲工人當場不治",
-        "dek": "警方表示，五名工人在沙田飛鵝山道芙蓉泌村進行護土牆工程時，泥石突然塌下壓住其中一人，救出後證實死亡。"
       }
     }
   ]
