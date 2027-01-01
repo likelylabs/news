@@ -1,8 +1,77 @@
 {
-  "generated_at": "2027-01-01T09:29:26+08:00",
+  "generated_at": "2027-01-01T10:11:52+08:00",
   "live_window_hours": 72,
-  "count": 98,
+  "count": 101,
   "articles": [
+    {
+      "id": "2027-01-01-customs-transit-iceland",
+      "published_at": "2027-01-01T10:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "customs",
+        "trade",
+        "logistics",
+        "iceland",
+        "fta"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-customs-transit-iceland.json",
+      "en": {
+        "headline": "Customs expands free trade transit scheme to goods destined for Iceland from today",
+        "dek": "Local traders can now apply for transit certificates for mainland goods transiting Hong Kong to Iceland to claim tariff preferences under the China-Iceland free trade agreement."
+      },
+      "zh": {
+        "headline": "海關由今日起將中轉易計劃擴展至經香港中轉往冰島貨物",
+        "dek": "本地貿易商即日起可為由內地經香港中轉往冰島的貨物申請中轉確認書，以享有中國─冰島自由貿易協定下的關稅優惠。"
+      }
+    },
+    {
+      "id": "2027-01-01-electricity-ha-parking-charges",
+      "published_at": "2027-01-01T10:15:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "electricity",
+        "tariffs",
+        "housing",
+        "parking",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-electricity-ha-parking-charges.json",
+      "en": {
+        "headline": "Electricity tariffs and Housing Authority parking charges rise from New Year's Day",
+        "dek": "CLP sets its average net tariff at 143.2 cents per unit, up 1.8 per cent year-on-year; HK Electric at 176.2 cents, up 7.9 per cent. Monthly car park fees also increase from today."
+      },
+      "zh": {
+        "headline": "元旦起兩電淨電費及房委會停車場收費上調",
+        "dek": "中電平均淨電費每度143.2仙，按年加1.8%；港燈每度176.2仙，按年加7.9%。房委會月租車位收費亦由今日起調整。"
+      }
+    },
+    {
+      "id": "2027-01-01-lifestyle-fringe-festival-opens",
+      "published_at": "2027-01-01T10:15:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "fringe",
+        "central",
+        "festival"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-lifestyle-fringe-festival-opens.json",
+      "en": {
+        "headline": "Fringe Festival 2027 opens at Central's Fringe Club with over 60 programmes",
+        "dek": "The festival runs from 1 January to 3 February under the theme Be Seen. Be Heard, presenting local and international artists across theatre, dance, music and other forms."
+      },
+      "zh": {
+        "headline": "藝穗節2027今日於中環藝穗會開幕 展出逾60個節目",
+        "dek": "藝術節由一月一日至二月三日舉行，主題為藝聚‧共賞，匯聚本地及國際藝術家的劇場、舞蹈、音樂等多種形式作品。"
+      }
+    },
     {
       "id": "2027-01-01-lifestyle-walk-for-millions-jan3",
       "published_at": "2027-01-01T08:04:00+08:00",
