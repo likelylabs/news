@@ -1,8 +1,31 @@
 {
-  "generated_at": "2027-01-02T02:04:05+08:00",
+  "generated_at": "2027-01-02T04:16:58+08:00",
   "live_window_hours": 72,
-  "count": 97,
+  "count": 96,
   "articles": [
+    {
+      "id": "2027-01-02-lifestyle-aia-carnival",
+      "published_at": "2027-01-02T04:16:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "carnival",
+        "central",
+        "harbourfront",
+        "family"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-lifestyle-aia-carnival.json",
+      "en": {
+        "headline": "AIA Carnival continues at Central Harbourfront this weekend under Next Gen theme",
+        "dek": "The event runs until 21 February with rides, Circus POP and a food village, opening from 11am to 11pm on standard days including today."
+      },
+      "zh": {
+        "headline": "友邦嘉年華本周末繼續在中環海濱舉行 以Next Gen為主題",
+        "dek": "活動直至2月21日，設有機動遊戲、Circus POP及美食村，普通日子包括今日由上午11時開放至晚上11時。"
+      }
+    },
     {
       "id": "2027-01-02-lifestyle-dragon-lion-dance",
       "published_at": "2027-01-02T02:05:00+08:00",
@@ -2121,51 +2144,6 @@
       "zh": {
         "headline": "香港冬日節慶活動延續至一月初 中環聖誕小鎮及燈飾表演持續",
         "dek": "旅發局季節性活動持續至1月5日，中環皇后像廣場花園設有22米高聖誕樹及沉浸式表演。"
-      }
-    },
-    {
-      "id": "2026-12-30-admiralty-mtr-false-alert",
-      "published_at": "2026-12-30T02:10:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "mtr",
-        "admiralty",
-        "false-alarm",
-        "island-line"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-admiralty-mtr-false-alert.json",
-      "en": {
-        "headline": "Admiralty MTR shows station closed and fire alert but trains run normally",
-        "dek": "Platform screens and announcements at Admiralty station urged passengers to leave late on Tuesday night, yet no alarm sounded and services continued without disruption."
-      },
-      "zh": {
-        "headline": "金鐘港鐵站顯示關站及火警提示 列車照常行駛",
-        "dek": "周二深夜金鐘站月台屏幕及廣播催促乘客離開，但未有響起警號，亦無疏散，列車服務未受影響。"
-      }
-    },
-    {
-      "id": "2026-12-30-lifestyle-nye-road-closures",
-      "published_at": "2026-12-30T02:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "lifestyle",
-        "new-year",
-        "fireworks",
-        "traffic",
-        "victoria-harbour"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-lifestyle-nye-road-closures.json",
-      "en": {
-        "headline": "Phased road closures start from 6pm Thursday for New Year countdown fireworks",
-        "dek": "Police will close roads in stages around Tsim Sha Tsui, West Kowloon and Central waterfront from Thursday evening to manage crowds for the 15-minute harbour fireworks."
-      },
-      "zh": {
-        "headline": "除夕跨年煙花倒數周四下午6時起分階段封路",
-        "dek": "警方周四晚起在尖沙咀、西九龍及中環海濱分階段實施封路，以配合維港15分鐘煙花匯演及疏導人潮。"
       }
     }
   ]
