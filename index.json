@@ -1,8 +1,53 @@
 {
-  "generated_at": "2027-01-01T12:09:39+08:00",
+  "generated_at": "2027-01-01T12:12:01+08:00",
   "live_window_hours": 72,
-  "count": 104,
+  "count": 103,
   "articles": [
+    {
+      "id": "2027-01-01-lifestyle-sha-tin-lucky-start",
+      "published_at": "2027-01-01T12:11:00+08:00",
+      "updated_at": null,
+      "category": "sport",
+      "tags": [
+        "lifestyle",
+        "sport",
+        "racing",
+        "sha-tin",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-lifestyle-sha-tin-lucky-start.json",
+      "en": {
+        "headline": "Sha Tin stages Lucky Start Raceday on New Year's Day with live music and feature race",
+        "dek": "The Hong Kong Jockey Club holds an 11-race programme at Sha Tin Racecourse today, with the first race at 12:30pm and singer Jason Chan performing at 11:20am in the Parade Ring."
+      },
+      "zh": {
+        "headline": "沙田馬場元旦舉行好運1月1賽馬日 設現場演出及三級賽",
+        "dek": "香港賽馬會今日在沙田馬場舉辦11場賽事，首場下午12時30分開跑，陳柏宇上午11時20分在馬匹亮相圈演出。"
+      }
+    },
+    {
+      "id": "2027-01-01-restaurants-nye-sales",
+      "published_at": "2027-01-01T12:11:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "restaurants",
+        "tourism",
+        "new-year",
+        "economy"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-restaurants-nye-sales.json",
+      "en": {
+        "headline": "Federation estimates New Year's Eve restaurant sales at 400 million dollars or more",
+        "dek": "The Hong Kong Federation of Restaurants and Related Trades said overall catering turnover on 31 December rose about 15 per cent year-on-year and exceeded an earlier 380 million dollar forecast, helped by more visitors."
+      },
+      "zh": {
+        "headline": "餐飲聯業協會料除夕生意額達4億元或以上 按年增15%",
+        "dek": "香港餐飲聯業協會表示，除夕整體餐飲生意額較早前預計的3.8億元更好，相信達到4億元甚至以上，按年增加15%，旅客人數超出預期。"
+      }
+    },
     {
       "id": "2027-01-01-immd-2026-visitor-record",
       "published_at": "2027-01-01T12:08:00+08:00",
@@ -2262,74 +2307,6 @@
       "zh": {
         "headline": "天文台發出紅色火災危險警告 天氣乾燥火險極高",
         "dek": "香港天文台周二中午發出紅色火災危險警告，表示火災危險性極高，相對濕度偏低。"
-      }
-    },
-    {
-      "id": "2026-12-29-alkaidsemi-debut-double",
-      "published_at": "2026-12-29T12:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "ipo",
-        "semiconductor",
-        "stocks",
-        "alkaidsemi",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-alkaidsemi-debut-double.json",
-      "en": {
-        "headline": "Alkaidsemi shares double on Hong Kong trading debut",
-        "dek": "The chip designer opened at HK$52.80, twice its IPO price of HK$26.40, while battery materials maker Kunlun also listed on Tuesday."
-      },
-      "zh": {
-        "headline": "阿爾凱迪半導體上市首日股價開市翻倍",
-        "dek": "晶片設計商以招股價一倍的52.80港元開市，電池材料生產商崑崙新能源同日掛牌。"
-      }
-    },
-    {
-      "id": "2026-12-29-hang-seng-opens-higher",
-      "published_at": "2026-12-29T12:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "markets",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-hang-seng-opens-higher.json",
-      "en": {
-        "headline": "Hang Seng Index opens 168 points higher at 22552",
-        "dek": "The benchmark started Tuesday trading up 0.75 percent as regional markets rose on hopes a US military action in Cuba would remain contained."
-      },
-      "zh": {
-        "headline": "恒生指數開市升168點至22552點",
-        "dek": "基準指數周二開市上升0.75%，因市場期望美國對古巴軍事行動不會擴大，帶動區域股市回升。"
-      }
-    },
-    {
-      "id": "2026-12-29-lifestyle-hkphil-amour-adieu",
-      "published_at": "2026-12-29T12:10:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "concert",
-        "hong-kong-philharmonic",
-        "cultural-centre",
-        "new-year"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-lifestyle-hkphil-amour-adieu.json",
-      "en": {
-        "headline": "Hong Kong Philharmonic performs New Year concerts Amour and Adieu",
-        "dek": "The orchestra holds two performances of the festive programme at the Hong Kong Cultural Centre Concert Hall on 29 and 30 December at 7:30pm."
-      },
-      "zh": {
-        "headline": "香港管弦樂團呈獻新年音樂會「Amour and Adieu」",
-        "dek": "樂團於十二月二十九日及三十日晚上七時三十分，在香港文化中心音樂廳舉行兩場節日音樂會。"
       }
     }
   ]
