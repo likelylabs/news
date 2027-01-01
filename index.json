@@ -1,8 +1,52 @@
 {
-  "generated_at": "2027-01-01T12:12:01+08:00",
+  "generated_at": "2027-01-01T14:16:00+08:00",
   "live_window_hours": 72,
-  "count": 103,
+  "count": 102,
   "articles": [
+    {
+      "id": "2027-01-01-dh-taco-sharp-force-notices",
+      "published_at": "2027-01-01T14:20:00+08:00",
+      "updated_at": null,
+      "category": "health",
+      "tags": [
+        "health",
+        "smoking",
+        "enforcement",
+        "department-of-health"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-dh-taco-sharp-force-notices.json",
+      "en": {
+        "headline": "Health department issues 97 notices in alternative smoking crackdown",
+        "dek": "The Tobacco and Alcohol Control Office issued 97 fixed-penalty notices during recent Sharp Force operations targeting illegal possession of e-cigarette pods and heated tobacco sticks."
+      },
+      "zh": {
+        "headline": "衛生署控煙酒辦「銳力」行動發出97張另類煙定額罰款通知書",
+        "dek": "控煙酒辦公室表示，最近數星期的「銳力」執法行動中，就非法管有電子煙煙彈及加熱煙煙支等發出97張定額罰款通知書。"
+      }
+    },
+    {
+      "id": "2027-01-01-hko-2026-mean-temp",
+      "published_at": "2027-01-01T14:20:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "temperature",
+        "climate"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-hko-2026-mean-temp.json",
+      "en": {
+        "headline": "Observatory says 2026 mean temperature reached 24.8 degrees among warmest on record",
+        "dek": "The Hong Kong Observatory reported that the full-year mean temperature for 2026 was 24.8 degrees Celsius, tying one of the warmest years since records began in 1884."
+      },
+      "zh": {
+        "headline": "天文台指2026年平均氣溫24.8度 為1884年以來最暖年份之一",
+        "dek": "香港天文台表示，2026年全年平均氣溫達24.8度，是自1884年有紀錄以來其中一個最暖年份。"
+      }
+    },
     {
       "id": "2027-01-01-lifestyle-sha-tin-lucky-start",
       "published_at": "2027-01-01T12:11:00+08:00",
@@ -2239,74 +2283,6 @@
       "zh": {
         "headline": "大館馬戲演藝持續至明年一月一日 多場戶外表演免費",
         "dek": "中環大館的當代馬戲節目作為「小心意・大眾樂」節慶一部分，於場地各處進行至明年一月一日，大部分表演免費入場。"
-      }
-    },
-    {
-      "id": "2026-12-29-cartier-bracelet-theft-arcade-arrest",
-      "published_at": "2026-12-29T14:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "theft",
-        "tsim-sha-tsui",
-        "arrest"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-cartier-bracelet-theft-arcade-arrest.json",
-      "en": {
-        "headline": "Police arrest couple over alleged theft of Cartier bracelet at Tsim Sha Tsui arcade",
-        "dek": "Officers detained a 40-year-old man and woman in Tsuen Wan after a mainland visitor reported her bracelet missing at a Harbour City indoor playground."
-      },
-      "zh": {
-        "headline": "警方拘捕夫婦 涉尖沙咀遊樂場盜取卡地亞手鏈",
-        "dek": "一名內地女子在海港城室內遊樂場報稱失去約21萬元卡地亞鑽石手鏈後，警方在荃灣拘捕一對40歲夫婦並起回失物。"
-      }
-    },
-    {
-      "id": "2026-12-29-private-home-prices-fall-november",
-      "published_at": "2026-12-29T14:15:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "property",
-        "housing",
-        "rents",
-        "rating-valuation",
-        "markets"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-private-home-prices-fall-november.json",
-      "en": {
-        "headline": "Private home prices fall 0.7 percent in November as rents hit record",
-        "dek": "The Rating and Valuation Department said the private residential price index dropped to 315.9 in November, while the rental index reached a new high of 213.8."
-      },
-      "zh": {
-        "headline": "11月私人住宅樓價跌逾0.7% 租金指數再創新高",
-        "dek": "差餉物業估價署表示，11月私人住宅樓價指數報315.9，按月下跌，租金指數則升至213.8的新高。"
-      }
-    },
-    {
-      "id": "2026-12-29-red-fire-danger-warning-issued",
-      "published_at": "2026-12-29T14:15:00+08:00",
-      "updated_at": null,
-      "category": "weather",
-      "tags": [
-        "weather",
-        "hko",
-        "fire-danger",
-        "warning"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-red-fire-danger-warning-issued.json",
-      "en": {
-        "headline": "Observatory issues Red Fire Danger Warning as dry conditions return",
-        "dek": "The Hong Kong Observatory raised the Red Fire Danger Warning at noon on Tuesday, indicating extreme fire risk amid low humidity."
-      },
-      "zh": {
-        "headline": "天文台發出紅色火災危險警告 天氣乾燥火險極高",
-        "dek": "香港天文台周二中午發出紅色火災危險警告，表示火災危險性極高，相對濕度偏低。"
       }
     }
   ]
