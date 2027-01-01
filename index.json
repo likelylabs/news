@@ -1,8 +1,53 @@
 {
-  "generated_at": "2027-01-01T14:16:00+08:00",
+  "generated_at": "2027-01-01T16:28:16+08:00",
   "live_window_hours": 72,
-  "count": 102,
+  "count": 104,
   "articles": [
+    {
+      "id": "2027-01-01-chp-dengue-imported-cases",
+      "published_at": "2027-01-01T16:30:00+08:00",
+      "updated_at": "2027-01-01T16:32:00+08:00",
+      "category": "health",
+      "tags": [
+        "health",
+        "dengue",
+        "chp",
+        "mosquito"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-chp-dengue-imported-cases.json",
+      "en": {
+        "headline": "Centre for Health Protection reports five imported dengue cases in late December",
+        "dek": "The cases, involving travel to Thailand, Vietnam and the Maldives, bring Hong Kong's 2026 total to 55, the Centre for Health Protection said on New Year's Day."
+      },
+      "zh": {
+        "headline": "衛生防護中心公布十二月底五宗外地傳入登革熱個案",
+        "dek": "病人潛伏期內曾到泰國、越南及馬爾代夫，全年累計登革熱個案達五十五宗，中心元旦表示。"
+      }
+    },
+    {
+      "id": "2027-01-01-po-pin-chau-bookings-full",
+      "published_at": "2027-01-01T16:30:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "po-pin-chau",
+        "afcd",
+        "hiking",
+        "sai-kung"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-po-pin-chau-bookings-full.json",
+      "en": {
+        "headline": "Po Pin Chau bookings full for New Year's Day and tomorrow as attendance reaches about…",
+        "dek": "The Agriculture, Fisheries and Conservation Department said the second-phase system recorded a lower no-show rate, with the paid third phase targeted for mid-year."
+      },
+      "zh": {
+        "headline": "破邊洲段元旦及明日預約已額滿 出席率約六成",
+        "dek": "漁護署署長黎堅明表示第二階段爽約率明顯降低，第三階段收費預約制將於年中推行。"
+      }
+    },
     {
       "id": "2027-01-01-dh-taco-sharp-force-notices",
       "published_at": "2027-01-01T14:20:00+08:00",
