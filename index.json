@@ -1,8 +1,54 @@
 {
-  "generated_at": "2027-01-01T18:08:40+08:00",
+  "generated_at": "2027-01-01T20:25:17+08:00",
   "live_window_hours": 72,
-  "count": 103,
+  "count": 97,
   "articles": [
+    {
+      "id": "2027-01-01-cathay-cx407-taipei-delay",
+      "published_at": "2027-01-01T20:24:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "cathay",
+        "airport",
+        "delay",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-cathay-cx407-taipei-delay.json",
+      "en": {
+        "headline": "Cathay flight from Taipei delayed more than 10 hours on New Year's Day",
+        "dek": "Flight CX407 was rescheduled from about 8am to 6:30pm after a technical issue, the airline said, leaving travellers waiting at the airport."
+      },
+      "zh": {
+        "headline": "國泰台北飛香港航班元旦延誤逾10小時",
+        "dek": "CX407原定約上午8時起飛，因技術問題改為下午6時30分，航空公司表示，旅客在機場等候。"
+      }
+    },
+    {
+      "id": "2027-01-01-kowloon-peak-nine-more-charged",
+      "published_at": "2027-01-01T20:24:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "landslide",
+        "kowloon-peak",
+        "police",
+        "illegal-workers"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-kowloon-peak-nine-more-charged.json",
+      "en": {
+        "headline": "Police provisionally charge nine more over fatal Kowloon Peak landslide",
+        "dek": "The nine, including two mainland Chinese men and seven foreign nationals, face charges of breaching or aiding a breach of conditions of stay, police said."
+      },
+      "zh": {
+        "headline": "警方就致命九龍峰山泥傾瀉再暫控九人",
+        "dek": "九人包括兩名內地男子及七名外籍人士，被暫控違反或協助違反逗留條件，警方表示。"
+      }
+    },
     {
       "id": "2027-01-01-pla-garrison-exhibition-open",
       "published_at": "2027-01-01T18:10:00+08:00",
@@ -2123,189 +2169,6 @@
       "zh": {
         "headline": "無業漢冒充宏福苑居民騙援助金 判囚10星期",
         "dek": "38歲無業男子承認企圖欺詐，向民政署訛稱曾居宏泰閣以申領去年大埔火災一萬元援助金。"
-      }
-    },
-    {
-      "id": "2026-12-29-fei-ngo-shan-slope-collapse-17-arrests",
-      "published_at": "2026-12-29T20:25:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "police",
-        "manslaughter",
-        "fei-ngo-shan",
-        "illegal-workers"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-fei-ngo-shan-slope-collapse-17-arrests.json",
-      "en": {
-        "headline": "Police arrest 17 including company director over Fei Ngo Shan slope collapse",
-        "dek": "A 49-year-old director was detained on suspicion of manslaughter after a 50-year-old worker died in the unauthorised works on Monday."
-      },
-      "zh": {
-        "headline": "飛鵝山斜坡倒塌事故 警方拘捕17人包括公司董事涉誤殺",
-        "dek": "49歲公司董事因涉嫌誤殺被拘，事發周一有一名50歲工人在未獲批准的工程中死亡。"
-      }
-    },
-    {
-      "id": "2026-12-29-ha-public-healthcare-fee-reform-results",
-      "published_at": "2026-12-29T20:25:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "hospital-authority",
-        "fee-reform",
-        "medical-waiver",
-        "ae"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-ha-public-healthcare-fee-reform-results.json",
-      "en": {
-        "headline": "Hospital Authority reports strong results from fee reform after one year",
-        "dek": "Nearly 300,000 people received full fee waivers and non-urgent A&E cases fell sharply in the first 11 months of the reform."
-      },
-      "zh": {
-        "headline": "醫管局公布公營醫療收費改革一年成效顯著",
-        "dek": "近30萬人獲全額減免，首11個月非緊急急症個案明顯減少，全年收費上限亦受惠近3萬人。"
-      }
-    },
-    {
-      "id": "2026-12-29-hang-seng-closes-higher",
-      "published_at": "2026-12-29T20:25:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hang-seng",
-        "stocks",
-        "markets",
-        "finance"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-hang-seng-closes-higher.json",
-      "en": {
-        "headline": "Hang Seng Index closes 112 points higher at 22496",
-        "dek": "The benchmark ended Tuesday up 0.5 percent after an early rally faded, with financial stocks supporting the market while tech lagged."
-      },
-      "zh": {
-        "headline": "恒生指數收市升112點至22496點",
-        "dek": "基準指數周二收升0.5%，早段升幅收窄，金融股支撐大市，科網股跑輸。"
-      }
-    },
-    {
-      "id": "2026-12-29-hkma-rd-wallet-fine",
-      "published_at": "2026-12-29T18:10:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hkma",
-        "aml",
-        "fintech",
-        "stored-value-facility",
-        "penalty"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-hkma-rd-wallet-fine.json",
-      "en": {
-        "headline": "HKMA fines RD Wallet Technologies HK$1.4 million over anti-money laundering deficiencies",
-        "dek": "The Monetary Authority found the stored-value facility licensee failed to maintain adequate controls between November 2023 and March 2025."
-      },
-      "zh": {
-        "headline": "金管局向圓幣錢包科技罰款140萬元 涉反洗錢管控缺失",
-        "dek": "金融管理專員指該儲值支付工具持牌人在2023年11月至2025年3月期間未能維持足夠管控制度。"
-      }
-    },
-    {
-      "id": "2026-12-29-lifestyle-tai-kwun-equine-exhibition",
-      "published_at": "2026-12-29T18:10:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "tai-kwun",
-        "exhibition",
-        "central",
-        "year-of-the-horse"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-lifestyle-tai-kwun-equine-exhibition.json",
-      "en": {
-        "headline": "Sino-French equine exhibition continues free at Tai Kwun until late January",
-        "dek": "Riding into Reflection runs daily from 11am to 7pm at the Duplex Studio with free admission and no booking required, marking the Year of the Horse."
-      },
-      "zh": {
-        "headline": "中法馬主題展覽於大館持續至一月底 免費入場",
-        "dek": "「馭．鑒」展覽每日上午11時至晚上7時於複式展室舉行，免費入場無需預約，以馬年為主題。"
-      }
-    },
-    {
-      "id": "2026-12-29-matilda-hospital-data-breach",
-      "published_at": "2026-12-29T18:10:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "matilda-hospital",
-        "data-breach",
-        "department-of-health",
-        "cybersecurity",
-        "privacy"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-matilda-hospital-data-breach.json",
-      "en": {
-        "headline": "Department of Health probes Matilda Hospital over unauthorised access to patient data",
-        "dek": "The hospital notified authorities on Monday that personal details including names, identity card numbers and telephone numbers were accessed without authorisation on 27 December."
-      },
-      "zh": {
-        "headline": "衞生署跟進明德醫院網絡安全事件 病人個人資料遭未經授權存取",
-        "dek": "院方周一通報指12月27日有人未經授權存取包括姓名、身份證號碼及電話等資料。"
-      }
-    },
-    {
-      "id": "2026-12-29-queen-mary-lifts-restored",
-      "published_at": "2026-12-29T18:10:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "queen-mary-hospital",
-        "lifts",
-        "hospital-authority",
-        "health",
-        "pok-fu-lam"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-queen-mary-lifts-restored.json",
-      "en": {
-        "headline": "Queen Mary Hospital says all 28 lifts in new clinical block now in service",
-        "dek": "The hospital told a briefing on Tuesday that repairs are complete, operations are broadly smooth, and a 24-hour technical team remains on site."
-      },
-      "zh": {
-        "headline": "瑪麗醫院稱新臨床大樓28部升降機已全部修復投入服務",
-        "dek": "院方周二簡報會表示執修完成，整體運作大致暢順，並有24小時技術團隊駐院。"
-      }
-    },
-    {
-      "id": "2026-12-29-rural-dog-management-working-group",
-      "published_at": "2026-12-29T18:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "afcd",
-        "dogs",
-        "rural",
-        "heung-yee-kuk",
-        "animal-welfare"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-rural-dog-management-working-group.json",
-      "en": {
-        "headline": "Rural dog management working group holds first meeting focusing on high-risk areas",
-        "dek": "The Agriculture, Fisheries and Conservation Department and Heung Yee Kuk co-chaired the inaugural session on Tuesday to strengthen outreach on vaccination, licensing and control."
-      },
-      "zh": {
-        "headline": "鄉郊狗隻管理專責小組舉行首次會議 聚焦高風險地區",
-        "dek": "漁農自然護理署與鄉議局周二共同主持首場會議，加強疫苗接種、領牌及管束外展工作。"
       }
     }
   ]
