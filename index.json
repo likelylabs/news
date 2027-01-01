@@ -1,8 +1,97 @@
 {
-  "generated_at": "2027-01-01T10:11:52+08:00",
+  "generated_at": "2027-01-01T12:09:39+08:00",
   "live_window_hours": 72,
-  "count": 101,
+  "count": 104,
   "articles": [
+    {
+      "id": "2027-01-01-immd-2026-visitor-record",
+      "published_at": "2027-01-01T12:08:00+08:00",
+      "updated_at": null,
+      "category": "business",
+      "tags": [
+        "immigration",
+        "tourism",
+        "visitors",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-immd-2026-visitor-record.json",
+      "en": {
+        "headline": "Immigration Department says 2026 visitor arrivals topped 55 million in post-pandemic high",
+        "dek": "Total passenger movements across all control points exceeded 360 million, up more than 9 per cent and a record, the department said on New Year's Day."
+      },
+      "zh": {
+        "headline": "入境處公布2026年訪港旅客逾5500萬人次 創疫後新高",
+        "dek": "全年各管制站出入境人次逾3.6億，按年增逾9%並創歷史新高，入境處元旦表示。"
+      }
+    },
+    {
+      "id": "2027-01-01-lifestyle-aaron-kwok-kai-tak",
+      "published_at": "2027-01-01T12:08:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "concert",
+        "kai-tak",
+        "aaron-kwok"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-lifestyle-aaron-kwok-kai-tak.json",
+      "en": {
+        "headline": "Aaron Kwok performs second night of ICONIC MOMENT concert at Kai Tak Stadium tonight",
+        "dek": "The Canto-pop star's New Year's Day show at the Kai Tak Main Stadium starts at 7:30pm, following last night's countdown performance, according to the venue."
+      },
+      "zh": {
+        "headline": "郭富城ICONIC MOMENT演唱會今晚啟德主場館第二場上演",
+        "dek": "啟德體育園表示，元旦晚上7時30分的演出接續除夕倒數場，票價由480元至1,680元。"
+      }
+    },
+    {
+      "id": "2027-01-01-monsoon-signal-cancelled",
+      "published_at": "2027-01-01T12:08:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "monsoon",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-monsoon-signal-cancelled.json",
+      "en": {
+        "headline": "Observatory cancels Strong Monsoon Signal at 10:45am on New Year's Day",
+        "dek": "The signal, raised at 3:45am as northerly winds strengthened, was cancelled after mean winds eased. The Red Fire Danger Warning remains in force."
+      },
+      "zh": {
+        "headline": "天文台上午10時45分取消強烈季候風信號",
+        "dek": "信號於凌晨3時45分發出，因偏北風增強；取消後紅色火災危險警告仍然生效。"
+      }
+    },
+    {
+      "id": "2027-01-01-wan-chai-taxi-fatal",
+      "published_at": "2027-01-01T12:08:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "traffic",
+        "wan-chai",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-wan-chai-taxi-fatal.json",
+      "en": {
+        "headline": "Mainland woman dies after taxi hits her on Gloucester Road in Wan Chai",
+        "dek": "Police arrested the 64-year-old taxi driver for dangerous driving causing death after the 34-year-old visitor was struck in the early hours of New Year's Day and died at hospital."
+      },
+      "zh": {
+        "headline": "灣仔告士打道的士撞斃內地女子 64歲司機涉危駕被捕",
+        "dek": "元旦凌晨一名34歲內地女子在告士打道被的士撞倒，送院後不治，警方以涉嫌危險駕駛引致他人死亡拘捕64歲司機。"
+      }
+    },
     {
       "id": "2027-01-01-customs-transit-iceland",
       "published_at": "2027-01-01T10:15:00+08:00",
@@ -2241,29 +2330,6 @@
       "zh": {
         "headline": "香港管弦樂團呈獻新年音樂會「Amour and Adieu」",
         "dek": "樂團於十二月二十九日及三十日晚上七時三十分，在香港文化中心音樂廳舉行兩場節日音樂會。"
-      }
-    },
-    {
-      "id": "2026-12-29-lifestyle-happy-valley-night-race",
-      "published_at": "2026-12-29T10:25:00+08:00",
-      "updated_at": null,
-      "category": "sport",
-      "tags": [
-        "lifestyle",
-        "happy-valley",
-        "racing",
-        "jockey-club",
-        "traffic"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-lifestyle-happy-valley-night-race.json",
-      "en": {
-        "headline": "Happy Valley hosts night race meeting with special traffic arrangements",
-        "dek": "Police will implement road closures and diversions from 6pm for tonight's nine-race fixture starting at 6:40pm at the Happy Valley Racecourse."
-      },
-      "zh": {
-        "headline": "跑馬地晚間賽馬日實施特別交通安排",
-        "dek": "警方表示，今晚跑馬地賽馬日將於晚上六時起實施封路及改道，九場賽事於晚上六時四十分開始。"
       }
     }
   ]
