@@ -1,8 +1,31 @@
 {
-  "generated_at": "2027-01-01T22:18:15+08:00",
+  "generated_at": "2027-01-02T00:05:38+08:00",
   "live_window_hours": 72,
-  "count": 97,
+  "count": 95,
   "articles": [
+    {
+      "id": "2027-01-01-customs-airport-cannabis-18kg",
+      "published_at": "2027-01-01T23:40:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "customs",
+        "airport",
+        "drugs",
+        "cannabis",
+        "bangkok"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-customs-airport-cannabis-18kg.json",
+      "en": {
+        "headline": "Customs seize 18kg of cannabis from three men at airport",
+        "dek": "Hong Kong Customs arrested three mainland men arriving from Bangkok after finding about 18 kilograms of suspected cannabis buds worth an estimated 3.9 million dollars."
+      },
+      "zh": {
+        "headline": "海關機場檢獲約18公斤大麻花 拘捕三名內地男子",
+        "dek": "香港海關在機場偵破三宗涉及曼谷抵港旅客的販毒案，檢獲約18公斤懷疑大麻花，估計市值約390萬元，拘捕三名內地男子。"
+      }
+    },
     {
       "id": "2027-01-01-cheung-sha-wan-drug-arrest",
       "published_at": "2027-01-01T22:15:00+08:00",
@@ -2099,75 +2122,6 @@
       "zh": {
         "headline": "除夕跨年煙花倒數周四下午6時起分階段封路",
         "dek": "警方周四晚起在尖沙咀、西九龍及中環海濱分階段實施封路，以配合維港15分鐘煙花匯演及疏導人潮。"
-      }
-    },
-    {
-      "id": "2026-12-30-fehd-operation-compass-e-commerce-parcels",
-      "published_at": "2026-12-30T00:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fehd",
-        "e-commerce",
-        "street-obstruction",
-        "enforcement",
-        "logistics"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-fehd-operation-compass-e-commerce-parcels.json",
-      "en": {
-        "headline": "FEHD to launch citywide Operation Compass against e-commerce parcels blocking streets",
-        "dek": "The Food and Environmental Hygiene Department will start strict enforcement from 1 January, targeting more than 200 priority locations without prior warnings and with fixed penalties of HK$6,000."
-      },
-      "zh": {
-        "headline": "食環署元旦起全港推「方圓行動」打擊網購包裹阻街",
-        "dek": "食物環境衛生署將於1月1日起在逾200個重點地點展開執法，不再警告，違規可發定額罰款六千元。"
-      }
-    },
-    {
-      "id": "2026-12-30-lifestyle-nye-countdown-fireworks-2027",
-      "published_at": "2026-12-30T00:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "new-year",
-        "fireworks",
-        "victoria-harbour",
-        "tourism-board"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-lifestyle-nye-countdown-fireworks-2027.json",
-      "en": {
-        "headline": "Tourism Board stages largest-ever 15-minute New Year countdown fireworks over harbour",
-        "dek": "The BOCHK Hong Kong New Year Countdown 2027 will launch more than 50,000 pyrotechnics from 23 vessels across 1.3 kilometres of Victoria Harbour at midnight on 31 December."
-      },
-      "zh": {
-        "headline": "旅發局除夕上演歷來最長15分鐘維港倒數煙花匯演",
-        "dek": "「中銀香港新年倒數2027」將於12月31日午夜在維港1.3公里範圍內，由23艘船隻發射逾5萬枚煙花。"
-      }
-    },
-    {
-      "id": "2026-12-30-stanchart-outage-hkma-record-discount-window",
-      "published_at": "2026-12-30T00:05:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "hkma",
-        "standard-chartered",
-        "banking",
-        "liquidity",
-        "interbank"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-stanchart-outage-hkma-record-discount-window.json",
-      "en": {
-        "headline": "HKMA provides record overnight funds after Standard Chartered payment delays",
-        "dek": "The Monetary Authority lent HK$35.3 billion through its discount window on Monday, the most since records began in 1998, following interbank settlement disruptions."
-      },
-      "zh": {
-        "headline": "渣打支付延誤後金管局透過貼現窗提供創紀錄隔夜資金",
-        "dek": "金融管理專員周一透過貼現窗向銀行提供353億元隔夜流動資金，為1998年有紀錄以來最高，因同業結算受阻。"
       }
     }
   ]
