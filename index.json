@@ -1,8 +1,54 @@
 {
-  "generated_at": "2027-01-01T16:28:24+08:00",
+  "generated_at": "2027-01-01T18:08:40+08:00",
   "live_window_hours": 72,
-  "count": 104,
+  "count": 103,
   "articles": [
+    {
+      "id": "2027-01-01-pla-garrison-exhibition-open",
+      "published_at": "2027-01-01T18:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "pla",
+        "new-year",
+        "ngong-shuen-chau",
+        "anniversary"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-pla-garrison-exhibition-open.json",
+      "en": {
+        "headline": "PLA Hong Kong Garrison opens Ngong Shuen Chau exhibition centre to public",
+        "dek": "The centre is admitting up to 4,000 visitors a day free of charge from New Year's Day as part of activities marking the 30th anniversary of Hong Kong's return."
+      },
+      "zh": {
+        "headline": "駐港部隊新年日開放昂船洲展覽中心供公眾參觀",
+        "dek": "中心由元旦起每日免費接待最多4000名訪客，為回歸30周年活動的一部分。"
+      }
+    },
+    {
+      "id": "2027-01-01-weekend-weather-outlook-jan1-3",
+      "published_at": "2027-01-01T18:10:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "weekend",
+        "new-year",
+        "temperature"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-weekend-weather-outlook-jan1-3.json",
+      "en": {
+        "headline": "Observatory forecasts cool dry weather for New Year long weekend",
+        "dek": "Saturday and Sunday will see highs around 17 degrees with lows of 13 to 14, and brighter periods later, the Hong Kong Observatory said in its latest bulletin."
+      },
+      "zh": {
+        "headline": "天文台預報元旦長週末天氣清涼乾燥",
+        "dek": "星期六及日最高氣溫約17度，最低13至14度，稍後有較多陽光，香港天文台表示。"
+      }
+    },
     {
       "id": "2027-01-01-chp-dengue-imported-cases",
       "published_at": "2027-01-01T16:30:00+08:00",
@@ -2260,74 +2306,6 @@
       "zh": {
         "headline": "鄉郊狗隻管理專責小組舉行首次會議 聚焦高風險地區",
         "dek": "漁農自然護理署與鄉議局周二共同主持首場會議，加強疫苗接種、領牌及管束外展工作。"
-      }
-    },
-    {
-      "id": "2026-12-29-bank-staff-bribery-sentencing",
-      "published_at": "2026-12-29T16:30:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "icac",
-        "court",
-        "bribery",
-        "banking"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-bank-staff-bribery-sentencing.json",
-      "en": {
-        "headline": "Former bank staff given suspended sentence over bribery for account openings",
-        "dek": "A 30-year-old former Standard Chartered employee who admitted accepting RMB8,000 to help open 16 accounts was sentenced to three months in prison, suspended for two years."
-      },
-      "zh": {
-        "headline": "前銀行職員收賄助開戶 判囚三個月緩刑兩年",
-        "dek": "一名30歲前渣打銀行職員承認收受共八千元人民幣以協助開設16個戶口，東區裁判法院判她監禁三個月、緩刑兩年，並須向銀行賠償。"
-      }
-    },
-    {
-      "id": "2026-12-29-healthy-mind-pilot-expansion",
-      "published_at": "2026-12-29T16:30:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "mental-health",
-        "district-health-centres",
-        "government"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-healthy-mind-pilot-expansion.json",
-      "en": {
-        "headline": "Healthy Mind pilot expands free mental health checks to nine centres",
-        "dek": "The government extended the programme from three to nine District Health Centres starting today, offering free initial assessments for members."
-      },
-      "zh": {
-        "headline": "健康心靈先導計劃即日起擴至九間地區康健中心",
-        "dek": "政府宣布計劃由即日起由三間擴展至九間地區康健中心，為會員提供免費精神健康初步評估。"
-      }
-    },
-    {
-      "id": "2026-12-29-lifestyle-tai-kwun-circus-plays",
-      "published_at": "2026-12-29T16:30:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "tai-kwun",
-        "circus",
-        "central",
-        "event"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-lifestyle-tai-kwun-circus-plays.json",
-      "en": {
-        "headline": "Tai Kwun Circus Plays continues free outdoor shows through 1 January",
-        "dek": "The contemporary circus programme at the Central heritage site runs site-wide until early next month as part of the Simple Gifts of Joy festival, with free admission for most performances."
-      },
-      "zh": {
-        "headline": "大館馬戲演藝持續至明年一月一日 多場戶外表演免費",
-        "dek": "中環大館的當代馬戲節目作為「小心意・大眾樂」節慶一部分，於場地各處進行至明年一月一日，大部分表演免費入場。"
       }
     }
   ]
