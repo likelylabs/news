@@ -1,8 +1,52 @@
 {
-  "generated_at": "2027-01-02T00:05:38+08:00",
+  "generated_at": "2027-01-02T02:04:05+08:00",
   "live_window_hours": 72,
-  "count": 95,
+  "count": 97,
   "articles": [
+    {
+      "id": "2027-01-02-lifestyle-dragon-lion-dance",
+      "published_at": "2027-01-02T02:05:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "dragon-lion",
+        "tsim-sha-tsui",
+        "free"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-lifestyle-dragon-lion-dance.json",
+      "en": {
+        "headline": "Free dragon and lion dance performances continue at Cultural Centre today",
+        "dek": "The Hong Kong Dragon and Lion Festival runs free performances from 9am to 6pm at the Cultural Centre Piazza in Tsim Sha Tsui, marking the 30th anniversary of the SAR and World Dragon and Lion Day."
+      },
+      "zh": {
+        "headline": "龍獅節今日續在文化中心露天廣場免費上演",
+        "dek": "香港龍獅節今日上午九時至下午六時在尖沙咀文化中心露天廣場免費舉行表演，慶祝特區成立三十周年及世界龍獅日。"
+      }
+    },
+    {
+      "id": "2027-01-02-red-fire-danger-warning",
+      "published_at": "2027-01-02T02:05:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "fire-danger"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-red-fire-danger-warning.json",
+      "en": {
+        "headline": "Observatory keeps Red Fire Danger Warning in force amid dry monsoon",
+        "dek": "The Hong Kong Observatory said the red fire danger warning remains in effect after being issued at 6am on New Year's Day, with extreme fire risk under dry northerly winds."
+      },
+      "zh": {
+        "headline": "天文台紅色火災危險警告持續生效 乾燥季候風下火警風險極高",
+        "dek": "香港天文台表示，元旦早上六時發出的紅色火災危險警告仍然生效，乾燥北風下火警危險性極高。"
+      }
+    },
     {
       "id": "2027-01-01-customs-airport-cannabis-18kg",
       "published_at": "2027-01-01T23:40:00+08:00",
