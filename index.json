@@ -1,8 +1,52 @@
 {
-  "generated_at": "2027-01-01T20:25:17+08:00",
+  "generated_at": "2027-01-01T22:18:15+08:00",
   "live_window_hours": 72,
   "count": 97,
   "articles": [
+    {
+      "id": "2027-01-01-cheung-sha-wan-drug-arrest",
+      "published_at": "2027-01-01T22:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "drugs",
+        "cheung-sha-wan",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-cheung-sha-wan-drug-arrest.json",
+      "en": {
+        "headline": "Police arrest woman after finding drugs worth 81000 dollars in Cheung Sha Wan car",
+        "dek": "A 23-year-old local woman was arrested on suspicion of trafficking dangerous drugs after officers found electronic cigarette pods containing suspected etomidate, heroin and ketamine in a private car near So Uk Estate."
+      },
+      "zh": {
+        "headline": "長沙灣截可疑私家車檢逾八萬元毒品 拘23歲女司機",
+        "dek": "西九龍總區衝鋒隊在蘇屋邨近保安道截查一輛私家車，檢獲含懷疑依托咪酯電子煙彈、海洛英及氯胺酮，總值約8.1萬元，拘捕23歲姓黃女司機。"
+      }
+    },
+    {
+      "id": "2027-01-01-po-pin-chau-no-shows-enforcement",
+      "published_at": "2027-01-01T22:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "po-pin-chau",
+        "hiking",
+        "country-parks"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-po-pin-chau-no-shows-enforcement.json",
+      "en": {
+        "headline": "About 830 people no-show at Po Pin Chau on New Year's Day as enforcement continues",
+        "dek": "The Agriculture, Fisheries and Conservation Department said roughly 2,260 people had booked the Po Pin Chau section, but about 1,430 arrived, with seven enforcement cases in Sai Kung East Country Park."
+      },
+      "zh": {
+        "headline": "破邊洲段元旦約830人爽約 西貢東郊野公園錄7宗執法",
+        "dek": "漁護署表示，萬宜水庫東壩破邊洲段今日約有2260人預約，實際約1430人到訪，爽約約830人；截至下午5時錄得7宗執法個案，涉及擅闖封閉範圍等。"
+      }
+    },
     {
       "id": "2027-01-01-cathay-cx407-taipei-delay",
       "published_at": "2027-01-01T20:24:00+08:00",
@@ -2124,51 +2168,6 @@
       "zh": {
         "headline": "渣打支付延誤後金管局透過貼現窗提供創紀錄隔夜資金",
         "dek": "金融管理專員周一透過貼現窗向銀行提供353億元隔夜流動資金，為1998年有紀錄以來最高，因同業結算受阻。"
-      }
-    },
-    {
-      "id": "2026-12-29-low-altitude-economy-heavy-drone-demo",
-      "published_at": "2026-12-29T22:15:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "technology",
-        "low-altitude-economy",
-        "drone",
-        "mui-wo",
-        "government"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-low-altitude-economy-heavy-drone-demo.json",
-      "en": {
-        "headline": "Heavy-lift drones demonstrated in Mui Wo under low-altitude economy sandbox",
-        "dek": "The Development Bureau and partners tested a two-tonne eVTOL cargo aircraft and a high-payload drone for sludge transport, cutting journey times significantly."
-      },
-      "zh": {
-        "headline": "低空經濟監管沙盒X梅窩示範重型無人機 可載重400公斤",
-        "dek": "發展局聯同夥伴在梅窩測試兩噸級電動垂直起降貨運航空器及高載荷無人機，跨海吊運淤泥大幅縮短運輸時間。"
-      }
-    },
-    {
-      "id": "2026-12-29-wang-fuk-false-relief-claim-sentencing",
-      "published_at": "2026-12-29T22:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "crime",
-        "court",
-        "wang-fuk-court",
-        "fraud"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-wang-fuk-false-relief-claim-sentencing.json",
-      "en": {
-        "headline": "Man jailed 10 weeks for posing as Wang Fuk Court resident to claim relief",
-        "dek": "A 38-year-old unemployed man pleaded guilty to attempted fraud after seeking a HK$10,000 government handout meant for those affected by last year’s Tai Po fire."
-      },
-      "zh": {
-        "headline": "無業漢冒充宏福苑居民騙援助金 判囚10星期",
-        "dek": "38歲無業男子承認企圖欺詐，向民政署訛稱曾居宏泰閣以申領去年大埔火災一萬元援助金。"
       }
     }
   ]
