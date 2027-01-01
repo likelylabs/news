@@ -1,8 +1,53 @@
 {
-  "generated_at": "2027-01-01T04:24:11+08:00",
+  "generated_at": "2027-01-01T08:05:14+08:00",
   "live_window_hours": 72,
-  "count": 99,
+  "count": 100,
   "articles": [
+    {
+      "id": "2027-01-01-lifestyle-walk-for-millions-jan3",
+      "published_at": "2027-01-01T08:04:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "community-chest",
+        "walk",
+        "causeway-bay",
+        "sunday"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-lifestyle-walk-for-millions-jan3.json",
+      "en": {
+        "headline": "Community Chest Walk for Millions set for Sunday with road closures around Causeway Bay",
+        "dek": "The 10-kilometre walk from Hong Kong Stadium to Aberdeen Country Park starts on 3 January, with special traffic arrangements from early morning in Causeway Bay and Jardine's Lookout."
+      },
+      "zh": {
+        "headline": "公益金港島九龍區百萬行周日舉行 銅鑼灣一帶實施封路",
+        "dek": "活動於一月三日由香港大球場出發至香港仔郊野公園，全長約十公里，上午約七時起銅鑼灣及渣甸山實施特別交通安排。"
+      }
+    },
+    {
+      "id": "2027-01-01-red-fire-danger-warning",
+      "published_at": "2027-01-01T08:04:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "fire-danger",
+        "new-year"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-01/2027-01-01-red-fire-danger-warning.json",
+      "en": {
+        "headline": "Observatory issues Red Fire Danger Warning as risk reaches extreme",
+        "dek": "The Hong Kong Observatory raised the red warning at 6am on New Year's Day, saying the countryside is extremely vulnerable to fire and illegal lighting of fires carries heavy penalties."
+      },
+      "zh": {
+        "headline": "天文台發出紅色火災危險警告 火警風險極高",
+        "dek": "天文台於元旦上午六時發出紅色火災危險警告，表示郊野極易發生火警，非法生火可被罰款及監禁。"
+      }
+    },
     {
       "id": "2027-01-01-strong-monsoon-signal-jan1",
       "published_at": "2027-01-01T04:20:00+08:00",
@@ -2196,30 +2241,6 @@
       "zh": {
         "headline": "M+「設計啊！」互動展覽持續至1月10日",
         "dek": "西九文化區M+地下大堂展廳的家庭友善展覽設有21個站點，探索日常設計行為，入場費已包含在博物館一般門票內。"
-      }
-    },
-    {
-      "id": "2026-12-29-housing-society-copa-ai",
-      "published_at": "2026-12-29T04:25:00+08:00",
-      "updated_at": null,
-      "category": "technology",
-      "tags": [
-        "housing-society",
-        "ai",
-        "public-housing",
-        "smart-city",
-        "technology",
-        "community"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-29/2026-12-29-housing-society-copa-ai.json",
-      "en": {
-        "headline": "Housing Society rolls out AI platform for estate management across public housing",
-        "dek": "The Hong Kong Housing Society said its COPA system, after a six-month trial on six estates, will cover all 23 estates and about 75,000 residents by the end of next year."
-      },
-      "zh": {
-        "headline": "房協推出AI物管平台 料明年覆蓋全數23條屋邨",
-        "dek": "香港房屋協會表示，物業及資產綜合平台COPA經過六個月試行連接六條屋邨後，預計明年年底覆蓋全部23條屋邨，服務約7.5萬名居民。"
       }
     }
   ]
