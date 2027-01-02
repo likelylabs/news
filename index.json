@@ -1,8 +1,100 @@
 {
-  "generated_at": "2027-01-03T02:03:53+08:00",
+  "generated_at": "2027-01-03T04:18:07+08:00",
   "live_window_hours": 72,
-  "count": 81,
+  "count": 82,
   "articles": [
+    {
+      "id": "2027-01-03-lifestyle-leslie-cheung-exhibition-closing",
+      "published_at": "2027-01-03T04:20:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "leslie-cheung",
+        "hong-kong-design-institute",
+        "culture"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-03/2027-01-03-lifestyle-leslie-cheung-exhibition-closing.json",
+      "en": {
+        "headline": "Leslie Cheung exhibition at Hong Kong Design Institute closes tomorrow",
+        "dek": "The free public showcase honouring the late Cantopop star, featuring photographs and memorabilia from the 1980s and 1990s, has been extended until 4 January at the Tseung Kwan O campus."
+      },
+      "zh": {
+        "headline": "哥哥紀念展明日起結束 知專設計學院免費開放至1月4日",
+        "dek": "香港知專設計學院與香港專業攝影師協會合辦的「風華70•設計共鳴」展覽延長至1月4日，展示張國榮八、九十年代珍藏照片及仿製黑房晒片，參觀須網上預約。"
+      }
+    },
+    {
+      "id": "2027-01-03-police-fake-adcc-website",
+      "published_at": "2027-01-03T04:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "police",
+        "scam",
+        "cybersecurity",
+        "adcc"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-03/2027-01-03-police-fake-adcc-website.json",
+      "en": {
+        "headline": "Police warn of fraudulent website impersonating anti-scam centre",
+        "dek": "The force said a fake site mimicking the Anti-Deception Coordination Centre seeks personal information and is not official; the genuine address is www.adcc.gov.hk."
+      },
+      "zh": {
+        "headline": "警方發現偽冒反詐騙協調中心網站 籲市民提高警覺",
+        "dek": "警方指一個虛假網站假冒反詐騙協調中心，誘騙市民提供個人資料，官方網址為www.adcc.gov.hk，切勿向假網站提交資料。"
+      }
+    },
+    {
+      "id": "2027-01-03-tsing-yi-cement-plant-dust",
+      "published_at": "2027-01-03T04:20:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "tsing-yi",
+        "environment",
+        "epd",
+        "industrial"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-03/2027-01-03-tsing-yi-cement-plant-dust.json",
+      "en": {
+        "headline": "Environmental Protection Department investigates cement dust release at Tsing Yi plant",
+        "dek": "A valve failure on a cargo vessel unloading at a Tam Kon Shan Road cement plant produced a large dust cloud on Saturday; the department ordered loading to stop and demanded a detailed report."
+      },
+      "zh": {
+        "headline": "青衣水泥廠閥門故障揚塵 環保署責成廠方交詳細報告",
+        "dek": "環保署表示，周六上午接獲担杆山路水泥廠通知產生大量塵埃，初步了解為運送船隻儲存缸閥門故障致水泥外洩，已要求暫停上料並提交報告。"
+      }
+    },
+    {
+      "id": "2027-01-03-tsing-yi-warehouse-cyclist-death",
+      "published_at": "2027-01-03T04:20:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "traffic",
+        "tsing-yi",
+        "accident",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-03/2027-01-03-tsing-yi-warehouse-cyclist-death.json",
+      "en": {
+        "headline": "Warehouse worker dies after being struck by crane truck in Tsing Yi",
+        "dek": "Police arrested a 48-year-old driver on suspicion of dangerous driving causing death after a 57-year-old man on a bicycle was run over at a steel yard on Sai Tso Wan Road."
+      },
+      "zh": {
+        "headline": "青衣鋼材倉工人單車被吊臂車輻過不治 司機涉危駕被捕",
+        "dek": "警方表示，一名57歲男子周六在青衣西草灣路露天鋼材倉內騎單車時被重型吊臂車撞倒輻過，送院後不治，48歲司機涉嫌危險駕駛引致他人死亡被捕。"
+      }
+    },
     {
       "id": "2027-01-03-foodpanda-data-breach",
       "published_at": "2027-01-03T02:03:00+08:00",
@@ -1752,73 +1844,6 @@
       "zh": {
         "headline": "先施中環店租約屆滿結束營運 逾百年歷史告一段落",
         "dek": "香港最古老的華人百貨公司因未能續約，於德輔道中李寶椿大廈的分店將在12月31日租約到期後關閉。"
-      }
-    },
-    {
-      "id": "2026-12-31-aviation-college-designated-training",
-      "published_at": "2026-12-31T02:10:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "aviation",
-        "training",
-        "visa",
-        "education"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-31/2026-12-31-aviation-college-designated-training.json",
-      "en": {
-        "headline": "Aviation College plans to open pilot and engineering courses to non-local trainees",
-        "dek": "The Hong Kong International Aviation College intends to apply for the government’s Designated Training Scheme so non-local students can take full-time programmes for up to 12 months."
-      },
-      "zh": {
-        "headline": "航空學院擬申請指定培訓計劃 開放見習機師及航空工程課程予非本地學員",
-        "dek": "香港國際航空學院打算向運輸及物流局申請，將現有培訓納入政府下季推出的簽證類別，讓非本地學員最多留港12個月修讀全日制課程。"
-      }
-    },
-    {
-      "id": "2026-12-31-kowloon-tong-mtr-bomb-hoax-arrest",
-      "published_at": "2026-12-31T02:10:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "mtr",
-        "kowloon-tong",
-        "bomb-hoax"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-31/2026-12-31-kowloon-tong-mtr-bomb-hoax-arrest.json",
-      "en": {
-        "headline": "Police arrest Japanese student over Kowloon Tong MTR suspicious luggage",
-        "dek": "A 28-year-old Japanese university student was arrested in Sham Shui Po after CCTV showed him placing a suitcase containing two large lithium batteries near an exit."
-      },
-      "zh": {
-        "headline": "九龍塘站可疑行李案 日籍留學生涉炸彈嚇詐被捕",
-        "dek": "28歲持日本護照的大學留學生在深水埗被捕，閉路電視顯示他早前將藏有兩組大型鋰電池的行李箱放置在出口附近。"
-      }
-    },
-    {
-      "id": "2026-12-31-lifestyle-aaron-kwok-kai-tak-nye",
-      "published_at": "2026-12-31T02:10:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "concert",
-        "kai-tak",
-        "aaron-kwok",
-        "new-year"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-31/2026-12-31-lifestyle-aaron-kwok-kai-tak-nye.json",
-      "en": {
-        "headline": "Aaron Kwok to headline New Year countdown concerts at Kai Tak Stadium",
-        "dek": "The singer performs for the first time at the Main Stadium on 31 December at 9.30pm and again on 1 January at 7.30pm, with special transport advice for ticket holders."
-      },
-      "zh": {
-        "headline": "郭富城首度登陸啟德主場館 舉行跨年倒數演唱會",
-        "dek": "歌手將於12月31日晚上9時30分及1月1日晚上7時30分演出，主辦方呼籲觀眾使用公共交通工具前往。"
       }
     }
   ]
