@@ -1,8 +1,54 @@
 {
-  "generated_at": "2027-01-02T16:26:31+08:00",
+  "generated_at": "2027-01-02T18:10:20+08:00",
   "live_window_hours": 72,
-  "count": 90,
+  "count": 92,
   "articles": [
+    {
+      "id": "2027-01-02-kowloon-peak-remaining-charged",
+      "published_at": "2027-01-02T18:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "court",
+        "kowloon-peak",
+        "landslide",
+        "immigration"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-kowloon-peak-remaining-charged.json",
+      "en": {
+        "headline": "Last nine defendants charged and denied bail in fatal Kowloon Peak landslide case",
+        "dek": "Seven domestic helpers and two mainland Chinese men were charged on Saturday with breaching conditions of stay or aiding such a breach and denied bail."
+      },
+      "zh": {
+        "headline": "九龍山致命山泥傾瀉案餘下九名被告今被起訴拒保釋",
+        "dek": "七名外傭及兩名內地男子周六被控違反逗留條件或協助他人違反，並被拒保釋。"
+      }
+    },
+    {
+      "id": "2027-01-02-shek-o-road-cyclist-death",
+      "published_at": "2027-01-02T18:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "traffic",
+        "shek-o",
+        "accident",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-shek-o-road-cyclist-death.json",
+      "en": {
+        "headline": "Cyclist dies after losing control on Shek O Road near Lan Nai Wan",
+        "dek": "Police said a 58-year-old man crashed into a slope while riding northbound at about 12.27pm and was pronounced dead at hospital."
+      },
+      "zh": {
+        "headline": "石澳道單車男疑失控撞山坡 送院不治",
+        "dek": "警方表示，一名58歲男子中午約12時27分北行時失控撞向山坡，頭部受傷，送院後不治。"
+      }
+    },
     {
       "id": "2027-01-02-queen-mary-flu-occupancy",
       "published_at": "2027-01-02T16:25:00+08:00",
