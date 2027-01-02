@@ -1,8 +1,31 @@
 {
-  "generated_at": "2027-01-03T00:05:04+08:00",
+  "generated_at": "2027-01-03T02:03:53+08:00",
   "live_window_hours": 72,
-  "count": 80,
+  "count": 81,
   "articles": [
+    {
+      "id": "2027-01-03-foodpanda-data-breach",
+      "published_at": "2027-01-03T02:03:00+08:00",
+      "updated_at": null,
+      "category": "technology",
+      "tags": [
+        "technology",
+        "privacy",
+        "data-breach",
+        "foodpanda",
+        "cybersecurity"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-03/2027-01-03-foodpanda-data-breach.json",
+      "en": {
+        "headline": "Foodpanda reports data breach affecting over 61,000 couriers and applicants",
+        "dek": "The delivery platform said unauthorised access to its courier registration system on 15 December may have exposed personal data including identity card numbers."
+      },
+      "zh": {
+        "headline": "foodpanda公布資料外泄 逾6.1萬名送遞員及申請人受影響",
+        "dek": "外賣平台表示，12月15日其送遞員註冊系統遭未經授權第三方存取，可能外泄包括身份證號碼在內的個人資料。"
+      }
+    },
     {
       "id": "2027-01-03-lifestyle-walk-for-millions-jan3",
       "published_at": "2027-01-03T00:05:00+08:00",
