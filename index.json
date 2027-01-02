@@ -1,8 +1,31 @@
 {
-  "generated_at": "2027-01-02T22:12:46+08:00",
+  "generated_at": "2027-01-03T00:05:04+08:00",
   "live_window_hours": 72,
-  "count": 84,
+  "count": 80,
   "articles": [
+    {
+      "id": "2027-01-03-lifestyle-walk-for-millions-jan3",
+      "published_at": "2027-01-03T00:05:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "community",
+        "charity",
+        "walk",
+        "wan-chai"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-03/2027-01-03-lifestyle-walk-for-millions-jan3.json",
+      "en": {
+        "headline": "Community Chest Walk for Millions starts from Hong Kong Stadium this morning",
+        "dek": "The annual 10-kilometre charity walk begins between 8am and 10am, with special traffic arrangements in Causeway Bay and nearby roads from about 7am."
+      },
+      "zh": {
+        "headline": "公益金港島九龍區百萬行今早香港大球場起步",
+        "dek": "年度十公里慈善步行上午八時至十時起步，銅鑼灣一帶約七時起實施特別交通安排。"
+      }
+    },
     {
       "id": "2027-01-02-franchised-bus-fares-rise-jan3",
       "published_at": "2027-01-02T22:15:00+08:00",
@@ -1773,117 +1796,6 @@
       "zh": {
         "headline": "郭富城首度登陸啟德主場館 舉行跨年倒數演唱會",
         "dek": "歌手將於12月31日晚上9時30分及1月1日晚上7時30分演出，主辦方呼籲觀眾使用公共交通工具前往。"
-      }
-    },
-    {
-      "id": "2026-12-31-fake-hr-intermediary-visa-scam-arrests",
-      "published_at": "2026-12-31T00:05:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "scam",
-        "visa",
-        "fraud"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-31/2026-12-31-fake-hr-intermediary-visa-scam-arrests.json",
-      "en": {
-        "headline": "Police arrest four over fake HR intermediary scam targeting mainland job seekers",
-        "dek": "A local syndicate set up a Tsim Sha Tsui office and advertised on mainland social platforms, defrauding at least 17 men of about HK$600,000 in fees for foreign-worker visas that were never processed."
-      },
-      "zh": {
-        "headline": "假人力中介訛稱代辦外勞簽證 警拘董事等4人涉17宗騙案",
-        "dek": "集團在尖沙咀設華麗辦公室，並於小紅書及抖音刊登廣告，誘騙至少17名內地男子繳交保證金及行政費，合共損失約60萬港元。"
-      }
-    },
-    {
-      "id": "2026-12-31-lifestyle-hung-hom-5000-drone-shows",
-      "published_at": "2026-12-31T00:05:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "drone",
-        "hung-hom",
-        "victoria-harbour",
-        "new-year"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-31/2026-12-31-lifestyle-hung-hom-5000-drone-shows.json",
-      "en": {
-        "headline": "Hung Hom hosts Hong Kong’s largest drone shows with 5,000 aircraft",
-        "dek": "Organisers staged free performances of 5,000 drones over the new Hung Hom waterfront on 30 December under a Chinese Cultural Treasures theme, with two more shows scheduled for New Year’s Day."
-      },
-      "zh": {
-        "headline": "紅磡新海濱上演香港歷來最大型5000架無人機匯演",
-        "dek": "主辦單位於12月30日晚在紅磡新海濱舉行兩場免費5000架無人機表演，主題為中華文化瑰寶，元旦日將再演兩場並加入煙火元素。"
-      }
-    },
-    {
-      "id": "2026-12-31-swrb-code-consultation-results",
-      "published_at": "2026-12-31T00:05:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "social-workers",
-        "swrb",
-        "consultation",
-        "code-of-practice"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-31/2026-12-31-swrb-code-consultation-results.json",
-      "en": {
-        "headline": "Social Workers Registration Board receives 717 submissions on revised code of practice",
-        "dek": "Of the valid responses to the consultation that ended on 29 December, 60.3 percent expressed support for the draft revisions, 26.2 percent raised concerns or suggested changes, and 13.5 percent opposed them."
-      },
-      "zh": {
-        "headline": "社工註冊局就守則修訂收到717份意見 約六成支持",
-        "dek": "諮詢期於12月29日結束，有效意見書中60.3%表示支持修訂方向，26.2%提出關注或建議，13.5%表示反對。"
-      }
-    },
-    {
-      "id": "2026-12-30-security-bureau-helicopter-rescue-warning",
-      "published_at": "2026-12-30T22:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "security-bureau",
-        "emergency",
-        "hiking",
-        "gfs"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-security-bureau-helicopter-rescue-warning.json",
-      "en": {
-        "headline": "Security Bureau warns helicopter rescue is not an on-demand free service",
-        "dek": "The bureau said deployment depends on professional assessment after a viral Rednote post advised hikers with sprained ankles to call 999 for an airlift."
-      },
-      "zh": {
-        "headline": "保安局澄清直升機救援並非隨傳隨到免費服務",
-        "dek": "局方指出動與否須由專業人員評估，回應小紅書流傳行山扭傷腳可打999召喚直升機的帖文。"
-      }
-    },
-    {
-      "id": "2026-12-30-tuen-mun-hong-king-garden-power-bank-fire",
-      "published_at": "2026-12-30T22:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fire",
-        "tuen-mun",
-        "power-bank",
-        "fire-services"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-tuen-mun-hong-king-garden-power-bank-fire.json",
-      "en": {
-        "headline": "Power bank short-circuits and catches fire in Tuen Mun flat, no injuries",
-        "dek": "A resident found a swollen power bank that later exploded and ignited at Hong King Garden; firefighters arrived after the blaze was out."
-      },
-      "zh": {
-        "headline": "屯門康景花園外置充電器短路起火 無人受傷",
-        "dek": "女住客發現充電器發脹後離開，返回時見充電器爆開着火；消防員到場時火已救熄。"
       }
     }
   ]
