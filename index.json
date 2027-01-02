@@ -1,8 +1,76 @@
 {
-  "generated_at": "2027-01-02T10:15:39+08:00",
+  "generated_at": "2027-01-02T12:09:19+08:00",
   "live_window_hours": 72,
-  "count": 94,
+  "count": 95,
   "articles": [
+    {
+      "id": "2027-01-02-kwai-chung-electric-blanket-fire",
+      "published_at": "2027-01-02T12:10:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "fire",
+        "kwai-chung",
+        "fire-service"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-kwai-chung-electric-blanket-fire.json",
+      "en": {
+        "headline": "Residents evacuate after suspected electric blanket fire in Kwai Chung",
+        "dek": "Firefighters put out a blaze in an eighth-floor unit at Cho Yiu Chuen that is believed to have started from an electric blanket; no injuries were reported."
+      },
+      "zh": {
+        "headline": "葵涌祖堯邨電熱毯疑過熱起火 居民疏散無人受傷",
+        "dek": "消防約清晨五時四十五分接報祖堯邨啟恆樓八樓單位起火，初步相信電熱毯肇禍，約半小時後救熄，無人受傷。"
+      }
+    },
+    {
+      "id": "2027-01-02-lifestyle-tai-kwun-swan-society-closing",
+      "published_at": "2027-01-02T12:10:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "exhibition",
+        "tai-kwun",
+        "art",
+        "closing"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-lifestyle-tai-kwun-swan-society-closing.json",
+      "en": {
+        "headline": "Anne Imhof exhibition at Tai Kwun closes tomorrow",
+        "dek": "The Swan Society show at Tai Kwun Contemporary, combining installations, paintings and performance, runs until 3 January."
+      },
+      "zh": {
+        "headline": "大館安妮·伊姆霍夫《天鵝社》展覽明日起結束",
+        "dek": "大館當代美術館呈獻的《天鵝社》結合裝置、繪畫及表演，展期至1月3日。"
+      }
+    },
+    {
+      "id": "2027-01-02-tsing-yi-cyclist-crane-truck",
+      "published_at": "2027-01-02T12:10:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "crime",
+        "traffic",
+        "tsing-yi",
+        "accident",
+        "police"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-tsing-yi-cyclist-crane-truck.json",
+      "en": {
+        "headline": "Cyclist dies after being run over by crane truck in Tsing Yi",
+        "dek": "Police said a heavy crane truck struck a male cyclist on Sai Tso Wan Road at about 8.15am; he was taken to Yan Chai Hospital but later died."
+      },
+      "zh": {
+        "headline": "青衣西草灣路重型吊車輻過騎單車男子 送院不治",
+        "dek": "警方表示，早上約八時十五分西草灣路一輛重型吊車撞倒並輻過一名騎單車男子，傷者送往仁濟醫院後不治。"
+      }
+    },
     {
       "id": "2027-01-02-lifestyle-stewards-flag-day",
       "published_at": "2027-01-02T10:15:00+08:00",
@@ -2054,52 +2122,6 @@
       "zh": {
         "headline": "九龍塘港鐵站可疑行李清除 三出入口重開",
         "dek": "警方爆炸品處理課檢查上午11時35分左右在大堂發現的無人認領行李，確認無威脅後，三個出入口於下午1時後重開。"
-      }
-    },
-    {
-      "id": "2026-12-30-kai-tak-cruise-terminal-lease-awarded",
-      "published_at": "2026-12-30T12:08:00+08:00",
-      "updated_at": null,
-      "category": "business",
-      "tags": [
-        "kai-tak",
-        "cruise",
-        "tourism",
-        "government",
-        "lease"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-kai-tak-cruise-terminal-lease-awarded.json",
-      "en": {
-        "headline": "Government awards 10-year Kai Tak Cruise Terminal lease to new operator",
-        "dek": "The Culture, Sports and Tourism Bureau said Hong Kong Cruise Terminal Management Company Limited will take over from 1 June 2028 with fixed monthly rent of about HK$417,000 and performance targets."
-      },
-      "zh": {
-        "headline": "政府批出啟德郵輪碼頭十年租約予香港郵輪碼頭管理公司",
-        "dek": "文化體育及旅遊局表示，香港郵輪碼頭管理有限公司將於2028年6月1日起接管，每月固定租金約41.7萬元，並設有績效指標。"
-      }
-    },
-    {
-      "id": "2026-12-30-new-year-inbound-peak-jan3",
-      "published_at": "2026-12-30T12:08:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "new-year",
-        "border",
-        "transport",
-        "immigration",
-        "traffic"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-new-year-inbound-peak-jan3.json",
-      "en": {
-        "headline": "Government expects inbound peak at land crossings on 3 January afternoon",
-        "dek": "The interdepartmental working group on festival arrangements said passenger and vehicle traffic at land boundary control points will rise sharply over the New Year holiday, with the inbound peak on Sunday afternoon…"
-      },
-      "zh": {
-        "headline": "政府預料元旦假期1月3日下午至傍晚為陸路入境高峰",
-        "dek": "節慶安排跨部門工作小組表示，除夕及元旦假期期間陸路邊境管制站人流及車流將顯著增加，入境高峰為周日下午及傍晚。"
       }
     }
   ]
