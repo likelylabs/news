@@ -1,8 +1,76 @@
 {
-  "generated_at": "2027-01-02T12:11:54+08:00",
+  "generated_at": "2027-01-02T14:14:36+08:00",
   "live_window_hours": 72,
   "count": 95,
   "articles": [
+    {
+      "id": "2027-01-02-hko-cool-weather-outlook-jan3",
+      "published_at": "2027-01-02T14:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "temperature",
+        "monsoon"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-hko-cool-weather-outlook-jan3.json",
+      "en": {
+        "headline": "Observatory expects cool urban mornings and cold conditions in New Territories tomorrow",
+        "dek": "The Hong Kong Observatory said temperatures will fall further under the winter monsoon, with urban minima around 13 degrees and generally cold weather in the New Territories on Sunday morning."
+      },
+      "zh": {
+        "headline": "天文台預告明早市區相當清涼 新界普遍寒冷",
+        "dek": "香港天文台表示，受冬季季候風影響，氣溫進一步下降，明日早上市區最低約13度，新界普遍寒冷，提醒市民保暖及關顧長者。"
+      }
+    },
+    {
+      "id": "2027-01-02-kennedy-road-minibus-overturn",
+      "published_at": "2027-01-02T14:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "traffic",
+        "minibus",
+        "central",
+        "accident"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-kennedy-road-minibus-overturn.json",
+      "en": {
+        "headline": "Minibus overturns on Kennedy Road bend in Mid-Levels with no injuries",
+        "dek": "A route 28 green minibus lost control and flipped onto its side near Borrett Road at about 8am, briefly blocking traffic; police are investigating."
+      },
+      "zh": {
+        "headline": "中環堅尼地道28號小巴撞壆翻側 無人受傷交通一度受阻",
+        "dek": "警方表示，約上午八時零九分一輚28號專線小巴在堅尼地道近波老道交界失控撞壆向右翻側，現場無人受傷，來回行車線一度封閉。"
+      }
+    },
+    {
+      "id": "2027-01-02-kwai-chung-gas-pipe-explosion",
+      "published_at": "2027-01-02T14:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "accident",
+        "kwai-chung",
+        "police",
+        "industrial"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-kwai-chung-gas-pipe-explosion.json",
+      "en": {
+        "headline": "Workers injured in gas pipe explosion during excavation in Kwai Chung",
+        "dek": "Two workers suffered burns and a third felt unwell after an explosion while excavating near Kerry Cargo Centre; police treat it as an industrial accident."
+      },
+      "zh": {
+        "headline": "葵涌嘉里貨運中心對出開挖工程疑刺穿煤氣管爆炸 兩名工人燒傷",
+        "dek": "警方表示，約上午十時五十二分工人在永基路開挖路面維修煤氣管時發生爆炸，一名32歲男工面部及手部燒傷送瑪嘉烈醫院，另一人受驚不適送仁濟醫院。"
+      }
+    },
     {
       "id": "2027-01-02-kwai-chung-electric-blanket-fire",
       "published_at": "2027-01-02T12:10:00+08:00",
@@ -2056,72 +2124,6 @@
       "zh": {
         "headline": "元朗村屋檢獲約200萬元毒品及製毒工具 警拘5人",
         "dek": "警方在木橋頭村兩間村屋搜出依托咪酯粉末、煙彈、液態依托咪酯及霹霰可卡因，並檢獲製造及包裝工具。"
-      }
-    },
-    {
-      "id": "2026-12-30-cristina-bucsa-qmas-settles",
-      "published_at": "2026-12-30T14:13:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "immigration",
-        "qmas",
-        "tennis",
-        "talent"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-cristina-bucsa-qmas-settles.json",
-      "en": {
-        "headline": "Spanish tennis player Cristina Bucsa settles in Hong Kong under talent scheme",
-        "dek": "The Immigration Department said Bucsa, an Olympic bronze medallist in doubles, has become a resident through the Quality Migrant Admission Scheme."
-      },
-      "zh": {
-        "headline": "西班牙網球手布沙經優才計劃落戶香港",
-        "dek": "入境處表示，巴黎奧運女子雙打銅牌得主布沙已透過優秀人才入境計劃成為香港居民。"
-      }
-    },
-    {
-      "id": "2026-12-30-ha-family-medicine-clinics-nye",
-      "published_at": "2026-12-30T14:13:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "hospital-authority",
-        "family-medicine",
-        "new-year",
-        "clinics"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-ha-family-medicine-clinics-nye.json",
-      "en": {
-        "headline": "Hospital Authority opens 15 family medicine clinics on New Year’s Day",
-        "dek": "The clinics will operate from 9am to 1pm and 2pm to 5pm on 1 January 2027, with appointments available by phone, eHealth or HA Go."
-      },
-      "zh": {
-        "headline": "醫管局元旦假期15間家庭醫學診所應診",
-        "dek": "2027年1月1日15間診所提供服務，時間為上午9時至下午1時及下午2時至下午5時，可透過電話、醫健通或HA Go預約。"
-      }
-    },
-    {
-      "id": "2026-12-30-kowloon-tong-mtr-suspicious-luggage",
-      "published_at": "2026-12-30T14:13:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "mtr",
-        "kowloon-tong",
-        "police",
-        "security"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-kowloon-tong-mtr-suspicious-luggage.json",
-      "en": {
-        "headline": "Police clear suspicious luggage at Kowloon Tong MTR, exits reopen",
-        "dek": "The Explosive Ordnance Disposal Bureau examined an unattended bag found in the concourse around 11:35am and determined it posed no threat, with three exits reopening after 1pm."
-      },
-      "zh": {
-        "headline": "九龍塘港鐵站可疑行李清除 三出入口重開",
-        "dek": "警方爆炸品處理課檢查上午11時35分左右在大堂發現的無人認領行李，確認無威脅後，三個出入口於下午1時後重開。"
       }
     }
   ]
