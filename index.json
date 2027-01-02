@@ -1,8 +1,76 @@
 {
-  "generated_at": "2027-01-02T20:22:48+08:00",
+  "generated_at": "2027-01-02T22:12:46+08:00",
   "live_window_hours": 72,
-  "count": 89,
+  "count": 84,
   "articles": [
+    {
+      "id": "2027-01-02-franchised-bus-fares-rise-jan3",
+      "published_at": "2027-01-02T22:15:00+08:00",
+      "updated_at": null,
+      "category": "transport",
+      "tags": [
+        "transport",
+        "bus",
+        "fares",
+        "kmb",
+        "citybus"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-franchised-bus-fares-rise-jan3.json",
+      "en": {
+        "headline": "Franchised bus fares rise from Sunday as approved increases take effect",
+        "dek": "KMB fares will increase by a weighted average of 7.3 per cent, Citybus urban and New Territories by 9 per cent and New Lantao Bus by 8.5 per cent from 3 January."
+      },
+      "zh": {
+        "headline": "專營巴士周日加價 九巴7.3%城巴9%嶼巴8.5%",
+        "dek": "行政長官會同行政會議批准的加幅將於1月3日起生效，日常通勤路線大多數每程加幅一元或以下。"
+      }
+    },
+    {
+      "id": "2027-01-02-hko-red-fire-danger-warning",
+      "published_at": "2027-01-02T22:15:00+08:00",
+      "updated_at": null,
+      "category": "weather",
+      "tags": [
+        "weather",
+        "hko",
+        "fire-danger",
+        "warning"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-hko-red-fire-danger-warning.json",
+      "en": {
+        "headline": "Observatory keeps Red Fire Danger Warning in force amid dry conditions",
+        "dek": "The Hong Kong Observatory said the red warning, issued at 6am on Thursday, means fire risk is extreme and the public should take care outdoors."
+      },
+      "zh": {
+        "headline": "天文台紅色火災危險警告持續生效 乾燥天氣下火警風險極高",
+        "dek": "香港天文台表示，紅色火災危險警告於周四上午六時發出，火警極易發生，市民前往郊野須特別小心。"
+      }
+    },
+    {
+      "id": "2027-01-02-lifestyle-yau-ma-tei-theatre-reopens",
+      "published_at": "2027-01-02T22:15:00+08:00",
+      "updated_at": null,
+      "category": "culture",
+      "tags": [
+        "lifestyle",
+        "culture",
+        "cantonese-opera",
+        "yau-ma-tei",
+        "theatre"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-lifestyle-yau-ma-tei-theatre-reopens.json",
+      "en": {
+        "headline": "Yau Ma Tei Theatre reopens after phase-two expansion for Cantonese opera",
+        "dek": "The Grade II historic venue, closed since 2022, reopened on Saturday with an extended foyer, side stage and additional rehearsal rooms."
+      },
+      "zh": {
+        "headline": "油麻地戲院第二期工程後重開 聚焦培育粵劇新秀",
+        "dek": "這座二級歷史建築自2022年起關閉進行擴建，周六重新開放，大堂、側翼舞台及排練設施均有增加。"
+      }
+    },
     {
       "id": "2027-01-02-kwai-chung-cable-short-circuit",
       "published_at": "2027-01-02T20:22:00+08:00",
@@ -1816,186 +1884,6 @@
       "zh": {
         "headline": "屯門康景花園外置充電器短路起火 無人受傷",
         "dek": "女住客發現充電器發脹後離開，返回時見充電器爆開着火；消防員到場時火已救熄。"
-      }
-    },
-    {
-      "id": "2026-12-30-fehd-columbarium-niches-increase",
-      "published_at": "2026-12-30T20:40:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fehd",
-        "columbarium",
-        "niches",
-        "public-services"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-fehd-columbarium-niches-increase.json",
-      "en": {
-        "headline": "FEHD raises monthly columbarium niche quota by over 1,500 from Friday",
-        "dek": "The four public sites will offer more than 3,180 renewable niches a month, and applicants who fail the same site three times in a row will receive an extra ballot number."
-      },
-      "zh": {
-        "headline": "食環署周五起增骨灰龜位每月配額逾1500個",
-        "dek": "四個公眾靈灰安置所每月將提供超過3180個可續期龜位，連續三次申請同一安置所未成功者可獲額外抽籤號碼。"
-      }
-    },
-    {
-      "id": "2026-12-30-life-course-health-promotion-strategy",
-      "published_at": "2026-12-30T20:40:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "health-bureau",
-        "prevention",
-        "primary-healthcare"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-life-course-health-promotion-strategy.json",
-      "en": {
-        "headline": "Government launches life-course health promotion strategy",
-        "dek": "The strategy covers seven life stages from preconception to old age and will be accompanied by a public guideline next month."
-      },
-      "zh": {
-        "headline": "政府公布生命歷程健康促進策略",
-        "dek": "策略涵蓋從孕前到老年的七個生命階段，下月將推出公眾版健康促進指引。"
-      }
-    },
-    {
-      "id": "2026-12-30-child-flu-critical",
-      "published_at": "2026-12-30T20:35:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "health",
-        "influenza",
-        "chp",
-        "paediatric",
-        "vaccination"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-child-flu-critical.json",
-      "en": {
-        "headline": "Six-year-old boy critical with influenza A complicated by encephalopathy",
-        "dek": "The Centre for Health Protection said the unvaccinated child, who had no underlying conditions, is in intensive care at Queen Elizabeth Hospital."
-      },
-      "zh": {
-        "headline": "六歲男童感染甲型流感併發腦病變 情況危殆",
-        "dek": "衛生防護中心表示，這名過往健康良好且未接種流感疫苗的男童，正於伊利沙伯醫院兒童深切治療部留醫。"
-      }
-    },
-    {
-      "id": "2026-12-30-fehd-operation-jade",
-      "published_at": "2026-12-30T20:35:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fehd",
-        "food-safety",
-        "hygiene",
-        "inspections",
-        "operation-jade"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-fehd-operation-jade.json",
-      "en": {
-        "headline": "FEHD completes second phase of Operation Jade food premises inspections",
-        "dek": "Health inspectors examined 120 higher-risk food premises across the territory and initiated eight prosecutions, mainly for unclean food rooms or equipment."
-      },
-      "zh": {
-        "headline": "食環署完成「翡翠行動」第二階段食物業處所巡查",
-        "dek": "衛生督察巡查全港120間較高風險食物業處所，並提出八宗檢控，主要涉及食物房或不潔設備。"
-      }
-    },
-    {
-      "id": "2026-12-30-italy-working-holiday",
-      "published_at": "2026-12-30T20:35:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "working-holiday",
-        "italy",
-        "labour-department",
-        "youth",
-        "visa"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-italy-working-holiday.json",
-      "en": {
-        "headline": "Hong Kong-Italy working holiday scheme applications open Friday",
-        "dek": "The Labour Department said the bilateral scheme will accept applications from 1 January 2027, offering 500 places each way for people aged 18 to 30."
-      },
-      "zh": {
-        "headline": "港意工作假期計劃周五起接受申請",
-        "dek": "勞工處表示，雙邊計劃將於2027年1月1日開始接受申請，雙方每年各設500個名額，對象為18至30歲青年。"
-      }
-    },
-    {
-      "id": "2026-12-30-lifestyle-philharmonic-new-year",
-      "published_at": "2026-12-30T20:35:00+08:00",
-      "updated_at": null,
-      "category": "culture",
-      "tags": [
-        "lifestyle",
-        "philharmonic",
-        "concert",
-        "cultural-centre",
-        "classical"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-lifestyle-philharmonic-new-year.json",
-      "en": {
-        "headline": "Hong Kong Philharmonic performs New Year programme at Cultural Centre tonight",
-        "dek": "The concert titled Amour and Adieu is conducted by Emmanuel Tjeknavorian and features mezzo-soprano Fleur Barron."
-      },
-      "zh": {
-        "headline": "香港管弦樂團今晚於文化中心演出新年節目",
-        "dek": "音樂會名為《愛與別離》，由Emmanuel Tjeknavorian指揮，女中音Fleur Barron擔任獨奏。"
-      }
-    },
-    {
-      "id": "2026-12-30-taxi-luggage-airport",
-      "published_at": "2026-12-30T20:35:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "taxi",
-        "airport",
-        "transport-department",
-        "service-quality"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-taxi-luggage-airport.json",
-      "en": {
-        "headline": "Transport Department condemns taxi driver for rough handling of luggage at airport",
-        "dek": "The fleet operator has terminated its relationship with the driver after a video showed him dropping suitcases onto the road at Terminal 1."
-      },
-      "zh": {
-        "headline": "運輸署譴責的士司機在機場粗魯處理行李",
-        "dek": "車隊營辦商已與涉事司機終止關係，片段顯示司機在一號客運大樓將行李丟到路面。"
-      }
-    },
-    {
-      "id": "2026-12-30-to-kwa-wan-fire",
-      "published_at": "2026-12-30T20:35:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fire",
-        "to-kwa-wan",
-        "fire-services",
-        "evacuation"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-to-kwa-wan-fire.json",
-      "en": {
-        "headline": "Firefighters tackle blaze at To Kwa Wan building, about 20 residents evacuate",
-        "dek": "The Fire Services Department was called to a unit at Lap Kei Building on Pau Cheung Street at about 6.41pm; no injuries were reported."
-      },
-      "zh": {
-        "headline": "土瓜灣炮仗街大廈單位起火 約20人自行疎散",
-        "dek": "消防處傍晚約6時41分接報炮仗街立基大廈單位起火，暫未接獲受傷報告。"
       }
     }
   ]
