@@ -1,8 +1,75 @@
 {
-  "generated_at": "2027-01-02T09:24:30+08:00",
+  "generated_at": "2027-01-02T10:15:39+08:00",
   "live_window_hours": 72,
-  "count": 93,
+  "count": 94,
   "articles": [
+    {
+      "id": "2027-01-02-lifestyle-stewards-flag-day",
+      "published_at": "2027-01-02T10:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "lifestyle",
+        "flag-day",
+        "stewards",
+        "charity",
+        "community"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-lifestyle-stewards-flag-day.json",
+      "en": {
+        "headline": "Stewards holds territory-wide flag day today for services to children and families",
+        "dek": "The Social Welfare Department said Stewards has a permit to sell flags from 7am to 12:30pm across Hong Kong to raise funds for pre-school and disability services."
+      },
+      "zh": {
+        "headline": "香港神託會今日全港賣旗 籌款支援幼兒及家庭服務",
+        "dek": "社會福利署表示，香港神託會獲發許可證，今日上午七時至下午十二時三十分進行全港賣旗，籌款用於學前及殘疾人士服務。"
+      }
+    },
+    {
+      "id": "2027-01-02-police-fake-adcc-website",
+      "published_at": "2027-01-02T10:15:00+08:00",
+      "updated_at": null,
+      "category": "crime",
+      "tags": [
+        "police",
+        "scam",
+        "adcc",
+        "cybercrime"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-police-fake-adcc-website.json",
+      "en": {
+        "headline": "Police warn of fraudulent website impersonating anti-deception centre",
+        "dek": "The Hong Kong Police Force said a fake site mimicking the Anti-Deception Coordination Centre seeks personal information and is not the official site."
+      },
+      "zh": {
+        "headline": "警方警告偽冒反詐騙協調中心網站 籲市民提高警覺",
+        "dek": "香港警務處表示，發現一個偽冒反詐騙協調中心的欺詐網站，企圖誘騙市民提供個人資料，並非官方網站。"
+      }
+    },
+    {
+      "id": "2027-01-02-tsing-yi-cement-plant-dust",
+      "published_at": "2027-01-02T10:15:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "tsing-yi",
+        "police",
+        "fire-service",
+        "false-alarm"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-tsing-yi-cement-plant-dust.json",
+      "en": {
+        "headline": "Tsing Yi cement plant reports of fire confirmed as dust from unloading",
+        "dek": "Police and firefighters responded to reports of smoke and explosion sounds at a cement plant but found no fire, attributing the cloud to cement dust."
+      },
+      "zh": {
+        "headline": "青衣水泥廠接報起火證實為卸載水泥揚起塵埃",
+        "dek": "警方及消防員到場後確認無火警，相信是卸載水泥時揚起大量塵埃，事件中無人受傷。"
+      }
+    },
     {
       "id": "2027-01-02-hko-2026-warmest-year",
       "published_at": "2027-01-02T08:10:00+08:00",
@@ -2033,50 +2100,6 @@
       "zh": {
         "headline": "政府預料元旦假期1月3日下午至傍晚為陸路入境高峰",
         "dek": "節慶安排跨部門工作小組表示，除夕及元旦假期期間陸路邊境管制站人流及車流將顯著增加，入境高峰為周日下午及傍晚。"
-      }
-    },
-    {
-      "id": "2026-12-30-food-preservatives-regulation-full-effect",
-      "published_at": "2026-12-30T10:15:00+08:00",
-      "updated_at": null,
-      "category": "health",
-      "tags": [
-        "food-safety",
-        "cfs",
-        "regulations",
-        "preservatives"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-food-preservatives-regulation-full-effect.json",
-      "en": {
-        "headline": "Updated food preservative rules take full effect from today",
-        "dek": "The Centre for Food Safety said the two-year transition ended yesterday, and all food must now meet the amended standards or face fines up to HK$50,000."
-      },
-      "zh": {
-        "headline": "食物防腐劑修訂規例今日起全面生效",
-        "dek": "食物安全中心表示兩年過渡期已於昨日結束，所有食品由今日起須符合更新標準，違者最高可罰五萬元。"
-      }
-    },
-    {
-      "id": "2026-12-30-power-bank-fires-surge",
-      "published_at": "2026-12-30T10:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "fire-services",
-        "power-bank",
-        "safety",
-        "customs"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-power-bank-fires-surge.json",
-      "en": {
-        "headline": "Fire Services report 84 power bank fires in first 11 months, up 42 percent",
-        "dek": "The Fire Services Department said the incidents rose sharply compared with last year, with battery faults the main cause, as Customs found non-compliant products in tests."
-      },
-      "zh": {
-        "headline": "消防處指今年首11個月84宗外置充電器火警較去年增42%",
-        "dek": "消防處表示事故較去年顯著上升，主要成因是電池故障；海關測試亦發現部分產品不合規格。"
       }
     }
   ]
