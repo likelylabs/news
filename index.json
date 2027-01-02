@@ -1,8 +1,31 @@
 {
-  "generated_at": "2027-01-02T18:10:20+08:00",
+  "generated_at": "2027-01-02T20:22:48+08:00",
   "live_window_hours": 72,
-  "count": 92,
+  "count": 89,
   "articles": [
+    {
+      "id": "2027-01-02-kwai-chung-cable-short-circuit",
+      "published_at": "2027-01-02T20:22:00+08:00",
+      "updated_at": null,
+      "category": "community",
+      "tags": [
+        "community",
+        "accident",
+        "kwai-chung",
+        "industrial",
+        "towngas"
+      ],
+      "breaking": false,
+      "path": "articles/2027-01-02/2027-01-02-kwai-chung-cable-short-circuit.json",
+      "en": {
+        "headline": "Towngas says Kwai Chung excavation accident was cable short circuit not gas",
+        "dek": "The company said a contractor's tool struck an underground cable during digs near Kerry Cargo Centre, causing a short circuit; two workers were burned and a third felt unwell."
+      },
+      "zh": {
+        "headline": "煤氣公司指葵涌掘路意外屬電纜短路 不涉及氣體",
+        "dek": "公司表示外判承辦商在嘉里貨運中心對出掘地時工具疑觸及地下電纜引致短路，兩名工人燒傷，另一人受驚不適。"
+      }
+    },
     {
       "id": "2027-01-02-kowloon-peak-remaining-charged",
       "published_at": "2027-01-02T18:10:00+08:00",
@@ -1973,94 +1996,6 @@
       "zh": {
         "headline": "土瓜灣炮仗街大廈單位起火 約20人自行疎散",
         "dek": "消防處傍晚約6時41分接報炮仗街立基大廈單位起火，暫未接獲受傷報告。"
-      }
-    },
-    {
-      "id": "2026-12-30-alcohol-theft-syndicate-arrests",
-      "published_at": "2026-12-30T18:15:00+08:00",
-      "updated_at": null,
-      "category": "crime",
-      "tags": [
-        "police",
-        "theft",
-        "alcohol",
-        "crime"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-alcohol-theft-syndicate-arrests.json",
-      "en": {
-        "headline": "Police arrest eight over theft of 85 bottles of expensive alcohol",
-        "dek": "The suspects are linked to at least nine supermarket thefts across the territory involving drinks worth about HK$40,000, police said."
-      },
-      "zh": {
-        "headline": "警方拘捕8人 涉偷85支貴價酒值逾4萬元",
-        "dek": "新界南總區刑事部表示，集團涉及全港最少9宗超市盜竊案，專門偷取紅酒、白酒及香槟。"
-      }
-    },
-    {
-      "id": "2026-12-30-designated-training-programme-visa",
-      "published_at": "2026-12-30T18:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "immigration",
-        "visa",
-        "training",
-        "security-bureau"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-designated-training-programme-visa.json",
-      "en": {
-        "headline": "Government announces new visa for non-locals to join short training courses",
-        "dek": "The Designated Training Programme visa will accept applications from the first quarter of 2027 for full-time courses of up to 12 months, with no work rights or dependents allowed."
-      },
-      "zh": {
-        "headline": "政府公布「指定培訓計劃」簽證實施安排 明年首季接受申請",
-        "dek": "新簽證容許非本地人士來港修讀政府認可的全日制培訓課程，逗留期一般不超過12個月，不得帶同受養人，亦無留港就業安排。"
-      }
-    },
-    {
-      "id": "2026-12-30-john-lee-myanmar-president-meeting",
-      "published_at": "2026-12-30T18:15:00+08:00",
-      "updated_at": null,
-      "category": "community",
-      "tags": [
-        "john-lee",
-        "myanmar",
-        "asean",
-        "trade"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-john-lee-myanmar-president-meeting.json",
-      "en": {
-        "headline": "John Lee meets Myanmar president, discusses trade and fraud cooperation",
-        "dek": "The Chief Executive told President Min Aung Hlaing that Hong Kong and Myanmar could strengthen law-enforcement cooperation against cross-boundary fraud during the two-day visit."
-      },
-      "zh": {
-        "headline": "李家超會晤緬甸總統 商討經貿及打擊跨境詐騙合作",
-        "dek": "行政長官表示，香港與緬甸可加強執法合作，共同打擊跨境詐騙。緬甸總統正進行兩天訪港行程。"
-      }
-    },
-    {
-      "id": "2026-12-30-northern-link-spur-land-resumption",
-      "published_at": "2026-12-30T18:15:00+08:00",
-      "updated_at": null,
-      "category": "transport",
-      "tags": [
-        "northern-link",
-        "mtr",
-        "lands-department",
-        "northern-metropolis"
-      ],
-      "breaking": false,
-      "path": "articles/2026-12-30/2026-12-30-northern-link-spur-land-resumption.json",
-      "en": {
-        "headline": "Lands Department resumes underground strata for Northern Link spur line",
-        "dek": "Notices were posted for 49 private lots covering about 0.8 hectares; the strata will revert to the government on 31 March 2027 and surface buildings will be unaffected."
-      },
-      "zh": {
-        "headline": "地政總署收回49幅土地地下地層 興建北環線支線",
-        "dek": "涉及約0.8公頃私人土地的地下地層將於2027年3月31日復歸政府，地面建築物結構不受影響。"
       }
     }
   ]
